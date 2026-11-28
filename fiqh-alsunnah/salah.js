@@ -1,4 +1,4 @@
-// فقه السنة: كتاب الصلاة (النص من فقه السنة للسيد سابق، الشاملة 9486، ص90-97؛ الآيات: QuranEnc — حفص عن عاصم / ترجمة عيسى غارسيا)
+// فقه السنة: كتاب الصلاة (النص من فقه السنة للسيد سابق، الشاملة 9486، ص90-100؛ الآيات: QuranEnc — حفص عن عاصم / ترجمة عيسى غارسيا)
 window.FiqhBooks = window.FiqhBooks || {};
 window.FiqhBooks.salah = {
   "id": "salah",
@@ -245,12 +245,215 @@ window.FiqhBooks.salah = {
         {
           "id": "prayer-times",
           "title": {
-            "ar": "مواقيت الصلوات",
-            "es": "Los tiempos de las cinco oraciones"
+            "ar": "وقت الظهر وغاية الإبراد",
+            "es": "El tiempo del dhuhr y el retraso por el calor"
           },
           "summary": {
-            "ar": "الأوقات العامة للصلوات الخمس وما يتعلق ببدايتها ونهايتها.",
-            "es": "Los periodos generales de las cinco oraciones y sus límites."
+            "ar": "بداية وقت الظهر ونهايته، واستحباب الإبراد بها عند شدة الحر.",
+            "es": "Inicio y fin del tiempo del dhuhr, y la conveniencia de retrasarla cuando el calor es intenso."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وقت الظهر",
+                "text": "تبين من الحديثين المتقدمين أن وقت الظهر يبتدئ من زوال الشمس عن وسط السماء، ويمتد إلى أن يصير ظل كل شيء مثله سوى فيء الزوال، إلا أنه يستحب تأخير صلاة الظهر عن أول الوقت عند شدة الحر حتى لا يذهب الخشوع، والتعجيل في غير ذلك.\nدليل هذا:\n١ - ما رواه أنس قال: »كان النبي صلى الله عليه وسلم إذا اشتد البرد بكر بالصلاة، وإذا اشتد الحر أبرد بالصلاة«. رواه البخاري.\n٢ - وعن أبي ذر قال: كنا مع النبي صلى الله عليه وسلم في سفر، فأراد المؤذن أن يؤذن الظهر فقال: »أبرد«، ثم أراد أن يؤذن فقال: »أبرد« - مرتين أو ثلاثا - حتى رأينا في التلول (١) ثم قال: »إن شدة الحر من فيح جهنم، فإذا اشتد الحر فأبردوا بالصلاة«. رواه البخاري ومسلم."
+              },
+              {
+                "heading": "غاية الإبراد",
+                "text": "قال الحافظ في الفتح: واختلف العلماء في غاية الإبراد، فقيل: حتى يصير الظل ذراعا بعد ظل الزوال، وقيل: ربع قامة، وقيل: ثلثها، وقيل: نصفها، وقيل غير ذلك. والجاري على القواعد أنه يختلف باختلاف الأحوال، ولكن بشرط ألا يمتد إلى آخر الوقت.\n(١) (الفيء): الظل الذي بعد الزوال. (التلول): جمع تل، وهو ما اجتمع على الأرض من تراب أو نحو ذلك."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El tiempo del dhuhr",
+                "text": "De los dos hadices anteriores se desprende que el tiempo del dhuhr comienza cuando el sol declina del centro del cielo (zawal) y se prolonga hasta que la sombra de cada cosa iguala su altura, sin contar la sombra del zawal. Sin embargo, es recomendable retrasar el dhuhr respecto al inicio de su tiempo cuando el calor es intenso, para que no se pierda el recogimiento (juxu‘), y adelantarlo en los demás casos.\nLa prueba de esto:\n1 - Lo que relató Anas: «Cuando el frío era intenso, el Profeta, la paz y las bendiciones de Dios sean con él, adelantaba la oración; y cuando el calor era intenso, la retrasaba hasta que refrescaba». Lo relató al-Bujari.\n2 - De Abu Dharr: «Estábamos con el Profeta, la paz y las bendiciones de Dios sean con él, en un viaje, y el muecín quiso pronunciar el adhan del dhuhr, pero [el Profeta] le dijo: “Espera a que refresque”. Luego quiso pronunciarlo otra vez y le dijo: “Espera a que refresque” —dos o tres veces— hasta que vimos la sombra de los montículos (1). Entonces dijo: “La intensidad del calor proviene del soplo del Infierno; así que cuando el calor sea intenso, retrasen la oración hasta que refresque”». Lo relataron al-Bujari y Muslim."
+              },
+              {
+                "heading": "Hasta cuándo se retrasa por el calor",
+                "text": "Dijo el hafiz [Ibn Hajar] en Fath al-Bari: Los sabios discreparon sobre el límite del retraso por el calor: se dijo que hasta que la sombra sea de un codo más allá de la sombra del zawal; se dijo que un cuarto de la estatura; se dijo que un tercio; se dijo que la mitad; y se dijeron otras cosas. Lo conforme a las reglas es que varía según las circunstancias, con la condición de que no se prolongue hasta el final del tiempo.\n(1) «Fay’»: la sombra posterior al zawal. «Tulul»: plural de «tall», montículo: lo que se acumula sobre el suelo de tierra o similar."
+              }
+            ]
+          }
+        },
+        {
+          "id": "asr-time",
+          "title": {
+            "ar": "وقت العصر",
+            "es": "El tiempo del asr"
+          },
+          "summary": {
+            "ar": "بداية وقت العصر ونهايته، ووقت الاختيار والكراهة، وأنها الصلاة الوسطى.",
+            "es": "Inicio y fin del tiempo del asr, sus tiempos preferible y reprobable, y que es la «oración intermedia»."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وقت صلاة العصر",
+                "text": "وقت صلاة العصر يدخل بصيرورة ظل الشيء مثله بعد فيء الزوال، ويمتد إلى غروب الشمس.\nفعن أبي هريرة أن النبي صلى الله عليه وسلم قال: »من أدرك ركعة من العصر قبل أن تغرب الشمس فقد أدرك العصر«. رواه الجماعة. ورواه البيهقي بلفظ: »من صلى من العصر ركعة قبل أن تغرب الشمس، ثم صلى ما تبقى بعد غروب الشمس، لم يفته العصر«."
+              },
+              {
+                "heading": "وقت الاختيار ووقت الكراهة",
+                "text": "وينتهي وقت الفضيلة والاختيار باصفرار الشمس، وعلى هذا يحمل حديث جابر وحديث عبد الله بن عمر المتقدمان.\nوأما تأخير الصلاة إلى ما بعد الاصفرار فهو وإن كان جائزا إلا أنه مكروه إذا كان لغير عذر.\nفعن أنس قال: سمعت رسول الله صلى الله عليه وسلم يقول: »تلك صلاة المنافق، يجلس يرقب الشمس حتى إذا كانت بين قرني الشيطان قام فنقرها أربعا، لا يذكر الله إلا قليلا«. رواه الجماعة إلا البخاري وابن ماجه.\nقال النووي في شرح مسلم: قال أصحابنا: للعصر خمسة أوقات: (١) وقت فضيلة، (٢) واختيار، (٣) وجواز بلا كراهة، (٤) وجواز مع كراهة، (٥) ووقت عذر. فأما وقت الفضيلة فأول وقتها، ووقت الاختيار يمتد إلى أن يصير ظل الشيء مثليه، ووقت الجواز إلى الاصفرار، ووقت الجواز مع الكراهة حال الاصفرار إلى الغروب، ووقت العذر وهو وقت الظهر في حق من يجمع بين العصر والظهر لسفر أو مطر. ويكون العصر في هذه الأوقات الخمسة أداء، فإذا فاتت كلها بغروب الشمس صارت قضاء."
+              },
+              {
+                "heading": "تأكيد تعجيلها في يوم الغيم",
+                "text": "عن بريدة الأسلمي قال: كنا مع رسول الله صلى الله عليه وسلم في غزوة فقال: »بكروا بالصلاة في اليوم الغيم، فإن من فاتته صلاة العصر فقد حبط عمله«. رواه أحمد وابن ماجه.\nقال ابن القيم: الترك نوعان: ترك كلي لا يصليها أبدا، فهذا يحبط العمل جميعه، وترك معين في يوم معين، فهذا يحبط عمل اليوم."
+              },
+              {
+                "heading": "العصر هي الصلاة الوسطى",
+                "text": "قال الله تعالى: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ﴾ [البقرة: 238]\nوقد جاءت الأحاديث الصحيحة مصرحة بأن صلاة العصر هي الصلاة الوسطى:\n١ - فعن علي رضي الله عنه أن النبي صلى الله عليه وسلم قال يوم الأحزاب: »ملأ الله قبورهم وبيوتهم نارا، كما شغلونا عن الصلاة الوسطى حتى غابت الشمس«. رواه البخاري ومسلم. ولمسلم وأحمد وأبي داود: »شغلونا عن الصلاة الوسطى، صلاة العصر«.\n٢ - وعن ابن مسعود قال: حبس المشركون رسول الله صلى الله عليه وسلم عن صلاة العصر حتى احمرت الشمس واصفرت، فقال رسول الله صلى الله عليه وسلم: »شغلونا عن الصلاة الوسطى، صلاة العصر، ملأ الله أجوافهم وقبورهم نارا« (أو: »حشا الله أجوافهم وقبورهم نارا«). رواه أحمد ومسلم وابن ماجه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El tiempo de la oración del asr",
+                "text": "El tiempo del asr comienza cuando la sombra de una cosa iguala su altura, además de la sombra del zawal, y se prolonga hasta la puesta del sol.\nDe Abu Hurayra: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien alcance una rak‘a del asr antes de que se ponga el sol, ha alcanzado el asr». Lo relató la Yama‘a (el grupo de los seis autores). Al-Bayhaqi lo relató con esta expresión: «Quien haga una rak‘a del asr antes de que se ponga el sol y luego haga el resto después de la puesta del sol, no habrá perdido el asr»."
+              },
+              {
+                "heading": "El tiempo preferible y el tiempo reprobable",
+                "text": "El tiempo de preferencia y de mérito termina cuando el sol amarillea; a esto se refieren los hadices de Ŷabir y de Abdullah ibn Umar mencionados antes.\nRetrasar la oración más allá del amarilleo, aunque es lícito, resulta reprobable si no hay excusa.\nDe Anas: «Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: “Esa es la oración del hipócrita: se sienta a vigilar el sol y, cuando está entre los dos cuernos de Satanás, se levanta y la picotea cuatro veces, sin recordar a Dios más que un poco”». Lo relató la Yama‘a, salvo al-Bujari e Ibn Maŷa.\nDijo an-Nawawi en su comentario a Muslim: Nuestros compañeros [shafi‘íes] dijeron que el asr tiene cinco tiempos: (1) tiempo de mérito; (2) tiempo de preferencia; (3) tiempo de licitud sin reprobación; (4) tiempo de licitud con reprobación; (5) tiempo de excusa. El tiempo de mérito es el comienzo de su tiempo; el de preferencia se prolonga hasta que la sombra de una cosa es el doble de su altura; el de licitud llega hasta el amarilleo; el de licitud con reprobación va del amarilleo hasta la puesta; y el de excusa es el tiempo del dhuhr para quien junta el asr con el dhuhr por viaje o lluvia. El asr es cumplido a tiempo (ada’) en estos cinco tiempos; y si todos pasan con la puesta del sol, pasa a ser recuperación (qada’)."
+              },
+              {
+                "heading": "Se insiste en adelantarla en día nublado",
+                "text": "De Buraida al-Aslami: «Estábamos con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, en una expedición y dijo: “Adelanten la oración en el día nublado, pues quien pierde la oración del asr, su obra queda anulada”». Lo relataron Ahmad e Ibn Maŷa.\nDijo Ibn al-Qayyim: El abandono es de dos tipos: abandono total, no rezarla nunca, que anula la obra por completo; y abandono concreto, en un día concreto, que anula la obra de ese día."
+              },
+              {
+                "heading": "El asr es la oración intermedia",
+                "text": "Dijo Dios, el Altísimo: «Cumplan con la oración prescrita, especialmente la oración de la tarde, y preséntense ante Dios con total devoción.» (Corán 2:238, Al-Baqara)\nHay hadices auténticos que declaran expresamente que el asr es la oración intermedia (al-wusta):\n1 - De Alí, que Dios esté complacido con él: el Profeta, la paz y las bendiciones de Dios sean con él, dijo el día de al-Ahzab: «Que Dios llene de fuego sus tumbas y sus casas, como nos ocuparon e impidieron [hacer] la oración intermedia hasta que se puso el sol». Lo relataron al-Bujari y Muslim. Y en la versión de Muslim, Ahmad y Abu Dawud: «Nos ocuparon e impidieron [hacer] la oración intermedia, la oración del asr».\n2 - De Ibn Mas‘ud: «Los politeístas retuvieron al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, e impidieron la oración del asr hasta que el sol enrojeció y amarilleó. Entonces el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: “Nos ocuparon e impidieron [hacer] la oración intermedia, la oración del asr; que Dios llene de fuego sus vientres y sus tumbas”» (o: «que Dios rellene de fuego sus vientres y sus tumbas»). Lo relataron Ahmad, Muslim e Ibn Maŷa."
+              }
+            ]
+          }
+        },
+        {
+          "id": "maghrib-time",
+          "title": {
+            "ar": "وقت المغرب",
+            "es": "El tiempo del magrib"
+          },
+          "summary": {
+            "ar": "بداية وقت المغرب ونهايته، واستحباب تعجيلها.",
+            "es": "Inicio y fin del tiempo del magrib y la conveniencia de adelantarla."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وقت صلاة المغرب",
+                "text": "يدخل وقت صلاة المغرب إذا غابت الشمس وتوارت بالحجاب، ويمتد إلى مغيب الشفق الأحمر، لحديث عبد الله بن عمرو أن النبي صلى الله عليه وسلم قال: »وقت صلاة المغرب إذا غابت الشمس ما لم يسقط الشفق«. رواه مسلم.\nوروي أيضا عن أبي موسى أن سائلا سأل رسول الله صلى الله عليه وسلم عن مواقيت الصلاة، فذكر الحديث، وفيه: فأمره فأقام المغرب حين وجبت الشمس، فلما كان اليوم الثاني ثم أخر حتى كان عند سقوط الشفق (١) ثم قال: »الوقت ما بين هذين«.\nقال النووي في شرح مسلم: وذهب المحققون من أصحابنا إلى ترجيح القول بجواز تأخيرها ما لم يغب الشفق، وأنه يجوز ابتداؤها في كل وقت من ذلك، ولا يأثم بتأخيرها عن أول الوقت. وهذا هو الصحيح أو الصواب الذي لا يجوز غيره.\nوأما ما تقدم في حديث إمامة جبريل أنه صلى المغرب في اليومين في وقت واحد حين غربت الشمس، فهو يدل على استحباب التعجيل بصلاة المغرب، وقد جاءت الأحاديث مصرحة بذلك."
+              },
+              {
+                "heading": "استحباب تعجيلها",
+                "text": "١ - فعن السائب بن يزيد أن رسول الله صلى الله عليه وسلم قال: »لا تزال أمتي على الفطرة ما صلوا المغرب قبل طلوع النجوم«. رواه أحمد والطبراني.\n٢ - وفي المسند أن أبا أيوب الأنصاري قال: قال رسول الله صلى الله عليه وسلم: »صلوا المغرب لفطر الصائم، وبادروا طلوع النجوم«.\n٣ - وفي صحيح مسلم عن رافع بن خديج: »كنا نصلي المغرب مع رسول الله صلى الله عليه وسلم فينصرف أحدنا وإنه ليبصر مواقع نبله«.\n٤ - وفيه عن سلمة بن الأكوع أن رسول الله صلى الله عليه وسلم كان يصلي المغرب إذا غربت الشمس وتوارت بالحجاب.\n(١) (الشفق) كما في القاموس: هو الحمرة في الأفق من الغروب إلى العشاء، أو إلى قريبها، أو إلى قريب العتمة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El tiempo de la oración del magrib",
+                "text": "El tiempo del magrib entra cuando el sol se pone y se oculta tras el velo, y se prolonga hasta que desaparece el crepúsculo rojo (shafaq), por el hadiz de Abdullah ibn Amr: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «El tiempo de la oración del magrib es desde que se pone el sol hasta que desaparece el crepúsculo». Lo relató Muslim.\nSe relató también de Abu Musa que un hombre preguntó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, por los horarios de las oraciones, y se mencionó el hadiz, en el cual [se dice]: «Le ordenó, e hizo el magrib cuando se puso el sol; y al día siguiente lo retrasó hasta el momento en que desaparecía el crepúsculo (1) y luego dijo: “El tiempo es lo que hay entre estos dos”».\nDijo an-Nawawi en su comentario a Muslim: Los investigadores de entre nuestros compañeros se inclinaron por preferir la opinión de que es lícito retrasarla mientras no desaparezca el crepúsculo, que se puede comenzar en cualquier momento de ese lapso, y que no se peca por retrasarla respecto al comienzo de su tiempo. Y esto es lo correcto, que no admite otra opinión.\nEn cuanto al hadiz en que Ŷibril dirigió la oración, en el que [el Profeta] rezó el magrib los dos días en un mismo tiempo, al ponerse el sol, indica que es recomendable adelantar el magrib, y los hadices lo declaran expresamente.\n(1) «Shafaq», según el Qamus: es el enrojecimiento del horizonte desde la puesta [del sol] hasta el isha, o cerca de él, o cerca de la oscuridad."
+              },
+              {
+                "heading": "Se recomienda adelantarla",
+                "text": "1 - De as-Sa’ib ibn Yazid: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Mi comunidad seguirá conforme a la fitra mientras haga el magrib antes de que salgan las estrellas». Lo relataron Ahmad y at-Tabarani.\n2 - En el Musnad, Abu Ayyub al-Ansari dijo: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Hagan el magrib para la ruptura del ayuno del ayunante, y adelántense a la salida de las estrellas».\n3 - En el Sahih de Muslim, de Rafi‘ ibn Judayŷ: «Hacíamos el magrib con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y al terminar, alguno de nosotros se marchaba y aún veía dónde caían sus flechas».\n4 - Y en él, de Salama ibn al-Akwa‘: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, hacía el magrib cuando se ponía el sol y se ocultaba tras el velo."
+              }
+            ]
+          }
+        },
+        {
+          "id": "isha-time",
+          "title": {
+            "ar": "وقت العشاء",
+            "es": "El tiempo del isha"
+          },
+          "summary": {
+            "ar": "بداية وقت العشاء ونهايته، واستحباب تأخيرها، وكراهة النوم قبلها والحديث بعدها.",
+            "es": "Inicio y fin del tiempo del isha, la conveniencia de retrasarla y la reprobación de dormir antes y conversar después."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وقت العشاء",
+                "text": "يدخل وقت صلاة العشاء بمغيب الشفق الأحمر، ويمتد إلى نصف الليل.\nفعن عائشة قالت: »كانوا يصلون العتمة (١) فيما بين أن يغيب الشفق إلى ثلث الليل الأول«. رواه البخاري.\nوعن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم: »لولا أن أشق على أمتي لأمرتهم أن يؤخروا العشاء إلى ثلث الليل أو نصفه«. رواه أحمد وابن ماجه والترمذي وصححه.\nوعن أبي سعيد قال: انتظرنا رسول الله صلى الله عليه وسلم ليلة بصلاة العشاء حتى ذهب نحو من شطر الليل، قال: فجاء فصلى بنا ثم قال: »خذوا مقاعدكم، فإن الناس قد أخذوا مضاجعهم، وإنكم لن تزالوا في صلاة منذ انتظرتموها، ولولا ضعف الضعيف وسقم السقيم وحاجة ذي الحاجة لأخرت هذه الصلاة إلى شطر الليل«. رواه أحمد وأبو داود وابن ماجه والنسائي وابن خزيمة، وإسناده صحيح. هذا وقت الاختيار.\nوأما وقت الجواز والاضطرار فهو ممتد إلى الفجر، لحديث أبي قتادة قال: قال رسول الله صلى الله عليه وسلم: »أما إنه ليس في النوم تفريط، إنما التفريط على من لم يصل الصلاة حتى يجيء وقت الصلاة الأخرى«. رواه مسلم.\nوالحديث المتقدم في المواقيت يدل على أن وقت كل صلاة ممتد إلى دخول وقت الصلاة الأخرى، إلا صلاة الفجر فإنها لا تمتد إلى الظهر، فإن العلماء أجمعوا على أن وقتها ينتهي بطلوع الشمس.\n(١) (العتمة): العشاء."
+              },
+              {
+                "heading": "استحباب تأخير صلاة العشاء عن أول وقتها",
+                "text": "والأفضل تأخير صلاة العشاء إلى آخر وقتها المختار، وهو نصف الليل، لحديث عائشة قالت: أعتم (١) النبي صلى الله عليه وسلم ذات ليلة حتى ذهب عامة الليل، حتى نام أهل المسجد، ثم خرج فصلى، فقال: »إنه لوقتها لولا أن أشق على أمتي«. رواه مسلم والنسائي.\nوقد تقدم حديث أبي هريرة وحديث أبي سعيد، وهما في معنى حديث عائشة، وكلها تدل على استحباب التأخير وأفضليته، وأن النبي صلى الله عليه وسلم ترك المواظبة عليه لما فيه من المشقة على المصلين، وقد كان النبي صلى الله عليه وسلم يلاحظ أحوال المؤتمين، فأحيانا يعجل وأحيانا يؤخر.\nفعن جابر قال: »كان رسول الله صلى الله عليه وسلم يصلي الظهر بالهاجرة (٢)، والعصر والشمس نقية، والمغرب إذا وجبت الشمس، والعشاء أحيانا يؤخرها وأحيانا يعجل: إذا رآهم اجتمعوا عجل، وإذا رآهم أبطؤوا أخر، والصبح كان النبي صلى الله عليه وسلم يصليها بغلس (٣)«. رواه البخاري ومسلم.\n(١) (أعتم): أي أخر صلاة العشاء. (عامة الليل): أي كثير منه، وليس المراد أكثره بدليل قوله: »إنه لوقتها«. قال النووي: ولا يجوز أن يكون المراد بهذا القول إلى ما بعد نصف الليل، لأنه لم يقل أحد من العلماء إن تأخيرها إلى ما بعد نصف الليل أفضل.\n(٢) (الهاجرة): شدة الحر نصف النهار عقب الزوال.\n(٣) (الغلس): ظلمة آخر الليل."
+              },
+              {
+                "heading": "النوم قبلها والحديث بعدها",
+                "text": "يكره النوم قبل صلاة العشاء والحديث بعدها، لحديث أبي برزة الأسلمي أن النبي صلى الله عليه وسلم كان يستحب أن يؤخر العشاء التي تدعونها العتمة، وكان يكره النوم قبلها والحديث بعدها. ورواه الجماعة.\nوعن ابن مسعود قال: جدب لنا رسول الله صلى الله عليه وسلم السمر بعد العشاء. ورواه ابن ماجه، قال: جدب: يعني زجرنا ونهانا عنه.\nوعلة كراهة النوم قبلها والحديث بعدها أن النوم قد يفوت على النائم الصلاة في الوقت المستحب أو صلاة الجماعة، كما أن السمر بعدها يؤدي إلى السهر المضيع لكثير من الفوائد. فإن أراد النوم وكان معه من يوقظه، أو تحدث بخير، فلا كراهة حينئذ.\nفعن ابن عمر قال: »كان رسول الله صلى الله عليه وسلم يسمر عند أبي بكر الليلة كذلك في أمر من أمور المسلمين، وأنا معه«. رواه أحمد والترمذي وحسنه.\nوعن ابن عباس قال: »رقدت في بيت ميمونة ليلة كان رسول الله صلى الله عليه وسلم عندها، لأنظر كيف صلاة رسول الله صلى الله عليه وسلم بالليل، فتحدث النبي صلى الله عليه وسلم مع أهله ساعة ثم رقد«. رواه مسلم."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El tiempo del isha",
+                "text": "El tiempo del isha entra con la desaparición del crepúsculo rojo y se prolonga hasta la medianoche.\nDe Aisha: «Rezaban la atama (1) entre la desaparición del crepúsculo y el primer tercio de la noche». Lo relató al-Bujari.\nDe Abu Hurayra: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Si no fuera por no imponer una carga a mi comunidad, les ordenaría retrasar el isha hasta un tercio de la noche o la mitad». Lo relataron Ahmad, Ibn Maŷa y at-Tirmidhi, que lo declaró auténtico.\nDe Abu Sa‘id: «Una noche esperamos al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, para la oración del isha hasta que pasó cerca de la mitad de la noche. Vino, rezó con nosotros y luego dijo: “Tomen sus asientos, pues la gente ya ha ocupado sus lechos; y ustedes no han dejado de estar en oración desde que la esperaron. Si no fuera por la debilidad del débil, la enfermedad del enfermo y la necesidad del necesitado, retrasaría esta oración hasta la mitad de la noche”». Lo relataron Ahmad, Abu Dawud, Ibn Maŷa, an-Nasa’i e Ibn Juzayma, y su cadena es auténtica. Este es el tiempo de preferencia.\nEl tiempo de licitud y de necesidad se extiende hasta el fajr, por el hadiz de Abu Qatada: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «No hay negligencia en el sueño; la negligencia es de quien no hace la oración hasta que llega el tiempo de la otra oración». Lo relató Muslim.\nEl hadiz anterior sobre los horarios indica que el tiempo de cada oración se extiende hasta la entrada del tiempo de la siguiente, salvo la oración del fajr, que no se extiende hasta el dhuhr, pues los sabios coincidieron en que su tiempo termina con la salida del sol.\n(1) «Atama»: el isha."
+              },
+              {
+                "heading": "Se recomienda retrasar el isha respecto al comienzo de su tiempo",
+                "text": "Lo mejor es retrasar el isha hasta el final de su tiempo de preferencia, que es la medianoche, por el hadiz de Aisha: «Una noche el Profeta, la paz y las bendiciones de Dios sean con él, retrasó (1) [el isha] hasta que pasó gran parte de la noche y se durmieron los de la mezquita; luego salió, rezó y dijo: “Es su tiempo [adecuado], de no ser por no imponer una carga a mi comunidad”». Lo relataron Muslim y an-Nasa’i.\nYa se mencionaron el hadiz de Abu Hurayra y el de Abu Sa‘id, que van en el mismo sentido que el de Aisha; todos indican que es recomendable y mejor retrasarla, y que el Profeta, la paz y las bendiciones de Dios sean con él, dejó de hacerlo de forma habitual por la dificultad que ello suponía para los orantes. El Profeta, la paz y las bendiciones de Dios sean con él, tenía en cuenta la situación de quienes rezaban tras él: a veces adelantaba y a veces retrasaba.\nDe Ŷabir: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, hacía el dhuhr en la hora de más calor (2); el asr con el sol aún nítido; el magrib cuando se ponía el sol; y el isha, a veces la retrasaba y a veces la adelantaba: si los veía reunidos, adelantaba; y si los veía tardar, retrasaba; y el subh [fajr] el Profeta, la paz y las bendiciones de Dios sean con él, lo hacía en la oscuridad (3)». Lo relataron al-Bujari y Muslim.\n(1) «A‘tama»: retrasó el isha. «‘Ammat al-layl»: gran parte de la noche, no su mayor parte, por su dicho: «Es su tiempo». Dijo an-Nawawi: No puede ser que se refiera a después de la medianoche, porque ningún sabio dijo que retrasarla más allá de la medianoche sea mejor.\n(2) «Haŷira»: el calor intenso del mediodía, tras el zawal.\n(3) «Galas»: la oscuridad del final de la noche."
+              },
+              {
+                "heading": "Dormir antes del isha y conversar después",
+                "text": "Es reprobable dormir antes de la oración del isha y conversar después de ella, por el hadiz de Abu Barza al-Aslami: el Profeta, la paz y las bendiciones de Dios sean con él, prefería retrasar el isha, que ustedes llaman atama, y le desagradaba dormir antes de ella y conversar después. Lo relató la Yama‘a.\nDe Ibn Mas‘ud: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos desaconsejó [con reprensión] la charla nocturna después del isha». Lo relató también Ibn Maŷa, que dijo: «jaddaba»: nos reprendió y nos lo prohibió.\nLa causa de la reprobación de dormir antes y conversar después es que el sueño puede hacer perder al durmiente la oración en el tiempo preferible o la oración en grupo, y que la charla nocturna conduce a trasnochar y a perder muchos beneficios. Si quiere dormir y tiene quien lo despierte, o conversa de algo bueno, entonces no hay reprobación.\nDe Ibn Umar: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, solía conversar de noche con Abu Bakr sobre asuntos de los musulmanes, y yo estaba con ellos». Lo relataron Ahmad y at-Tirmidhi, que lo declaró bueno (hasan).\nY de Ibn Abbas: «Dormí en la casa de Maymuna una noche en que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, estaba con ella, para observar cómo era la oración nocturna del Mensajero de Dios, la paz y las bendiciones de Dios sean con él. El Profeta, la paz y las bendiciones de Dios sean con él, conversó con su familia un rato y luego se acostó». Lo relató Muslim."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fajr-time",
+          "title": {
+            "ar": "وقت الصبح",
+            "es": "El tiempo del subh (fajr)"
+          },
+          "summary": {
+            "ar": "بداية وقت الصبح ونهايته، واستحباب المبادرة بها.",
+            "es": "Inicio y fin del tiempo del subh y la conveniencia de hacerla al comienzo de su tiempo."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وقت صلاة الصبح",
+                "text": "يبتدئ الصبح من طلوع الفجر الصادق ويستمر إلى طلوع الشمس، كما تقدم في الحديث."
+              },
+              {
+                "heading": "استحباب المبادرة بها",
+                "text": "يستحب المبادرة بصلاة الصبح بأن تصلى في أول وقتها، لحديث أبي مسعود الأنصاري أن رسول الله صلى الله عليه وسلم صلى صلاة الصبح مرة بغلس، ثم صلى مرة أخرى فأسفر بها، ثم كانت صلاته بعد ذلك التغليس حتى مات، ولم يعد إلى أن يسفر. رواه أبو داود والبيهقي، وسنده صحيح.\nوعن عائشة قالت: »كن نساء مؤمنات يشهدن مع النبي صلى الله عليه وسلم صلاة الفجر متلفعات بمروطهن (١) ثم ينقلبن إلى بيوتهن حين يقضين الصلاة، لا يعرفهن أحد من الغلس«. رواه الجماعة.\nوأما حديث رافع بن خديج أن النبي صلى الله عليه وسلم قال: »أصبحوا بالصبح فإنه أعظم لأجوركم«، وفي رواية: »أسفروا بالفجر فإنه أعظم للأجر«، رواه الخمسة وصححه الترمذي وابن حبان، فإنه أريد به الإسفار بالخروج منها لا الدخول فيها، أي: أطيلوا القراءة فيها حتى تخرجوا منها مسفرين، كما كان يفعله رسول الله صلى الله عليه وسلم، فإنه كان يقرأ فيها الستين آية إلى المائة آية؛ أو أريد به تحقق طلوع الفجر، فلا يصلي مع غلبة الظن.\n(١) (متلفعات بمروطهن): ملتحفات بأكسيتهن."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El tiempo de la oración del subh",
+                "text": "El subh comienza con la aparición del alba verdadera (al-fajr as-sadiq) y continúa hasta la salida del sol, como se indicó en el hadiz."
+              },
+              {
+                "heading": "Se recomienda adelantarla",
+                "text": "Se recomienda apresurarse a hacer el subh, rezándolo al comienzo de su tiempo, por el hadiz de Abu Mas‘ud al-Ansari: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, hizo el subh una vez en la oscuridad (galas) y otra vez lo hizo al clarear (asfara); después su oración fue siempre en la oscuridad hasta su muerte, y no volvió a hacerla al clarear. Lo relataron Abu Dawud y al-Bayhaqi, y su cadena es auténtica.\nDe Aisha: «Las mujeres creyentes asistían con el Profeta, la paz y las bendiciones de Dios sean con él, a la oración del fajr envueltas en sus mantos (1) y regresaban a sus casas al terminar la oración, sin que nadie las reconociera por la oscuridad». Lo relató la Yama‘a.\nEn cuanto al hadiz de Rafi‘ ibn Judayŷ, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Hagan que el subh amanezca [claro], pues es mayor para sus recompensas», y en otra versión: «Háganlo al clarear el alba, pues es mayor para la recompensa» —lo relataron los Cinco y lo declararon auténtico at-Tirmidhi e Ibn Hibban—, lo que se quiso decir es que se clarea al terminarla, no al empezarla: es decir, alarguen la recitación en ella hasta que terminen con el día ya claro, como hacía el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que recitaba en ella de sesenta a cien aleyas; o bien se quiso decir que se tenga certeza de la salida del alba, de modo que no se rece solo con una presunción.\n(1) «Mutalaffi‘at bi-muruthihinna»: envueltas en sus mantos."
+              }
+            ]
+          }
+        },
+        {
+          "id": "one-rakaa",
+          "title": {
+            "ar": "إدراك ركعة من الوقت",
+            "es": "Alcanzar una rak‘a dentro del tiempo"
+          },
+          "summary": {
+            "ar": "من أدرك ركعة من الصلاة قبل خروج الوقت فقد أدرك الصلاة.",
+            "es": "Quien alcanza una rak‘a de la oración antes de que termine su tiempo ha alcanzado la oración."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "إدراك ركعة من الوقت",
+                "text": "من أدرك ركعة من الصلاة قبل خروج الوقت فقد أدرك الصلاة، لحديث أبي هريرة أن رسول الله صلى الله عليه وسلم قال: »من أدرك ركعة من الصلاة فقد أدرك الصلاة«. رواه الجماعة. وهذا يشمل جميع الصلوات.\nوللبخاري: »إذا أدرك أحدكم سجدة من صلاة العصر قبل أن تغرب الشمس فليتم صلاته، وإذا أدرك سجدة من صلاة الصبح قبل أن تطلع الشمس فليتم صلاته«. والمراد بالسجدة الركعة.\nوظاهر الأحاديث أن من أدرك الركعة من صلاة الفجر أو العصر لا تكره الصلاة في حقه عند طلوع الشمس وعند غروبها، وإن كانا وقتي كراهة، وأن الصلاة تقع أداء بإدراك ركعة كاملة، وإن كان لا يجوز تعمد التأخير إلى هذا الوقت."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Alcanzar una rak‘a dentro del tiempo",
+                "text": "Quien alcanza una rak‘a de la oración antes de que salga el tiempo ha alcanzado la oración, por el hadiz de Abu Hurayra: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Quien alcance una rak‘a de la oración, ha alcanzado la oración». Lo relató la Yama‘a. Esto abarca todas las oraciones.\nY en la versión de al-Bujari: «Si alguno de ustedes alcanza una prosternación (sajda) de la oración del asr antes de que se ponga el sol, que complete su oración; y si alcanza una prosternación de la oración del subh antes de que salga el sol, que complete su oración». Por «sajda» se entiende la rak‘a.\nLo que se desprende de los hadices es que a quien alcanza una rak‘a del fajr o del asr no se le reprueba rezar en el momento de la salida del sol y de su puesta, aunque sean dos tiempos de reprobación; y que la oración se considera cumplida a tiempo (ada’) al alcanzar una rak‘a completa, si bien no es lícito retrasarla deliberadamente hasta ese momento."
+              }
+            ]
           }
         }
       ]
