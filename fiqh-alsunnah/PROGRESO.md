@@ -120,6 +120,8 @@ Notas del índice:
 
 - 2026-11-28 (sesión 8): salah, págs. 103-110 de Shamela: 7 temas nuevos (التطوع بعد الفجر، التطوع أثناء الإقامة، الأذان وفضله، سبب مشروعيته، كيفية الأذان والتثويب، كيفية الإقامة، الذكر والدعاء عند الأذان) con árabe de Sabiq y traducción propia; nueva sección «الأذان والإقامة». Erratas corregidas de la edición digital: «وليس وليس», «الموذن»→«المؤذن», «من قبله»→«من قلبه», «مد صوته»→«مدى صوته», «عبد الله بن عبد ربه»→«عبد الله بن زيد بن عبد ربه», «ولو ابن خزيمة»→«رواه ابن خزيمة», hamzas normalizadas. sw.js zad-v147, fiqh_admin.js ?v=20261128f. Dorar/Sunnah.com no consultados. Queda: salah desde p.110 (دعاء أم سلمة y siguientes), شروط الصلاة..., zakat...
 
+- EN CURSO (2026-11-28 23:10 UTC): salah desde p.110 (دعاء أم سلمة) en adelante.
+
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
