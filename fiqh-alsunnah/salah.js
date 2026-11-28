@@ -1,4 +1,4 @@
-// فقه السنة: كتاب الصلاة (النص من فقه السنة للسيد سابق، الشاملة 9486، ص90-103؛ الآيات: QuranEnc — حفص عن عاصم / ترجمة عيسى غارسيا)
+// فقه السنة: كتاب الصلاة (النص من فقه السنة للسيد سابق، الشاملة 9486، ص90-110؛ الآيات: QuranEnc — حفص عن عاصم / ترجمة عيسى غارسيا)
 window.FiqhBooks = window.FiqhBooks || {};
 window.FiqhBooks.salah = {
   "id": "salah",
@@ -518,6 +518,214 @@ window.FiqhBooks.salah = {
               {
                 "heading": "Su opinión sobre la oración a la salida del sol, en su puesta y en el cenit",
                 "text": "Los hanafíes opinan que la oración no es válida en absoluto en estos momentos, ya sea obligatoria, wayib o voluntaria, de recuperación o a tiempo. Exceptúan el asr del propio día y la oración fúnebre (si el cortejo se presenta en cualquiera de estos momentos, se reza entonces sin reprobación), y también la prosternación de recitación si se recitan sus aleyas en estos momentos. Abu Yusuf exceptuó la oración voluntaria del viernes en el momento del cenit.\nLos shafi‘íes opinan que se reprueba la oración voluntaria sin causa en estos momentos. En cambio, la obligatoria en general, la voluntaria con causa, la voluntaria en el momento del cenit del viernes y la voluntaria en el Haram de La Meca, todo ello es lícito y sin reprobación.\nLos malikíes opinan que en el momento de la salida y de la puesta están prohibidas las oraciones voluntarias aunque tengan causa, la oración prometida por voto, la prosternación de recitación y la oración fúnebre, salvo que se tema que el difunto se descomponga, en cuyo caso es lícita. Permitieron las obligaciones individuales, tanto a tiempo como de recuperación, en esos dos momentos, y permitieron la oración en el momento del cenit sin restricción, obligatoria o voluntaria. Dijo al-Baji en su comentario al Muwatta’: «En al-Mabsut, de Ibn Wahb: Se le preguntó a Malik por la oración a mediodía y dijo: “Alcancé a la gente rezando los viernes a mediodía, y han llegado en algunos hadices prohibiciones de ello; yo no lo prohíbo por aquello en lo que alcancé a la gente, pero tampoco me gusta por la prohibición”».\nEn cuanto a los hanbalíes, opinaron que la oración voluntaria no queda constituida en absoluto en estos tres momentos, tenga causa o no, sea en La Meca o en otro lugar, sea viernes o cualquier otro día, salvo la salutación de la mezquita el viernes, que permitieron hacer sin reprobación en el momento del cenit y durante el sermón. Para ellos está prohibida la oración fúnebre en estos momentos, salvo que se tema que el difunto se descomponga, en cuyo caso es lícita sin reprobación. Y permitieron la recuperación de las oraciones omitidas, la oración prometida por voto y las dos rak‘as del tawaf, aunque sean voluntarias, en estos tres momentos (7).\n(7) Hemos mencionado aquí las opiniones de los imames por la fuerza del argumento de cada uno."
+              }
+            ]
+          }
+        },
+        {
+          "id": "tatawwu-after-fajr",
+          "title": {
+            "ar": "التطوع بعد طلوع الفجر وقبل صلاة الصبح",
+            "es": "La oración voluntaria tras el alba y antes del subh"
+          },
+          "summary": {
+            "ar": "كراهة التطوع بعد طلوع الفجر بأكثر من ركعتي الفجر وخلاف الفقهاء في ذلك.",
+            "es": "La reprobación de rezar voluntariamente tras el alba más allá de las dos rak‘as del fajr, y la discrepancia de los juristas."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "التطوع بعد طلوع الفجر وقبل صلاة الصبح",
+                "text": "عن يسار مولى ابن عمر قال: رآني ابن عمر وأنا أصلي بعد ما طلع الفجر فقال: إن رسول الله صلى الله عليه وسلم خرج علينا ونحن نصلي هذه الساعة فقال: »ليبلغ شاهدكم غائبكم أن لا صلاة بعد الصبح إلا ركعتين«. رواه أحمد وأبو داود.\nوالحديث وإن كان ضعيفا، إلا أن له طرقا يقوي بعضها بعضا، فتنهض للاحتجاج بها على كراهة التطوع بعد طلوع الفجر بأكثر من ركعتي الفجر. أفاده الشوكاني. وذهب الحسن والشافعي وابن حزم إلى جواز التنفل مطلقا بلا كراهة، وقصر مالك الجواز لمن فاتته صلاة الليل لعذر، وذكر أنه بلغه: أن عبد الله بن عباس والقاسم بن محمد وعبد الله بن عامر بن ربيعة أوتروا بعد الفجر، وأن عبد الله بن مسعود قال: ما أبالي لو أقيمت صلاة الصبح وأنا أوتر.\nوعن يحيى بن سعيد أنه قال: كان عبادة بن الصامت يؤم قوما فخرج يوما إلى الصبح، فأقام المؤذن صلاة الصبح، فأسكته عبادة حتى أوتر، ثم صلى بهم الصبح.\nوعن سعيد بن جبير: أن ابن عباس رقد ثم استيقظ ثم قال لخادمه: انظر ما صنع الناس، وهو يومئذ قد ذهب بصره، فذهب الخادم ثم رجع فقال: قد انصرف الناس من الصبح. فقام ابن عباس فأوتر ثم صلى الصبح."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La oración voluntaria tras el alba y antes del subh",
+                "text": "De Yasar, liberto de Ibn ‘Umar: Ibn ‘Umar me vio rezar después de que despuntara el alba y dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salió hacia nosotros cuando rezábamos a esta hora y dijo: “Que el presente transmita al ausente que no hay oración después del alba salvo dos rak‘as”». Lo relataron Ahmad y Abu Dawud.\nAunque el hadiz es débil, tiene cadenas que se refuerzan unas a otras, por lo que sirve como argumento para reprobar la oración voluntaria tras la salida del alba más allá de las dos rak‘as del fajr. Lo expuso ash-Shawkani. Al-Hasan, ash-Shafi‘i e Ibn Hazm opinaron que es lícito rezar voluntariamente sin reprobación alguna, mientras que Malik limitó la licitud a quien no pudo hacer la oración nocturna por una excusa; mencionó que le llegó que ‘Abd Allah ibn ‘Abbas, al-Qasim ibn Muhammad y ‘Abd Allah ibn ‘Amir ibn Rabi‘a hicieron el witr después del alba, y que ‘Abd Allah ibn Mas‘ud dijo: «No me importa que se haga la iqama del subh mientras yo hago el witr».\nY de Yahya ibn Sa‘id: ‘Ubada ibn as-Samit dirigía la oración de unas gentes; un día salió hacia el subh, el muecín hizo la iqama del subh, ‘Ubada le hizo callar hasta que hizo el witr y luego dirigió el subh.\nY de Sa‘id ibn Yubayr: Ibn ‘Abbas se echó a dormir y luego despertó y dijo a su criado: «Mira qué han hecho los demás» (ese día ya había perdido la vista). El criado fue, volvió y dijo: «La gente ya ha terminado el subh». Ibn ‘Abbas se levantó, hizo el witr y luego rezó el subh."
+              }
+            ]
+          }
+        },
+        {
+          "id": "tatawwu-iqama",
+          "title": {
+            "ar": "التطوع أثناء الإقامة",
+            "es": "La oración voluntaria durante la iqama"
+          },
+          "summary": {
+            "ar": "كراهة الاشتغال بالتطوع إذا أقيمت الصلاة، والأحاديث الواردة في ذلك.",
+            "es": "La reprobación de ocuparse de una oración voluntaria una vez hecha la iqama, y los hadices al respecto."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "التطوع أثناء الإقامة",
+                "text": "إذا أقيمت الصلاة كره الاشتغال بالتطوع.\nفعن أبي هريرة أن النبي صلى الله عليه وسلم قال: »إذا أقيمت الصلاة فلا صلاة إلا المكتوبة«، وفي رواية: »إلا التي أقيمت«. رواه أحمد ومسلم وأصحاب السنن.\nوعن عبد الله بن سرجس قال: دخل رجل المسجد، ورسول الله صلى الله عليه وسلم في صلاة الغداة (1)، فصلى ركعتين في جانب المسجد، ثم دخل مع رسول الله صلى الله عليه وسلم. فلما سلم رسول الله صلى الله عليه وسلم قال: »يا فلان بأي الصلاتين اعتددت، بصلاتك وحدك أم بصلاتك معنا؟« رواه مسلم وأبو داود والنسائي.\nوفي إنكار الرسول صلى الله عليه وسلم، مع عدم أمره بإعادة ما صلي، دليل على صحة الصلاة وإن كانت مكروهة.\nوعن ابن عباس قال: كنت أصلي وأخذ المؤذن في الإقامة، فجذبني نبي الله صلى الله عليه وسلم، وقال: »أتصلي الصبح أربعا؟« رواه البيهقي والطبراني وأبو داود الطيالسي وأبو يعلى والحاكم، وقال: إنه على شرط الشيخين.\nوعن أبي موسى الأشعري رضي الله عنه: أن رسول الله صلى الله عليه وسلم رأى رجلا يصلي ركعتي الغداة حين أخذ المؤذن يؤذن، فغمز منكبه وقال: »ألا كان هذا قبل هذا«. رواه الطبراني. قال العراقي: إسناده جيد.\n(1) (في صلاة الغداة): أي الصبح."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La oración voluntaria durante la iqama",
+                "text": "Cuando se hace la iqama de la oración, se reprueba ocuparse de una oración voluntaria.\nDe Abu Hurayra: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando se hace la iqama de la oración, no hay más oración que la obligatoria»; y en otra versión: «salvo aquella cuya iqama se ha hecho». Lo relataron Ahmad, Muslim y los autores de los Sunan.\nY de ‘Abd Allah ibn Sarŷis: entró un hombre en la mezquita mientras el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, estaba en la oración de la mañana (1); rezó dos rak‘as en un lado de la mezquita y luego se unió al Mensajero de Dios. Cuando el Mensajero de Dios terminó la oración, dijo: «¡Fulano! ¿Con cuál de las dos oraciones cuentas: con la que hiciste a solas o con la que hiciste con nosotros?». Lo relataron Muslim, Abu Dawud y an-Nasa’i.\nEl hecho de que el Mensajero lo reprobara sin ordenarle repetir lo que había rezado es prueba de que esa oración es válida aunque sea reprobable.\nY de Ibn ‘Abbas: «Yo estaba rezando cuando el muecín empezó la iqama, y el Profeta de Dios, la paz y las bendiciones de Dios sean con él, me jaló y dijo: “¿Rezas el subh en cuatro rak‘as?”». Lo relataron al-Bayhaqi, at-Tabarani, Abu Dawud at-Tayalisi, Abu Ya‘la y al-Hakim, que dijo: «Cumple la condición de los dos Shaij».\nY de Abu Musa al-Ash‘ari, que Dios esté complacido con él: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, vio a un hombre rezar las dos rak‘as de la mañana cuando el muecín comenzaba el adhan, le dio un empujón en el hombro y dijo: «¿No habría sido mejor hacer esto antes de aquello?». Lo relató at-Tabarani. Dijo al-‘Iraqi: «Su cadena es buena».\n(1) «Salat al-ghadat»: la oración del subh."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "adhan",
+      "title": {
+        "ar": "الأذان والإقامة",
+        "es": "El adhan y la iqama"
+      },
+      "topics": [
+        {
+          "id": "adhan-merit",
+          "title": {
+            "ar": "الأذان وفضله",
+            "es": "El adhan y su mérito"
+          },
+          "summary": {
+            "ar": "تعريف الأذان وما فيه من مسائل العقيدة، والأحاديث الواردة في فضل الأذان والمؤذنين.",
+            "es": "Definición del adhan, lo que encierra de cuestiones de credo y los hadices sobre el mérito del adhan y de los muecines."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الأذان",
+                "text": "الأذان: هو الإعلام بدخول وقت الصلاة بألفاظ مخصوصة. ويحصل به الدعاء إلى الجماعة وإظهار شعائر الإسلام، وهو واجب أو مندوب.\nقال القرطبي وغيره: الأذان - على قلة ألفاظه - مشتمل على مسائل العقيدة، لأنه بدأ بالأكبرية، وهي تتضمن وجود الله وكماله، ثم ثنى بالتوحيد ونفي الشريك، ثم بإثبات الرسالة لمحمد صلى الله عليه وسلم، ثم دعا إلى الطاعة المخصوصة عقب الشهادة بالرسالة، لأنها لا تعرف إلا من جهة الرسول، ثم دعا إلى الفلاح، وهو البقاء الدائم، وفيه الإشارة إلى المعاد، ثم أعاد ما أعاد توكيدا."
+              },
+              {
+                "heading": "فضله",
+                "text": "ورد في فضل الأذان والمؤذنين أحاديث كثيرة نذكر بعضها فيما يلي:\n1 - عن أبي هريرة: أن رسول الله صلى الله عليه وسلم قال: »لو يعلم الناس ما في الأذان والصف الأول (1) ثم لم يجدوا إلا أن يستهموا عليه لاستهموا، ولو يعلمون ما في التهجير لاستبقوا إليه، ولو يعلمون ما في العتمة والصبح لأتوهما ولو حبوا«. رواه البخاري وغيره.\n2 - وعن معاوية: أن النبي صلى الله عليه وسلم قال: »إن المؤذنين أطول الناس أعناقا يوم القيامة«. رواه أحمد ومسلم وابن ماجه.\n3 - وعن البراء بن عازب: أن نبي الله صلى الله عليه وسلم قال: »إن الله وملائكته يصلون على الصف المقدم، والمؤذن يغفر له مدى صوته، ويصدقه من سمعه من رطب ويابس، وله مثل أجر من صلى معه«. قال المنذري: رواه أحمد والنسائي بإسناد حسن جيد.\n4 - وعن أبي الدرداء قال: سمعت رسول الله صلى الله عليه وسلم يقول: »ما من ثلاثة لا يؤذنون، ولا تقام فيهم الصلاة إلا استحوذ عليهم الشيطان«. رواه أحمد.\n5 - وعن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم: »الإمام ضامن والمؤذن مؤتمن، اللهم أرشد الأئمة واغفر للمؤذنين«.\n6 - وعن عقبة بن عامر قال: سمعت النبي صلى الله عليه وسلم يقول: »يعجب ربك عز وجل من راعي غنم في شظية (2) بجبل يؤذن للصلاة ويصلي، فيقول الله عز وجل: انظروا لعبدي هذا يؤذن ويقيم الصلاة يخاف مني! قد غفرت لعبدي وأدخلته الجنة«. رواه أحمد وأبو داود والنسائي.\n(1) أي لو يعلم ما في الأذان والصف الأول من الفضيلة وعظيم المثوبة لحكموا القرعة بينهم، لكثرة الراغبين فيها. (والتهجير): التبكير إلى صلاة الظهر. (والعتمة): صلاة العشاء. (وحبوا): من حبا الصبي: إذا مشى على أربع.\n(2) (الشظية): القطعة تنقطع من الجبل ولا تنفصل عنه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El adhan",
+                "text": "El adhan es el anuncio de que ha entrado el tiempo de la oración mediante palabras determinadas. Con él se llama a la oración en congregación y se manifiestan los ritos del islam; es obligatorio o recomendable.\nDijo al-Qurtubi y otros: el adhan, pese a lo escaso de sus palabras, abarca cuestiones del credo: empieza por la grandeza de Dios, que implica su existencia y su perfección; luego repite con la unicidad y la negación de todo asociado; luego con la afirmación de la misión profetizada de Muhammad, la paz y las bendiciones de Dios sean con él; luego llama a la obediencia concreta (la oración) justo después del testimonio de la misión, porque esta solo se conoce por medio del Mensajero; luego llama a la salvación (al-falah), que es la permanencia eterna, y en ello hay una alusión al retorno final; y después repite lo que repite para reforzarlo."
+              },
+              {
+                "heading": "Su mérito",
+                "text": "Sobre el mérito del adhan y de los muecines han llegado muchos hadices, de los cuales mencionamos algunos:\n1 - De Abu Hurayra: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Si la gente supiera lo que hay en el adhan y en la primera fila (1), y no tuviera más remedio que echarlo a suertes, lo echarían a suertes; y si supieran lo que hay en acudir temprano, competirían por ello; y si supieran lo que hay en el isha y en el subh, acudirían a ellos aunque fuera a gatas». Lo relató al-Bujari y otros.\n2 - De Mu‘awiya: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Los muecines serán los de cuello más largo el Día de la Resurrección». Lo relataron Ahmad, Muslim e Ibn Maŷa.\n3 - De al-Bara’ ibn ‘Azib: el Profeta de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Dios y sus ángeles bendicen la primera fila; al muecín se le perdona hasta donde alcanza su voz, y lo confirma todo lo húmedo y lo seco que lo oye, y tiene una recompensa igual a la de quien reza con él». Dijo al-Mundhiri: lo relataron Ahmad y an-Nasa’i con una cadena buena.\n4 - De Abu d-Darda’: oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «No hay tres personas entre las que no se haga el adhan ni se establezca la oración sin que el Demonio se apodere de ellas». Lo relató Ahmad.\n5 - De Abu Hurayra: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «El imam es garante y el muecín es depositario de confianza; ¡oh Dios, guía a los imames y perdona a los muecines!».\n6 - De ‘Uqba ibn ‘Amir: oí al Profeta, la paz y las bendiciones de Dios sean con él, decir: «Tu Señor, Poderoso y Majestuoso, se admira de un pastor de ovejas que, en un risco (2) de la montaña, hace el adhan para la oración y reza; entonces Dios, Poderoso y Majestuoso, dice: “Mirad a este siervo mío: hace el adhan y establece la oración temiéndome. He perdonado a mi siervo y lo he hecho entrar en el Paraíso”». Lo relataron Ahmad, Abu Dawud y an-Nasa’i.\n(1) Es decir: si supiera la virtud y la gran recompensa que hay en el adhan y en la primera fila, lo decidirían por sorteo, por ser muchos los que lo desean. «At-tahŷir»: acudir temprano a la oración del dhuhr. «Al-‘atama»: la oración del isha. «Habaw»: de «habà as-sabiy», cuando el niño anda a cuatro patas.\n(2) «Ash-shaziya»: la porción que se desprende del monte sin separarse de él."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-origin",
+          "title": {
+            "ar": "سبب مشروعية الأذان",
+            "es": "Motivo de la legislación del adhan"
+          },
+          "summary": {
+            "ar": "بدء الأذان في السنة الأولى من الهجرة ورؤيا عبد الله بن زيد.",
+            "es": "El inicio del adhan en el primer año de la hégira y el sueño de ‘Abd Allah ibn Zayd."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "سبب مشروعيته",
+                "text": "شرع الأذان في السنة الأولى من الهجرة. وكان سبب مشروعيته لما بينته الأحاديث الآتية:\n1 - عن نافع: أن ابن عمر كان يقول: كان المسلمون يجتمعون فيتحينون الصلاة (1) وليس ينادي بها أحد، فتكلموا يوما في ذلك، فقال بعضهم: اتخذوا ناقوسا مثل ناقوس النصارى. وقال بعضهم: بل قرنا مثل قرن اليهود، فقال عمر: أولا تبعثون رجلا ينادي بالصلاة؟ فقال رسول الله صلى الله عليه وسلم: »يا بلال قم فنادِ بالصلاة«. رواه أحمد والبخاري.\n2 - وعن عبد الله بن زيد بن عبد ربه قال: لما أمر رسول الله صلى الله عليه وسلم بالناقوس ليضرب به الناس في الجمع للصلاة، وفي رواية: وهو كاره لموافقته للنصارى، طاف بي وأنا نائم رجل يحمل ناقوسا في يده. فقلت له: يا عبد الله أتبيع الناقوس؟ قال: ماذا تصنع به؟ قال: فقلت: ندعو به إلى الصلاة. قال: أفلا أدلك على ما هو خير من ذلك؟ فقلت له: بلى. قال: تقول: »الله أكبر الله أكبر، الله أكبر الله أكبر. أشهد أن لا إله إلا الله، أشهد أن لا إله إلا الله، أشهد أن محمدا رسول الله، أشهد أن محمدا رسول الله، حي على الصلاة، حي على الصلاة، حي على الفلاح، حي على الفلاح، الله أكبر الله أكبر، لا إله إلا الله«. ثم استأخر غير بعيد ثم قال: »تقول إذا أقيمت الصلاة: الله أكبر الله أكبر، أشهد أن لا إله إلا الله، أشهد أن محمدا رسول الله، حي على الصلاة، حي على الفلاح، قد قامت الصلاة، قد قامت الصلاة، الله أكبر الله أكبر، لا إله إلا الله«. فلما أصبحت أتيت رسول الله صلى الله عليه وسلم فأخبرته بما رأيت. فقال: »إنها لرؤيا حق إن شاء الله، فقم مع بلال فألقِ عليه ما رأيت فليؤذن به فإنه أندى (2) صوتا منك«. قال: فقمت مع بلال فجعلت ألقيه عليه ويؤذن به. قال: فسمع بذلك عمر وهو في بيته فخرج يجر رداءه يقول: والذي بعثك بالحق لقد رأيت مثل الذي أرى. قال: فقال النبي صلى الله عليه وسلم: »فلله الحمد«. رواه أحمد وأبو داود وابن ماجه وابن خزيمة والترمذي وقال: حسن صحيح.\nفيؤخذ منه استحباب كون المؤذن رفيع الصوت حسنه.\n(2) (أندى صوتا منك): أي أرفع أو أحسن."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Motivo de su legislación",
+                "text": "El adhan fue legislado en el primer año de la hégira. Su motivo es el que muestran los siguientes hadices:\n1 - De Nafi‘: Ibn ‘Umar decía: «Los musulmanes se reunían y calculaban el momento de la oración (1), sin que nadie la anunciara. Un día hablaron de ello; algunos dijeron: “Adoptad una campana como la campana de los cristianos”; y otros dijeron: “Mejor un cuerno como el cuerno de los judíos”. Entonces ‘Umar dijo: “¿No enviaréis a un hombre que llame a la oración?”. Y dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: “¡Bilal, levántate y llama a la oración!”». Lo relataron Ahmad y al-Bujari.\n2 - De ‘Abd Allah ibn Zayd ibn ‘Abd Rabbih: cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, ordenó fabricar una campana para golpearla y reunir a la gente para la oración (y en otra versión: disgustado por parecerse a los cristianos), me rodeó, mientras dormía, un hombre que llevaba una campana en la mano. Le dije: «¡Siervo de Dios! ¿Vendes la campana?». Dijo: «¿Qué harás con ella?». Dije: «Con ella llamaremos a la oración». Dijo: «¿No quieres que te indique algo mejor que eso?». Le dije: «Claro». Dijo: «Di: “Dios es el más grande, Dios es el más grande; Dios es el más grande, Dios es el más grande. Atestiguo que no hay más dios que Dios, atestiguo que no hay más dios que Dios; atestiguo que Muhammad es el Mensajero de Dios, atestiguo que Muhammad es el Mensajero de Dios; venid a la oración, venid a la oración; venid a la salvación, venid a la salvación; Dios es el más grande, Dios es el más grande; no hay más dios que Dios”». Luego se apartó un poco y dijo: «Cuando se vaya a hacer la iqama de la oración, di: “Dios es el más grande, Dios es el más grande; atestiguo que no hay más dios que Dios; atestiguo que Muhammad es el Mensajero de Dios; venid a la oración; venid a la salvación; ya se ha establecido la oración, ya se ha establecido la oración; Dios es el más grande, Dios es el más grande; no hay más dios que Dios”». Cuando amaneció, fui al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y le conté lo que había visto. Dijo: «Es una visión verdadera, si Dios quiere. Levántate con Bilal y transmítele lo que has visto para que haga el adhan con ello, pues su voz es más resonante (2) que la tuya». Dijo: Me levanté con Bilal y se lo iba transmitiendo mientras él hacía el adhan. Dijo: ‘Umar lo oyó desde su casa y salió arrastrando su manto diciendo: «¡Por Quien te envió con la verdad! He visto lo mismo que él ha visto». Dijo entonces el Profeta, la paz y las bendiciones de Dios sean con él: «¡Alabado sea Dios!». Lo relataron Ahmad, Abu Dawud, Ibn Maŷa, Ibn Juzayma y at-Tirmidhi, que dijo: «Hasan sahih».\nDe ello se deduce que es recomendable que el muecín tenga una voz alta y hermosa.\n(1) «Yatahayyanuna»: calculaban su momento.\n(2) «Anda sawtan minka»: de voz más alta o más hermosa que la tuya."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-form",
+          "title": {
+            "ar": "كيفية الأذان والتثويب",
+            "es": "La forma del adhan y el tathwib"
+          },
+          "summary": {
+            "ar": "الكيفيات الثلاث الواردة للأذان، وحديث أبي محذورة، والتثويب في أذان الصبح.",
+            "es": "Las tres formas transmitidas del adhan, el hadiz de Abu Mahdhura y el tathwib en el adhan del subh."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "كيفية الأذان",
+                "text": "وعن أبي محذورة: أن النبي صلى الله عليه وسلم أعجبه صوته فعلمه الأذان. رواه ابن خزيمة.\nورد الأذان بكيفيات ثلاث نذكرها فيما يلي:\nأولا: تربيع التكبير الأول وتثنية باقي الأذان بلا ترجيع ما عدا كلمة التوحيد، فيكون عدد كلماته خمس عشرة كلمة. لحديث عبد الله بن زيد المتقدم.\nثانيا: تربيع التكبير، وترجيع كل من الشهادتين، بمعنى أن يقول المؤذن: أشهد أن لا إله إلا الله، أشهد أن لا إله إلا الله، أشهد أن محمدا رسول الله، أشهد أن محمدا رسول الله، يخفض بها صوته، ثم يعيدها مع رفع الصوت. فعن أبي محذورة: أن النبي صلى الله عليه وسلم علمه الأذان تسع عشرة كلمة. رواه الخمسة وقال الترمذي: حديث حسن صحيح.\nثالثا: تثنية التكبير مع ترجيع الشهادتين فيكون عدد كلماته سبع عشرة كلمة، لما رواه مسلم عن أبي محذورة: أن رسول الله صلى الله عليه وسلم علمه هذا الأذان: »الله أكبر الله أكبر، أشهد أن لا إله إلا الله، أشهد أن لا إله إلا الله، أشهد أن محمدا رسول الله، أشهد أن محمدا رسول الله، ثم يعود فيقول: أشهد أن لا إله إلا الله مرتين، أشهد أن محمدا رسول الله مرتين، حي على الصلاة مرتين، حي على الفلاح مرتين، الله أكبر الله أكبر، لا إله إلا الله«."
+              },
+              {
+                "heading": "التثويب",
+                "text": "ويشرع للمؤذن التثويب، وهو أن يقول في أذان الصبح - بعد الحيعلتين -: »الصلاة خير من النوم«. قال أبو محذورة: يا رسول الله علمني سنة الأذان؟ فعلمه وقال: »فإن كان صلاة الصبح قلت: الصلاة خير من النوم، الصلاة خير من النوم، الله أكبر الله أكبر، لا إله إلا الله«. رواه أحمد وأبو داود. ولا يشرع لغير الصبح."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La forma del adhan",
+                "text": "De Abu Mahdhura: al Profeta, la paz y las bendiciones de Dios sean con él, le agradó su voz y le enseñó el adhan. Lo relató Ibn Juzayma.\nEl adhan ha llegado en tres formas, que exponemos a continuación:\nPrimera: cuadruplicar el primer takbir y duplicar el resto del adhan sin tarŷi‘, salvo la frase de la unicidad; sus palabras son quince. Por el hadiz de ‘Abd Allah ibn Zayd citado arriba.\nSegunda: cuadruplicar el takbir y hacer el tarŷi‘ de cada una de las dos shahadas; es decir, que el muecín diga: «Atestiguo que no hay más dios que Dios, atestiguo que no hay más dios que Dios; atestiguo que Muhammad es el Mensajero de Dios, atestiguo que Muhammad es el Mensajero de Dios», bajando la voz, y luego las repita alzándola. De Abu Mahdhura: el Profeta, la paz y las bendiciones de Dios sean con él, le enseñó el adhan de diecinueve palabras. Lo relataron los Cinco, y at-Tirmidhi dijo: «Hadiz hasan sahih».\nTercera: duplicar el takbir con tarŷi‘ de las dos shahadas; sus palabras son diecisiete. Por lo que relató Muslim de Abu Mahdhura: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le enseñó este adhan: «Dios es el más grande, Dios es el más grande; atestiguo que no hay más dios que Dios, atestiguo que no hay más dios que Dios; atestiguo que Muhammad es el Mensajero de Dios, atestiguo que Muhammad es el Mensajero de Dios; luego vuelve y dice: atestiguo que no hay más dios que Dios (dos veces); atestiguo que Muhammad es el Mensajero de Dios (dos veces); venid a la oración (dos veces); venid a la salvación (dos veces); Dios es el más grande, Dios es el más grande; no hay más dios que Dios»."
+              },
+              {
+                "heading": "El tathwib",
+                "text": "Está legislado para el muecín el tathwib, que consiste en decir en el adhan del subh, tras las dos llamadas («venid a la oración, venid a la salvación»): «La oración es mejor que el sueño». Dijo Abu Mahdhura: «¡Mensajero de Dios, enséñame la sunna del adhan!». Se la enseñó y dijo: «Si es la oración del subh, di: “La oración es mejor que el sueño, la oración es mejor que el sueño; Dios es el más grande, Dios es el más grande; no hay más dios que Dios”». Lo relataron Ahmad y Abu Dawud. No está legislado para otra oración que no sea el subh."
+              }
+            ]
+          }
+        },
+        {
+          "id": "iqama-form",
+          "title": {
+            "ar": "كيفية الإقامة",
+            "es": "La forma de la iqama"
+          },
+          "summary": {
+            "ar": "الكيفيات الثلاث الواردة للإقامة وخلاف الفقهاء في إفراد «قد قامت الصلاة».",
+            "es": "Las tres formas transmitidas de la iqama y la discrepancia sobre decir una sola vez «ya se ha establecido la oración»."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "كيفية الإقامة",
+                "text": "ورد للإقامة كيفيات ثلاث. وهي:\nأولا: تربيع التكبير الأول مع تثنية جميع كلماتها، ما عدا الكلمة الأخيرة. لحديث أبي محذورة أن النبي صلى الله عليه وسلم علمه الإقامة سبع عشرة كلمة: الله أكبر أربعا، أشهد أن لا إله إلا الله مرتين، أشهد أن محمدا رسول الله مرتين، حي على الصلاة مرتين، حي على الفلاح مرتين، قد قامت الصلاة، الله أكبر الله أكبر، لا إله إلا الله. رواه الخمسة وصححه الترمذي.\nثانيا: تثنية التكبير الأول والأخير و«قد قامت الصلاة»، وإفراد سائر كلماتها فيكون عددها إحدى عشرة كلمة. وفي حديث عبد الله بن زيد المتقدم: ثم تقول إذا أقمت: الله أكبر الله أكبر، أشهد أن لا إله إلا الله، أشهد أن محمدا رسول الله، حي على الصلاة، حي على الفلاح، قد قامت الصلاة، قد قامت الصلاة، الله أكبر الله أكبر، لا إله إلا الله.\nثالثا: هذه الكيفية كسابقتها ما عدا »قد قامت الصلاة« فيها لا تثنى، بل تقال مرة واحدة، فيكون عددها عشر كلمات. وبهذه الكيفية أخذ مالك لأنها عمل أهل المدينة، إلا أن ابن القيم قال: لم يصح عن رسول الله صلى الله عليه وسلم إفراد كلمة »قد قامت الصلاة« البتة، وقال ابن عبد البر: هي مثناة على كل حال."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La forma de la iqama",
+                "text": "Para la iqama han llegado tres formas, que son:\nPrimera: cuadruplicar el primer takbir y duplicar todas sus palabras salvo la última. Por el hadiz de Abu Mahdhura: el Profeta, la paz y las bendiciones de Dios sean con él, le enseñó la iqama de diecisiete palabras: «Dios es el más grande» (cuatro veces); «atestiguo que no hay más dios que Dios» (dos veces); «atestiguo que Muhammad es el Mensajero de Dios» (dos veces); «venid a la oración» (dos veces); «venid a la salvación» (dos veces); «ya se ha establecido la oración»; «Dios es el más grande, Dios es el más grande»; «no hay más dios que Dios». Lo relataron los Cinco y at-Tirmidhi lo declaró auténtico.\nSegunda: duplicar el primer y el último takbir y «ya se ha establecido la oración», y decir una sola vez el resto de sus palabras; son once palabras. En el hadiz de ‘Abd Allah ibn Zayd citado arriba: «Luego dices, cuando hagas la iqama: Dios es el más grande, Dios es el más grande; atestiguo que no hay más dios que Dios; atestiguo que Muhammad es el Mensajero de Dios; venid a la oración; venid a la salvación; ya se ha establecido la oración, ya se ha establecido la oración; Dios es el más grande, Dios es el más grande; no hay más dios que Dios».\nTercera: es como la anterior salvo que «ya se ha establecido la oración» no se duplica, sino que se dice una vez; son diez palabras. Esta forma la adoptó Malik por ser la práctica de la gente de Medina. Sin embargo, Ibn al-Qayyim dijo: «No es auténtico en absoluto, del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que se dijera una sola vez “ya se ha establecido la oración”»; e Ibn ‘Abd al-Barr dijo: «Se dice dos veces en todo caso»."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-dhikr",
+          "title": {
+            "ar": "الذكر والدعاء عند الأذان وبعده",
+            "es": "El dhikr y la súplica durante el adhan y después de él"
+          },
+          "summary": {
+            "ar": "ما يستحب لسامع المؤذن من المتابعة والصلاة على النبي والدعاء، وفضل الدعاء بين الأذان والإقامة.",
+            "es": "Lo recomendable para quien oye al muecín: repetir sus palabras, invocar bendiciones sobre el Profeta y suplicar; y el valor de la súplica entre el adhan y la iqama."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الذكر عند الأذان",
+                "text": "يستحب لمن يسمع المؤذن أن يلتزم الذكر الآتي:\n1 - يقول مثل ما يقول المؤذن إلا في الحيعلتين، فإنه يقول عقب كل كلمة: لا حول ولا قوة إلا بالله. فعن أبي سعيد الخدري رضي الله عنه أن النبي صلى الله عليه وسلم قال: »إذا سمعتم النداء فقولوا مثل ما يقول المؤذن«. رواه الجماعة.\nوعن عمر أن النبي صلى الله عليه وسلم قال: »إذا قال المؤذن: الله أكبر الله أكبر، فقال أحدكم: الله أكبر الله أكبر، ثم قال: أشهد أن لا إله إلا الله، قال: أشهد أن لا إله إلا الله، ثم قال: أشهد أن محمدا رسول الله، قال: أشهد أن محمدا رسول الله، ثم قال: حي على الصلاة، قال: لا حول ولا قوة إلا بالله، ثم قال: حي على الفلاح، قال: لا حول ولا قوة إلا بالله، ثم قال: الله أكبر الله أكبر، قال: الله أكبر الله أكبر، ثم قال: لا إله إلا الله، قال: لا إله إلا الله، من قلبه، دخل الجنة«. رواه مسلم وأبو داود.\nقال النووي: قال أصحابنا: وإنما استحب للمتابع أن يقول مثل المؤذن في غير الحيعلتين فيدل على رضاه به وموافقته على ذلك، أما الحيعلة فدعاء إلى الصلاة، وهذا لا يليق بغير المؤذن، فاستحب للمتابع ذكر آخر، فكان »لا حول ولا قوة إلا بالله«، لأنه تفويض محض إلى الله تعالى. وثبت في الصحيحين عن أبي موسى الأشعري، أن رسول الله صلى الله عليه وسلم قال: »لا حول ولا قوة إلا بالله، كنز من كنوز الجنة«. قال أصحابنا: ويستحب متابعته لكل سامع، من طاهر ومحدث، وجنب وحائض، وكبير وصغير، لأنه ذكر، وكل هؤلاء من أهل الذكر. ويستثنى من هذا المصلي، ومن هو على الخلاء، والجماع، فإذا فرغ من الخلاء تابعه، فإذا سمعه وهو في قراءة أو ذكر أو درس أو نحو ذلك، قطعه وتابع المؤذن ثم عاد إلى ما كان عليه إن شاء، وإن كان في صلاة فرض أو نفل، قال الشافعي والأصحاب: لا يتابعه، فإذا فرغ منها قاله. وفي المغني: دخل المسجد فسمع المؤذن استحب له انتظاره، ليفرغ ويقول مثل ما يقول جمعا بين الفضيلتين، وإن لم يقل كقوله وافتتح الصلاة فلا بأس، نص عليه أحمد.\n2 - أن يصلي على النبي صلى الله عليه وسلم عقب الأذان بإحدى الصيغ الواردة، ثم يسأل الله له الوسيلة، لما رواه عبد الله بن عمرو: أنه سمع رسول الله صلى الله عليه وسلم يقول: »إذا سمعتم المؤذن فقولوا مثل ما يقول، ثم صلوا علي فإنه من صلى علي صلاة صلى الله عليه بها عشرا، ثم سلوا الله لي الوسيلة فإنها منزلة في الجنة لا تنبغي إلا لعبد من عباد الله، وأرجو أن أكون أنا هو، فمن سأل الله لي الوسيلة حلت له شفاعتي«. رواه مسلم.\nوعن جابر أن النبي صلى الله عليه وسلم قال: »من قال حين يسمع النداء: اللهم رب هذه الدعوة التامة، والصلاة القائمة، آت محمدا الوسيلة والفضيلة وابعثه مقاما محمودا الذي وعدته، حلت له شفاعتي يوم القيامة«. رواه البخاري."
+              },
+              {
+                "heading": "الدعاء بعد الأذان",
+                "text": "الوقت بين الأذان والإقامة وقت يرجى قبول الدعاء فيه فيستحب الإكثار فيه من الدعاء.\nفعن أنس أن النبي صلى الله عليه وسلم قال: »لا يرد الدعاء بين الأذان والإقامة«. رواه أبو داود والنسائي والترمذي وقال: حديث حسن صحيح. وزاد: قالوا: ماذا نقول يا رسول الله؟ قال: »سلوا الله العفو والعافية في الدنيا والآخرة«.\nوعن عبد الله بن عمرو: أن رجلا قال: يا رسول الله إن المؤذنين يفضلوننا. فقال رسول الله صلى الله عليه وسلم: »قل كما يقولون، فإذا انتهيت فسل تعطه«. رواه أحمد وأبو داود.\nوعن سهل بن سعد قال، قال رسول الله صلى الله عليه وسلم: »ثنتان لا تردان - أو قال: ما تردان - الدعاء عند النداء، وعند البأس حين يلحم بعضهم بعضا«. رواه أبو داود بإسناد صحيح."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El dhikr durante el adhan",
+                "text": "Es recomendable que quien oye al muecín se atenga a lo siguiente:\n1 - Decir lo mismo que dice el muecín, salvo en las dos llamadas («venid a la oración, venid a la salvación»), tras las cuales dice: «No hay fuerza ni poder sino en Dios». De Abu Sa‘id al-Judri, que Dios esté complacido con él: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando oigáis la llamada, decid lo mismo que dice el muecín». Lo relató la Yama‘a.\nY de ‘Umar: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando el muecín dice: “Dios es el más grande, Dios es el más grande”, y uno de vosotros dice: “Dios es el más grande, Dios es el más grande”; luego dice: “Atestiguo que no hay más dios que Dios”, y él dice: “Atestiguo que no hay más dios que Dios”; luego dice: “Atestiguo que Muhammad es el Mensajero de Dios”, y él dice: “Atestiguo que Muhammad es el Mensajero de Dios”; luego dice: “Venid a la oración”, y él dice: “No hay fuerza ni poder sino en Dios”; luego dice: “Venid a la salvación”, y él dice: “No hay fuerza ni poder sino en Dios”; luego dice: “Dios es el más grande, Dios es el más grande”, y él dice: “Dios es el más grande, Dios es el más grande”; luego dice: “No hay más dios que Dios”, y él dice: “No hay más dios que Dios”, desde su corazón, entrará en el Paraíso». Lo relataron Muslim y Abu Dawud.\nDijo an-Nawawi: Dijeron nuestros compañeros: se recomienda a quien sigue al muecín decir lo mismo que él fuera de las dos llamadas, pues ello indica su conformidad y su acuerdo; en cambio, la llamada «venid a la oración» es una invitación a rezar, y eso no corresponde a nadie salvo al muecín; por eso se recomienda al que sigue otra invocación, que es «no hay fuerza ni poder sino en Dios», pues es un puro abandono en manos de Dios, Altísimo. Consta en los dos Sahih, de Abu Musa al-Ash‘ari, que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «“No hay fuerza ni poder sino en Dios” es un tesoro de los tesoros del Paraíso». Dijeron nuestros compañeros: se recomienda seguirlo a todo oyente, esté en pureza o no, en estado de impureza mayor, mujer con la menstruación, mayor o niño, porque es un dhikr y todos ellos son aptos para el dhikr. Se exceptúa de ello al que está rezando, al que está en el retrete y al que está en la relación conyugal; el que sale del retrete lo sigue entonces. Si lo oye mientras está recitando, haciendo dhikr, estudiando o algo similar, lo interrumpe, sigue al muecín y luego vuelve a lo que hacía si quiere. Si está en una oración obligatoria o voluntaria, dijeron ash-Shafi‘i y los compañeros: no lo sigue, y cuando termina la oración lo dice. En al-Mughni: si entra en la mezquita y oye al muecín, se recomienda que lo espere hasta que termine y diga lo mismo que dice, reuniendo así ambas virtudes; y si no repite como él e inicia la oración, no hay inconveniente, como lo dejó escrito Ahmad.\n2 - Invocar bendiciones sobre el Profeta, la paz y las bendiciones de Dios sean con él, tras el adhan con una de las fórmulas transmitidas, y luego pedir a Dios para él la wasila. Por lo que relató ‘Abd Allah ibn ‘Amr: oyó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «Cuando oigáis al muecín, decid lo mismo que dice; luego invocad bendiciones sobre mí, pues quien invoca una bendición sobre mí, Dios le concede diez por ella; luego pedid a Dios para mí la wasila, pues es una categoría en el Paraíso que solo conviene a un siervo de entre los siervos de Dios, y espero ser yo ese; y quien pida para mí la wasila, le será lícita mi intercesión». Lo relató Muslim.\nY de Yabir: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien diga al oír la llamada: “¡Oh Dios, Señor de esta llamada perfecta y de la oración que se va a establecer! Concede a Muhammad la wasila y la preeminencia, y resucítalo en la posición laudable que le prometiste”, le será lícita mi intercesión el Día de la Resurrección». Lo relató al-Bujari."
+              },
+              {
+                "heading": "La súplica tras el adhan",
+                "text": "El tiempo entre el adhan y la iqama es un tiempo en el que se espera que se acepte la súplica, por lo que se recomienda multiplicar en él las súplicas.\nDe Anas: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No se rechaza la súplica hecha entre el adhan y la iqama». Lo relataron Abu Dawud, an-Nasa’i y at-Tirmidhi, que dijo: «Hadiz hasan sahih». Y añadió: dijeron: «¿Qué decimos, Mensajero de Dios?». Dijo: «Pedid a Dios el perdón y la salud (al-‘afw wa l-‘afiya) en esta vida y en la otra».\nY de ‘Abd Allah ibn ‘Amr: un hombre dijo: «¡Mensajero de Dios! Los muecines nos superan en mérito». El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Di lo que ellos dicen y, cuando termines, pide y se te dará». Lo relataron Ahmad y Abu Dawud.\nY de Sahl ibn Sa‘d: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dos cosas no se rechazan (o dijo: raramente se rechazan): la súplica al hacerse la llamada y la súplica en el combate, cuando unos se traban con otros». Lo relató Abu Dawud con una cadena auténtica."
               }
             ]
           }
