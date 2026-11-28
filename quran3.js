@@ -100,6 +100,8 @@
       '#quran3View .q3-tag.sj .m{clip-path:none;border-radius:50% 50% 46% 46% / 62% 62% 38% 38%;font-size:.8em;background:#b73a34;box-shadow:0 0 0 .3em #f6e2b8}' +
       '#quran3View .q3-tag.sj{width:6.2%;left:.9%}' +
       '#quran3View .q3-tag.hz0 .m{font-size:1.05em}' +
+      '@keyframes q3pulse{0%{transform:scale(1);filter:none}20%{transform:scale(1.7);filter:drop-shadow(0 0 .5em rgba(255,214,90,.95))}45%{transform:scale(1.15)}70%{transform:scale(1.55);filter:drop-shadow(0 0 .4em rgba(255,214,90,.8))}100%{transform:scale(1);filter:none}}' +
+      '#quran3View .q3-tag.q3-pulse .m,#quran3View .q3-tag.q3-pulse .n{animation:q3pulse 2s ease-in-out}#quran3View .q3-tag.q3-pulse{z-index:5}' +
       '#quran3View .q3-tag .m,#quran3View .q3-tag .n{background:#1f7a8c;color:#fff}#quran3View .q3-tag.nf .m{background:#17606f}' +
       '#quran3View .q3-tag.hz0 .m,#quran3View .q3-tag.hz0 .n{background:#a8742a;color:#fff4d6}' +
       '#quran3View .q3-ros{position:absolute;top:50%;transform:translateY(-52%);font-size:calc(1.15rem * var(--q3z,1));line-height:1;color:#a8742a}' +
@@ -402,7 +404,7 @@
       for (var q = 0; q < SAJDA.length; q++) if (Math.floor(SAJDA[q] / 1000) === pgNo && Math.abs(SAJDA[q] % 1000 - y) < 85) { tg.className += ' up'; break; }
       tg.style.top = (y / 10) + '%';
       tg.innerHTML = k ? '<div class="m">' + DOT_AR[k] + '</div>' : '<div class="m">' + 'حزب' + '</div><div class="n">' + hz + '</div>';
-      box.appendChild(tg);
+      box.appendChild(tg); if (!k) pulseObs(tg);
     }
     for (i = 0; i < SAJDA.length; i++) {
       var sp = Math.floor(SAJDA[i] / 1000), sy = SAJDA[i] % 1000;
@@ -410,9 +412,20 @@
       var cls = 'q3-tag sj', j;
       for (j = 0; j < DOTS.length; j++) if (Math.floor(DOTS[j] / 1000) === sp && Math.abs(DOTS[j] % 1000 - sy) < 85) { sy = DOTS[j] % 1000; cls += ' dn'; break; }
       var st = mk('div', cls); st.style.top = (sy / 10) + '%';
-      st.innerHTML = '<div class="m">' + (es ? 'Sajda' : 'سجدة') + '</div>';
-      sb.appendChild(st);
+      st.innerHTML = '<div class="m">' + 'سجدة' + '</div>';
+      sb.appendChild(st); pulseObs(st);
     }
+  }
+  var _po = null;
+  function pulseObs(el) {
+    if (!('IntersectionObserver' in window)) return;
+    if (!_po) _po = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.remove('q3-pulse'); void e.target.offsetWidth; e.target.classList.add('q3-pulse'); }
+        else e.target.classList.remove('q3-pulse');
+      });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    _po.observe(el);
   }
   // (las sajdas se añaden dentro de labelMarks)
   // Cabecera de cada página (como el lector de referencia): juz | sura | hizb + marca de ثمن
