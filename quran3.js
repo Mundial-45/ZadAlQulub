@@ -10,7 +10,7 @@
   var K_LAST = 'quran3_last_page_v1';
   var K_MARKS = 'quran3_marks_v1';
   var K_ZOOM = 'quran3_zoom_v1';
-  var K_NIGHT = 'quran3_night_v1', K_TR = 'quran2_trlang_v1';
+  var K_BG = 'quran3_bg_v1', K_NIGHT = 'quran3_night_v1', K_TR = 'quran2_trlang_v1';
   var cur = 1;
   // Marca de ثمن por página (0 = ninguna, 1..7 = الثمن الأول، ربع، الثالث، نصف، الخامس، ثلاثة أرباع، السابع). Datos del mushaf de Warsh; sirve a esta edición de 638 páginas.
   var DOTS = [4095,5215,6328,7156,8156,8802,9919,11098,12274,13449,14390,15397,16452,17573,18689,19806,20858,21919,23100,24328,25628,26628,27804,28748,29804,31215,32392,33627,34378,35328,36212,37157,38158,39278,39918,40565,41687,42682,43854,45157,46100,47277,48333,49502,50564,51737,52804,53919,55100,56394,57394,58331,59398,60502,61802,63151,64331,64857,66255,67502,68275,69216,70087,70857,71796,72865,74224,75630,76621,77502,78502,79565,80745,81860,83089,84101,85095,85919,87272,88448,89619,90679,91857,93095,94098,95154,96210,97154,98330,99270,100330,101159,102437,103684,104612,105630,106737,107860,108914,110212,111564,112747,114085,115274,116444,117740,118908,120331,121445,122387,123383,124210,125270,126149,126915,127802,128679,129631,130687,132157,133392,134678,135741,136799,138100,139161,140327,141445,142623,143799,145085,146204,147389,148392,149733,150802,151748,152689,153790,155099,156095,156741,157678,158739,159743,160916,162331,163743,164619,165502,166688,167566,168628,169502,170515,171216,172449,173453,174565,175502,176622,177799,178683,179683,180737,181748,182859,184100,185446,186566,187628,188683,189854,191095,192148,193455,194504,195563,196447,197333,198616,199565,200677,201682,202800,203796,205095,206683,207864,209157,210329,211498,212677,213858,215154,216392,217385,218334,219387,220395,221502,222390,223622,224798,225854,226913,228205,229502,230625,232095,233333,234564,235743,237101,238104,239154,240212,241099,242212,243390,244440,245628,246623,247561,248629,249805,251161,252387,253617,254570,255850,257330,258684,259917,261152,262104,263215,264158,265327,266502,267686,268742,270095,271156,272442,273800,275100,276572,278093,279449,280734,281734,282858,283865,285093,286270,287269,288447,289502,290331,291627,292863,294090,295156,296334,297388,298504,299627,300802,301859,303094,304333,305681,307095,308212,309329,310502,311740,313329,314386,315566,316796,318094,319099,320330,321271,322683,323743,324800,325688,326866,328389,329629,330913,332327,333389,334741,336334,337566,338795,339801,340792,342216,343502,344619,345680,346909,348099,349272,350161,351445,352742,354093,355212,356209,357449,358503,359512,360505,361625,363095,364625,365801,366741,367922,369336,370917,372326,373502,374688,375680,376682,377741,378683,379682,380396,381503,382507,383502,384689,386150,387154,388156,388799,390154,391152,392792,393915,395213,396445,397565,398860,400154,400855,402215,403448,404502,405620,406802,407857,409390,410502,411624,412798,414329,415688,416919,418151,419271,420448,421446,422742,423741,424623,425736,426857,428093,429272,430452,431739,432740,433565,434804,435798,437098,437915,438915,439919,441216,442213,443272,444329,445687,447096,448438,450100,451755,452740,453917,455393,456804,457797,459326,460683,462099,463270,464807,466335,467330,468446,469330,470274,471563,472560,473864,475092,476333,477689,478682,480211,481331,482447,483681,484682,486276,487795,489215,490215,491625,492913,493913,495388,496503,497564,499095,500385,502101,503210,504682,506392,507677,508622,509627,510917,512086,512917,513797,514862,516211,517865,519266,520449,521748,523148,524388,525397,526689,528209,529569,530867,532275,533279,534574,535862,537455,538563,540209,541145,542268,543738,544680,545755,546860,548569,550086,551331,553325,554807,557210];
@@ -71,11 +71,11 @@
     v.innerHTML =
       '<style>' +
       '#quran3View{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}' +
-      '#q3Zoom{position:fixed;top:.55rem;right:.55rem;z-index:55;display:flex;gap:.1rem;direction:ltr}#q3Zoom button{background:transparent;border:0;color:#5b3a12;font-weight:800;font-size:1.05rem;padding:.55rem .55rem;text-shadow:0 0 3px #f6e2b8,0 0 3px #f6e2b8,0 0 6px #f6e2b8;cursor:pointer}#q3Zoom.hid{display:none}' +
+      '#q3Zoom{position:fixed;top:.55rem;right:.55rem;z-index:55;display:flex;gap:.1rem;direction:ltr}#q3Zoom button{background:transparent;border:0;color:#5b3a12;font-weight:800;font-size:1.3rem;padding:.5rem .5rem;text-shadow:0 0 3px #f6e2b8,0 0 3px #f6e2b8,0 0 6px #f6e2b8;cursor:pointer}#q3Zoom.hid{display:none}' +
       '#q3Menu{position:fixed;top:.55rem;right:.55rem;z-index:55;width:2.5rem;height:2.5rem;display:flex;align-items:center;justify-content:center;border-radius:.8rem;border:1px solid rgba(91,58,18,.35);background:rgba(246,226,184,.92);color:#5b3a12;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}#q3Menu.hid{display:none}#q3Menu svg{width:22px;height:22px;fill:none;stroke:#5b3a12;stroke-width:2}#q3Menu svg *{fill:none;stroke:#5b3a12}' +
       '#quran3View .q3-hl{position:absolute;left:0;width:100%;top:0;height:100%;z-index:1;pointer-events:none;animation:q3glow 2.2s ease-in-out forwards}#quran3View .q3-hr{position:absolute;border-radius:.4rem;background:rgba(255,214,90,.40);box-shadow:0 0 .45rem .08rem rgba(255,214,90,.45)}@keyframes q3glow{0%{opacity:0}18%{opacity:1}60%{opacity:1}100%{opacity:0}}' +
-      '#quran3View .q3-box{background:#fff}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
-      '#quran3View .q3-night .q3-box{background:transparent}#quran3View .q3-night .q3-box img{mix-blend-mode:normal}' +
+      '#quran3View .q3-box{background:var(--q3bg,#faf0d6)}#quran3View .q3-box img,#quran3View .q3-box::before{mix-blend-mode:multiply}#q3BgPop{position:fixed;right:4.6rem;top:50%;transform:translateY(-50%);z-index:70;background:#fff8e6;border:1px solid #d9b977;border-radius:.9rem;padding:.6rem .7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);display:none;flex-direction:column;gap:.45rem;direction:ltr}#q3BgPop.open{display:flex}#q3BgPop button{display:flex;align-items:center;gap:.55rem;background:transparent;border:0;font-size:.85rem;color:#5b3a12;padding:.1rem .2rem;cursor:pointer;text-align:left}#q3BgPop i{display:inline-block;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid #c9a35a}#q3BgPop button.on i{border-color:#1f7a8c;box-shadow:0 0 0 2px #1f7a8c}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
+      '#quran3View .q3-night .q3-box{background:transparent}#quran3View .q3-night .q3-box img,#quran3View .q3-night .q3-box::before{mix-blend-mode:normal}' +
       '#quran3View .q3-night img,#quran3View .q3-night .q3-box::before{filter:invert(1) hue-rotate(180deg) brightness(.9)}' +
       '#quran3View .q3-box::before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:var(--fr,none) 0 0/100% 100% no-repeat}' +
       '#quran3View .q3-box{position:relative;width:100%;padding-bottom:146.83%}' +
@@ -141,7 +141,7 @@
           '<div id="q3Pages" style="width:100%"></div>' +
         '</div>' +
       '</div>' +
-      '<div id="q3Zoom"><button type="button" id="q3ZMinus" aria-label="A-">A-</button><button type="button" id="q3ZPlus" aria-label="A+">A+</button></div>' +
+      '<div id="q3Zoom"><button type="button" id="q3ZMinus" aria-label="A-">A-</button><button type="button" id="q3ZPlus" aria-label="A+">A+</button><button type="button" id="q3ZNight" aria-label="night" style="font-size:1.15rem">🌙</button></div>' +
       '<div id="q3Sheet"><div class="sh-h"><span id="q3ShT"></span><button type="button" class="sh-x" id="q3ShX">✕</button></div><div class="sh-b" id="q3ShB"></div><div class="sh-c" id="q3ShC"></div></div>' +
       '<div id="q3Rail">' +
         '<button type="button" id="q3RClose" aria-label="close"><span class="ic">✕</span></button>' +
@@ -152,9 +152,10 @@
         '<button type="button" data-rt="m"><span class="ic">🔖</span></button>' +
         '<button type="button" data-rt="l"></button>' +
         '<button type="button" id="q3RInfo" aria-label="info">i</button>' +
-        '<button type="button" id="q3RNight"><span class="ic">🌙</span></button>' +
+        '<button type="button" id="q3RBg" aria-label="background"><span class="ic">🎨</span></button>' +
         '<button type="button" id="q3RHome"><span class="ic">🏠</span></button>' +
       '</div>' +
+      '<div id="q3BgPop"></div>' +
       '<div id="q3Drawer" aria-hidden="true">' +
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:.4rem">' +
           '<button type="button" id="q3Home" class="q3-btn" style="background:#ecfdf5;color:#047857"></button>' +
@@ -164,7 +165,6 @@
           '<input id="q3PageIn" type="number" min="1" max="' + TOTAL + '" class="q3-field" style="width:4.6rem;text-align:center" />' +
           '<button type="button" id="q3GoPage" class="q3-btn q3-ok"></button>' +
           '<button type="button" id="q3Star" class="q3-btn" style="font-size:1.1rem;padding:.2rem .6rem" aria-label="marcador">☆</button>' +
-          '<button type="button" id="q3Night" class="q3-btn" style="font-size:1.1rem;padding:.2rem .6rem">🌙</button>' +
         '</div>' +
         '<input id="q3Range" type="range" min="1" max="' + TOTAL + '" value="1" dir="rtl" style="width:100%" />' +
         '<div class="q3-tabs">' +
@@ -194,7 +194,8 @@
     }
     $('q3RInfo').onclick = function () { showInfo(); };
     $('q3RClose').onclick = function () { drawer(false); };
-    $('q3RNight').onclick = function () { set(K_NIGHT, get(K_NIGHT) === '1' ? '0' : '1'); applyView(); };
+    $('q3RBg').onclick = function (e) { e.stopPropagation(); bgPop(); };
+    $('q3ZNight').onclick = function () { set(K_NIGHT, get(K_NIGHT) === '1' ? '0' : '1'); applyView(); };
     $('q3RHome').onclick = function () { drawer(false); goHome(); };
     $('q3Close').onclick = function () { drawer(false); };
     $('q3GoPage').onclick = function () {
@@ -203,7 +204,6 @@
       drawer(false); show(n, true);
     };
     $('q3Filter').oninput = renderResults;
-    $('q3Night').onclick = function () { set(K_NIGHT, get(K_NIGHT) === '1' ? '0' : '1'); applyView(); };
     $('q3Range').onchange = function () { drawer(false); show(parseInt(this.value, 10), true); };
     $('q3Star').onclick = function () { toggleMark(); };
     $('q3AddMark').onclick = function () { toggleMark(true); };
@@ -363,6 +363,21 @@
     }
   }
 
+  var BGS = [['cream', '#faf0d6', 'Crema', 'كريمي'], ['white', '#ffffff', 'Blanco', 'أبيض'], ['sepia', '#eedeba', 'Sepia', 'بني فاتح'], ['green', '#e2ecd7', 'Verde suave', 'أخضر هادئ']];
+  function bgColor() { var k = get(K_BG), i; for (i = 0; i < BGS.length; i++) if (BGS[i][0] === k) return BGS[i][1]; return BGS[0][1]; }
+  function bgPop(close) {
+    var p = $('q3BgPop'); if (!p) return;
+    if (close === false || p.classList.contains('open')) { p.classList.remove('open'); return; }
+    var es = isEs(), cur = bgColor(); p.innerHTML = '';
+    BGS.forEach(function (b) {
+      var bt = document.createElement('button'); bt.type = 'button'; if (b[1] === cur) bt.className = 'on';
+      bt.innerHTML = '<i style="background:' + b[1] + '"></i><span>' + (es ? b[2] : b[3]) + '</span>';
+      bt.onclick = function (e) { e.stopPropagation(); set(K_BG, b[0]); applyView(); p.classList.remove('open'); };
+      p.appendChild(bt);
+    });
+    p.style.direction = es ? 'ltr' : 'rtl'; p.classList.add('open');
+  }
+  document.addEventListener('click', function (e) { var p = $('q3BgPop'); if (p && p.classList.contains('open') && !p.contains(e.target)) p.classList.remove('open'); });
   function zoomLevel() { var z = parseFloat(get(K_ZOOM)); return z >= 1 && z <= 3 ? z : 1; }
   function applyView() {
     var pg = $('q3Pages'); if (!pg) return;
@@ -370,7 +385,8 @@
     pg.style.width = (z * 100) + '%';
     pg.style.setProperty('--q3z', String(z));
     $('q3Wrap').classList.toggle('q3-night', get(K_NIGHT) === '1');
-    $('q3Night').textContent = get(K_NIGHT) === '1' ? '☀️' : '🌙';
+    $('q3ZNight').textContent = get(K_NIGHT) === '1' ? '☀️' : '🌙';
+    $('q3Wrap').style.setProperty('--q3bg', bgColor());
   }
 
   // Lectura continua: 638 huecos de página y solo se cargan las imágenes cercanas a la página actual.
