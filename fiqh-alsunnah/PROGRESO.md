@@ -122,6 +122,8 @@ Notas del índice:
 
 - 2026-11-28 (sesión 9, 23:10 UTC): salah, págs. web 110-120 de Shamela (ids 110-115): añadido el hadiz de Umm Salama al tema adhan-dhikr y 6 temas nuevos en «الأذان والإقامة» (الذكر عند الإقامة، صفات المؤذن، وقت الأذان والفصل، من يقيم ومتى يقام، الخروج بعد الأذان والأذان للفائتة، أذان النساء/مسجد صلي فيه/الفصل بين الإقامة والصلاة) con árabe de Sabiq y traducción propia. Erratas corregidas: «طافة»→«طاقة», «إقامهتم»→«إقامتهم», «حي الصلاة»→«حي على الصلاة», «ابن عبد الرحمن»→«بن», «إذ أمكن»→«إذا أمكن», «ويحذر»→«ويحدر», hamzas normalizadas. sw.js zad-v148, fiqh_admin.js ?v=20261128g. Dorar/Sunnah.com no consultados. Queda: salah desde p.120 (después de الفصل بين الإقامة والصلاة): شروط الصلاة، كيفية الصلاة..., luego zakat...
 
+- EN CURSO (2026-11-28 23:40 UTC): salah desde p.120 (شروط الصلاة)
+
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
