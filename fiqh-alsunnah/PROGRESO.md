@@ -26,7 +26,7 @@ Fuente del índice: Shamela, https://shamela.ws/book/9486 (دار الكتاب �
 |---|---|---|---|---|
 | 1 | مقدمة | Introducción | muqaddima | por crear |
 | 2 | الطهارة | Purificación | tahara | contenido (Dorar); revisar |
-| 3 | الصلاة | Oración | salah | esqueleto |
+| 3 | الصلاة | Oración | salah | en curso (21:40 UTC, sesión 5): capítulos iniciales |
 | 4 | الزكاة | Zakat | zakat | esqueleto |
 | 5 | الصيام | Ayuno | siyam | esqueleto |
 | 6 | الجنائز | Funerales | janaiz | por crear |
@@ -100,7 +100,7 @@ Notas del índice:
 | Libro | id | Estado | Fuente del texto | Notas |
 |---|---|---|---|---|
 | Purificación | tahara | contenido completo (basado en la Enciclopedia Fiqhiyya de Dorar); revisar hadices y traducción | Dorar.net | |
-| Oración | salah | esqueleto | pendiente (Shamela 9486, tema 3) | |
+| Oración | salah | en curso (21:40 UTC, sesión 5): capítulos iniciales | pendiente (Shamela 9486, tema 3) | |
 | Zakat | zakat | esqueleto | pendiente (Shamela 9486, tema 4) | |
 | Ayuno | siyam | esqueleto | pendiente (Shamela 9486, tema 5) | |
 | Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
