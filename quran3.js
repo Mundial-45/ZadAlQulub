@@ -76,6 +76,8 @@
       '#quran3View .q3-hl{position:absolute;left:0;width:100%;top:0;height:100%;z-index:1;pointer-events:none;animation:q3glow 2.2s ease-in-out forwards}#quran3View .q3-hr{position:absolute;border-radius:.4rem;background:rgba(255,214,90,.40);box-shadow:0 0 .45rem .08rem rgba(255,214,90,.45)}@keyframes q3glow{0%{opacity:0}18%{opacity:1}60%{opacity:1}100%{opacity:0}}' +
       '#quran3View .q3-box{background:var(--q3bg,#faf0d6)}#quran3View .q3-box img,#quran3View .q3-box::before{mix-blend-mode:multiply}#q3BgPop{position:fixed;right:4.6rem;top:50%;transform:translateY(-50%);z-index:70;background:#fff8e6;border:1px solid #d9b977;border-radius:.9rem;padding:.6rem .7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);display:none;flex-direction:column;gap:.45rem;direction:ltr}#q3BgPop.open{display:flex}#q3BgPop button{display:flex;align-items:center;gap:.55rem;background:transparent;border:0;font-size:.85rem;color:#5b3a12;padding:.1rem .2rem;cursor:pointer;text-align:left}#q3BgPop i{display:inline-block;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid #c9a35a}#q3BgPop button.on i{border-color:#1f7a8c;box-shadow:0 0 0 2px #1f7a8c}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
       '#quran3View .q3-night .q3-box{background:transparent}#quran3View .q3-night .q3-box img,#quran3View .q3-night .q3-box::before{mix-blend-mode:normal}' +
+      '#quran3View .q3-box{container-type:inline-size;position:relative}#quran3View .q3-hdr{position:absolute;left:0;right:0;top:0;height:4.5%;z-index:2;pointer-events:none;direction:rtl;font-family:"Amiri Quran","Amiri",serif;color:#2b1d0e;font-size:4.1cqw;line-height:1;white-space:nowrap}#quran3View .q3-hdr span{position:absolute;top:50%;transform:translateY(-62%);-webkit-text-stroke:.3px currentColor}#quran3View .q3-hdr-r{right:1.5%;width:17.5%;text-align:center}#quran3View .q3-hdr-r.long{font-size:3.3cqw}#quran3View .q3-hdr-l{left:0;width:25.5%;text-align:center}#quran3View .q3-night .q3-hdr{color:#e7dcc3}' +
+
       '#quran3View .q3-night img,#quran3View .q3-night .q3-box::before{filter:invert(1) hue-rotate(180deg) brightness(.9)}' +
       '#quran3View .q3-box::before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:var(--fr,none) 0 0/100% 100% no-repeat}' +
       '#quran3View .q3-box{position:relative;width:100%;padding-bottom:146.83%}' +
@@ -445,20 +447,28 @@
     _po.observe(el);
   }
   // (las sajdas se añaden dentro de labelMarks)
-  // Cabecera de cada página (como el lector de referencia): juz | sura | hizb + marca de ثمن
-  function labelHeaders() { return;
+  // Cabecera de cada página: el nombre de la sura viene en la imagen (es el original del mushaf, a veces con dos suras);
+  // a la izquierda se escribe el hizb como texto, con una fuente parecida.
+  var HDR_HIZB = null;
+  function hdrData() {
+    if (HDR_HIZB) return;
+    HDR_HIZB = [];
+    for (var p = 1; p <= TOTAL; p++) {
+      var h = hizbOf(p);
+      if (h > 1) { var st = DOTS[8 * (h - 1) - 1]; if (Math.floor(st / 1000) === p && st % 1000 > 120) h--; }
+      HDR_HIZB[p] = h;
+    }
+  }
+  function arNum(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(d); }); }
+  function labelHeaders() {
     var pg = $('q3Pages'); if (!pg || !pg.firstChild) return;
+    hdrData();
     var es = isEs();
-    for (var i = 1; i <= TOTAL; i++) {
-      var hd = pg.childNodes[i - 1].childNodes[1];
-      var hz = hizbOf(i), jz = Math.ceil(hz / 2), tm = parseInt(THUMN.charAt(i - 1), 10) || 0;
-      var sur = Q3S[0];
-      for (var k = 0; k < Q3S.length; k++) { if (Q3S[k].page <= i) sur = Q3S[k]; else break; }
-      var html = '<span class="q3-ros r">۞</span><span class="q3-ros l">۞</span>' +
-        '<span>' + (es ? "Juz' " + jz : 'الجزء ' + JUZ_AR[jz - 1]) + '</span>' +
-        '<span>' + (es ? 'Surah ' + sur.nameEs : 'سورة ' + sur.nameAr) + '</span>' +
-        '<span>' + '<b class="' + (i > 1 && hz !== hizbOf(i - 1) || i === 1 ? 'q3-hz' : '') + '" style="font-weight:inherit;display:inline-block">' + (es ? 'Hizb ' : 'الحزب ') + hz + '</b>' + (tm ? '<i>' + (es ? THUMN_ES[tm] : THUMN_AR[tm]) + '</i>' : '') + '</span>';
-      hd.innerHTML = html;
+    for (var i = 3; i <= TOTAL; i++) {
+      var box = pg.childNodes[i - 1].childNodes[3]; if (!box) continue;
+      var h = box.querySelector('.q3-hdr');
+      if (!h) { h = mk('div', 'q3-hdr'); h.innerHTML = '<span class="q3-hdr-l"></span>'; box.appendChild(h); }
+      h.firstChild.textContent = es ? 'Hizb ' + HDR_HIZB[i] : 'الحزب ' + arNum(HDR_HIZB[i]);
     }
   }
   function pageH() { var f = $('q3Pages') && $('q3Pages').firstChild; return f ? f.getBoundingClientRect().height || 1 : 1; } // con decimales: offsetHeight redondea y el error se acumula en 638 páginas
