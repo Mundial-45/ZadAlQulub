@@ -742,7 +742,7 @@
   function ensureHomeCard() {
     var base = document.querySelector('#homeView button[onclick="showQuranView()"]');
     var card = $('q2HomeCard');
-    if (!adminOk()) { if (card) card.remove(); return; }
+    if (true) { if (card) card.remove(); return; } // oculto: sustituido por el mushaf de Madina
     if (!base || !base.parentNode) return;
     if (!card) {
       card = mk('button', base.className.replace(/from-amber-600|to-amber-800|hover:from-amber-700/g, '').trim());

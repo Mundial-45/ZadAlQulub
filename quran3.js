@@ -29,7 +29,7 @@
   function trEs() { var v = get(K_TR); return v ? v === 'es' : appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
-  function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); }
+  function adminOk() { return true; } // Mushaf público: ya no es solo para admin
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function toast(m) { if (typeof showToast === 'function') showToast(m); }
@@ -775,7 +775,7 @@
     }
   }, true);
 
-  // Tarjeta en la pantalla principal: en modo admin sustituye a la de «القرآن الكريم» (Quran 1, que se oculta).
+  // Tarjeta en la pantalla principal: sustituye a la de «القرآن الكريم» (Quran 1, que se oculta).
   function ensureHomeCard() {
     var q1 = document.querySelector('#homeView button[onclick="showQuranView()"]');
     var card = $('q3HomeCard');
