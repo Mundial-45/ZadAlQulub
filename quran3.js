@@ -71,7 +71,7 @@
     v.innerHTML =
       '<style>' +
       '#quran3View{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}' +
-      '#q3Zoom{position:fixed;top:.55rem;right:.55rem;z-index:55;display:flex;gap:.1rem;direction:ltr}#q3Zoom button{background:transparent;border:0;color:#5b3a12;font-weight:800;font-size:1.3rem;padding:.5rem .5rem;text-shadow:0 0 3px #f6e2b8,0 0 3px #f6e2b8,0 0 6px #f6e2b8;cursor:pointer}#q3Zoom.hid{display:none}' +
+      '#q3Zoom{position:fixed;top:.55rem;right:.55rem;z-index:55;display:flex;gap:0;direction:ltr;align-items:center;background:rgba(255,248,230,.94);border:1px solid #c9a35a;border-radius:1.4rem;padding:0 .3rem;box-shadow:0 2px 8px rgba(0,0,0,.3)}#q3Zoom.nt{background:rgba(25,25,25,.92);border-color:#8a6d2f}#q3Zoom.nt button{color:#ffd54f}#q3Zoom button{background:transparent;border:0;color:#5b3a12;font-weight:800;font-size:1.3rem;padding:.4rem .5rem;cursor:pointer}#q3Zoom.hid{display:none}' +
       '#q3Menu{position:fixed;top:.55rem;right:.55rem;z-index:55;width:2.5rem;height:2.5rem;display:flex;align-items:center;justify-content:center;border-radius:.8rem;border:1px solid rgba(91,58,18,.35);background:rgba(246,226,184,.92);color:#5b3a12;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}#q3Menu.hid{display:none}#q3Menu svg{width:22px;height:22px;fill:none;stroke:#5b3a12;stroke-width:2}#q3Menu svg *{fill:none;stroke:#5b3a12}' +
       '#quran3View .q3-hl{position:absolute;left:0;width:100%;top:0;height:100%;z-index:1;pointer-events:none;animation:q3glow 2.2s ease-in-out forwards}#quran3View .q3-hr{position:absolute;border-radius:.4rem;background:rgba(255,214,90,.40);box-shadow:0 0 .45rem .08rem rgba(255,214,90,.45)}@keyframes q3glow{0%{opacity:0}18%{opacity:1}60%{opacity:1}100%{opacity:0}}' +
       '#quran3View .q3-box{background:var(--q3bg,#faf0d6)}#quran3View .q3-box img,#quran3View .q3-box::before{mix-blend-mode:multiply}#q3BgPop{position:fixed;right:4.6rem;top:50%;transform:translateY(-50%);z-index:70;background:#fff8e6;border:1px solid #d9b977;border-radius:.9rem;padding:.6rem .7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);display:none;flex-direction:column;gap:.45rem;direction:ltr}#q3BgPop.open{display:flex}#q3BgPop button{display:flex;align-items:center;gap:.55rem;background:transparent;border:0;font-size:.85rem;color:#5b3a12;padding:.1rem .2rem;cursor:pointer;text-align:left}#q3BgPop i{display:inline-block;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid #c9a35a}#q3BgPop button.on i{border-color:#1f7a8c;box-shadow:0 0 0 2px #1f7a8c}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
@@ -385,6 +385,7 @@
     pg.style.width = (z * 100) + '%';
     pg.style.setProperty('--q3z', String(z));
     $('q3Wrap').classList.toggle('q3-night', get(K_NIGHT) === '1');
+    $('q3Zoom').classList.toggle('nt', get(K_NIGHT) === '1');
     $('q3ZNight').textContent = get(K_NIGHT) === '1' ? '☀️' : '🌙';
     $('q3Wrap').style.setProperty('--q3bg', bgColor());
   }
