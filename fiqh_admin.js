@@ -4,7 +4,7 @@
   function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); }
   function load(i) {
     if (i >= FILES.length) { loaded = true; if (typeof window.refreshFiqhHomeCard === 'function') window.refreshFiqhHomeCard(); return; }
-    var s = document.createElement('script'); s.src = 'fiqh-alsunnah/' + FILES[i] + '?v=20261128d'; s.onload = function () { load(i + 1); }; s.onerror = function () { loading = false; };
+    var s = document.createElement('script'); s.src = 'fiqh-alsunnah/' + FILES[i] + '?v=20261128e'; s.onload = function () { load(i + 1); }; s.onerror = function () { loading = false; };
     document.body.appendChild(s);
   }
   function start() { if (loading || loaded || !adminOk()) return; loading = true; load(0); }
