@@ -1104,3 +1104,15 @@ h1, h2, h3, #headerTitle,
 }
 .dark #fiqhView .fiqh-article-text .fiqh-quote { color: inherit; }
 
+
+/* Fiqh: filas compactas */
+#fiqhView { padding-top: .5rem; }
+#fiqhView .fiqh-list, #fiqhView .grid { display: flex; flex-direction: column; gap: .5rem; }
+#fiqhView .fiqh-row { display: flex; align-items: center; justify-content: space-between; gap: .75rem; width: 100%; padding: .7rem 1rem; background: #fff; border: 1px solid #e2e8f0; border-inline-start: 4px solid #059669; border-radius: 12px; text-align: start; cursor: pointer; }
+.dark #fiqhView .fiqh-row { background: #1e293b; border-color: #334155; border-inline-start-color: #10b981; }
+#fiqhView .fiqh-row:active, #fiqhView .fiqh-row:hover { background: #ecfdf5; }
+.dark #fiqhView .fiqh-row:active, .dark #fiqhView .fiqh-row:hover { background: #052e24; }
+#fiqhView .fiqh-row-title { font-weight: 700; font-size: .98rem; line-height: 1.6; color: #1e293b; }
+.dark #fiqhView .fiqh-row-title { color: #f1f5f9; }
+#fiqhView .fiqh-row-arrow { font-size: 1.4rem; color: #059669; flex: none; }
+[dir="ltr"] #fiqhView .fiqh-row-arrow { transform: scaleX(-1); }

@@ -38,7 +38,7 @@
     view = document.createElement("section");
     view.id = "fiqhView";
     view.className = "hidden space-y-5";
-    view.innerHTML = '<div class="flex items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3"><button id="fiqhBack" type="button" class="rounded-xl bg-emerald-50 dark:bg-emerald-950 px-3 py-2 text-sm font-bold text-emerald-800 dark:text-emerald-200">رجوع</button><h2 id="fiqhHeading" class="text-lg font-extrabold text-center">فقه السنة</h2><span class="w-12"></span></div><p id="fiqhIntro" class="text-sm text-slate-600 dark:text-slate-300"></p><div id="fiqhContent" class="grid grid-cols-1 gap-3"></div><p class="text-xs text-slate-500 dark:text-slate-400 border-t pt-3" id="fiqhNotice"></p>';
+    view.innerHTML = '<div class="flex items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3"><button id="fiqhBack" type="button" class="rounded-xl bg-emerald-50 dark:bg-emerald-950 px-3 py-2 text-sm font-bold text-emerald-800 dark:text-emerald-200">رجوع</button><h2 id="fiqhHeading" class="text-lg font-extrabold text-center">فقه السنة</h2><span class="w-12"></span></div><p id="fiqhIntro" class="text-sm text-slate-600 dark:text-slate-300"></p><div id="fiqhContent" class="fiqh-list"></div><p class="text-xs text-slate-500 dark:text-slate-400 border-t pt-3" id="fiqhNotice"></p>';
     const main = document.querySelector("main");
     if (main) main.appendChild(view);
     view.querySelector("#fiqhBack").addEventListener("click", back);
@@ -54,10 +54,12 @@
   function card(title, sub, action) {
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 text-start shadow-sm hover:border-emerald-500";
-    const h = document.createElement("span"); h.className = "block font-bold text-slate-800 dark:text-slate-100"; h.textContent = title;
-    const p = document.createElement("span"); p.className = "mt-1 block text-sm text-slate-500 dark:text-slate-400"; p.textContent = sub;
-    b.append(h,p); b.addEventListener("click", action); return b;
+    b.className = "fiqh-row";
+    const h = document.createElement("span"); h.className = "fiqh-row-title"; h.textContent = title;
+    const c = document.createElement("span"); c.className = "fiqh-row-arrow"; c.setAttribute("aria-hidden", "true"); c.textContent = "‹";
+    b.append(h, c);
+    b.addEventListener("click", () => { action(); try { window.scrollTo(0, 0); } catch (e) {} });
+    return b;
   }
   function saveRoute(level, extra = {}) {
     try {
@@ -244,8 +246,10 @@
       items.forEach(item => {
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = "w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 text-start font-bold text-slate-800 dark:text-slate-100 shadow-sm hover:border-emerald-500";
-        btn.textContent = item[lang() === "es" ? "es" : "ar"];
+        btn.className = "fiqh-row";
+        const bt = document.createElement("span"); bt.className = "fiqh-row-title"; bt.textContent = item[lang() === "es" ? "es" : "ar"];
+        const ba = document.createElement("span"); ba.className = "fiqh-row-arrow"; ba.setAttribute("aria-hidden", "true"); ba.textContent = "‹";
+        btn.append(bt, ba);
         btn.addEventListener("click", () => showItem(item));
         nav.appendChild(btn);
       });
