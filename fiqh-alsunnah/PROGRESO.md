@@ -19,20 +19,98 @@ La sección es solo para modo admin (`fiqh_admin.js` carga los libros bajo deman
 `window.FiqhBooks.<id> = { id, title:{ar,es}, intro:{ar,es}, sections:[ { id, title, intro?, topics:[ { id, title, summary, content:{ar:[{heading,text}], es:[{heading,text}]}, issues? } ] } ] }`.
 Los libros esqueleto (salah, zakat, siyam, hajj) solo tienen `summary`: hay que añadir `content` a cada tema.
 
+## Índice de Fiqh as-Sunnah (Sayyid Sabiq)
+Fuente del índice: Shamela, https://shamela.ws/book/9486 (دار الكتاب العربي، بيروت، ط3 1397هـ; numeración conforme a la edición impresa), "فهرس الموضوعات". 66 temas de primer nivel, en este orden. Solo se fijaron los temas de primer nivel; los títulos de capítulos (باب) de cada uno se listarán al empezar cada libro.
+
+| # | Árabe | Español (orientativo) | id propuesto | Estado |
+|---|---|---|---|---|
+| 1 | مقدمة | Introducción | muqaddima | por crear |
+| 2 | الطهارة | Purificación | tahara | contenido (Dorar); revisar |
+| 3 | الصلاة | Oración | salah | esqueleto |
+| 4 | الزكاة | Zakat | zakat | esqueleto |
+| 5 | الصيام | Ayuno | siyam | esqueleto |
+| 6 | الجنائز | Funerales | janaiz | por crear |
+| 7 | الذكر | Dhikr (recuerdo de Allah) | dhikr | por crear |
+| 8 | الحج | Hajj y Umra | hajj | esqueleto |
+| 9 | الزواج | Matrimonio | zawaj | por crear |
+| 10 | الطلاق | Divorcio | talaq | por crear |
+| 11 | الخلع | Jul' | khul | por crear |
+| 12 | الظهار | Zihar | zihar | por crear |
+| 13 | الفسخ | Anulación del matrimonio | faskh | por crear |
+| 14 | اللعان | Li'an | liaan | por crear |
+| 15 | العدة | 'Idda | idda | por crear |
+| 16 | الحضانة | Custodia de los hijos | hadana | por crear |
+| 17 | الحدود | Hudud | hudud | por crear |
+| 18 | الجنايات | Delitos / qisas | jinayat | por crear |
+| 19 | القسامة | Qasama | qasama | por crear |
+| 20 | التعزير | Ta'zir | taazir | por crear |
+| 21 | الجهاد | Yihad | jihad | por crear |
+| 22 | الأيمان | Juramentos | aymaan | por crear |
+| 23 | النذر | Votos | nadhr | por crear |
+| 24 | البيع | Compraventa | bayc | por crear |
+| 25 | البيوع | Tipos de ventas | buyu | por crear |
+| 26 | السلم | Salam | salam | por crear |
+| 27 | الربا | Riba | riba | por crear |
+| 28 | القرض | Préstamo | qard | por crear |
+| 29 | الرهن | Prenda | rahn | por crear |
+| 30 | المزارعة | Muzara'a | muzaraa | por crear |
+| 31 | إحياء الموات | Cultivo de tierra muerta | ihyaa | por crear |
+| 32 | الإجارة | Arrendamiento | ijara | por crear |
+| 33 | المضاربة | Mudaraba | mudaraba | por crear |
+| 34 | الحوالة | Traspaso de deuda | hawala | por crear |
+| 35 | الشفعة | Shuf'a | shufa | por crear |
+| 36 | الوكالة | Representación | wakala | por crear |
+| 37 | العارية | Préstamo de uso | ariya | por crear |
+| 38 | الوديعة | Depósito | wadia | por crear |
+| 39 | الغصب | Usurpación | ghasb | por crear |
+| 40 | اللقيط | Niño expósito | laqit | por crear |
+| 41 | اللقطة | Objeto hallado | luqata | por crear |
+| 42 | الأطعمة | Alimentos | atima | por crear |
+| 43 | الذكاة الشرعية | Sacrificio lícito | dhakat | por crear |
+| 44 | الصيد | Caza | sayd | por crear |
+| 45 | الأضحية | Udhiya | udhiya | por crear |
+| 46 | العقيقة | 'Aqiqa | aqiqa | por crear |
+| 47 | الكفالة | Fianza | kafala | por crear |
+| 48 | المساقاة | Musaqa | musaqa | por crear |
+| 49 | الجعالة | Ju'ala | jaala | por crear |
+| 50 | الشركة | Sociedad | sharika | por crear |
+| 51 | الصلح | Reconciliación | sulh | por crear |
+| 52 | القضاء | Judicatura | qada | por crear |
+| 53 | الدعاوى والبينات | Demandas y pruebas | dawa | por crear |
+| 54 | الإقرار | Reconocimiento | iqrar | por crear |
+| 55 | الشهادة | Testimonio | shahada | por crear |
+| 56 | اليمين | Juramento judicial | yamin | por crear |
+| 57 | الإكراه | Coacción | ikrah | por crear |
+| 58 | اللباس | Vestimenta | libas | por crear |
+| 59 | المسابقة | Competiciones | musabaqa | por crear |
+| 60 | الوقف | Waqf | waqf | por crear |
+| 61 | الهبة | Donación | hiba | por crear |
+| 62 | العمرى | 'Umra (cesión vitalicia) | umra_hiba | por crear |
+| 63 | الرقبى | Ruqba | ruqba | por crear |
+| 64 | الحجر | Interdicción | hajr | por crear |
+| 65 | الوصية | Testamento | wasiyya | por crear |
+| 66 | الفرائض | Herencias | faraid | por crear |
+
+Notas del índice:
+- "البيع" (24) y "البيوع" (25) figuran como entradas separadas en Shamela.
+- I'tikaf no aparece como tema de primer nivel en el índice de Shamela; probablemente es un capítulo dentro de الصيام (por confirmar al abordar siyam). Hasta entonces `itikaf` queda como subapartado de siyam.
+- Orden recomendado de trabajo: seguir el orden del índice (tahara → salah → zakat → siyam → janaiz → dhikr → hajj → ...).
+
 ## Libros
 | Libro | id | Estado | Fuente del texto | Notas |
 |---|---|---|---|---|
 | Purificación | tahara | contenido completo (basado en la Enciclopedia Fiqhiyya de Dorar); revisar hadices y traducción | Dorar.net | |
-| Oración | salah | esqueleto | pendiente | |
-| Zakat | zakat | esqueleto | pendiente | |
-| Ayuno | siyam | esqueleto | pendiente | |
-| Hajj y Umra | hajj | esqueleto | pendiente | |
-| Funerales (Janaiz) | janaiz | por crear | pendiente | |
-| I'tikaf | itikaf | por crear | pendiente | |
-| Resto de libros de Fiqh as-Sunnah (según el índice de la obra) | — | por listar | pendiente | primero fijar el índice completo aquí |
+| Oración | salah | esqueleto | pendiente (Shamela 9486, tema 3) | |
+| Zakat | zakat | esqueleto | pendiente (Shamela 9486, tema 4) | |
+| Ayuno | siyam | esqueleto | pendiente (Shamela 9486, tema 5) | |
+| Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
+| Funerales (Janaiz) | janaiz | por crear | pendiente (Shamela 9486, tema 6) | |
+| Resto | — | ver índice arriba | pendiente | |
 
 ## Registro de sesiones
 (Cada sesión añade una línea: fecha/hora, qué se hizo, qué queda.)
+- 2026-11-28: fijado el índice completo (66 temas de primer nivel, fuente Shamela 9486) en este archivo. No se tocaron archivos de la app (sin cambio de sw.js). Queda: empezar por salah (listar capítulos desde Shamela, añadir `content` árabe + español con hadices verificados), luego zakat, siyam, janaiz...
 
 ## Pendiente de verificar
-(vacío)
+- I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
+- Títulos en español del índice: orientativos, a revisar al crear cada libro.
