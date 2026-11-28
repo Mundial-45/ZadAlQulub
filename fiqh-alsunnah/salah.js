@@ -919,6 +919,146 @@ window.FiqhBooks.salah = {
               }
             ]
           }
+        },
+        {
+          "id": "adhan-innovations",
+          "title": {
+            "ar": "أذان غير المؤذن الراتب وما أضيف إلى الأذان وليس منه",
+            "es": "El adhan de quien no es el muecín titular y lo que se añadió al adhan sin ser parte de él"
+          },
+          "summary": {
+            "ar": "من يؤذن غير المؤذن الراتب، والزيادات والبدع المحدثة في الأذان.",
+            "es": "Quién puede llamar al adhan además del muecín titular, y las adiciones e innovaciones introducidas en el adhan."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "أذان غير المؤذن الراتب",
+                "text": "لا يجوز أن يؤذن غير المؤذن الراتب إلا بإذنه، أو أن يتخلف فيؤذن غيره مخافة فوات وقت التأذين."
+              },
+              {
+                "heading": "ما أضيف إلى الأذان وليس منه",
+                "text": "الأذان عبادة، ومدار الأمر في العبادات على الاتباع. فلا يجوز لنا أن نزيد شيئا في ديننا أو ننقص منه. وفي الحديث الصحيح: «من أحدث في أمرنا هذا ما ليس منه فهو رد» أي باطل.\nونحن نشير هنا إلى أشياء غير مشروعة درج عليها الكثير، حتى خيل للبعض أنها من الدين، وهي ليست منه في شيء، من ذلك:\n1 - قول المؤذن حين الأذان أو الإقامة: أشهد أن سيدنا محمدا رسول الله. رأى الحافظ ابن حجر أنه لا يزاد ذلك في الكلمات المأثورة، ويجوز أن يزاد في غيرها.\n2 - قال الشيخ إسماعيل العجلوني في كشف الخفاء: مسح العينين بباطن أنملتي السبابتين بعد تقبيلهما عند سماع قول المؤذن: أشهد أن محمدا رسول الله، مع قوله: أشهد أن محمدا عبده ورسوله، رضيت بالله ربا، وبالإسلام دينا وبمحمد صلى الله عليه وسلم نبيا. رواه الديلمي عن أبي بكر، أنه لما سمع قول المؤذن: أشهد أن محمدا رسول الله، قاله وقبل باطن أنملتي السبابتين ومسح عينيه فقال صلى الله عليه وسلم: «من فعل فعل خليلي فقد حلت له شفاعتي». قال في المقاصد: لا يصح. وكذا لا يصح ما رواه أبو العباس بن أبي بكر الرداد اليماني المتصوف في كتابه (موجبات الرحمة وعزائم المغفرة) بسند فيه مجاهيل مع انقطاعه، عن الخضر عليه السلام أنه قال: من قال حين يسمع المؤذن يقول: أشهد أن محمدا رسول الله، مرحبا بحبيبي وقرة عيني محمد بن عبد الله صلى الله عليه وسلم، ثم يقبل إبهاميه ويجعلهما على عينيه لم يعم، ولم يرمد أبدا. ونقل غير ذلك. ثم قال: ولم يصح في المرفوع من كل ذلك.\n3 - التغني في الأذان واللحن فيه بزيادة حرف أو حركة أو مد، وهذا مكروه، فإن أدى إلى تغيير معنى أو إبهام محذور فهو محرم. وعن يحيى البكاء قال: رأيت ابن عمر يقول لرجل: إني لأبغضك في الله، ثم قال لأصحابه: إنه يتغنى في أذانه، ويأخذ عليه أجرا.\n4 - التسبيح قبل الفجر: قال في الإقناع وشرحه، من كتب الحنابلة: وما سوى التأذين قبل الفجر من التسبيح والنشيد ورفع الصوت بالدعاء ونحو ذلك في المآذن، فليس بمسنون، وما من أحد من العلماء قال إنه يستحب، بل هو من جملة البدع المكروهة لأنه لم يكن في عهده صلى الله عليه وسلم، ولا في عهد أصحابه. وليس له أصل فيما كان على عهدهم يرد إليه، فليس لأحد أن يأمر به ولا ينكر على من تركه، ولا يعلق استحقاق الرزق به لأنه إعانة على بدعة ولا يلزم فعله، ولو شرطه الواقف لمخالفته السنة.\nوفي كتاب تلبيس إبليس لعبد الرحمن بن الجوزي: وقد رأيت من يقوم بليل كثير (1) على المنارة فيعظ ويذكر ويقرأ سورة من القرآن بصوت مرتفع، فيمنع الناس من نومهم ويخلط على المتهجدين قراءتهم، وكل ذلك من المنكرات. وقال الحافظ في الفتح: ما أحدث من التسبيح قبل الصبح وقبل الجمعة ومن الصلاة على النبي صلى الله عليه وسلم، ليس من الأذان لا لغة ولا شرعا.\n5 - الجهر بالصلاة والسلام على الرسول صلى الله عليه وسلم عقب الأذان غير مشروع، بل هو محدث مكروه. قال ابن حجر في الفتاوى الكبرى: قد استفتي مشايخنا وغيرهم في الصلاة والسلام عليه صلى الله عليه وسلم بعد الأذان على الكيفية التي يفعلها المؤذنون، فأفتوا بأن الأصل سنة، والكيفية بدعة. وسئل الشيخ محمد عبده مفتي الديار المصرية عن الصلاة والسلام على النبي صلى الله عليه وسلم عقب الأذان؟ فأجاب: (أما الأذان فقد جاء في (الخانية) أنه ليس لغير المكتوبات، وأنه خمس عشرة كلمة وآخره عندنا: لا إله إلا الله، وما يذكر بعده أو قبله كله من المستحدثات المبتدعة، ابتدعت للتلحين لا لشيء آخر ولا يقول أحد بجواز هذا التلحين، ولا عبرة بقول من قال: إن شيئا من ذلك بدعة حسنة، لأن كل بدعة في العبادات على هذا النحو فهي سيئة، ومن ادعى أن ذلك ليس فيه تلحين فهو كاذب).\n\n(1) بليل كثير: أي بجزء كبير من الليل."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El adhan de quien no es el muecín titular",
+                "text": "No es lícito que llame al adhan alguien que no sea el muecín titular, salvo con su permiso, o si este se retrasa y otro llama al adhan por temor a que pase el momento de la llamada."
+              },
+              {
+                "heading": "Lo que se añadió al adhan sin ser parte de él",
+                "text": "El adhan es un acto de adoración, y en los actos de adoración todo depende de seguir [el modelo del Profeta]. No nos es lícito añadir ni quitar nada en nuestra religión. En el hadiz auténtico: «Quien introduzca en este asunto nuestro algo que no es de él, será rechazado» (es decir, inválido).\nSeñalamos aquí algunas cosas no legisladas que muchos han adoptado, hasta el punto de que a algunos les ha parecido que son parte de la religión, sin serlo en absoluto:\n1 - Que el muecín diga durante el adhan o la iqama: «Doy testimonio de que nuestro señor Muhammad es el Mensajero de Dios». El hafiz Ibn Hayar opinó que no se añade esto a las palabras transmitidas, aunque cabe añadirlo en otras fórmulas.\n2 - Dijo el sheij Isma‘il al-‘Aylūni en Kashf al-Jafa’: pasarse las yemas de los dedos índices por los ojos, tras besarlos, al oír decir al muecín «Doy testimonio de que Muhammad es el Mensajero de Dios», diciendo: «Doy testimonio de que Muhammad es Su siervo y Su Mensajero; me complazco con Dios como Señor, con el islam como religión y con Muhammad, la paz y las bendiciones de Dios sean con él, como profeta». Lo relató ad-Daylami de Abu Bakr: que cuando oyó decir al muecín «Doy testimonio de que Muhammad es el Mensajero de Dios», lo dijo, besó la parte interior de las yemas de los pulgares y se pasó las manos por los ojos, y el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien haga lo que hizo mi amigo íntimo, le será lícita mi intercesión». Dijo [as-Sajawi] en al-Maqasid: no es auténtico. Tampoco es auténtico lo que relató Abu l-‘Abbas Ibn Abi Bakr ar-Radad al-Yamani, el sufí, en su libro «Los motivos de la misericordia y las resoluciones del perdón», con una cadena que contiene desconocidos y además está interrumpida, de al-Jidr, la paz sea con él: que dijo: «Quien, al oír decir al muecín “Doy testimonio de que Muhammad es el Mensajero de Dios”, diga: “Bienvenido sea mi amado, la delicia de mis ojos, Muhammad ibn ‘Abd Allah, la paz y las bendiciones de Dios sean con él”, y luego bese sus pulgares y los ponga sobre sus ojos, no se quedará ciego ni padecerá nunca de los ojos». Y se transmitió algo más. Después dijo: nada de todo ello es auténtico como hadiz elevado al Profeta.\n3 - Entonar el adhan con canto y con modulaciones, añadiendo una letra, una vocal o un alargamiento. Esto es reprobable (makruh); y si lleva a cambiar un significado o a introducir una ambigüedad indeseable, es ilícito. De Yahya al-Bakka’: «Vi a Ibn ‘Umar decirle a un hombre: “Por Dios, te aborrezco por Dios”, y luego dijo a sus compañeros: “Canta en su adhan y cobra por ello”».\n4 - La alabanza (tasbih) antes del alba. Se dice en al-Iqna‘ y su comentario, de los libros hanbalíes: lo que se haga fuera del propio adhan antes del alba —alabanzas, cantos, alzar la voz con súplicas y cosas semejantes en los alminares— no es sunna; ningún sabio dijo que sea recomendable, sino que es de las innovaciones reprobables, porque no existió en tiempos del Profeta, la paz y las bendiciones de Dios sean con él, ni de sus compañeros. No tiene un origen en lo que hubo en su época al que remitirlo, por lo que nadie debe ordenarlo ni censurar a quien lo deje, ni vincular a ello el derecho a una remuneración, pues sería ayudar a una innovación y no es obligatorio hacerlo, aunque lo estipulara el fundador del waqf, por contradecir la sunna.\nY en el libro Talbis Iblis de ‘Abd ar-Rahman Ibn al-Yawzi: «He visto a quien se levanta buena parte de la noche (1) en el alminar y predica, recuerda a Dios y recita una sura del Corán en voz alta, de modo que impide el sueño a la gente y confunde la recitación de los que rezan de noche; todo eso es reprobable». Y dijo el hafiz [Ibn Hayar] en al-Fath: lo que se introdujo de alabanzas antes del alba y antes del viernes, y de bendiciones sobre el Profeta, la paz y las bendiciones de Dios sean con él, no es parte del adhan ni en el idioma ni en la ley.\n5 - Pronunciar en voz alta la bendición y la paz sobre el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, a continuación del adhan no está legislado; es una innovación reprobable. Dijo Ibn Hayar en al-Fatawa al-Kubra: «Se consultó a nuestros maestros y a otros sobre la bendición y la paz sobre él tras el adhan en la forma en que la hacen los muecines, y dictaminaron que la base es sunna, pero la forma es una innovación». Y se preguntó al sheij Muhammad ‘Abduh, muftí de Egipto, sobre la bendición y la paz sobre el Profeta tras el adhan, y respondió: «En cuanto al adhan, en al-Janiyya consta que no es para [oraciones] distintas de las obligatorias, que consta de quince palabras y que termina, entre nosotros, en “No hay más dios que Dios”; y todo lo que se mencione después o antes son novedades innovadas, introducidas para la entonación y no por otra cosa; nadie dice que esa entonación sea lícita, y no vale lo que dice quien afirma que algo de ello es una “buena innovación”, porque toda innovación en los actos de adoración de este modo es mala; y quien alega que eso no contiene entonación miente».\n\n(1) «Buena parte de la noche»: una gran porción de la noche."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditions-of-prayer",
+      "title": {
+        "ar": "شروط الصلاة",
+        "es": "Las condiciones de la oración"
+      },
+      "topics": [
+        {
+          "id": "shurut-time-tahara",
+          "title": {
+            "ar": "شروط الصلاة: العلم بدخول الوقت والطهارة من الحدث",
+            "es": "Condiciones de la oración: conocer la entrada del tiempo y la purificación del hadaz"
+          },
+          "summary": {
+            "ar": "الشروط التي تتقدم الصلاة، ومنها العلم بدخول الوقت والطهارة من الحدثين.",
+            "es": "Las condiciones que preceden a la oración; entre ellas, conocer que ha entrado el tiempo y la purificación de los dos hadaz."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "تعريف الشرط وعدد شروط الصلاة",
+                "text": "الشروط التي تتقدم الصلاة ويجب على المصلي أن يأتي بها بحيث لو ترك شيئا منها تكون صلاته باطلة هي: (1)\n\n(1) الشرط ما يلزم من عدمه العدم ولا يلزم من وجوده وجود ولا عدم، كالوضوء للصلاة، فإنه يلزم من عدمه عدم الصلاة ولا يلزم من وجوده وجودها ولا عدمها."
+              },
+              {
+                "heading": "1 - العلم بدخول الوقت",
+                "text": "ويكفي غلبة الظن، فمن تيقن أو غلب على ظنه دخول الوقت أبيحت له الصلاة، سواء كان ذلك باخبار الثقة، أو أذان المؤذن المؤتمن، أو الاجتهاد الشخصي أو أي سبب من الأسباب التي يحصل بها العلم."
+              },
+              {
+                "heading": "2 - الطهارة من الحدث الأصغر والأكبر",
+                "text": "لقول الله تعالى: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قُمۡتُمۡ إِلَى ٱلصَّلَوٰةِ فَٱغۡسِلُواْ وُجُوهَكُمۡ وَأَيۡدِيَكُمۡ إِلَى ٱلۡمَرَافِقِ وَٱمۡسَحُواْ بِرُءُوسِكُمۡ وَأَرۡجُلَكُمۡ إِلَى ٱلۡكَعۡبَيۡنِۚ وَإِن كُنتُمۡ جُنُبٗا فَٱطَّهَّرُواْۚ وَإِن كُنتُم مَّرۡضَىٰٓ أَوۡ عَلَىٰ سَفَرٍ أَوۡ جَآءَ أَحَدٞ مِّنكُم مِّنَ ٱلۡغَآئِطِ أَوۡ لَٰمَسۡتُمُ ٱلنِّسَآءَ فَلَمۡ تَجِدُواْ مَآءٗ فَتَيَمَّمُواْ صَعِيدٗا طَيِّبٗا فَٱمۡسَحُواْ بِوُجُوهِكُمۡ وَأَيۡدِيكُم مِّنۡهُۚ مَا يُرِيدُ ٱللَّهُ لِيَجۡعَلَ عَلَيۡكُم مِّنۡ حَرَجٖ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمۡ وَلِيُتِمَّ نِعۡمَتَهُۥ عَلَيۡكُمۡ لَعَلَّكُمۡ تَشۡكُرُونَ﴾ [المائدة: 6]\nولحديث ابن عمر رضي الله عنهما: أن النبي صلى الله عليه وسلم قال: «لا يقبل الله صلاة بغير طهور، ولا صدقة من غلول» (1). رواه الجماعة إلا البخاري.\n\n(1) الغلول: السرقة من الغنيمة قبل قسمتها."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Qué es una condición y cuáles son las de la oración",
+                "text": "Las condiciones que preceden a la oración y que el orante debe cumplir —de modo que, si omite alguna, su oración es inválida— son: (1)\n\n(1) La condición (shart) es aquello cuya ausencia implica necesariamente la ausencia [del acto], pero cuya presencia no implica ni su existencia ni su inexistencia; como la ablución para la oración: sin ella no hay oración, pero con ella no se sigue necesariamente que la haya ni que no la haya."
+              },
+              {
+                "heading": "1 - Conocer que ha entrado el tiempo",
+                "text": "Basta con la presunción fuerte: quien tiene certeza o presume con fuerza que ha entrado el tiempo, le es lícito rezar, ya sea porque se lo comunicó una persona fiable, por el adhan de un muecín de confianza, por su propio esfuerzo de juicio o por cualquier otra causa con la que se obtiene ese conocimiento."
+              },
+              {
+                "heading": "2 - La purificación del hadaz menor y mayor",
+                "text": "Por la palabra de Dios, el Altísimo: «¡Oh, creyentes! Cuando se dispongan a hacer la oración lávense el rostro y los brazos hasta los codos, pasen las manos [húmedas] por la cabeza y [laven] los pies hasta los tobillos. Si están en estado de impureza mayor, tomen un baño [completo]. Si están enfermos o de viaje o han hecho sus necesidades [biológicas] o han cohabitado con su mujer, y no encuentran agua, usen [para la ablución virtual] tierra limpia y pásenla por el rostro y las manos. Dios no quiere imponerles dificultades, solo quiere purificarlos y completar Su favor sobre ustedes para que sean agradecidos.» (Corán 5:6, Al-Ma’ida)\nY por el hadiz de Ibn ‘Umar, que Dios esté complacido con ambos: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios no acepta una oración sin purificación, ni una limosna procedente de botín ilícito (ghulul) (1)». Lo relató al-Yama‘a, salvo al-Bujari.\n\n(1) Ghulul: robar del botín antes de su reparto."
+              }
+            ]
+          }
+        },
+        {
+          "id": "shurut-najasa",
+          "title": {
+            "ar": "طهارة البدن والثوب والمكان من النجاسة",
+            "es": "La pureza del cuerpo, la ropa y el lugar respecto a la impureza"
+          },
+          "summary": {
+            "ar": "الشرط الثالث: طهارة البدن والثوب ومكان الصلاة من النجاسة الحسية، وخلاف العلماء في حكمها.",
+            "es": "La tercera condición: pureza del cuerpo, la ropa y el lugar de la oración respecto a la impureza material, y la discrepancia de los sabios sobre su rango."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "3 - طهارة البدن والثوب والمكان من النجاسة",
+                "text": "طهارة البدن والثوب والمكان الذي يصلى فيه من النجاسة الحسية، متى قدر على ذلك، فإن عجز عن إزالتها صلى معها، ولا إعادة عليه."
+              },
+              {
+                "heading": "طهارة البدن",
+                "text": "أما طهارة البدن فلحديث أنس أن النبي صلى الله عليه وسلم قال: «تنزهوا من البول، فإن عامة عذاب القبر منه». رواه الدارقطني وحسنه.\nوعن علي رضي الله عنه قال: كنت رجلا مذاء فأمرت رجلا أن يسأل النبي صلى الله عليه وسلم لمكان ابنته، فسأل فقال: «توضأ واغسل ذكرك». رواه البخاري وغيره.\nوروى أيضا عن عائشة أنه صلى الله عليه وسلم قال للمستحاضة: «اغسلي الدم عنك وصلي»."
+              },
+              {
+                "heading": "طهارة الثوب",
+                "text": "وأما طهارة الثوب فلقوله تعالى: ﴿وَثِيَابَكَ فَطَهِّرۡ﴾ [المدثر: 4] (1)\nوعن جابر بن سمرة قال: سمعت رجلا سأل النبي صلى الله عليه وسلم: أصلي في الثوب الذي آتي فيه أهلي؟ قال: «نعم إلا أن ترى فيه شيئا فتغسله». رواه أحمد وابن ماجه بسند رجاله ثقات.\nوعن معاوية قال: قلت لأم حبيبة: هل كان النبي صلى الله عليه وسلم يصلي في الثوب الذي يجامع فيه؟ قالت: نعم إذا لم يكن فيه أذى. رواه أحمد وأصحاب السنن، إلا الترمذي.\nوعن أبي سعيد أنه صلى الله عليه وسلم صلى فخلع نعليه فخلع الناس نعالهم، فلما انصرف قال: «لم خلعتم؟» قالوا: رأيناك خلعت فخلعنا. فقال: «إن جبريل أتاني فأخبرني أن بهما خبثا، فإذا جاء أحدكم المسجد فليقلب نعليه ولينظر فيهما، فإن رأى خبثا فليمسحه بالأرض ثم ليصل فيهما». رواه أحمد وأبو داود والحاكم وابن حبان وابن خزيمة وصححه.\nوفي الحديث دليل على أن المصلي إذا دخل في الصلاة وهو متلبس بنجاسة غير عالم بها أو ناسيا لها، ثم علم بها أثناء الصلاة، فإنه يجب عليه إزالتها ثم يستمر في صلاته ويبني على ما صلى، ولا إعادة عليه.\n\n(1) سورة المدثر، الآية: 4."
+              },
+              {
+                "heading": "طهارة المكان",
+                "text": "وأما طهارة المكان الذي يصلي فيه فلحديث أبي هريرة قال: قام أعرابي فبال في المسجد فقام إليه الناس ليقعوا به. فقال صلى الله عليه وسلم: «دعوه وأريقوا على بوله سجلا من ماء، أو ذنوبا من ماء، فإنما بعثتم ميسرين ولم تبعثوا معسرين». رواه الجماعة إلا مسلما.\n\n(السجل: هو الدلو إذا كان فيه ماء. والذنوب: الدلو العظيمة الممتلئة ماء.)"
+              },
+              {
+                "heading": "حكم طهارة البدن والثوب والمكان",
+                "text": "قال الشوكاني - بعد أن ناقش أدلة القائلين باشتراط طهارة الثوب -: إذا تقرر ما سقناه لك من الأدلة، وما فيها، فاعلم أنها لا تقصر عن إفادة وجوب تطهير الثياب. فمن صلى وعلى ثوبه نجاسة كان تاركا لواجب، وأما أن صلاته باطلة - كما هو شأن فقدان شرط الصحة - فلا.\nوفي الروضة الندية: وقد ذهب الجمهور إلى وجوب تطهير الثلاثة: البدن، والثوب، والمكان للصلاة، وذهب جمع إلى أن ذلك شرط لصحة الصلاة، وذهب آخرون إلى أنه سنة. والحق الوجوب، فمن صلى ملابسا لنجاسة عامدا فقد أخل بواجب، وصلاته صحيحة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "3 - Pureza del cuerpo, la ropa y el lugar respecto a la impureza",
+                "text": "Se exige la pureza del cuerpo, de la ropa y del lugar donde se reza respecto a la impureza material, siempre que pueda lograrse. Si no puede eliminarla, reza con ella y no tiene que repetir la oración."
+              },
+              {
+                "heading": "La pureza del cuerpo",
+                "text": "En cuanto a la pureza del cuerpo, por el hadiz de Anas: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Guárdense de la orina, pues la mayor parte del castigo de la tumba proviene de ella». Lo relató ad-Daraqutni y lo consideró hasan.\nDe ‘Ali, que Dios esté complacido con él: «Yo era un hombre de abundante madhi, y mandé a un hombre que preguntara al Profeta, la paz y las bendiciones de Dios sean con él, por el lugar [que ocupaba] su hija [conmigo]. Preguntó, y [el Profeta] dijo: “Haz la ablución y lávate el miembro”». Lo relató al-Bujari y otros.\nTambién se relató de ‘A’isha que el Profeta, la paz y las bendiciones de Dios sean con él, dijo a la mujer con flujo continuo (mustahada): «Lávate la sangre [que hay en ti] y reza»."
+              },
+              {
+                "heading": "La pureza de la ropa",
+                "text": "En cuanto a la pureza de la ropa, por la palabra del Altísimo: «purifica tus vestimentas.» (Corán 74:4, Al-Mudazzir) (1)\nDe Yabir ibn Samura: «Oí a un hombre preguntar al Profeta, la paz y las bendiciones de Dios sean con él: “¿Puedo rezar con la ropa con la que voy a mi esposa?”. Dijo: “Sí, a menos que veas en ella algo [impuro], en cuyo caso la lavas”». Lo relataron Ahmad e Ibn Maya, con una cadena de transmisores fiables.\nDe Mu‘awiya: «Dije a Umm Habiba: “¿Rezaba el Profeta, la paz y las bendiciones de Dios sean con él, con la ropa con la que tenía relaciones?”. Dijo: “Sí, si no tenía en ella suciedad”». Lo relataron Ahmad y los autores de los Sunan, salvo at-Tirmidhi.\nDe Abu Sa‘id: el Profeta, la paz y las bendiciones de Dios sean con él, rezó y se quitó las sandalias, y la gente se quitó las suyas. Cuando terminó, dijo: «¿Por qué se las han quitado?». Dijeron: «Te vimos quitártelas y nos las quitamos». Dijo: «Gabriel vino a mí y me informó de que tenían suciedad; así que cuando uno de ustedes venga a la mezquita, que dé la vuelta a sus sandalias y las mire; si ve suciedad, que la limpie contra el suelo y luego rece con ellas». Lo relataron Ahmad, Abu Dawud, al-Hakim, Ibn Hibban e Ibn Juzayma, quien lo consideró auténtico.\nEl hadiz es prueba de que el orante que entró en la oración con una impureza que desconocía u olvidó, y la advierte durante la oración, debe eliminarla y continuar su oración, continuando sobre lo ya rezado, sin tener que repetirla.\n\n(1) Sura Al-Mudazzir, aleya 4."
+              },
+              {
+                "heading": "La pureza del lugar",
+                "text": "En cuanto a la pureza del lugar donde se reza, por el hadiz de Abu Hurayra: «Un beduino se levantó y orinó en la mezquita, y la gente se levantó contra él para castigarlo. El Profeta, la paz y las bendiciones de Dios sean con él, dijo: “Déjenlo y derramen sobre su orina un cubo de agua (sayl) o un cubo grande (dhanub) de agua; pues han sido enviados para facilitar, no para dificultar”». Lo relató al-Yama‘a, salvo Muslim.\n\n(Sayl: el cubo cuando tiene agua. Dhanub: el cubo grande lleno de agua.)"
+              },
+              {
+                "heading": "El rango de la pureza del cuerpo, la ropa y el lugar",
+                "text": "Dijo ash-Shawkani, tras discutir las pruebas de quienes sostienen que la pureza de la ropa es condición: «Una vez establecido lo que hemos expuesto de las pruebas y lo que hay en ellas, sabe que no se quedan cortas en indicar la obligación de purificar la ropa. Así, quien reza con impureza en su ropa ha dejado una obligación; pero que su oración sea inválida —como ocurre cuando falta una condición de validez— no».\nY en ar-Rawda an-Nadiyya: «La mayoría sostiene que es obligatorio purificar los tres: el cuerpo, la ropa y el lugar para la oración; un grupo sostiene que es condición de validez de la oración; y otros, que es sunna. Y lo cierto es que es obligatorio: quien reza deliberadamente con impureza ha descuidado una obligación, pero su oración es válida»."
+              }
+            ]
+          }
         }
       ]
     },
