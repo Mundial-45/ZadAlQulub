@@ -775,26 +775,27 @@
     }
   }, true);
 
-  // Tarjeta en la pantalla principal, justo después de la de «القرآن الكريم». Solo en modo admin.
+  // Tarjeta en la pantalla principal: en modo admin sustituye a la de «القرآن الكريم» (Quran 1, que se oculta).
   function ensureHomeCard() {
-    var base = $('q2HomeCard') || document.querySelector('#homeView button[onclick="showQuranView()"]');
+    var q1 = document.querySelector('#homeView button[onclick="showQuranView()"]');
     var card = $('q3HomeCard');
-    if (!adminOk()) { if (card) card.remove(); return; }
-    if (!base || !base.parentNode) return;
+    if (!adminOk()) { if (card) card.remove(); if (q1) q1.style.removeProperty('display'); return; }
+    if (!q1 || !q1.parentNode) return;
     if (!card) {
-      card = mk('button', base.className.replace(/from-amber-600|to-amber-800|hover:from-amber-700/g, '').trim());
+      card = mk('button', q1.className);
       card.id = 'q3HomeCard';
       card.type = 'button';
-      card.style.cssText = 'background: linear-gradient(135deg, #0f766e, #134e4a) !important;';
+      card.style.cssText = 'background: linear-gradient(to bottom right, #d97706, #92400e) !important; color: #fff;';
       card.onclick = function () { open(null, true); };
-      base.parentNode.insertBefore(card, base.nextSibling);
+      q1.parentNode.insertBefore(card, q1);
     }
+    q1.style.setProperty('display', 'none', 'important');
     var es = isEs();
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Quran.webp" alt="" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span class="block text-lg sm:text-xl font-extrabold"></span><span class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
     var sp = card.querySelectorAll('span.block span.block');
-    sp[0].textContent = es ? 'Mushaf Medina Warsh (prueba) ⚙️' : 'مصحف المدينة ورش (تجريبي) ⚙️';
-    sp[1].textContent = es ? 'Prueba: mushaf del Rey Fahd (Medina, Warsh)' : 'تجريبي: مصحف مجمع الملك فهد (ورش)';
+    sp[0].textContent = es ? 'El Sagrado Corán (Lectura Warsh)' : 'القرآن الكريم (برواية ورش)';
+    sp[1].textContent = es ? 'Lectura completa del Corán según la recitación Warsh' : 'المصحف الشريف كاملًا برواية ورش عن نافع';
   }
 
   var origLang = window.applyLanguageUI;
