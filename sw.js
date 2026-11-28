@@ -1,6 +1,6 @@
 // sw.js — service worker de la versión web (PWA). No se registra dentro de la app de Android.
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
-const CACHE_VERSION = 'zad-v136';
+const CACHE_VERSION = 'zad-v137';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 
@@ -27,6 +27,14 @@ const CORE_FILES = [
   'quran.js',
   'quran2.js',
   'quran3.js',
+  'fiqh_admin.js',
+  'fiqh-alsunnah/tahara.js',
+  'fiqh-alsunnah/salah.js',
+  'fiqh-alsunnah/zakat.js',
+  'fiqh-alsunnah/siyam.js',
+  'fiqh-alsunnah/hajj.js',
+  'fiqh-alsunnah/index.js',
+  'fiqh-alsunnah/fiqh-view.js',
   'quran3_ayas.js',
   'quran_ayas.js',
   'quran_tarjama_es.js',

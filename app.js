@@ -1132,8 +1132,8 @@ function hideAllViews() {
   releasePausedAudio();
   scrollYBeforeViewChange = window.scrollY || window.pageYOffset || 0;
   setTimeout(updateKeepScreenOn, 0);
-  ['homeView', 'categoryListView', 'detailView', 'tasbeehView', 'favoritesView', 'quranView', 'quranSurahsView', 'quranAhzabView', 'quranReaderView'].forEach(id => {
-    (function(e){if(e)e.classList.add('hidden');})(document.getElementById(id));
+  ['homeView', 'categoryListView', 'detailView', 'tasbeehView', 'favoritesView', 'quranView', 'quranSurahsView', 'quranAhzabView', 'quranReaderView', 'fiqhView'].forEach(id => {
+    (function(e){if(e){e.classList.add('hidden'); if (id === 'fiqhView') e.style.display = 'none';}})(document.getElementById(id));
   });
 }
 
@@ -2505,6 +2505,7 @@ window.addEventListener('popstate', (e) => {
       case 'quranSurahs': if (typeof showQuranSurahsView === 'function') showQuranSurahsView(true); break;
       case 'quranAhzab': if (typeof showQuranAhzabView === 'function') showQuranAhzabView(true); break;
       case 'quranReader': if (typeof openQuranPage === 'function') openQuranPage(e.state.page || 1, true); break;
+      case 'fiqh': if (typeof window.restoreFiqhRoute === 'function' && isAdminMode()) window.restoreFiqhRoute(e.state); else goHome(true); break;
       default: goHome(true);
     }
     restoreScrollFromState(e.state);
