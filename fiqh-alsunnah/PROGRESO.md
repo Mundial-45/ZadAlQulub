@@ -100,7 +100,7 @@ Notas del índice:
 | Libro | id | Estado | Fuente del texto | Notas |
 |---|---|---|---|---|
 | Purificación | tahara | contenido completo (basado en la Enciclopedia Fiqhiyya de Dorar); revisar hadices y traducción | Dorar.net | |
-| Oración | salah | en curso (2026-11-28 sesión nocturna) | pendiente (Shamela 9486, tema 3) | |
+| Oración | salah | esqueleto | pendiente (Shamela 9486, tema 3) | |
 | Zakat | zakat | esqueleto | pendiente (Shamela 9486, tema 4) | |
 | Ayuno | siyam | esqueleto | pendiente (Shamela 9486, tema 5) | |
 | Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
@@ -110,6 +110,7 @@ Notas del índice:
 ## Registro de sesiones
 (Cada sesión añade una línea: fecha/hora, qué se hizo, qué queda.)
 - 2026-11-28: fijado el índice completo (66 temas de primer nivel, fuente Shamela 9486) en este archivo. No se tocaron archivos de la app (sin cambio de sw.js). Queda: empezar por salah (listar capítulos desde Shamela, añadir `content` árabe + español con hadices verificados), luego zakat, siyam, janaiz...
+- 2026-11-28 (sesión 2): intento de salah sin éxito: Shamela, Dorar, Sunnah.com y QuranEnc no son accesibles desde el entorno (curl sin red; WebFetch con permiso sin respuesta). No se añadió contenido ni se tocó la app. Queda todo igual: salah primero.
 
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
