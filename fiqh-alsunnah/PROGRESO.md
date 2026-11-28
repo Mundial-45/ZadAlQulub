@@ -111,6 +111,7 @@ Notas del índice:
 (Cada sesión añade una línea: fecha/hora, qué se hizo, qué queda.)
 - 2026-11-28: fijado el índice completo (66 temas de primer nivel, fuente Shamela 9486) en este archivo. No se tocaron archivos de la app (sin cambio de sw.js). Queda: empezar por salah (listar capítulos desde Shamela, añadir `content` árabe + español con hadices verificados), luego zakat, siyam, janaiz...
 - 2026-11-28 (sesión 2): intento de salah sin éxito: Shamela, Dorar, Sunnah.com y QuranEnc no son accesibles desde el entorno (curl sin red; WebFetch con permiso sin respuesta). No se añadió contenido ni se tocó la app. Queda todo igual: salah primero.
+- 2026-11-28 (sesión 3, 20:37 UTC): de nuevo bloqueados (proxy 403) shamela.ws, dorar.net, sunnah.com, quranenc.com e islamweb.net; WebSearch solo devuelve enlaces sin texto. No se añadió contenido ni se tocó la app. Queda todo igual: salah primero. Hace falta permitir esos dominios en Ajustes > Capacidades de claude.ai.
 
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
