@@ -4,6 +4,7 @@ Objetivo: tener la sección **Fiqh as-Sunnah** completa (árabe + español), cor
 La sección es solo para modo admin (`fiqh_admin.js` carga los libros bajo demanda).
 
 ## Reglas
+- ALEYAS: texto árabe en riwaya de Hafs 'an 'Asim (rasm uzmaní), copiado literal de una fuente fiable (el Corán de la app / quran.com / Tanzil), con sura:aleya. Traducción al español: la de Isa García tal como está en QuranEnc (quranenc.com, traducción española), literal, sin reescribir ni mezclar. Comprobar cada aleya contra esas dos fuentes.
 - FUENTES: solo fuentes de Ahl as-Sunna wa-l-Yama'a (sunníes): Dorar.net, Sunnah.com, IslamWeb, Shamela/Waqfeya (libros de ulemas sunníes reconocidos, p. ej. Fiqh as-Sunna de Sayyid Sabiq, con las tahqiq/tajrij de al-Albani), islamqa, fatwas de comités sunníes. Nada de fuentes chiíes, ahmadíes, ni sitios sin atribución. Para cada punto de desacuerdo entre las cuatro escuelas, indicarlo como está en la fuente.
 - Commits SIN líneas de atribución de Claude ni "Co-Authored-By". Mensaje corto en español. Push directo a la rama principal.
 - No tocar nada fuera de `fiqh-alsunnah/`, `fiqh_admin.js` y los estilos `.fiqh-*` / `#fiqhView` salvo que sea imprescindible.
