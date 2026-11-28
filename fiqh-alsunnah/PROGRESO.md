@@ -26,7 +26,7 @@ Fuente del índice: Shamela, https://shamela.ws/book/9486 (دار الكتاب �
 |---|---|---|---|---|
 | 1 | مقدمة | Introducción | muqaddima | por crear |
 | 2 | الطهارة | Purificación | tahara | contenido (Dorar); revisar |
-| 3 | الصلاة | Oración | salah | en curso (21:40 UTC, sesión 5): capítulos iniciales |
+| 3 | الصلاة | Oración | salah | parcial: 4 temas con contenido (Sabiq pp. 90-97 de la ed. impresa: منزلة الصلاة، حكم تارك الصلاة، على من تجب وعدد الفرائض، الإشارات القرآنية للأوقات); resto esqueleto | Shamela 9486, págs. web 85-93 (النص); aleyas: QuranEnc API spanish_garcia (Hafs/Isa García) | Continuar desde https://shamela.ws/book/9486/94 (وقت الظهر). Hadices tal como los atribuye Sabiq, sin verificar en Dorar/Sunnah.com (ver pendiente) |
 | 4 | الزكاة | Zakat | zakat | esqueleto |
 | 5 | الصيام | Ayuno | siyam | esqueleto |
 | 6 | الجنائز | Funerales | janaiz | por crear |
@@ -100,7 +100,7 @@ Notas del índice:
 | Libro | id | Estado | Fuente del texto | Notas |
 |---|---|---|---|---|
 | Purificación | tahara | contenido completo (basado en la Enciclopedia Fiqhiyya de Dorar); revisar hadices y traducción | Dorar.net | |
-| Oración | salah | en curso (21:40 UTC, sesión 5): capítulos iniciales | pendiente (Shamela 9486, tema 3) | |
+| Oración | salah | parcial: 4 temas con contenido (Sabiq pp. 90-97 de la ed. impresa: منزلة الصلاة، حكم تارك الصلاة، على من تجب وعدد الفرائض، الإشارات القرآنية للأوقات); resto esqueleto | Shamela 9486, págs. web 85-93 (النص); aleyas: QuranEnc API spanish_garcia (Hafs/Isa García) | Continuar desde https://shamela.ws/book/9486/94 (وقت الظهر). Hadices tal como los atribuye Sabiq, sin verificar en Dorar/Sunnah.com (ver pendiente) |
 | Zakat | zakat | esqueleto | pendiente (Shamela 9486, tema 4) | |
 | Ayuno | siyam | esqueleto | pendiente (Shamela 9486, tema 5) | |
 | Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
@@ -113,7 +113,9 @@ Notas del índice:
 - 2026-11-28 (sesión 2): intento de salah sin éxito: Shamela, Dorar, Sunnah.com y QuranEnc no son accesibles desde el entorno (curl sin red; WebFetch con permiso sin respuesta). No se añadió contenido ni se tocó la app. Queda todo igual: salah primero.
 - 2026-11-28 (sesión 3, 20:37 UTC): de nuevo bloqueados (proxy 403) shamela.ws, dorar.net, sunnah.com, quranenc.com e islamweb.net; WebSearch solo devuelve enlaces sin texto. No se añadió contenido ni se tocó la app. Queda todo igual: salah primero. Hace falta permitir esos dominios en Ajustes > Capacidades de claude.ai.
 - 2026-11-28 (sesión 4): mismo bloqueo (proxy 403) en shamela.ws, dorar.net, sunnah.com, quranenc.com e islamweb.net. Sin fuente verificable no se añadió contenido ni se tocó la app (sin cambio de sw.js). Queda todo igual: salah primero; hay que permitir esos dominios en Ajustes > Capacidades de claude.ai.
+- 2026-11-28 (sesión 5): Shamela y QuranEnc ya accesibles (Dorar y Sunnah.com siguen en 403/Cloudflare). salah: añadidos 4 temas con árabe de Sabiq (Shamela págs. 85-93) y traducción propia; aleyas literales de QuranEnc. Correcciones de erratas de la edición digital: «الوتر واجب» (la web trae «واحد»), «أبو محمد» (trae «أو محمد»), hamzas normalizadas. sw.js zad-v143, fiqh_admin.js ?v=20261128c. Queda: salah desde pág. 94 (وقت الظهر) en adelante, luego zakat...
 
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
+- salah (temas añadidos en sesión 5): texto, fuente y grado de TODOS los hadices (Muslim, Abu Dawud, Ahmad, Tabarani, Ibn Hibban, Abu Ya'la, etc.) tal como los atribuye Sabiq; sin cotejar en Dorar.net/Sunnah.com por bloqueo (Cloudflare 403). Cotejar cuando haya acceso. Sin tajrij de al-Albani todavía.
