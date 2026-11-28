@@ -26,7 +26,7 @@ Fuente del índice: Shamela, https://shamela.ws/book/9486 (دار الكتاب �
 |---|---|---|---|---|
 | 1 | مقدمة | Introducción | muqaddima | por crear |
 | 2 | الطهارة | Purificación | tahara | contenido (Dorar); revisar |
-| 3 | الصلاة | Oración | salah | parcial: 4 temas con contenido (Sabiq pp. 90-97 de la ed. impresa: منزلة الصلاة، حكم تارك الصلاة، على من تجب وعدد الفرائض، الإشارات القرآنية للأوقات); resto esqueleto | Shamela 9486, págs. web 85-93 (النص); aleyas: QuranEnc API spanish_garcia (Hafs/Isa García) | Continuar desde https://shamela.ws/book/9486/94 (وقت الظهر). Hadices tal como los atribuye Sabiq, sin verificar en Dorar/Sunnah.com (ver pendiente) |
+| 3 | الصلاة | Oración | salah | **en curso (2026-11-28 21:38 UTC)** — parcial: 4 temas con contenido (Sabiq pp. 90-97 de la ed. impresa: منزلة الصلاة، حكم تارك الصلاة، على من تجب وعدد الفرائض، الإشارات القرآنية للأوقات); resto esqueleto | Shamela 9486, págs. web 85-93 (النص); aleyas: QuranEnc API spanish_garcia (Hafs/Isa García) | Continuar desde https://shamela.ws/book/9486/94 (وقت الظهر). Hadices tal como los atribuye Sabiq, sin verificar en Dorar/Sunnah.com (ver pendiente) |
 | 4 | الزكاة | Zakat | zakat | esqueleto |
 | 5 | الصيام | Ayuno | siyam | esqueleto |
 | 6 | الجنائز | Funerales | janaiz | por crear |
