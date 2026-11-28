@@ -100,7 +100,7 @@ Notas del índice:
 | Libro | id | Estado | Fuente del texto | Notas |
 |---|---|---|---|---|
 | Purificación | tahara | contenido completo (basado en la Enciclopedia Fiqhiyya de Dorar); revisar hadices y traducción | Dorar.net | |
-| Oración | salah | esqueleto | pendiente (Shamela 9486, tema 3) | |
+| Oración | salah | en curso (2026-11-28 sesión nocturna) | pendiente (Shamela 9486, tema 3) | |
 | Zakat | zakat | esqueleto | pendiente (Shamela 9486, tema 4) | |
 | Ayuno | siyam | esqueleto | pendiente (Shamela 9486, tema 5) | |
 | Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
