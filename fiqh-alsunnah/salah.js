@@ -715,7 +715,7 @@ window.FiqhBooks.salah = {
               },
               {
                 "heading": "الدعاء بعد الأذان",
-                "text": "الوقت بين الأذان والإقامة وقت يرجى قبول الدعاء فيه فيستحب الإكثار فيه من الدعاء.\nفعن أنس أن النبي صلى الله عليه وسلم قال: »لا يرد الدعاء بين الأذان والإقامة«. رواه أبو داود والنسائي والترمذي وقال: حديث حسن صحيح. وزاد: قالوا: ماذا نقول يا رسول الله؟ قال: »سلوا الله العفو والعافية في الدنيا والآخرة«.\nوعن عبد الله بن عمرو: أن رجلا قال: يا رسول الله إن المؤذنين يفضلوننا. فقال رسول الله صلى الله عليه وسلم: »قل كما يقولون، فإذا انتهيت فسل تعطه«. رواه أحمد وأبو داود.\nوعن سهل بن سعد قال، قال رسول الله صلى الله عليه وسلم: »ثنتان لا تردان - أو قال: ما تردان - الدعاء عند النداء، وعند البأس حين يلحم بعضهم بعضا«. رواه أبو داود بإسناد صحيح."
+                "text": "الوقت بين الأذان والإقامة وقت يرجى قبول الدعاء فيه فيستحب الإكثار فيه من الدعاء.\nفعن أنس أن النبي صلى الله عليه وسلم قال: »لا يرد الدعاء بين الأذان والإقامة«. رواه أبو داود والنسائي والترمذي وقال: حديث حسن صحيح. وزاد: قالوا: ماذا نقول يا رسول الله؟ قال: »سلوا الله العفو والعافية في الدنيا والآخرة«.\nوعن عبد الله بن عمرو: أن رجلا قال: يا رسول الله إن المؤذنين يفضلوننا. فقال رسول الله صلى الله عليه وسلم: »قل كما يقولون، فإذا انتهيت فسل تعطه«. رواه أحمد وأبو داود.\nوعن سهل بن سعد قال، قال رسول الله صلى الله عليه وسلم: »ثنتان لا تردان - أو قال: ما تردان - الدعاء عند النداء، وعند البأس حين يلحم بعضهم بعضا«. رواه أبو داود بإسناد صحيح.\nوعن أم سلمة قالت: علمني رسول الله صلى الله عليه وسلم عند أذان المغرب: »اللهم إن هذا إقبال ليلك، وإدبار نهارك، وأصوات دعاتك، فاغفر لي«."
               }
             ],
             "es": [
@@ -725,7 +725,197 @@ window.FiqhBooks.salah = {
               },
               {
                 "heading": "La súplica tras el adhan",
-                "text": "El tiempo entre el adhan y la iqama es un tiempo en el que se espera que se acepte la súplica, por lo que se recomienda multiplicar en él las súplicas.\nDe Anas: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No se rechaza la súplica hecha entre el adhan y la iqama». Lo relataron Abu Dawud, an-Nasa’i y at-Tirmidhi, que dijo: «Hadiz hasan sahih». Y añadió: dijeron: «¿Qué decimos, Mensajero de Dios?». Dijo: «Pedid a Dios el perdón y la salud (al-‘afw wa l-‘afiya) en esta vida y en la otra».\nY de ‘Abd Allah ibn ‘Amr: un hombre dijo: «¡Mensajero de Dios! Los muecines nos superan en mérito». El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Di lo que ellos dicen y, cuando termines, pide y se te dará». Lo relataron Ahmad y Abu Dawud.\nY de Sahl ibn Sa‘d: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dos cosas no se rechazan (o dijo: raramente se rechazan): la súplica al hacerse la llamada y la súplica en el combate, cuando unos se traban con otros». Lo relató Abu Dawud con una cadena auténtica."
+                "text": "El tiempo entre el adhan y la iqama es un tiempo en el que se espera que se acepte la súplica, por lo que se recomienda multiplicar en él las súplicas.\nDe Anas: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No se rechaza la súplica hecha entre el adhan y la iqama». Lo relataron Abu Dawud, an-Nasa’i y at-Tirmidhi, que dijo: «Hadiz hasan sahih». Y añadió: dijeron: «¿Qué decimos, Mensajero de Dios?». Dijo: «Pedid a Dios el perdón y la salud (al-‘afw wa l-‘afiya) en esta vida y en la otra».\nY de ‘Abd Allah ibn ‘Amr: un hombre dijo: «¡Mensajero de Dios! Los muecines nos superan en mérito». El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Di lo que ellos dicen y, cuando termines, pide y se te dará». Lo relataron Ahmad y Abu Dawud.\nY de Sahl ibn Sa‘d: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dos cosas no se rechazan (o dijo: raramente se rechazan): la súplica al hacerse la llamada y la súplica en el combate, cuando unos se traban con otros». Lo relató Abu Dawud con una cadena auténtica.\nY de Umm Salama, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, me enseñó a decir en el adhan del magrib: “¡Oh Dios! Este es el advenimiento de Tu noche, la partida de Tu día y las voces de quienes Te invocan; perdóname”»."
+              }
+            ]
+          }
+        },
+        {
+          "id": "iqama-dhikr",
+          "title": {
+            "ar": "الذكر عند الإقامة",
+            "es": "El dhikr al oír la iqama"
+          },
+          "summary": {
+            "ar": "ما يستحب لسامع الإقامة أن يقوله.",
+            "es": "Lo que se recomienda decir a quien oye la iqama."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الذكر عند الإقامة",
+                "text": "يستحب لمن يسمع الإقامة أن يقول مثل ما يقول المقيم، إلا عند قوله: قد قامت الصلاة، فإنه يستحب أن يقول: أقامها الله وأدامها. فعن بعض أصحاب النبي صلى الله عليه وسلم أن بلالا أخذ في الإقامة، فلما قال: قد قامت الصلاة، قال النبي صلى الله عليه وسلم: »أقامها الله وأدامها«. إلا الحيعلتين، فإنه يقول: لا حول ولا قوة إلا بالله."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El dhikr al oír la iqama",
+                "text": "Se recomienda a quien oye la iqama decir lo mismo que dice quien la pronuncia, salvo cuando dice «ya se ha establecido la oración»: entonces se recomienda decir «Que Dios la establezca y la haga perdurar». De algunos compañeros del Profeta, la paz y las bendiciones de Dios sean con él: Bilal comenzó la iqama y, cuando dijo «ya se ha establecido la oración», el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Que Dios la establezca y la haga perdurar». Se exceptúan las dos llamadas («venid a la oración, venid a la salvación»), tras las cuales dice: «No hay fuerza ni poder sino en Dios»."
+              }
+            ]
+          }
+        },
+        {
+          "id": "muadhin-qualities",
+          "title": {
+            "ar": "ما ينبغي أن يكون عليه المؤذن",
+            "es": "Cualidades recomendables del muecín"
+          },
+          "summary": {
+            "ar": "الصفات المستحبة في المؤذن: الإخلاص، الطهارة، القيام واستقبال القبلة، الالتفات، رفع الصوت، الترسل.",
+            "es": "Las cualidades recomendables en el muecín: sinceridad, pureza, estar de pie y orientado a la alquibla, girar la cabeza, alzar la voz, pausar el adhan."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "ما ينبغي أن يكون عليه المؤذن",
+                "text": "يستحب للمؤذن أن يتصف بالصفات الآتية:\n1 - أن يبتغي بأذانه وجه الله فلا يأخذ عليه أجرا. فعن عثمان بن أبي العاص قال: قلت: يا رسول الله، اجعلني إمام قومي. قال: »أنت إمامهم، واقتد بأضعفهم، واتخذ مؤذنا لا يأخذ على أذانه أجرا«. رواه أبو داود والنسائي وابن ماجه والترمذي، لكن لفظه: إن آخر ما عهد إلي النبي صلى الله عليه وسلم: »أن اتخذ مؤذنا لا يتخذ على أذانه أجرا«. قال الترمذي عقب روايته له: حديث حسن، والعمل على هذا عند أكثر أهل العلم، كرهوا أن يأخذ على الأذان أجرا، واستحبوا للمؤذن أن يحتسب في أذانه.\n2 - أن يكون طاهرا من الحدث الأصغر والأكبر، لحديث المهاجر بن قنفذ رضي الله عنه أن النبي صلى الله عليه وسلم قال له: »إنه لم يمنعني أن أرد عليه إلا أني كرهت أن أذكر الله إلا على طهارة«. رواه أحمد وأبو داود والنسائي وابن ماجه، وصححه ابن خزيمة. فإن أذن على غير طهر جاز مع الكراهة عند الشافعية، ومذهب أحمد والحنفية وغيرهم عدم الكراهة.\n3 - أن يكون قائما مستقبل القبلة. قال ابن المنذر: الإجماع على أن القيام في الأذان من السنة، لأنه أبلغ في الإسماع، وأن من السنة أن يستقبل القبلة بالأذان. وذلك أن مؤذني رسول الله صلى الله عليه وسلم كانوا يؤذنون مستقبلي القبلة، فإن أخل باستقبال القبلة كره له ذلك وصح.\n4 - أن يلتفت برأسه وعنقه وصدره يمينا عند قوله: حي على الصلاة، حي على الصلاة، ويسارا عند قوله: حي على الفلاح، حي على الفلاح. قال النووي في هذه الكيفية: هي أصح الكيفيات. قال أبو جحيفة: وأذن بلال، فجعلت أتتبع فاه هاهنا وهاهنا، يمينا وشمالا: حي على الصلاة، حي على الفلاح. رواه أحمد والشيخان. أما استدارة المؤذن فقد قال البيهقي: إنها لم ترد من طرق صحيحة، وفي المغني عن أحمد: لا يدور إلا إن كان على منارة يقصد إسماع أهل الجهتين.\n5 - أن يدخل إصبعيه في أذنيه. قال بلال: فجعلت إصبعي في أذني فأذنت. رواه أبو داود وابن حبان، وقال الترمذي: استحب أهل العلم أن يدخل المؤذن إصبعيه في أذنيه في الأذان.\n6 - أن يرفع صوته بالنداء، وإن كان منفردا في صحراء. فعن عبد الله بن عبد الرحمن بن أبي صعصعة عن أبيه أن أبا سعيد الخدري رضي الله عنه قال: »إني أراك تحب الغنم والبادية، فإذا كنت في غنمك أو باديتك فارفع صوتك بالنداء، فإنه لا يسمع مدى صوت المؤذن جن ولا إنس ولا شيء إلا شهد له يوم القيامة«. قال أبو سعيد: سمعته من رسول الله صلى الله عليه وسلم. رواه أحمد والبخاري والنسائي وابن ماجه.\n7 - أن يترسل في الأذان: أي يتمهل ويفصل بين كل كلمتين بسكتة، ويحدر الإقامة: أي يسرع فيها. وقد روي ما يدل على استحباب ذلك من عدة طرق.\n8 - أن لا يتكلم أثناء الإقامة. أما الكلام أثناء الأذان فقد كرهه طائفة من أهل العلم، ورخص فيه الحسن وعطاء وقتادة. وقال أبو داود: قلت لأحمد: الرجل يتكلم في أذانه؟ فقال: نعم. فقيل: يتكلم في الإقامة؟ قال: لا. وذلك لأنه يستحب فيها الإسراع.\n(1) في الأصل: »اجعلني إمام قومي« وفيه جواز سؤال الإمامة في الخبر. (2) »واقتد بأضعفهم«: أي اجعل صلاتك بهم خفيفة كصلاة أضعفهم. (3) »أن أرد عليه«: أي أرد عليه السلام."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Cualidades recomendables del muecín",
+                "text": "Se recomienda que el muecín reúna las siguientes cualidades:\n1 - Que busque con su adhan el rostro de Dios y no cobre por él. De ‘Uzman ibn Abi l-‘As: «Dije: “¡Mensajero de Dios! Hazme imán de mi pueblo”. Dijo: “Tú eres su imán; sigue el paso del más débil de ellos y nombra un muecín que no cobre por su adhan”». Lo relataron Abu Dawud, an-Nasa’i, Ibn Maya y at-Tirmidhi, aunque la versión de este es: «Lo último que me encomendó el Profeta, la paz y las bendiciones de Dios sean con él, fue: “Nombra un muecín que no tome paga por su adhan”». At-Tirmidhi dijo tras relatarlo: «Hadiz hasan; y la mayoría de la gente de ciencia actúa conforme a esto: les desagradaba que se cobrase por el adhan y recomendaban que el muecín lo hiciera esperando la recompensa de Dios».\n2 - Que esté puro de la impureza menor y de la mayor, por el hadiz de al-Muhayir ibn Qunfudh, que Dios esté complacido con él: el Profeta, la paz y las bendiciones de Dios sean con él, le dijo: «Lo único que me impidió responderle (el saludo) fue que me desagradó mencionar a Dios sin estar en estado de pureza». Lo relataron Ahmad, Abu Dawud, an-Nasa’i e Ibn Maya, y lo dio por auténtico Ibn Juzayma. Si pronuncia el adhan sin pureza, es válido con desagrado según los shafi‘íes; y según la escuela de Ahmad, los hanafíes y otros, sin desagrado.\n3 - Que esté de pie y orientado a la alquibla. Dijo Ibn al-Mundhir: «Hay consenso en que estar de pie durante el adhan es sunna, porque así se hace oír mejor, y en que es sunna orientarse a la alquibla al pronunciarlo»; pues los muecines del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pronunciaban el adhan orientados a la alquibla. Si descuida orientarse a la alquibla, le es reprobable, pero el adhan es válido.\n4 - Que gire la cabeza, el cuello y el pecho hacia la derecha al decir «venid a la oración, venid a la oración», y hacia la izquierda al decir «venid a la salvación, venid a la salvación». Dijo an-Nawawi sobre esta forma: «Es la más sólida de las formas». Dijo Abu Yuhayfa: «Bilal pronunció el adhan y yo seguía su boca de aquí para allá, a derecha e izquierda: “Venid a la oración, venid a la salvación”». Lo relataron Ahmad y los dos Sahih. En cuanto a que el muecín dé una vuelta completa, dijo al-Bayhaqi: «No ha llegado por cadenas auténticas»; y en al-Mughni, de Ahmad: «No da la vuelta, salvo que esté en un alminar y pretenda hacerse oír por la gente de ambos lados».\n5 - Que se meta los dedos en los oídos. Dijo Bilal: «Me puse los dedos en los oídos y pronuncié el adhan». Lo relataron Abu Dawud e Ibn Hibban, y dijo at-Tirmidhi: «La gente de ciencia recomendó que el muecín se meta los dedos en los oídos durante el adhan».\n6 - Que alce la voz en la llamada, aunque esté solo en el desierto. De ‘Abd Allah ibn ‘Abd ar-Rahman ibn Abi Sa‘sa‘a, de su padre: Abu Sa‘id al-Judri, que Dios esté complacido con él, dijo: «Veo que te gustan las ovejas y el campo; cuando estés con tus ovejas o en el campo, alza la voz en la llamada, pues ni yinn, ni hombre, ni cosa alguna oye el alcance de la voz del muecín sin atestiguar a su favor el Día de la Resurrección». Dijo Abu Sa‘id: «Lo oí del Mensajero de Dios, la paz y las bendiciones de Dios sean con él». Lo relataron Ahmad, al-Bujari, an-Nasa’i e Ibn Maya.\n7 - Que pronuncie el adhan con calma (tarassul), es decir, que se tome su tiempo y separe cada dos palabras con una pausa; y que acelere la iqama (hadr). Se ha transmitido por varias vías lo que indica que esto es recomendable.\n8 - Que no hable durante la iqama. En cuanto a hablar durante el adhan, un grupo de gente de ciencia lo desaprobó, mientras que al-Hasan, ‘Ata’ y Qatada lo permitieron. Dijo Abu Dawud: «Dije a Ahmad: “¿Puede un hombre hablar durante su adhan?”. Dijo: “Sí”. Se le dijo: “¿Y durante la iqama?”. Dijo: “No”». Y ello porque en ella se recomienda la rapidez.\n(1) «Hazme imán de mi pueblo»: de este hadiz se deduce que es lícito pedir el cargo de imán. (2) «Sigue el paso del más débil»: es decir, haz que tu oración con ellos sea ligera, como la que conviene al más débil. (3) «Responderle»: es decir, devolverle el saludo."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-timing",
+          "title": {
+            "ar": "وقت الأذان والفصل بينه وبين الإقامة",
+            "es": "El momento del adhan y el intervalo hasta la iqama"
+          },
+          "summary": {
+            "ar": "الأذان في أول الوقت، وتقديم أذان الفجر، والفصل بين الأذان والإقامة.",
+            "es": "El adhan al comienzo del tiempo, el adelanto del adhan del fayr y el intervalo entre adhan e iqama."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الأذان في أول الوقت وقبله",
+                "text": "الأذان يكون في أول الوقت، من غير تقديم عليه ولا تأخير عنه، إلا أذان الفجر فإنه يشرع تقديمه على أول الوقت إذا أمكن التمييز بين الأذان الأول والثاني، حتى لا يقع الاشتباه.\nفعن عبد الله بن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال: »إن بلالا يؤذن بليل، فكلوا واشربوا حتى يؤذن ابن أم مكتوم«. متفق عليه.\nوالحكمة في جواز تقديم أذان الفجر على الوقت ما بينه الحديث الذي رواه أحمد وغيره عن ابن مسعود أنه صلى الله عليه وسلم قال: »لا يمنعن أحدكم أذان بلال من سحوره، فإنه يؤذن - أو قال: ينادي - ليرجع قائمكم وينبه نائمكم«. ولم يكن بلال يؤذن بغير ألفاظ الأذان. وروى الطحاوي والنسائي أنه لم يكن بين أذانه وأذان ابن أم مكتوم إلا أن يرقى هذا وينزل هذا. كما يجوز أذان الصبي المميز.\n(1) ابن أم مكتوم كان أعمى، ويؤخذ منه جواز أذانه إذا استطاع معرفة الوقت."
+              },
+              {
+                "heading": "الفصل بين الأذان والإقامة",
+                "text": "يطلب الفصل بين الأذان والإقامة بوقت يسع التأهب للصلاة وحضورها، لأن الأذان إنما شرع لهذا، وإلا ضاعت الفائدة منه. والأحاديث الواردة في هذا المعنى كلها ضعيفة. وقد ترجم البخاري: باب كم بين الأذان والإقامة، ولكن لم يثبت التقدير. قال ابن بطال: لا حد لذلك غير تمكن دخول الوقت واجتماع المصلين.\nوعن جابر بن سمرة رضي الله عنه قال: كان مؤذن رسول الله صلى الله عليه وسلم يؤذن ثم يمهل فلا يقيم حتى إذا رأى رسول الله صلى الله عليه وسلم قد خرج أقام الصلاة حين يراه. رواه أحمد ومسلم وأبو داود والترمذي."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El adhan al comienzo del tiempo y antes de él",
+                "text": "El adhan se pronuncia al comienzo del tiempo, sin adelantarlo ni retrasarlo, salvo el adhan del fayr, que está permitido adelantar a la entrada del tiempo, siempre que se pueda distinguir entre el primer adhan y el segundo, para que no haya confusión.\nDe ‘Abd Allah ibn ‘Umar, que Dios esté complacido con ambos: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Bilal pronuncia el adhan de noche; comed y bebed, pues, hasta que pronuncie el adhan Ibn Umm Maktum (1)». Acordado.\nLa sabiduría de que se permita adelantar el adhan del fayr la explica el hadiz que relataron Ahmad y otros, de Ibn Mas‘ud, que dijo el Profeta, la paz y las bendiciones de Dios sean con él: «Que el adhan de Bilal no impida a ninguno de vosotros tomar su comida de antes del alba, pues pronuncia el adhan —o dijo: llama— para que regrese el que está rezando de noche y para despertar al que duerme». Bilal no pronunciaba el adhan con fórmulas distintas a las del adhan. Relataron at-Tahawi y an-Nasa’i que entre su adhan y el de Ibn Umm Maktum solo mediaba el tiempo en que este subía y aquel bajaba. También es lícito el adhan del niño que ya discierne.\n(1) Ibn Umm Maktum era ciego; de ello se deduce que su adhan es lícito si puede conocer la hora."
+              },
+              {
+                "heading": "El intervalo entre el adhan y la iqama",
+                "text": "Se pide un intervalo entre el adhan y la iqama que baste para prepararse para la oración y acudir a ella, pues para eso se instituyó el adhan; de lo contrario, se pierde su utilidad. Los hadices transmitidos en este sentido son todos débiles. Al-Bujari tituló un capítulo: «Cuánto hay entre el adhan y la iqama», pero no se ha establecido una medida. Dijo Ibn Battal: «No hay un límite para ello, salvo que haya entrado el tiempo y se hayan reunido los orantes».\nDe Yabir ibn Samura, que Dios esté complacido con él, que dijo: «El muecín del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pronunciaba el adhan y esperaba sin hacer la iqama hasta que veía salir al Mensajero de Dios, la paz y las bendiciones de Dios sean con él; entonces la hacía en cuanto lo veía». Lo relataron Ahmad, Muslim, Abu Dawud y at-Tirmidhi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "iqama-who-when",
+          "title": {
+            "ar": "من يقيم ومتى يقام إلى الصلاة",
+            "es": "Quién pronuncia la iqama y cuándo se levanta uno a rezar"
+          },
+          "summary": {
+            "ar": "من أذن فهو يقيم، ومتى يقوم الناس إذا أقيمت الصلاة.",
+            "es": "Quien pronuncia el adhan pronuncia la iqama; y cuándo se pone en pie la gente al hacerse la iqama."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "من أذن فهو يقيم",
+                "text": "يجوز أن يقيم المؤذن وغيره باتفاق العلماء، ولكن الأولى أن يتولى المؤذن الإقامة. قال الشافعي: وإذا أذن الرجل أحببت أن يتولى الإقامة. وقال الترمذي: والعمل على هذا عند أكثر أهل العلم، أن من أذن فهو يقيم."
+              },
+              {
+                "heading": "متى يقام إلى الصلاة",
+                "text": "قال مالك في الموطأ: لم أسمع في قيام الناس حين تقام الصلاة حدا محدودا، إني أرى ذلك على طاقة الناس، فإن منهم الثقيل والخفيف. وروى ابن المنذر عن أنس أنه كان يقوم إذا قال المؤذن: قد قامت الصلاة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Quien pronuncia el adhan, pronuncia la iqama",
+                "text": "Es lícito que haga la iqama el muecín u otra persona, por acuerdo de los sabios, pero lo preferible es que la haga el muecín. Dijo ash-Shafi‘i: «Si un hombre pronuncia el adhan, me gusta que se encargue de la iqama». Y dijo at-Tirmidhi: «La mayoría de la gente de ciencia actúa conforme a esto: quien pronuncia el adhan, hace la iqama»."
+              },
+              {
+                "heading": "Cuándo se levanta uno para la oración",
+                "text": "Dijo Malik en al-Muwatta’: «No he oído que haya un límite determinado para que la gente se ponga en pie cuando se hace la iqama; creo que ello depende de la capacidad de la gente, pues entre ellos hay quien es pesado y quien es ligero». Relató Ibn al-Mundhir que Anas se ponía en pie cuando el muecín decía: «Ya se ha establecido la oración»."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-leaving-missed",
+          "title": {
+            "ar": "الخروج من المسجد بعد الأذان والأذان للفائتة",
+            "es": "Salir de la mezquita tras el adhan y el adhan para la oración perdida"
+          },
+          "summary": {
+            "ar": "النهي عن الخروج من المسجد بعد الأذان بلا عذر، والأذان والإقامة لمن نام عن صلاة أو نسيها.",
+            "es": "La prohibición de salir de la mezquita tras el adhan sin excusa; y el adhan y la iqama para quien se durmió o se olvidó de una oración."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الخروج من المسجد بعد الأذان",
+                "text": "ورد النهي عن ترك إجابة المؤذن، وعن الخروج من المسجد بعد الأذان إلا بعذر، أو مع العزم على الرجوع. فعن أبي هريرة قال: أمرنا رسول الله صلى الله عليه وسلم: »إذا كنتم في المسجد فنودي بالصلاة فلا يخرج أحدكم حتى يصلي«. رواه أحمد وإسناده صحيح.\nوعن أبي الشعثاء عن أبيه عن أبي هريرة قال: خرج رجل من المسجد بعدما أذن المؤذن، فقال: أما هذا فقد عصى أبا القاسم صلى الله عليه وسلم. رواه مسلم وأصحاب السنن.\nوعن معاذ الجهني عن النبي صلى الله عليه وسلم أنه قال: »الجفاء كل الجفاء، والكفر والنفاق، من سمع منادي الله ينادي يدعو إلى الفلاح ولا يجيبه«. رواه أحمد والطبراني.\nقال الترمذي: وقد روي عن غير واحد من أصحاب النبي صلى الله عليه وسلم أنهم قالوا: »من سمع النداء فلم يجب فلا صلاة له«. وقال بعض أهل العلم: هذا على التغليظ والتشديد، ولا رخصة لأحد في ترك الجماعة إلا من عذر."
+              },
+              {
+                "heading": "الأذان والإقامة للفائتة",
+                "text": "من نام عن صلاة أو نسيها فإنه يشرع له أن يؤذن لها ويقيم حينما يريد صلاتها. ففي رواية أبي داود في القصة التي نام فيها النبي صلى الله عليه وسلم وأصحابه ولم يستيقظوا حتى طلعت الشمس أنه أمر بلالا فأذن وأقام وصلى. فإن تعددت الفوائت استحب له أن يؤذن (1) ويقيم للأولى، ويقيم لكل صلاة إقامة.\nقال الأثرم: سمعت أبا عبد الله يسأل عن رجل يقضي صلاة: كيف يصنع في الأذان؟ فذكر حديث هشيم عن أبي الزبير عن نافع بن جبير عن أبي عبيدة بن عبد الله عن أبيه: أن المشركين شغلوا النبي صلى الله عليه وسلم عن أربع صلوات يوم الخندق حتى ذهب من الليل ما شاء الله. قال: فأمر بلالا فأذن وأقام وصلى الظهر، ثم أمره فأقام فصلى العصر، ثم أمره فأقام فصلى المغرب، ثم أمره فأقام فصلى العشاء.\n(1) أي أذانا لا يشوش على الناس ولا يلبس عليهم."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Salir de la mezquita tras el adhan",
+                "text": "Se ha transmitido la prohibición de no responder al muecín y de salir de la mezquita después del adhan, salvo por excusa o con el propósito de volver. De Abu Hurayra, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos ordenó: “Cuando estéis en la mezquita y se llame a la oración, que ninguno de vosotros salga hasta que rece”». Lo relató Ahmad, y su cadena es auténtica.\nDe Abu sh-Sha‘tha’, de su padre, de Abu Hurayra: «Un hombre salió de la mezquita después de que el muecín hiciera el adhan, y [Abu Hurayra] dijo: “Este ha desobedecido a Abu l-Qasim, la paz y las bendiciones de Dios sean con él”». Lo relataron Muslim y los autores de las Sunan.\nDe Mu‘adh al-Yuhani, del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «La grosería, toda la grosería, y la incredulidad y la hipocresía, es la de quien oye al pregonero de Dios llamar a la salvación y no le responde». Lo relataron Ahmad y at-Tabarani.\nDijo at-Tirmidhi: «Se ha transmitido de más de un compañero del Profeta, la paz y las bendiciones de Dios sean con él, que dijeron: “Quien oye la llamada y no responde, no tiene oración”». Y dijo parte de la gente de ciencia: «Esto es por severidad y rigor; y nadie tiene permiso para dejar la oración en grupo salvo por una excusa»."
+              },
+              {
+                "heading": "El adhan y la iqama para la oración perdida",
+                "text": "Quien se durmió y perdió una oración, o se olvidó de ella, tiene prescrito hacer el adhan y la iqama para ella cuando quiera rezarla. En la versión de Abu Dawud del suceso en que el Profeta, la paz y las bendiciones de Dios sean con él, y sus compañeros durmieron y no despertaron hasta que salió el sol, [se dice] que ordenó a Bilal, que pronunció el adhan, hizo la iqama y rezó. Si son varias las oraciones perdidas, se recomienda que pronuncie el adhan (1) y la iqama para la primera, y que haga una iqama para cada oración.\nDijo al-Athram: «Oí a Abu ‘Abd Allah [Ahmad] que le preguntaban por un hombre que repone una oración: ¿cómo hace con el adhan?». Y citó el hadiz de Hushaym, de Abu z-Zubayr, de Nafi‘ ibn Yubayr, de Abu ‘Ubayda ibn ‘Abd Allah, de su padre: «Los politeístas ocuparon al Profeta, la paz y las bendiciones de Dios sean con él, e impidieron cuatro oraciones el día del Foso, hasta que pasó de la noche lo que Dios quiso. Dijo: ordenó a Bilal, que pronunció el adhan y la iqama, y rezó el dhuhr; luego le ordenó, hizo la iqama y rezó el ‘asr; luego le ordenó, hizo la iqama y rezó el magrib; luego le ordenó, hizo la iqama y rezó el ‘isha’».\n(1) Es decir, un adhan que no moleste a la gente ni la confunda."
+              }
+            ]
+          }
+        },
+        {
+          "id": "adhan-misc",
+          "title": {
+            "ar": "أذان النساء ودخول مسجد صُلي فيه والفصل بين الإقامة والصلاة",
+            "es": "Adhan de las mujeres, mezquita donde ya se rezó e intervalo entre iqama y oración"
+          },
+          "summary": {
+            "ar": "مسائل في أذان النساء وإقامتهن، ومن دخل مسجدا قد صلي فيه، والفصل بين الإقامة والصلاة.",
+            "es": "Cuestiones sobre el adhan y la iqama de las mujeres, quien entra en una mezquita donde ya se rezó, y el intervalo entre la iqama y la oración."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "أذان النساء وإقامتهن",
+                "text": "قال ابن عمر رضي الله عنهما: ليس على النساء أذان ولا إقامة. رواه البيهقي بسند صحيح. وإلى هذا ذهب أنس والحسن وابن سيرين والنخعي والثوري ومالك وأبو ثور وأصحاب الرأي.\nوقال الشافعي وإسحاق: إن أذن وأقمن فلا بأس. وروي عن أحمد: إن فعلن فلا بأس، وإن لم يفعلن فجائز.\nوعن عائشة: أنها كانت تؤذن وتقيم وتؤم النساء، وتقف وسطهن. رواه البيهقي."
+              },
+              {
+                "heading": "دخول المسجد بعد الصلاة فيه",
+                "text": "قال صاحب المغني: ومن دخل مسجدا قد صلي فيه، فإن شاء أذن وأقام، نص عليه أحمد، لما روى الأثرم وسعيد بن منصور عن أنس أنه دخل مسجدا قد صلوا فيه، فأمر رجلا فأذن بهم وأقام، فصلى بهم في جماعة. وإن شاء صلى من غير أذان ولا إقامة، فإن عروة قال: إذا انتهيت إلى مسجد قد صلى فيه ناس، أذنوا وأقاموا، فإن أذانهم وإقامتهم تجزئ عمن جاء بعدهم. وهذا قول الحسن والشعبي والنخعي، إلا أن الحسن قال: كان أحب إليهم أن يقيم. وإذا أذن فالمستحب أن يخفي ذلك ولا يجهر به، لئلا يغر الناس بالأذان في غير محله."
+              },
+              {
+                "heading": "الفصل بين الإقامة والصلاة",
+                "text": "يجوز الفصل بين الإقامة والصلاة بالكلام وغيره، ولا تعاد الإقامة وإن طال الفصل. فعن أنس بن مالك قال: أقيمت الصلاة والنبي صلى الله عليه وسلم يناجي رجلا في جانب المسجد، فما قام إلى الصلاة حتى نام القوم. رواه البخاري.\nوتذكر النبي صلى الله عليه وسلم يوما أنه جنب بعد إقامة الصلاة، فرجع إلى بيته فاغتسل ثم عاد وصلى بأصحابه بدون إقامة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El adhan y la iqama de las mujeres",
+                "text": "Dijo Ibn ‘Umar, que Dios esté complacido con ambos: «Las mujeres no tienen obligación de adhan ni de iqama». Lo relató al-Bayhaqi con cadena auténtica. A esto se inclinaron Anas, al-Hasan, Ibn Sirin, an-Nakha‘i, ath-Thawri, Malik, Abu Zawr y la gente del ra’y.\nDijeron ash-Shafi‘i e Ishaq: «Si pronuncian el adhan y la iqama, no hay inconveniente». Y de Ahmad se transmitió: «Si lo hacen, no hay inconveniente; y si no lo hacen, es lícito».\nDe ‘A’isha: que ella pronunciaba el adhan y la iqama, dirigía a las mujeres en la oración y se colocaba en medio de ellas. Lo relató al-Bayhaqi."
+              },
+              {
+                "heading": "Entrar en una mezquita donde ya se ha rezado",
+                "text": "Dijo el autor de al-Mughni: «Quien entra en una mezquita donde ya se ha rezado, si quiere hace el adhan y la iqama —así lo dejó escrito Ahmad—, por lo que relataron al-Athram y Sa‘id ibn Mansur, de Anas: que entró en una mezquita donde ya habían rezado y ordenó a un hombre que pronunciara el adhan y la iqama por ellos, y rezó con ellos en grupo. Y si quiere, reza sin adhan ni iqama, pues ‘Urwa dijo: “Si llegas a una mezquita donde ya ha rezado gente, que hicieron el adhan y la iqama, el adhan y la iqama de ellos bastan a quienes vengan después”. Es la opinión de al-Hasan, ash-Sha‘bi y an-Nakha‘i, salvo que al-Hasan dijo: “Preferían que hiciese la iqama”. Y si pronuncia el adhan, lo recomendable es que lo haga en voz baja y sin alzarla, para no engañar a la gente con un adhan fuera de su lugar»."
+              },
+              {
+                "heading": "El intervalo entre la iqama y la oración",
+                "text": "Es lícito separar la iqama de la oración con conversación u otra cosa, y la iqama no se repite aunque se prolongue el intervalo. De Anas ibn Malik, que dijo: «Se hizo la iqama de la oración mientras el Profeta, la paz y las bendiciones de Dios sean con él, hablaba en privado con un hombre en un lado de la mezquita, y no se levantó a rezar hasta que la gente se durmió». Lo relató al-Bujari.\nY un día el Profeta, la paz y las bendiciones de Dios sean con él, recordó, después de hacerse la iqama, que estaba en estado de impureza mayor; volvió a su casa, se bañó, regresó y rezó con sus compañeros sin repetir la iqama."
               }
             ]
           }
