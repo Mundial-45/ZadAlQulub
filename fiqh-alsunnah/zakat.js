@@ -460,6 +460,68 @@ window.FiqhBooks.zakat = {
       ]
     },
     {
+      "id": "tijara-section",
+      "title": {
+        "ar": "زكاة التجارة والزروع والثمار",
+        "es": "Zakat del comercio, de los cultivos y de los frutos"
+      },
+      "intro": {
+        "ar": "زكاة عروض التجارة، ثم زكاة الزروع والثمار.",
+        "es": "Zakat de las mercancías de comercio, y luego de los cultivos y los frutos."
+      },
+      "topics": [
+        {
+          "id": "tijara",
+          "title": {
+            "ar": "زكاة التجارة: حكمها ومتى يصير العرض للتجارة وكيفية تزكيته",
+            "es": "El zakat del comercio: su norma, cuándo una mercancía pasa a ser de comercio y cómo se paga"
+          },
+          "summary": {
+            "ar": "وجوب الزكاة في عروض التجارة عند جمهور العلماء بأدلته، وقول الظاهرية، وسبب الاختلاف، وكلام المنار في حكمة وجوبها، وشرطا صيرورة العرض للتجارة، وتقويم العروض آخر الحول وإخراج ربع العشر.",
+            "es": "Obligatoriedad del zakat sobre las mercancías de comercio según la mayoría de los sabios y sus pruebas, la opinión de los zahiríes, la causa de la discrepancia, lo que dice al-Manar sobre la sabiduría de su obligatoriedad, las dos condiciones para que un bien sea de comercio, y la valoración de las mercancías al final del año y la entrega de la cuarentava parte."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "[زكاة التجارة] حكمها",
+                "text": "ذهب جماهير العلماء من الصحابة، والتابعين ومن بعدهم من الفقهاء إلى وجوب الزكاة في عروض (٢) التجارة.\nلما رواه أبو داود والبيهقي عن سمرة بن جندب قال: أما بعد، فإن النبي صلى الله عليه وسلم كان يأمرنا أن نخرج الصدقة من الذي نعده للبيع.\nوروى الدارقطني والبيهقي عن أبي ذر: أن النبي صلى الله عليه وسلم قال: »في الإبل صدقتها، وفي الغنم صدقتها وفي البقر صدقتها، وفي البز (٣) صدقته«.\nوروى الشافعي، وأحمد وأبو عبيد، والدارقطني والبيهقي وعبد الرزاق عن أبي عمرو بن حماس عن أبيه قال: كنت أبيع الأدم والجعاب فمر بي عمر بن الخطاب رضي الله عنه فقال: أد صدقة مالك، فقلت يا أمير المؤمنين، إنما هو الأدم. قال: قومه، ثم أخرج صدقته.\nقال في المغني: وهذه قصة يشتهر مثلها، ولم تنكر، فيكون إجماعا.\nوقالت الظاهرية: لا زكاة في مال التجارة.\n(٢) (العروض) جمع عرض: وهو غير الأثمان من المال.\n(٣) (البز) متاع البيت."
+              },
+              {
+                "heading": "سبب الخلاف وكلام المنار",
+                "text": "قال ابن رشد: والسبب في اختلافهم في وجوب الزكاة بالقياس. واختلافهم في تصحيح حديث سمرة، وحديث أبي ذر.\nأما القياس الذي اعتمده الجمهور، فهو أن العروض المتخذة للتجارة مال مقصود به التنمية، فأشبه الأجناس الثلاثة التي فيها الزكاة باتفاق - أعني الحرث، والماشية، والذهب، والفضة.\nوفي المنار: جمهور علماء الملة يقولون بوجوب زكاة عروض التجارة، وليس فيها نص قطعي من الكتاب أو السنة وإنما ورد فيها روايات، يقوي بعضها بعضا، مع الاعتبار المستند إلى النصوص، وهو أن عروض التجارة المتداولة للاستغلال نقود، لا فرق بينها وبين الدراهم والدنانير التي هي أثمانها إلا في كون النصاب يتقلب ويتردد بين الثمن وهو النقد، والمثمن وهو العروض، فلو لم تجب الزكاة في التجارة لأمكن لجميع الأغنياء، أو أكثرهم أن يتجروا بنقودهم، ويتحروا أن لا يحول على نصاب من النقدين أبدا، وبذلك تبطل الزكاة فيهما عندهم.\nورأس الاعتبار في المسألة: أن الله تعالى فرض في أموال الأغنياء صدقة لمواساة الفقراء ومن في معناهم، وإقامة المصالح العامة، وأن الفائدة في ذلك للأغنياء، تطهير أنفسهم من رذيلة البخل، وتزكيتها بفضائل الرحمة بالفقراء وسائر أصناف المستحقين، ومساعدة الدولة والأمة في إقامة المصالح العامة، والفائدة للفقراء وغيرهم، إعانتهم على نوائب الدهر، مع ما في ذلك من سد ذريعة المفاسد، في تضخم الأموال، وحصرها في أناس معدودين، وهو المشار إليه بقوله تعالى في حكمة قسمة الفيء: ﴿كَيۡ لَا يَكُونَ دُولَةَۢ بَيۡنَ ٱلۡأَغۡنِيَآءِ مِنكُمۡ﴾ [الحشر: 7] فهل يعقل أن يخرج من هذه المقاصد الشرعية كلها، التجار الذين ربما تكون معظم ثروة الأمة في أيديهم؟"
+              },
+              {
+                "heading": "متى تصير العروض للتجارة؟",
+                "text": "قال صاحب المغني (١): »ولا يصير العرض للتجارة، إلا بشرطين: الأول: أن يملكه بفعله كالبيع، والنكاح، والخلع، وقبول الهبة، والوصية، والغنيمة، واكتساب المباحات، لأن ما لا يثبت له حكم الزكاة بدخوله في ملكه، لا يثبت بمجرد النية، كالصوم، ولا فرق بين أن يملكه بعوض أم بغير عوض، لأنه ملكه بفعله، فأشبه الموروث.\nوالثاني: أن ينوي عند تملكه، أنه للتجارة، فإن لم ينو عند تملكه أنه للتجارة لم يصر للتجارة، وإن نواه بعد ذلك. وإن ملكه بإرث، وقصد أنه للتجارة، لم يصر للتجارة، لأن الأصل القنية، والتجارة عارض، فلا يصير إليها بمجرد النية، كما لو نوى الحاضر السفر، لم يثبت له حكم السفر بدون الفعل، وإن اشترى عرضا للتجارة فنوى به الاقتناء صار للقنية، وسقطت الزكاة منه«.\n(١) وما في المهذب لا يخرج عن معناه."
+              },
+              {
+                "heading": "كيفية تزكية مال التجارة",
+                "text": "من ملك من عروض التجارة قدر نصاب، وحال عليه الحول قومه آخر الحول، وأخرج زكاته، وهو ربع عشر قيمته. وهكذا يفعل التاجر في تجارته كل حول، ولا ينعقد الحول حتى يكون القدر الذي يملكه نصابا (٢)، فلو ملك عرضا، قيمته دون النصاب، فمضى جزء من الحول، وهو كذلك، ثم زادت قيمة النماء به، أو تغيرت الأسعار، فبلغ نصابا، أو باعه بنصاب، أو ملك في أثناء الحول عرضا آخر، أو أثمانا، تم بها النصاب، ابتدأ الحول من حينئذ ولا يحتسب بما مضى. وهذا قول الثوري والأحناف، والشافعي، وإسحاق، وأبي عبيد، وأبي ثور، وابن المنذر.\nثم إذا نقص النصاب أثناء الحول، وكمل في طرفيه، لا ينقطع الحول عند أبي حنيفة، لأنه يحتاج إلى أن تعرف قيمته في كل وقت، ليعلم أن قيمته فيه تبلغ نصابا، وذلك يشق.\nوعند الحنابلة: أنه إذا نقص أثناء الحول، ثم زاد حتى بلغا نصابا، استأنف الحول عليه، لكونه انقطع بنقصه في أثنائه.\n(٢) يرى الإمام مالك أن الحول ينعقد على ما دون النصاب، فإذا بلغ في آخره نصابا زكاه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "[Zakat del comercio] Su norma",
+                "text": "La mayoría de los sabios, de entre los compañeros, los tabi‘un y los juristas posteriores, sostuvo que el zakat es obligatorio sobre las mercancías [2] de comercio.\nPor lo que transmitieron Abu Dawud y al-Bayhaqi de Samura ibn Yundab, que dijo: «Y ahora bien: el Profeta (que Dios le bendiga y le dé paz) nos ordenaba sacar la sadaqa de aquello que preparamos para vender».\nTransmitieron ad-Daraqutni y al-Bayhaqi de Abu Dharr: que el Profeta (que Dios le bendiga y le dé paz) dijo: «En los camellos está su sadaqa, en las ovejas está su sadaqa, en el ganado vacuno está su sadaqa y en el baz [3] está su sadaqa».\nTransmitieron ash-Shafi‘i, Ahmad, Abu ‘Ubayd, ad-Daraqutni, al-Bayhaqi y ‘Abd ar-Razzaq, de Abu ‘Amr ibn Himas, de su padre, que dijo: Yo vendía cueros y aljabas, y pasó junto a mí ‘Umar ibn al-Jattab (que Dios esté complacido con él) y dijo: «Paga la sadaqa de tu riqueza». Le dije: «¡Príncipe de los creyentes! Son solo cueros». Dijo: «Valóralos y luego saca su sadaqa».\nDijo [Ibn Qudama] en al-Mugni: Un episodio como este es conocido y no fue rechazado, por lo que es consenso.\nY los zahiríes dijeron: no hay zakat sobre el bien de comercio.\n[2] «‘Urūḍ» [mercancías]: plural de «‘araḍ»: lo que no son las monedas [athmān] de entre los bienes.\n[3] «Baz»: enseres de la casa [según la edición]."
+              },
+              {
+                "heading": "La causa de la discrepancia y lo dicho en al-Manar",
+                "text": "Dijo Ibn Rushd: La causa de su discrepancia sobre la obligatoriedad del zakat [en ellas] es la analogía, y su discrepancia sobre la autenticidad del hadiz de Samura y el de Abu Dharr.\nEn cuanto a la analogía en la que se apoyó la mayoría, es que las mercancías tomadas para el comercio son un bien cuyo fin es el crecimiento, por lo que se asemejan a los tres géneros sobre los que hay zakat por acuerdo —me refiero a la cosecha, el ganado, el oro y la plata—.\nY en al-Manar: La mayoría de los sabios de la comunidad dicen que es obligatorio el zakat de las mercancías de comercio, y no hay en ello texto categórico del Libro ni de la Sunna, sino que han llegado en ello relatos que se refuerzan entre sí, junto con una consideración apoyada en los textos: que las mercancías de comercio que circulan para la explotación son dinero, sin diferencia entre ellas y los dírhams y dinares que son sus precios, salvo en que el nisab se transforma y oscila entre el precio, que es la moneda, y lo que se compra, que son las mercancías; así que si no fuera obligatorio el zakat en el comercio, sería posible a todos los ricos, o a la mayoría, comerciar con su dinero y procurar que nunca pase el año sobre un nisab de ambas monedas, con lo cual el zakat quedaría anulado en ellas según ellos.\nY lo principal de la consideración en la cuestión es que Dios, el Altísimo, impuso sobre los bienes de los ricos una sadaqa para consolar a los pobres y a quienes están en su situación y para sostener los intereses generales; y que el beneficio de ello para los ricos es purificar sus almas del vicio de la avaricia y elevarlas con las virtudes de la compasión hacia los pobres y las demás clases de beneficiarios, y ayudar al Estado y a la comunidad a sostener los intereses generales; y el beneficio para los pobres y otros es ayudarles ante las adversidades del tiempo, además de cerrar la vía a los perjuicios del engrosamiento de los bienes y su concentración en unas pocas personas, que es lo aludido en Su dicho, el Altísimo, sobre la sabiduría del reparto del fay’: «para que la riqueza no sea un privilegio solo de los ricos.» (Corán 59:7, Al-Hashr). ¿Es razonable, pues, que queden fuera de todos estos fines legales los comerciantes, en cuyas manos quizá esté la mayor parte de la riqueza de la comunidad?"
+              },
+              {
+                "heading": "¿Cuándo pasan las mercancías a ser de comercio?",
+                "text": "Dijo el autor de al-Mugni [1]: «Una mercancía no pasa a ser de comercio sino con dos condiciones: la primera, que la adquiera por un acto suyo, como la compraventa, el matrimonio, el jul‘, la aceptación de un regalo, el legado, el botín y la adquisición de bienes permitidos, porque aquello a lo que no se le establece la norma del zakat por entrar en su propiedad, no se le establece por la mera intención, como el ayuno; y no hay diferencia entre que lo adquiera con contraprestación o sin ella, porque lo adquirió por su acto, con lo que se asemeja a lo heredado.\nLa segunda: que tenga la intención, al adquirirlo, de que es para el comercio; si no tuvo la intención al adquirirlo de que fuera para el comercio, no pasa a ser de comercio aunque lo intente después. Y si lo adquirió por herencia y se propuso que fuera para el comercio, no pasa a ser de comercio, porque lo originario es el uso personal y el comercio es algo accidental, de modo que no pasa a él por la mera intención, como si el residente tuviera la intención de viajar: no se le establece la norma del viaje sin el acto; y si compró una mercancía para el comercio y luego tuvo la intención de quedársela para sí, pasó a ser de uso personal y se le anula el zakat».\n[1] Y lo que está en al-Muhadhdhab no sale de su sentido."
+              },
+              {
+                "heading": "Cómo se paga el zakat del bien de comercio",
+                "text": "Quien posee mercancías de comercio por el valor de un nisab, y transcurre el año sobre ellas, las valora al final del año y saca su zakat, que es la cuarentava parte [rub‘ al-‘ushr] de su valor. Y así hace el comerciante con su comercio cada año. Y el año no comienza a contarse hasta que lo que posee alcanza el nisab [2]; si posee una mercancía cuyo valor es menor que el nisab, y transcurre una parte del año estando así, y luego aumenta su valor por el crecimiento, o cambian los precios y llega al nisab, o la vende por un nisab, o adquiere durante el año otra mercancía o monedas con las que se completa el nisab, el año comienza desde entonces y no se cuenta lo pasado. Esta es la opinión de az-Zawri, los hanafíes, ash-Shafi‘i, Ishaq, Abu ‘Ubayd, Abu Zawr e Ibn al-Mundhir.\nLuego, si el nisab disminuye durante el año y está completo en ambos extremos, el año no se interrumpe según Abu Hanifa, porque haría falta conocer su valor en todo momento para saber que su valor alcanza el nisab, y eso es penoso.\nSegún los hanbalíes: si disminuye durante el año y luego aumenta hasta alcanzar el nisab, se reinicia el año sobre él, por haberse interrumpido con su disminución a mitad del año.\n[2] El imam Malik opina que el año comienza a contarse sobre lo que es menos que el nisab, y si alcanza el nisab al final, paga su zakat."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "recipients",
       "title": {
         "ar": "مصارف الزكاة",
