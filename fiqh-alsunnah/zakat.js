@@ -308,21 +308,153 @@ window.FiqhBooks.zakat = {
       ]
     },
     {
-      "id": "wealth",
+      "id": "nuqud-section",
       "title": {
-        "ar": "الأموال الزكوية",
-        "es": "Bienes sujetos al zakat"
+        "ar": "زكاة النقدين والدين والحلي",
+        "es": "Zakat del oro y la plata, de las deudas a favor y de las joyas"
+      },
+      "intro": {
+        "ar": "وجوب الزكاة في الذهب والفضة ونصابهما، وزكاة الدين والبنكنوت، وحلي المرأة وصداقها وأجرة الدور.",
+        "es": "Obligatoriedad del zakat sobre el oro y la plata y su nisab; zakat de las deudas y los billetes; joyas de la mujer, dote y alquileres."
       },
       "topics": [
         {
-          "id": "nisab-hawl",
+          "id": "nuqud",
           "title": {
-            "ar": "النصاب والحول",
-            "es": "Nisab y transcurso del año"
+            "ar": "الأموال التي تجب فيها الزكاة وزكاة الذهب والفضة: وجوبها ونصابها وضم النقدين",
+            "es": "Bienes sujetos a zakat; zakat del oro y la plata: su obligatoriedad, su nisab y la suma de ambos metales"
           },
           "summary": {
-            "ar": "شرح المصطلحين إجمالا والتنبيه إلى اختلاف أحكامهما باختلاف أنواع المال.",
-            "es": "Explicación general de ambos conceptos y de sus diferencias según el tipo de bien."
+            "ar": "أنواع الأموال الزكوية، ووجوب الزكاة في الذهب والفضة، ونصاب الذهب (عشرون دينارا) والفضة (مائتا درهم) ومقدار الواجب (ربع العشر)، وعدم ضم أحد النقدين إلى الآخر.",
+            "es": "Los bienes zakatables; la obligatoriedad del zakat sobre el oro y la plata; el nisab del oro (veinte dinares) y de la plata (doscientos dírhams) y la cantidad debida (la cuarentava parte); y que no se suma un metal al otro."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الأموال التي تجب فيها الزكاة",
+                "text": "أوجب الإسلام الزكاة في الذهب، والفضة، والزروع، والثمار وعروض التجارة. والسوائم، والمعدن، والركاز."
+              },
+              {
+                "heading": "[زكاة النقدين] وجوبها",
+                "text": "جاء في زكاة الذهب والفضة، قول الله تعالى: ﴿۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِنَّ كَثِيرٗا مِّنَ ٱلۡأَحۡبَارِ وَٱلرُّهۡبَانِ لَيَأۡكُلُونَ أَمۡوَٰلَ ٱلنَّاسِ بِٱلۡبَٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِۗ وَٱلَّذِينَ يَكۡنِزُونَ ٱلذَّهَبَ وَٱلۡفِضَّةَ وَلَا يُنفِقُونَهَا فِي سَبِيلِ ٱللَّهِ فَبَشِّرۡهُم بِعَذَابٍ أَلِيمٖ يَوۡمَ يُحۡمَىٰ عَلَيۡهَا فِي نَارِ جَهَنَّمَ فَتُكۡوَىٰ بِهَا جِبَاهُهُمۡ وَجُنُوبُهُمۡ وَظُهُورُهُمۡۖ هَٰذَا مَا كَنَزۡتُمۡ لِأَنفُسِكُمۡ فَذُوقُواْ مَا كُنتُمۡ تَكۡنِزُونَ﴾ [التوبة: 34-35].\nوالزكاة واجبة فيهما، سواء أكانا نقودا، أم سبائك، أم تبرا، متى بلغ مقدار المملوك من كل منهما نصابا، وحال عليه الحول، وكان فارغا عن الدين، والحاجات الأصلية."
+              },
+              {
+                "heading": "نصاب الذهب ومقدار الواجب",
+                "text": "لا شيء في الذهب حتى يبلغ عشرين دينارا، فإذا بلغ عشرين دينارا، وحال عليها الحول، ففيها ربع العشر، أو نصف دينار، وما زاد على العشرين دينارا يؤخذ ربع عشره كذلك، فعن علي رضي الله عنه: أن النبي صلى الله عليه وسلم قال: »ليس عليك شيء - يعني في الذهب - حتى يكون لك عشرون دينارا، فإذا كانت لك عشرون دينارا وحال عليها الحول، ففيها نصف دينار. فما زاد فبحساب ذلك، وليس في مال زكاة حتى يحول عليه الحول«. رواه أحمد، وأبو داود، والبيهقي، وصححه البخاري، وحسنه الحافظ.\nوعن زريق مولى بني فزارة: أن عمر بن عبد العزيز كتب إليه - حين استخلف -: خذ ممن مر بك من تجار المسلمين - فيما يديرون من أموالهم - من كل أربعين دينارا: دينارا، فما نقص فبحساب ما نقص حتى يبلغ عشرين، فإن نقصت ثلث دينار فدعها، لا تأخذ منها شيئا، واكتب لهم براءة بما تأخذ منهم، إلى مثلها من الحول. رواه ابن أبي شيبة.\nقال مالك في الموطأ: السنة التي لا اختلاف فيها عندنا أن الزكاة تجب في عشرين دينارا كما تجب في مائتي درهم.\nوالعشرون دينارا تساوي ٢٨ درهما وزنا بالدرهم المصري."
+              },
+              {
+                "heading": "نصاب الفضة ومقدار الواجب",
+                "text": "وأما الفضة، فلا شيء فيها حتى تبلغ مائتي درهم، فإذا بلغت مائتي درهم ففيها ربع العشر، وما زاد فبحسابه، قل أم كثر، فإنه لا عفو في زكاة النقد بعد بلوغ النصاب.\nفعن علي رضي الله عنه، أن النبي صلى الله عليه وسلم قال: »قد عفوت لكم عن الخيل والرقيق، فهاتوا صدقة الرقة (الفضة) من كل أربعين درهما: درهم، وليس في تسعين ومائة شيء، فإذا بلغت مائتين ففيها خمسة دراهم«. رواه أصحاب السنن.\nقال الترمذي: سألت البخاري عن هذا الحديث فقال: صحيح.\nقال: والعمل عند أهل العلم، ليس فيما دون خمسة أواق صدقة، والأوقية أربعون درهما، وخمس أواق مائتا درهم.\n[…] (تقدير المائتين بالريال والقرش المصري: الأرقام مشوهة في الطبعة الرقمية)."
+              },
+              {
+                "heading": "[ضم النقدين]",
+                "text": "من ملك من الذهب أقل من نصاب، ومن الفضة كذلك لا يضم أحدهما إلى الآخر، ليكمل منهما نصابا، لأنهما جنسان: لا يضم أحدهما إلى الثاني، كالحال في البقر والغنم، فلو كان في يده ١٩٩ درهما وتسعة عشر دينارا، لا زكاة عليه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Los bienes sobre los que se debe el zakat",
+                "text": "El islam hizo obligatorio el zakat sobre el oro, la plata, los cultivos, los frutos y las mercancías de comercio; y [sobre] el ganado que pasta libremente, la mina y el tesoro enterrado [rikaz]."
+              },
+              {
+                "heading": "[Zakat de las dos monedas] Su obligatoriedad",
+                "text": "Sobre el zakat del oro y la plata dijo Dios, el Altísimo: «¡Oh, creyentes! Muchos de los rabinos y monjes se apropian del dinero ajeno sin derecho, y desvían [a la gente] del sendero de Dios. A aquellos que atesoren el oro y la plata y no contribuyan por la causa de Dios, anúnciales un castigo doloroso. El Día del Juicio, lo que atesoraron se tornará incandescente por el fuego del Infierno, y sus frentes, sus costados y sus espaldas serán marcados con ello. [Se les dirá:] “Esto es lo que atesoraron, sufran ahora su castigo”.» (Corán 9:34-35, At-Tawba).\nEl zakat es obligatorio sobre ambos, ya sean moneda, lingotes o pepitas [tibr], siempre que la cantidad poseída de cada uno alcance el nisab, haya transcurrido el año y esté libre de deudas y de las necesidades básicas."
+              },
+              {
+                "heading": "El nisab del oro y la cantidad debida",
+                "text": "No hay nada [debido] en el oro hasta que alcanza veinte dinares; cuando llega a veinte dinares y transcurre el año sobre ellos, se debe una cuarentava parte [rub‘ al-‘ushr], es decir, medio dinar; y de lo que exceda de los veinte dinares se toma igualmente su cuarentava parte. De ‘Ali (que Dios esté complacido con él): que el Profeta (que Dios le bendiga y le dé paz) dijo: «No tienes nada que pagar —es decir, sobre el oro— hasta que tengas veinte dinares; cuando tengas veinte dinares y transcurra el año sobre ellos, se debe medio dinar. Y lo que exceda, en proporción a ello. Y no hay zakat sobre un bien hasta que transcurra el año sobre él». Lo transmitieron Ahmad, Abu Dawud y al-Bayhaqi; lo declaró sahih al-Bujari y lo declaró hasan al-Hafiz [Ibn Hayar].\nDe Zurayq, cliente de los Banu Fazara: que ‘Umar ibn ‘Abd al-‘Aziz le escribió —cuando fue nombrado califa—: «Toma de los comerciantes musulmanes que pasen por ti —de lo que mueven de sus bienes— un dinar por cada cuarenta dinares; y lo que falte, en proporción a lo que falte, hasta llegar a veinte; y si faltara un tercio de dinar, déjalo, no tomes nada de ello; y escríbeles un recibo por lo que les tomes, válido hasta otro igual del año». Lo transmitió Ibn Abi Shayba.\nDijo Malik en al-Muwatta’: La sunna sobre la que no hay discrepancia entre nosotros es que el zakat se debe sobre veinte dinares como se debe sobre doscientos dírhams.\nY los veinte dinares equivalen a 28 dírhams en peso, según el dírham egipcio [cifra tal como figura en la edición digital; pendiente de confirmar]."
+              },
+              {
+                "heading": "El nisab de la plata y la cantidad debida",
+                "text": "En cuanto a la plata, no hay nada [debido] en ella hasta que alcanza doscientos dírhams; cuando llega a doscientos dírhams se debe una cuarentava parte, y lo que exceda, en proporción, sea poco o mucho, pues no hay exención en el zakat de la moneda una vez alcanzado el nisab.\nDe ‘Ali (que Dios esté complacido con él): que el Profeta (que Dios le bendiga y le dé paz) dijo: «Os he eximido [del zakat] de los caballos y los esclavos; así pues, traed la sadaqa de la plata [riqqa]: un dírham por cada cuarenta dírhams; no hay nada en ciento noventa; cuando alcance doscientos, se deben cinco dírhams». Lo transmitieron los autores de las Sunan.\nDijo at-Tirmidhi: Pregunté a al-Bujari por este hadiz y dijo: «Es sahih».\nDijo [at-Tirmidhi]: Y lo practicado entre los sabios es que no hay sadaqa en menos de cinco ūqiyas; la ūqiya son cuarenta dírhams y cinco ūqiyas son doscientos dírhams.\n[…] (la equivalencia de los doscientos en riales y piastras egipcios: las cifras están corruptas en la edición digital)."
+              },
+              {
+                "heading": "[Suma de las dos monedas]",
+                "text": "Quien posee menos del nisab en oro y otro tanto en plata, no se suma uno al otro para completar un nisab, porque son dos géneros: no se suma uno al otro, como ocurre con el ganado vacuno y el ovino. Así, si tiene en la mano 199 dírhams y diecinueve dinares, no debe zakat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "dayn",
+          "title": {
+            "ar": "زكاة الدين وأوراق البنكنوت والسندات",
+            "es": "El zakat de las deudas a favor, los billetes de banco y los bonos"
+          },
+          "summary": {
+            "ar": "آراء العلماء في زكاة الدين إذا كان على مقر باذل وإذا كان على معسر أو جاحد، وزكاة أوراق البنكنوت والسندات.",
+            "es": "Opiniones de los sabios sobre el zakat del crédito cuando el deudor reconoce y paga, y cuando es insolvente o negador; y el zakat de los billetes de banco y los bonos."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "[زكاة الدين] الدين على معترف باذل",
+                "text": "للدين حالتان:\n١ - الدين إما أن يكون على معترف به، باذل له، وللعلماء في ذلك عدة آراء:\n(الرأي الأول) أن على صاحبه زكاته، إلا أنه لا يلزمه إخراجها حتى يقبضه فيؤدي لما مضى، وهذا مذهب علي، والثوري، وأبي ثور، والأحناف والحنابلة.\n(الرأي الثاني) أنه يلزمه إخراج الزكاة في الحال، وإن لم يقبضه، لأنه قادر على أخذه والتصرف فيه، فلزمه إخراج زكاته كالوديعة، وهذا مذهب عثمان، وابن عمر، وجابر، وطاووس، والنخعي، والحسن، والزهري، وقتادة، والشافعي.\n(الرأي الثالث) أنه لا زكاة فيه، لأنه غير نام فلم تجب زكاته، كعروض القنية، وهذا مذهب عكرمة، ويروى عن عائشة، وابن عمر.\n(الرأي الرابع) أنه يزكيه إذا قبضه لسنة واحدة. وهذا مذهب سعيد بن المسيب وعطاء بن أبي رباح."
+              },
+              {
+                "heading": "الدين على معسر أو جاحد أو مماطل",
+                "text": "٢ - وإما أن يكون الدين على معسر، أو جاحد، أو مماطل به.\nفإن كان كذلك، فقيل: إنه لا تجب فيه الزكاة وهذا قول قتادة، وإسحاق وأبي ثور، والحنفية، لأنه غير مقدور على الانتفاع به.\nوقيل: يزكيه إذا قبضه لما مضى. وهو قول الثوري وأبي عبيد، لأنه مملوك يجوز التصرف فيه، فوجبت زكاته لما مضى كالدين على الملئ، وروي عن الشافعي الرأيان.\nوعن عمر بن عبد العزيز، والحسن، والليث، والأوزاعي، ومالك: يزكيه إذا قبضه، لعام واحد."
+              },
+              {
+                "heading": "زكاة أوراق البنكنوت والسندات",
+                "text": "أوراق البنكنوت والسندات: هي وثائق بديون مضمونة تجب فيها الزكاة، إذا بلغت أول النصاب ٢٧ ريالا مصريا لأنه يمكن دفع قيمتها فضة فورا."
+              }
+            ],
+            "es": [
+              {
+                "heading": "[Zakat de la deuda a favor] Deudor que la reconoce y la paga",
+                "text": "La deuda a favor [al-dayn] tiene dos casos:\n1 - O bien la deuda recae sobre alguien que la reconoce y está dispuesto a pagarla, y sobre ello los sabios tienen varias opiniones:\n(Primera opinión) Que su dueño debe su zakat, pero no está obligado a sacarlo hasta que la cobre y entonces paga lo correspondiente a los años pasados; esta es la opinión de ‘Ali, az-Zawri, Abu Zawr, los hanafíes y los hanbalíes.\n(Segunda opinión) Que debe sacar el zakat en el acto, aunque no la haya cobrado, porque puede tomarla y disponer de ella, por lo que debe sacar su zakat como en el depósito; esta es la opinión de ‘Uzman, Ibn ‘Umar, Yabir, Tawus, an-Nakha‘i, al-Hasan, az-Zuhri, Qatada y ash-Shafi‘i.\n(Tercera opinión) Que no hay zakat sobre ella, porque no es un bien que crece, así que no se debe su zakat, como los bienes de uso personal [‘uruḍ al-qinya]; esta es la opinión de ‘Ikrima, y se transmite de ‘A’isha e Ibn ‘Umar.\n(Cuarta opinión) Que paga su zakat cuando la cobre, por un solo año. Esta es la opinión de Sa‘id ibn al-Musayyab y ‘Ata’ ibn Abi Rabah."
+              },
+              {
+                "heading": "Deuda a cargo de un insolvente, un negador o un moroso",
+                "text": "2 - O bien la deuda recae sobre un insolvente, un negador o alguien que la demora.\nSi es así, se dijo: no se debe zakat sobre ella, y es lo que dicen Qatada, Ishaq, Abu Zawr y los hanafíes, porque no se puede disponer de ella para beneficiarse. Y se dijo: paga su zakat cuando la cobre por los años pasados; es lo que dicen az-Zawri y Abu ‘Ubayd, porque es un bien poseído del que se puede disponer, por lo que se debe su zakat por el pasado como la deuda a cargo de un solvente; y de ash-Shafi‘i se transmiten las dos opiniones.\nY de ‘Umar ibn ‘Abd al-‘Aziz, al-Hasan, al-Layz, al-Awza‘i y Malik: paga su zakat cuando la cobre, por un solo año."
+              },
+              {
+                "heading": "El zakat de los billetes de banco y los bonos",
+                "text": "Los billetes de banco y los bonos son documentos de deudas garantizadas sobre los que se debe zakat si alcanzan el comienzo del nisab, [que es] 27 riales egipcios, porque se puede pagar su valor de inmediato en plata [cifra tal como figura en la edición digital; pendiente de confirmar]."
+              }
+            ]
+          }
+        },
+        {
+          "id": "huliy",
+          "title": {
+            "ar": "زكاة الحلي وصداق المرأة وأجرة الدور المؤجرة",
+            "es": "El zakat de las joyas, de la dote de la mujer y del alquiler de las casas arrendadas"
+          },
+          "summary": {
+            "ar": "لا زكاة في الأحجار الكريمة إلا للتجارة، وخلاف العلماء في زكاة حلي المرأة بأدلته، وزكاة المهر، وزكاة أجرة الدور.",
+            "es": "No hay zakat sobre las gemas salvo las de comercio; la discrepancia de los sabios sobre el zakat de las joyas de la mujer con sus pruebas; el zakat de la dote; y el zakat del alquiler de las casas."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "[زكاة الحلي]",
+                "text": "اتفق العلماء على أنه لا زكاة في الماس، والدر، والياقوت، واللؤلؤ، والمرجان، والزبرجد، ونحو ذلك من الأحجار الكريمة إلا إذا اتخذت للتجارة ففيها زكاة.\nواختلفوا في حلي المرأة، من الذهب والفضة.\nفذهب إلى وجوب الزكاة فيه، أبو حنيفة، وابن حزم، إذا بلغ نصابا، استدلالا بما رواه عمرو بن شعيب عن أبيه عن جده قال: أتت النبي صلى الله عليه وسلم امرأتان في أيديهما أساور من ذهب: فقال لهما رسول الله صلى الله عليه وسلم: »أتحبان أن يسوركما (١) الله يوم القيامة أساور من نار؟« قالتا: لا، قال: »فأديا حق (٢) هذا الذي في أيديكما«.\nوعن أسماء بنت يزيد قالت: دخلت أنا وخالتي على النبي صلى الله عليه وسلم، وعلينا أسورة من ذهب، فقال لنا: »أتعطيان زكاته؟« قالت: فقلنا: لا. قال: »أما تخافان أن يسوركما الله أسورة من نار؟ أديا زكاته«. قال الهيثمي: رواه أحمد وإسناده حسن.\nوعن عائشة قالت: دخل علي رسول الله صلى الله عليه وسلم فرأى في يدي فتخات (٣) من ورق (٤)، فقال لي: »ما هذا يا عائشة؟« فقلت: صنعتهن أتزين لك يا رسول الله؟ فقال: »أتؤدين زكاتهن؟« قلت: لا، أو ما شاء الله، قال: »هو حسبك من النار« (٥). رواه أبو داود، والدارقطني، والبيهقي.\nوذهب الأئمة الثلاثة إلى أنه لا زكاة في حلي المرأة، بالغا ما بلغ.\nفقد روى البيهقي أن جابر بن عبد الله سئل عن الحلي: أفيه زكاة؟ قال جابر: لا. فقيل: وإن كان يبلغ ألف دينار؟ فقال جابر: أكثر.\nوروى البيهقي: أن أسماء بنت أبي بكر كانت تحلي بناتها بالذهب، ولا تزكيه، نحوا من خمسين ألفا.\nوفي الموطأ، عن عبد الرحمن بن القاسم عن أبيه: أن عائشة كانت تلي بنات أخيها، يتامى في حجرها، لهن الحلي فلا تخرج من حليهن الزكاة، وفيه أن عبد الله بن عمر كان يحلي بناته وجواريه الذهب ثم لا يخرج من حليهن الزكاة.\nقال الخطابي: الظاهر من الكتاب (٦) يشهد لقول من أوجبها، والأثر يؤيده، ومن أسقطها ذهب إلى النظر، ومعه طرف من الأثر. والاحتياط أداؤها. ه.\nهذا الخلاف بالنسبة للحلي المباح، فإذا اتخذت المرأة حليا ليس لها اتخاذه - كما إذا اتخذت حلية الرجل، كحلية السيف - فهو محرم، وعليها الزكاة، وكذا الحكم في اتخاذ أواني الذهب والفضة.\n(١) (أن يسوركما) أي أن يلبسكما. (٢) (حق هذا) أي زكاته. (٣) (فتخات) أي خواتم. (٤) (ورق) أي فضة. (٥) يعني لو لم تعذب في النار إلا من أجل عدم زكاته لكفاها. (٦) يشير إلى عموم قول الله تعالى: (والذين يكنزون الذهب والفضة) الآية."
+              },
+              {
+                "heading": "زكاة صداق المرأة",
+                "text": "ذهب أبو حنيفة إلى أن صداق المرأة لا زكاة فيه، إلا إذا قبضته، لأنه بدل عما ليس بمال، فلا تجب فيه الزكاة قبل القبض، كدين الكتابة. ويشترط بعد قبضه أن يبلغ نصابا، ويحول عليه الحول، إلا إذا كان عندها نصاب آخر سوى المهر، فإنها إذا قبضت من الصداق شيئا ضمته إلى النصاب، وزكته بحوله.\nوذهب الشافعي إلى أن المرأة يلزمها زكاة الصداق، إذا حال عليه الحول، ويلزمها الإخراج عن جميعه آخر الحول، وإن كان قبل الدخول ولا يؤثر كونه معرضا للسقوط بالفسخ، بردة أو غيرها، أو نصفه بالطلاق.\nوعند الحنابلة: أن الصداق في الذمة دين للمرأة، حكمه حكم الديون عندهم، فإن كان على ملئ (١) به فالزكاة واجبة فيه، إذا قبضته أدت لما مضى، وإن كان على معسر أو جاحد، فاختيار الخرقي وجوب الزكاة فيه. ولا فرق بين ما قبل الدخول أو بعده. فإن سقط نصفه بطلاق المرأة قبل الدخول، وأخذت النصف، فعليها زكاة ما قبضته، دون ما لم تقبضه. وكذلك لو سقط كل الصداق قبل قبضه، لانفساخ النكاح بأمر من جهتها، فليس عليها زكاته.\n(١) (ملئ) أي غني."
+              },
+              {
+                "heading": "زكاة أجرة الدور المؤجرة",
+                "text": "ذهب أبو حنيفة ومالك، إلى أن المؤجر لا يستحق الأجرة بالعقد، وإنما يستحقها بانقضاء مدة الإجارة. وبناء على هذا، فمن أجر دارا لا تجب عليه زكاة أجرتها حتى يقبضها، ويحول عليها الحول، وتبلغ نصابا.\nوذهبت الحنابلة إلى أن المؤجر يملك الأجرة من حين العقد، وبناء عليه، فإن من أجر داره تجب الزكاة في أجرتها إذا بلغت نصابا وحال عليها الحول، فإن المؤجر يملك التصرف في الأجرة بأنواع التصرفات، وكون الإجارة عرضة للفسخ لا يمنع وجوب الزكاة، كالصداق قبل الدخول، ثم إن كان قد قبض الأجرة أخرج الزكاة منها، وإن كانت دينا فهي كالدين، معجلا كان أو مؤجلا (١).\nوفي المجموع للنووي: وأما إذا أجر داره أو غيرها بأجرة حالة، وقبضها، فيجب عليه زكاتها بلا خلاف.\n(١) أي أنه يؤدي زكاتها حين يقبضها لما مضى من حين العقد إن كان مضى عليها حول أو أكثر."
+              }
+            ],
+            "es": [
+              {
+                "heading": "[Zakat de las joyas]",
+                "text": "Los sabios coinciden en que no hay zakat sobre el diamante, la perla grande, el rubí, la perla, el coral, el crisólito y gemas semejantes, salvo que se tengan para comerciar, en cuyo caso se debe zakat.\nDiscreparon sobre las joyas de la mujer, de oro y plata.\nSostuvieron que se debe zakat sobre ellas Abu Hanifa e Ibn Hazm, si alcanzan el nisab, apoyándose en lo que transmitió ‘Amr ibn Shu‘ayb, de su padre, de su abuelo, que dijo: Vinieron al Profeta (que Dios le bendiga y le dé paz) dos mujeres con brazaletes de oro en las manos, y el Mensajero de Dios (que Dios le bendiga y le dé paz) les dijo: «¿Os gustaría que Dios os pusiera [1] en el Día de la Resurrección brazaletes de fuego?». Dijeron: «No». Dijo: «Entonces pagad el derecho [2] de lo que lleváis en las manos».\nY de Asma’ bint Yazid, que dijo: Entramos mi tía y yo donde el Profeta (que Dios le bendiga y le dé paz) con brazaletes de oro puestos, y nos dijo: «¿Pagáis su zakat?». Dijo: Contestamos: «No». Dijo: «¿No teméis que Dios os ponga brazaletes de fuego? Pagad su zakat». Dijo al-Haytami: Lo transmitió Ahmad y su cadena es hasan.\nY de ‘A’isha, que dijo: Entró a verme el Mensajero de Dios (que Dios le bendiga y le dé paz) y vio en mis manos anillos grandes [3] de plata [4], y me dijo: «¿Qué es esto, ‘A’isha?». Dije: «Los hice para adornarme para ti, Mensajero de Dios». Dijo: «¿Pagas su zakat?». Dije: «No» —o lo que Dios quisiera—. Dijo: «Eso te basta para el Fuego» [5]. Lo transmitieron Abu Dawud, ad-Daraqutni y al-Bayhaqi.\nLos tres imames [Malik, ash-Shafi‘i y Ahmad] sostuvieron que no hay zakat sobre las joyas de la mujer, sea cual sea su cuantía.\nPues al-Bayhaqi transmitió que se preguntó a Yabir ibn ‘Abd Allah por las joyas: ¿se debe zakat sobre ellas? Dijo Yabir: «No». Se le dijo: «¿Y si llegan a mil dinares?». Dijo Yabir: «Más».\nY transmitió al-Bayhaqi: Asma’ bint Abi Bakr adornaba a sus hijas con oro y no pagaba su zakat, unos cincuenta mil.\nY en al-Muwatta’, de ‘Abd ar-Rahman ibn al-Qasim, de su padre: que ‘A’isha tenía a su cargo a las hijas de su hermano, huérfanas bajo su tutela, que tenían joyas, y no sacaba el zakat de sus joyas; y [consta] en él que ‘Abd Allah ibn ‘Umar adornaba a sus hijas y a sus esclavas con oro y no sacaba el zakat de sus joyas.\nDijo al-Jattabi: Lo aparente del Libro [6] respalda lo que dijo quien lo hizo obligatorio, y la transmisión lo apoya; y quien lo anuló se inclinó por el razonamiento y cuenta con parte de la transmisión. Lo prudente es pagarlo. Fin.\nEsta discrepancia se refiere a las joyas lícitas; pero si la mujer se hace joyas que no le está permitido hacerse —como si se hace una ornamentación de hombre, como el adorno de una espada—, es ilícito y debe zakat; y lo mismo vale para el uso de recipientes de oro y plata.\n[1] «An yusawwirakumā»: que os vista. [2] «Haqq hādhā»: su zakat. [3] «Fatakhāt»: anillos. [4] «Wariq»: plata. [5] Quiere decir que si solo fuera castigada en el Fuego por no pagar su zakat, le bastaría. [6] Alude a la generalidad de lo que dijo Dios, el Altísimo: «y quienes atesoran el oro y la plata» [9:34], la aleya."
+              },
+              {
+                "heading": "El zakat de la dote de la mujer",
+                "text": "Abu Hanifa sostuvo que no hay zakat sobre la dote de la mujer, salvo que la haya cobrado, porque es el contravalor de algo que no es un bien, por lo que no se debe zakat sobre ella antes de cobrarla, como la deuda de la manumisión contractual [kitāba]. Y se exige tras cobrarla que alcance el nisab y que transcurra el año, salvo que ella tenga otro nisab además de la dote, pues si cobra algo de la dote, lo añade al nisab y paga su zakat a su vencimiento.\nAsh-Shafi‘i sostuvo que la mujer debe el zakat de la dote cuando transcurre el año sobre ella, y debe sacarlo de toda ella al final del año, aunque sea antes de la consumación; y no afecta que esté expuesta a perderse por anulación [del matrimonio], por apostasía u otra causa, o la mitad por el divorcio.\nSegún los hanbalíes: la dote pendiente es una deuda a favor de la mujer, con el régimen de las deudas entre ellos: si es a cargo de alguien solvente [1], el zakat se debe sobre ella y, cuando la cobre, paga por el pasado; y si es a cargo de un insolvente o negador, la opinión elegida por al-Jiraqi es que se debe zakat sobre ella. Y no hay diferencia entre antes de la consumación o después. Si se pierde la mitad por divorcio de la mujer antes de la consumación y toma la otra mitad, debe el zakat de lo que cobró, no de lo que no cobró. Y lo mismo si se pierde toda la dote antes de cobrarla por anularse el matrimonio por algo de parte de ella: no debe zakat sobre ella.\n[1] «Mali’»: rico."
+              },
+              {
+                "heading": "El zakat del alquiler de las casas arrendadas",
+                "text": "Abu Hanifa y Malik sostuvieron que el arrendador no tiene derecho al alquiler por el contrato, sino que lo adquiere al cumplirse el plazo del arrendamiento. Y sobre esto, quien alquila una casa no debe el zakat de su alquiler hasta que lo cobre, transcurra el año sobre él y alcance el nisab.\nLos hanbalíes sostuvieron que el arrendador posee el alquiler desde el contrato, y en consecuencia quien alquila su casa debe zakat sobre su alquiler si alcanza el nisab y transcurre el año, pues el arrendador posee la facultad de disponer del alquiler de toda clase de formas, y que el arrendamiento esté expuesto a la rescisión no impide que se deba el zakat, como la dote antes de la consumación; y si ha cobrado el alquiler, saca el zakat de él, y si es una deuda, es como la deuda, sea inmediata o a plazo [1].\nY en al-Maymu‘ de an-Nawawi: Si alquila su casa u otra cosa por un alquiler exigible y lo cobra, debe su zakat sin discrepancia.\n[1] Es decir: paga su zakat cuando lo cobre por el pasado desde el contrato, si ha transcurrido sobre él un año o más."
+              }
+            ]
           }
         }
       ]
