@@ -126,6 +126,8 @@ Notas del índice:
 
 - 2026-11-29 (sesión 11, 00:30 UTC): salah, págs. web 120-126 de Shamela (pp. impresas 125-129): 5 temas nuevos en «شروط الصلاة» (سترة العورة وحد عورة الرجل con 7:31 y las dos posturas sobre el muslo; حد عورة المرأة con 24:31; ما يجب وما يستحب de ropa y كشف الرأس; استقبال القبلة con 2:144 y 2:286; متى يسقط الاستقبال con 2:115 y 2:239). Aleyas literales de QuranEnc (spanish_garcia; se citan fragmentos literales, sin la nota al pie). Erratas corregidas de la edición digital: «يوخ»→«يوم», «قس بن شماس»→«قيس», «حبير»→«جبير», «في تاريخ»→«في تاريخه», «عبد الرازق»→«عبد الرزاق», «ما صلاة»→«ما صلى», «أنزل عليه الله قرآن»→«أنزل عليه الليلة قرآن», «وقرأه البخاري»→«وقواه البخاري», hamzas normalizadas. sw.js zad-v150, fiqh_admin.js ?v=20261129a. Dorar/Sunnah.com no consultados. Queda: salah desde p.129 impresa (id 126, [كيفية الصلاة]: hadiz de Abu Malik al-Ash'ari y el del «musi' salatahu»), luego النية، صفة الصلاة..., zakat...
 
+- 2026-11-29 (sesión 12): **en curso (00:40 UTC)** salah desde id 126 (كيفية الصلاة, pp. impresas 129+).
+
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
