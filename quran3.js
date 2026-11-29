@@ -574,7 +574,7 @@
       ayLoad();
     });
   }
-  function ayLbl(on) { var b = $('q3ShPlay'); if (!b) return; b.textContent = on ? (isEs() ? 'Pause' : 'إيقاف مؤقت') : (isEs() ? 'Play' : 'تشغيل'); b.classList.toggle('on', !!on); }
+  function ayLbl(on) { var b = $('q3ShPlay'); if (!b) return; b.textContent = on ? (isEs() ? 'Pause' : 'توقف') : (isEs() ? 'Play' : 'تشغيل'); b.classList.toggle('on', !!on); }
   function ayLoad() {
     if (!ayEl) {
       ayEl = new Audio(); ayEl.preload = 'auto';
