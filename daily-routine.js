@@ -31,6 +31,8 @@
     cat: { azkar: ['الْأَذْكَارُ', 'Azkar'], rosario: ['الْمِسْبَحَةُ', 'Rosario'], adya: ['الْأَدْعِيَةُ', 'Súplicas'], munajat: ['الْمُنَاجَاةُ', 'Munajat'], ruqyah: ['الرُّقْيَةُ', 'Ruqya'], quran: ['الْقُرْآنُ الْكَرِيمُ', 'Corán'], tasbeeh: ['الْمِسْبَحَةُ', 'Misbaha'], custom: ['نَشَاطٌ حُرٌّ', 'Actividad libre'], glosario: ['الْمُعْجَمُ', 'Glosario'], situations: ['حَسَبَ الْحَالَةِ', 'Estado de ánimo'] },
     tpl: { brief: ['مُخْتَصَرٌ', 'Rutina breve'], balanced: ['مُتَوَازِنٌ', 'Rutina equilibrada'], extended: ['مُوَسَّعٌ', 'Rutina ampliada'] },
     defaultName: ['وِرْدِي', 'Mi rutina'], saved: ['تَمَّ الْحِفْظُ', 'Guardado'], todayLbl: ['الْيَوْمُ', 'Hoy'],
+    dayAdapt: ['تَكْيِيفُ الْوِرْدِ مَعَ كُلِّ يَوْمٍ (الْجُمُعَةُ: الْكَهْفُ، وَصِيَامُ الِاثْنَيْنِ وَالْخَمِيسِ…)', 'Adaptar la rutina a cada día (viernes: Al-Kahf; lunes y jueves: ayuno…)'],
+    dayTag: ['مِنْ سُنَنِ الْيَوْمِ', 'Sunna del día'],
     wd: [['ح', 'ن', 'ث', 'ر', 'خ', 'ج', 'س'], ['D', 'L', 'M', 'X', 'J', 'V', 'S']]
   };
   R.t = function (k) {
@@ -84,6 +86,39 @@
   };
   R.templateActs = function (tid) { return pick(R.TEMPLATES[tid].acts); };
 
+
+  /* ── Actividades propias de cada día (no se guardan en la rutina: se añaden solo ese día) ── */
+  function DA(id, ar, es, cat, cid, grp, extra) {
+    var a = A('day_' + id, ar, es, cat, cid, grp, 1); a.day = true;
+    if (extra) for (var k in extra) a[k] = extra[k];
+    return a;
+  }
+  function hijriParts(d) {
+    try {
+      var f = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn', { day: 'numeric', month: 'numeric' }).formatToParts(d), o = {};
+      f.forEach(function (x) { o[x.type] = parseInt(x.value, 10); });
+      return o.day && o.month ? o : null;
+    } catch (e) { return null; }
+  }
+  // Sunnas por día de la semana (0 = domingo … 5 = viernes) y por fecha hijri (días blancos).
+  R.dayActs = function (d) {
+    d = d || new Date();
+    var w = d.getDay(), h = hijriParts(d), out = [];
+    var ramadan = h && h.month === 9, eid = h && ((h.month === 10 && h.day === 1) || (h.month === 12 && h.day >= 10 && h.day <= 13));
+    if (w === 5) {
+      out.push(DA('fri_fajr', 'سُورَةُ السَّجْدَةِ وَالْإِنْسَانِ فِي فَجْرِ الْجُمُعَةِ', 'Suras As-Sayda (32) y Al-Insan (76) en el Fayr del viernes', 'quran', 'sura:32', 'after_fajr'));
+      out.push(DA('fri_ghusl', 'الْغُسْلُ وَالتَّطَيُّبُ وَالتَّبْكِيرُ إِلَى الْجُمُعَةِ', 'Ghusl, perfume y acudir temprano a la oración del viernes', 'custom', null, 'duha'));
+      out.push(DA('fri_kahf', 'قِرَاءَةُ سُورَةِ الْكَهْفِ', 'Leer la sura Al-Kahf (18)', 'quran', 'sura:18', 'duha'));
+      out.push(DA('fri_salawat', 'الْإِكْثَارُ مِنَ الصَّلَاةِ عَلَى النَّبِيِّ ﷺ يَوْمَ الْجُمُعَةِ', 'Bendecir mucho al Profeta ﷺ en el día del viernes', 'tasbeeh', 't7', 'after_dhuhr', { open: true }));
+      out.push(DA('fri_dua', 'الدُّعَاءُ فِي آخِرِ سَاعَةٍ بَعْدَ الْعَصْرِ', 'Súplica en la última hora tras el Asr (hora de respuesta)', 'custom', null, 'after_asr'));
+    }
+    if ((w === 1 || w === 4) && !ramadan && !eid)
+      out.push(DA(w === 1 ? 'mon_fast' : 'thu_fast', w === 1 ? 'صِيَامُ يَوْمِ الِاثْنَيْنِ' : 'صِيَامُ يَوْمِ الْخَمِيسِ', w === 1 ? 'Ayuno del lunes (sunna)' : 'Ayuno del jueves (sunna)', 'custom', null, 'after_fajr'));
+    if (h && !ramadan && !eid && h.day >= 13 && h.day <= 15 && !(w === 1 || w === 4))
+      out.push(DA('white_fast', 'صِيَامُ الْأَيَّامِ الْبِيضِ (١٣ وَ١٤ وَ١٥)', 'Ayuno de los días blancos (13, 14 y 15 del mes lunar)', 'custom', null, 'after_fajr'));
+    return out;
+  };
+
   R.uid = function (p) { return (p || 'u') + '_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
 
   /* ── Enlace con el contenido original ── */
@@ -136,6 +171,8 @@
         };
         setTimeout(jump, 300);
       } else if (a.category === 'quran') {
+        var ms = /^sura:(\d+)$/.exec(a.contentId || '');
+        if (ms && typeof W.showQuran3 === 'function' && typeof W.q3SuraPage === 'function') { W.showQuran3(W.q3SuraPage(parseInt(ms[1], 10))); return; }
         var m = /^page:(\d+)$/.exec(a.contentId || '');
         if (m && typeof openQuranPage === 'function') openQuranPage(parseInt(m[1], 10)); else showQuranView();
       } else if (a.category === 'tasbeeh') { showTasbeeh(); R.focusTasbeeh(a); }

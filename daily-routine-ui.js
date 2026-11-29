@@ -12,7 +12,15 @@
   function es() { return R.isEs(); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function today() { return P.key(new Date()); }
-  function routine() { return S.active(D); }
+  // En el panel del día se suman las sunnas propias de ese día (sin guardarlas en la rutina del usuario).
+  function routine() {
+    var r = S.active(D);
+    if (screen !== 'main' || D.dayAdapt === false || typeof R.dayActs !== 'function') return r;
+    var ex = R.dayActs(new Date()); if (!ex.length) return r;
+    var c = {}; for (var k in r) c[k] = r[k];
+    c.acts = r.acts.concat(ex.filter(function (x) { return !r.acts.some(function (y) { return y.id === x.id; }); }));
+    return c;
+  }
   function reload() { D = S.load(); LOG = S.log(); }
   function persist() { S.save(D); }
   function persistLog() { P.prune(LOG); S.saveLog(LOG); }
@@ -185,7 +193,8 @@
     chk.onclick = function () { reload(); var rr = routine(), kk = today(); P.toggle(LOG, kk, rr, rr.acts.filter(function (x) { return x.id === a.id; })[0] || a); persistLog(); updateRow(row, a, rr, kk); refreshProgress(); };
     row.appendChild(chk);
     var nm = mk('div', 'rt-an', R.actTitle(a));
-    if (a.category !== 'custom') nm.appendChild(mk('small', '', R.STR.cat[a.category] ? R.STR.cat[a.category][es() ? 1 : 0] : ''));
+    if (a.day) nm.appendChild(mk('small', '', '★ ' + t('dayTag')));
+    else if (a.category !== 'custom') nm.appendChild(mk('small', '', R.STR.cat[a.category] ? R.STR.cat[a.category][es() ? 1 : 0] : ''));
     row.appendChild(nm);
     if (a.category !== 'custom') {
       var gb = mk('button', 'rt-go', t('open')); gb.type = 'button';
@@ -213,6 +222,10 @@
   function renderSettings() {
     var r = routine(), e = es();
     view.appendChild(header(t('customize')));
+
+    var da = mk('div', 'rt-card'); var dr = mk('label', 'rt-row'); var dc = mk('input'); dc.type = 'checkbox'; dc.checked = D.dayAdapt !== false;
+    dc.onchange = function () { D.dayAdapt = dc.checked; persist(); R.toast(t('saved')); };
+    dr.appendChild(dc); dr.appendChild(mk('span', '', t('dayAdapt'))); da.appendChild(dr); view.appendChild(da);
 
     // Rutinas
     view.appendChild(mk('div', 'rt-sec', t('routines')));

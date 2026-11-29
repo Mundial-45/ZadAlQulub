@@ -809,6 +809,7 @@
     setTimeout(function () { show(start, true); }, 0);
   }
   window.showQuran3 = function (page) { open(page, true); };
+  window.q3SuraPage = function (n) { var x = Q3S[n - 1]; return x && x.page ? x.page : 1; };
 
   var origHide = window.hideAllViews;
   window.hideAllViews = function () {
