@@ -22,7 +22,7 @@
   var THUMN_ES = ['', 'Octavo 1 del hizb', 'Cuarto del hizb', 'Octavo 3 del hizb', 'Medio hizb', 'Octavo 5 del hizb', 'Tres cuartos del hizb', 'Octavo 7 del hizb'];
   var JUZ_AR = ['الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن', 'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر', 'السادس عشر', 'السابع عشر', 'الثامن عشر', 'التاسع عشر', 'العشرون', 'الحادي والعشرون', 'الثاني والعشرون', 'الثالث والعشرون', 'الرابع والعشرون', 'الخامس والعشرون', 'السادس والعشرون', 'السابع والعشرون', 'الثامن والعشرون', 'التاسع والعشرون', 'الثلاثون'];
   var Q3_SP = [1,2,43,66,92,111,131,154,163,180,192,205,217,223,229,234,247,258,269,276,286,294,304,312,321,328,338,346,356,364,370,373,376,385,391,397,402,409,414,422,431,436,442,448,451,455,459,463,468,470,473,476,479,481,484,487,490,495,498,501,504,506,507,508,510,512,514,517,519,521,523,525,527,528,530,532,534,535,537,538,540,540,541,543,544,545,545,546,547,548,549,549,550,551,551,552,552,553,554,554,555,555,555,556,556,557,557,557,558,558,558,559,559,559], Q3_AY = [7,285,200,175,122,167,206,76,130,109,121,111,44,54,99,128,110,105,99,134,111,76,119,62,77,226,95,88,69,59,33,30,73,54,46,82,182,86,72,84,53,50,89,56,36,34,39,29,18,45,60,47,61,55,77,99,28,21,24,13,14,11,11,18,12,12,31,52,52,44,30,28,18,55,39,31,50,40,45,42,29,19,36,25,22,17,19,26,32,20,15,21,11,8,8,20,5,8,9,11,10,8,3,9,5,5,6,3,6,3,5,4,5,6];
-  var Q3S = (typeof quranSurahs !== 'undefined' ? quranSurahs : []).map(function (s, i) { return { id: s.id, nameAr: s.nameAr, nameEs: s.nameEs, page: Q3_SP[i], ayahs: Q3_AY[i] }; });
+  var Q3S = (typeof quranSurahs !== 'undefined' ? quranSurahs : []).map(function (s, i) { return { id: s.id, nameAr: s.nameAr, nameEs: s.nameEs, page: Q3_SP[i], ayahs: Q3_AY[i], hafs: s.ayahs }; });
   var Q3H = [1,11,19,28,37,45,53,63,70,79,88,97,105,115,124,132,141,150,158,167,175,184,193,201,211,220,229,239,247,257,266,276,286,295,304,314,323,333,343,352,361,372,380,388,398,407,418,426,435,444,455,466,475,484,495,506,514,525,535,545].map(function (p, i) { return { id: i + 1, page: p }; });
   function hizbOf(p) { var h = 1; for (var i = 0; i < Q3H.length; i++) { if (Q3H[i].page <= p) h = Q3H[i].id; else break; } return h; }
 
@@ -128,6 +128,7 @@
       '#q3Sheet{direction:ltr}#q3Sheet .sh-b{text-align:left;overflow:auto;padding:.5rem .1rem;font-size:1.02rem;line-height:1.65;white-space:pre-wrap;-webkit-user-select:text;user-select:text}#q3Sheet .sh-b.ar{direction:rtl;font-size:1.15rem;text-align:right}' +
       '#q3Sheet .sh-f{margin-top:.6rem;padding-top:.4rem;border-top:1px dashed rgba(184,134,43,.5);font-size:.82rem;line-height:1.5;opacity:.85}' +
       '#q3Sheet .sh-c{font-size:.68rem;opacity:.65;padding-top:.3rem;text-align:center}' +
+      '#q3Sheet .sh-p{display:flex;gap:.5rem;direction:ltr;padding:.45rem 0 .1rem}#q3Sheet .sh-p button{flex:1;height:2.4rem;border:1px solid #b8862b;border-radius:1.2rem;background:rgba(184,134,43,.15);color:#5b3a12;font-weight:800;font-size:.95rem;cursor:pointer;font-family:inherit}#q3Sheet .sh-p button.on{background:#d97706;color:#fff;border-color:#d97706}' +
       '#q3Rail{position:fixed;top:0;bottom:0;right:0;width:4.2rem;max-width:24vw;z-index:61;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:transparent;pointer-events:none;transform:translateX(110%);transition:transform .2s;direction:ltr}' +
       '#q3Rail.open{transform:none}' +
       '#q3Rail #q3RPlay .ic{color:#047857}#q3Aud{position:fixed;left:50%;bottom:.7rem;transform:translateX(-50%);z-index:56;display:none;align-items:center;gap:.15rem;direction:ltr;max-width:calc(100% - 1rem);box-sizing:border-box;height:2.9rem;padding:0 .4rem 0 .9rem;background:rgba(255,248,230,.96);border:1px solid #c9a35a;border-radius:1.5rem;box-shadow:0 2px 10px rgba(0,0,0,.35);color:#5b3a12;font-family:"Amiri Quran","Amiri",serif;font-size:.95rem;white-space:nowrap}#q3Aud.on{display:flex}#q3Aud.nt{background:rgba(25,25,25,.94);border-color:#8a6d2f;color:#ffd54f}#q3Aud.nt button{color:#ffd54f}#q3Aud button{background:transparent;border:0;color:#5b3a12;font-size:1.15rem;width:2.3rem;height:2.3rem;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}#q3Aud span{overflow:hidden;text-overflow:ellipsis;margin-right:.3rem;max-width:11rem}' +
@@ -150,7 +151,7 @@
       '</div>' +
       '<div id="q3Info" class="hid"><b id="q3InfoS"></b><i>·</i><span id="q3InfoH"></span></div>' +
       '<div id="q3Zoom"><button type="button" id="q3ZMinus" aria-label="A-">A-</button><button type="button" id="q3ZPlus" aria-label="A+">A+</button><button type="button" id="q3ZNight" aria-label="night" style="font-size:1.15rem">🌙</button></div>' +
-      '<div id="q3Sheet"><div class="sh-h"><span id="q3ShT"></span><button type="button" class="sh-x" id="q3ShX">✕</button></div><div class="sh-b" id="q3ShB"></div><div class="sh-c" id="q3ShC"></div></div>' +
+      '<div id="q3Sheet"><div class="sh-h"><span id="q3ShT"></span><button type="button" class="sh-x" id="q3ShX">✕</button></div><div class="sh-p" id="q3ShP" style="display:none"><button type="button" id="q3ShRep"></button><button type="button" id="q3ShPlay"></button><button type="button" id="q3ShStop"></button></div><div class="sh-b" id="q3ShB"></div><div class="sh-c" id="q3ShC"></div></div>' +
       '<div id="q3Rail">' +
         '<button type="button" id="q3RClose" aria-label="close"><span class="ic">✕</span></button>' +
         '<button type="button" data-rt="s"></button>' +
@@ -193,7 +194,7 @@
     for (var ti = 0; ti < tabs.length; ti++) {
       tabs[ti].onclick = function () { tab = this.getAttribute('data-t'); renderResults(); };
     }
-    $('q3Home').onclick = function () { audStop(); goHome(); };
+    $('q3Home').onclick = function () { audStop(); ayStop(); goHome(); };
     var rbs = v.querySelectorAll('#q3Rail [data-rt]');
     for (var ri = 0; ri < rbs.length; ri++) {
       rbs[ri].onclick = function () {
@@ -211,7 +212,7 @@
     $('q3RClose').onclick = function () { drawer(false); };
     $('q3RBg').onclick = function (e) { e.stopPropagation(); bgPop(); };
     $('q3ZNight').onclick = function () { set(K_NIGHT, get(K_NIGHT) === '1' ? '0' : '1'); applyView(); };
-    $('q3RHome').onclick = function () { audStop(); drawer(false); goHome(); };
+    $('q3RHome').onclick = function () { audStop(); ayStop(); drawer(false); goHome(); };
     $('q3Close').onclick = function () { drawer(false); };
     $('q3GoPage').onclick = function () {
       var n = parseInt($('q3PageIn').value, 10);
@@ -228,6 +229,9 @@
     $('q3ZPlus').onclick = function () { setZoom(zoomLevel() + 0.25, true); };
     $('q3ZMinus').onclick = function () { setZoom(zoomLevel() - 0.25, true); };
     $('q3ShX').onclick = function () { sheet(false); };
+    $('q3ShRep').onclick = function () { ayRep = !ayRep; if (ayEl) ayEl.loop = ayRep; $('q3ShRep').classList.toggle('on', ayRep); };
+    $('q3ShPlay').onclick = ayPlay;
+    $('q3ShStop').onclick = ayStop;
     setupLongPress(); setTimeout(ayasReady, 1500);
     $('q3Pages').addEventListener('contextmenu', function (e) { e.preventDefault(); });
     $('q3Pages').addEventListener('click', function () {
@@ -249,7 +253,7 @@
   function showInfo() {
     var es = trEs(), B = $('q3ShB');
     $('q3Sheet').style.direction = es ? 'ltr' : 'rtl';
-    $('q3ShT').textContent = es ? 'Información' : 'معلومات';
+    $('q3ShT').textContent = es ? 'Información' : 'معلومات'; $('q3ShP').style.display = 'none'; ayStop();
     B.className = 'sh-b' + (es ? '' : ' ar'); B.scrollTop = 0;
     B.textContent = es
       ? 'Mantén pulsada una ayah para ver su traducción (ES) o su tafsir (AR).\n\nLa traducción de Muhammad Isa García sigue la numeración de Hafs, mientras que este Mushaf es de Warsh. Por eso algunas ayahs no coinciden en número: en esos casos se muestran juntas las ayas Hafs que corresponden a cada aya Warsh. El significado (ma\'na) sí coincide.\n\nEl tafsir en árabe es «al-Mujtasar fi Tafsir al-Qur\'an al-Karim», del Markaz Tafsir.\n\nPáginas del Mushaf: Mushaf de Medina, riwaya Warsh \'an Nafi\', del Complejo del Rey Fahd para la impresión del Noble Corán (Medina). Las páginas proceden de su edición oficial en PDF; solo se recortaron y comprimieron para la app, sin modificar el texto.'
@@ -257,7 +261,7 @@
     $('q3ShC').textContent = 'QuranEnc.com'; sheet(true);
   }
   function syncLang() { var b = $('q3RLang'); if (b) b.textContent = trEs() ? 'ES' : 'AR'; }
-  function sheet(open) { var e = $('q3Sheet'); if (e) e.classList.toggle('open', !!open); }
+  function sheet(open) { var e = $('q3Sheet'); if (e) e.classList.toggle('open', !!open); if (!open) ayStop(); }
   function ayaAtPoint(page, y, x) {
     if (!flat) { flat = []; window.Q3_AYAS.forEach(function (su, si) { su.forEach(function (v, ai) { flat.push([Math.floor(v / 1000000), Math.floor(v / 1000) % 1000, v % 1000, si, ai]); }); }); }
     for (var i = 0; i < flat.length; i++) {
@@ -281,6 +285,10 @@
     var prev = idx > 0 ? window.Q3_AYAS[flat[idx - 1][3]][flat[idx - 1][4]] : 0;
     glow(bx, window.Q3_AYAS[f[3]][f[4]]);
     var T = $('q3ShT'), B = $('q3ShB'), C = $('q3ShC');
+    ayStop(); aySi = f[3]; ayN = f[4] + 1;
+    var P = $('q3ShP'); P.style.display = 'flex';
+    $('q3ShRep').textContent = es ? 'Repetir' : 'إعادة'; $('q3ShPlay').textContent = es ? 'Play' : 'تشغيل'; $('q3ShStop').textContent = es ? 'Stop' : 'إيقاف';
+    $('q3ShRep').classList.toggle('on', ayRep);
     T.textContent = title; B.className = 'sh-b' + (es ? '' : ' ar'); $('q3Sheet').style.direction = es ? 'ltr' : 'rtl'; B.textContent = '…'; B.scrollTop = 0; C.textContent = ''; sheet(true);
     loadTr(function (data) {
       var rec = data && data[f[3]] && data[f[3]][f[4]];
@@ -497,10 +505,11 @@
   function audUrl(si, ay) { return AUD_BASE + pad3(si + 1) + pad3(ay) + '.mp3'; }
   function audLabel() {
     var su = Q3S[audSi]; if (!su) return;
-    $('q3AudT').textContent = (isEs() ? su.nameEs : su.nameAr) + ' ' + audAy + '/' + su.ayahs;
+    $('q3AudT').textContent = (isEs() ? su.nameEs : su.nameAr) + ' ' + audAy + '/' + su.hafs;
   }
+  // OJO: EveryAyah numera como Hafs (6236 aleyas); el Mushaf Warsh tiene 6214. Sura completa: se recorren los ficheros Hafs.
   function audPlaySura(si) {
-    if (!Q3S[si]) return;
+    if (!Q3S[si]) return; ayStop();
     audSi = si; audAy = 1; audTry = 0;
     if (!audEl) {
       audEl = new Audio(); audEl.preload = 'auto';
@@ -521,7 +530,7 @@
   function audGo(d) {
     if (audSi < 0 || !audEl) return;
     var n = audAy + d, su = Q3S[audSi];
-    if (n > su.ayahs) { audStop(); return; }
+    if (n > su.hafs) { audStop(); return; }
     if (n < 1) n = 1;
     audAy = n; audLoad();
   }
@@ -529,6 +538,30 @@
   function audStop() {
     if (audEl) { audEl.onended = null; audEl.onerror = null; audEl.pause(); audEl.removeAttribute('src'); audEl = null; }
     audSi = -1; var a = $('q3Aud'); if (a) a.classList.remove('on');
+  }
+
+  // Lector de una aleya en la hoja inferior: Repetir (bucle), Play, Stop.
+  var ayEl = null, aySi = -1, ayN = 0, ayRep = false;
+  function ayPlay() {
+    if (aySi < 0) return;
+    var sr = Q3S[aySi];
+    if (sr && sr.hafs !== sr.ayahs) { toast(isEs() ? 'Esta sura tiene numeración distinta (Warsh/Hafs): audio por aleya aún no disponible. Usa Escuchar sura.' : 'ترقيم هذه السورة يختلف بين ورش وحفص: الصوت لكل آية غير متاح بعد'); return; }
+    audStop();
+    var u = audUrl(aySi, ayN);
+    if (!ayEl) {
+      ayEl = new Audio(); ayEl.preload = 'auto';
+      ayEl.onerror = function () { toast(isEs() ? 'No se pudo cargar el audio (¿sin conexión?)' : 'تعذّر تحميل الصوت'); ayStop(); };
+      ayEl.onplay = function () { var b = $('q3ShPlay'); if (b) b.classList.add('on'); };
+      ayEl.onpause = function () { var b = $('q3ShPlay'); if (b) b.classList.remove('on'); };
+    }
+    ayEl.loop = ayRep;
+    if (ayEl.getAttribute('data-u') !== u) { ayEl.setAttribute('data-u', u); ayEl.src = u; }
+    else if (ayEl.ended) ayEl.currentTime = 0;
+    var p = ayEl.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function ayStop() {
+    if (ayEl) { ayEl.onerror = null; ayEl.pause(); ayEl.removeAttribute('src'); ayEl.removeAttribute('data-u'); ayEl = null; }
+    var b = $('q3ShPlay'); if (b) b.classList.remove('on');
   }
   var infoRaf = 0;
   function infoSoon() { if (infoRaf) return; infoRaf = requestAnimationFrame(function () { infoRaf = 0; try { updateInfo(); } catch (e) {} }); }
