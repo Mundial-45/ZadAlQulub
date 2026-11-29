@@ -4173,6 +4173,175 @@ window.FiqhBooks.salah = {
       }
     }
   ]
+},
+{
+  "id": "adhar-section",
+  "title": {
+    "ar": "صلاة المريض والخوف",
+    "es": "La oración del enfermo y del temor"
+  },
+  "intro": {
+    "ar": "صلاة المريض وصلاة الخوف وما يتعلق بهما.",
+    "es": "La oración del enfermo, la oración del temor y lo relacionado con ellas."
+  },
+  "topics": [
+    {
+      "id": "salat-mareed",
+      "title": {
+        "ar": "صلاة المريض",
+        "es": "La oración del enfermo"
+      },
+      "summary": {
+        "ar": "من لم يستطع القيام لمرض ونحوه صلى قاعدا، ثم على جنبه، ثم مستلقيا.",
+        "es": "Quien no puede estar de pie por enfermedad u otra causa reza sentado, luego de costado y luego tumbado de espaldas."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "صلاة المريض",
+            "text": "[صلاة المريض]\nمن حصل له عذر من مرض ونحوه لا يستطيع معه القيام في الفرض يجوز أن يصلي قاعدا، فإن لم يستطع القعود صلى على جنبه يومئ بالركوع والسجود ويجعل سجوده أخفض من ركوعه. لقول الله عز وجل: ﴿فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا﴾ [النساء: 103].\nوعن عمران بن حصين قال: كانت بي بواسير فسألت النبي صلى الله عليه وسلم عن الصلاة؟ فقال: (صل قائما فإن لم تستطع فقاعدا، فإن لم تستطع فعلى جنبك) رواه الجماعة إلا مسلما، وزاد النسائي: (فإن لم تستطع فمستلقيا) ﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ﴾ [البقرة: 286].\nوعن جابر قال: عاد النبي صلى الله عليه وسلم مريضا فرآه يصلي على وسادة فرمى بها وقال: (صل على الأرض إن استطعت، وإلا فأومئ إيماء واجعل سجودك أخفض من ركوعك) رواه البيهقي وصحح أبو حاتم وقفه.\nوالمعتبر في عدم الاستطاعة هو المشقة أو خوف زيادة المرض أو بطئه أو خوف دوران الرأس.\nوصفة الجلوس الذي هو بدل القيام أن يجلس متربعا. فعن عائشة قالت: رأيت النبي صلى الله عليه وسلم يصلي متربعا. رواه النسائي وصححه الحاكم. ويجوز أن يجلس كجلوس التشهد."
+          },
+          {
+            "heading": "صفة صلاة من عجز عن القيام والقعود",
+            "text": "وأما صفة صلاة من عجز عن القيام والقعود فقيل: يصلي على جنبه، فإن لم يستطع صلى مستلقيا ورجلاه إلى القبلة على قدر طاقته، واختار هذا ابن المنذر. وورد في ذلك حديث ضعيف عن علي عن النبي صلى الله عليه وسلم قال: (يصلي المريض قائما إن استطاع، فإن لم يستطع صلى قاعدا، فإن لم يستطع أن يسجد أومأ برأسه وجعل سجوده أخفض من ركوعه، فإن لم يستطع أن يصلي قاعدا صلى على جنبه الأيمن مستقبل القبلة، فإن لم يستطع أن يصلي على جنبه الأيمن صلى مستلقيا رجلاه مما يلي القبلة) رواه الدارقطني.\nوقال قوم: يصلي كيفما تيسر له. وظاهر الأحاديث أنه إذا تعذر الإيماء من المستلقي لم يجب عليه شيء بعد ذلك."
+          }
+        ],
+        "es": [
+          {
+            "heading": "La oración del enfermo",
+            "text": "[La oración del enfermo]\nA quien le sobrevenga una excusa, por enfermedad o similar, que le impida estar de pie en la oración obligatoria, le es lícito rezar sentado; y si no puede sentarse, reza de costado, haciendo señas para la inclinación y la prosternación, y haciendo su prosternación más baja que su inclinación. Por la palabra de Dios, Poderoso y Majestuoso: «recuerden a Dios de pie, sentados o recostados.» (4:103)\nY de ‘Imran ibn Husayn, que dijo: «Tenía almorranas y pregunté al Profeta, la paz y las bendiciones de Dios sean con él, sobre la oración. Dijo: “Reza de pie; si no puedes, sentado; si no puedes, de costado”». Lo relató al-Yama‘a salvo Muslim, y an-Nasa’i añadió: «Si no puedes, entonces tumbado de espaldas». «Dios no exige a nadie por encima de sus posibilidades» (2:286)\nY de Yabir, que dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, visitó a un enfermo, lo vio rezar sobre una almohada y la apartó, y dijo: “Reza sobre el suelo si puedes; y si no, haz una seña y haz tu prosternación más baja que tu inclinación”». Lo relató al-Bayhaqi, y Abu Hatim declaró correcto que se detiene en el compañero (mawquf).\nLo que cuenta como falta de capacidad es la dificultad, o el temor de que aumente la enfermedad o se retrase la curación, o el temor del mareo.\nY la forma de sentarse en lugar de estar de pie es sentarse con las piernas cruzadas. De ‘A’isha, que dijo: «Vi al Profeta, la paz y las bendiciones de Dios sean con él, rezar con las piernas cruzadas». Lo relató an-Nasa’i y al-Hakim lo declaró sahih. Y se permite sentarse como en el tashahhud."
+          },
+          {
+            "heading": "La forma de rezar de quien no puede estar de pie ni sentarse",
+            "text": "En cuanto a la forma de rezar de quien no puede estar de pie ni sentarse: se dijo que reza de costado; y si no puede, reza tumbado de espaldas con los pies hacia la qibla, según su capacidad; y esto lo escogió Ibn al-Mundhir. Sobre ello se transmitió un hadiz débil de ‘Ali, del Profeta, la paz y las bendiciones de Dios sean con él,, que dijo: «El enfermo reza de pie si puede; si no puede, reza sentado; si no puede prosternarse, hace una seña con la cabeza y hace su prosternación más baja que su inclinación; si no puede rezar sentado, reza sobre su costado derecho mirando a la qibla; y si no puede rezar sobre su costado derecho, reza tumbado de espaldas con los pies hacia la qibla». Lo relató ad-Daraqutni.\nY dijo un grupo: reza como le resulte fácil. Y lo aparente de los hadices es que si al tumbado de espaldas le resulta imposible la seña, ya no le es obligatorio nada después de eso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "salat-khawf-1-3",
+      "title": {
+        "ar": "صلاة الخوف (١-٣)",
+        "es": "La oración del temor (1-3)"
+      },
+      "summary": {
+        "ar": "مشروعية صلاة الخوف بالإجماع وصفاتها الأولى: الركعة لكل طائفة مع القضاء، وركعتان لكل طائفة.",
+        "es": "La legitimidad de la oración del temor por consenso y sus primeras formas: una rak‘a con cada grupo y recuperación, y dos rak‘as con cada grupo."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "مشروعية صلاة الخوف",
+            "text": "[صلاة الخوف]\nاتفق العلماء على مشروعية صلاة الخوف (١) لقول الله تعالى: ﴿وَإِذَا كُنتَ فِيهِمۡ فَأَقَمۡتَ لَهُمُ ٱلصَّلَوٰةَ فَلۡتَقُمۡ طَآئِفَةٞ مِّنۡهُم مَّعَكَ وَلۡيَأۡخُذُوٓاْ أَسۡلِحَتَهُمۡۖ فَإِذَا سَجَدُواْ فَلۡيَكُونُواْ مِن وَرَآئِكُمۡ وَلۡتَأۡتِ طَآئِفَةٌ أُخۡرَىٰ لَمۡ يُصَلُّواْ فَلۡيُصَلُّواْ مَعَكَ وَلۡيَأۡخُذُواْ حِذۡرَهُمۡ وَأَسۡلِحَتَهُمۡۗ وَدَّ ٱلَّذِينَ كَفَرُواْ لَوۡ تَغۡفُلُونَ عَنۡ أَسۡلِحَتِكُمۡ وَأَمۡتِعَتِكُمۡ فَيَمِيلُونَ عَلَيۡكُم مَّيۡلَةٗ وَٰحِدَةٗۚ وَلَا جُنَاحَ عَلَيۡكُمۡ إِن كَانَ بِكُمۡ أَذٗى مِّن مَّطَرٍ أَوۡ كُنتُم مَّرۡضَىٰٓ أَن تَضَعُوٓاْ أَسۡلِحَتَكُمۡۖ وَخُذُواْ حِذۡرَكُمۡۗ إِنَّ ٱللَّهَ أَعَدَّ لِلۡكَٰفِرِينَ عَذَابٗا مُّهِينٗا﴾ [النساء: 102] (٢)\nقال الإمام أحمد: ثبت في صلاة الخوف ستة أحاديث أو سبعة أيها فعل المرء جاز. وقال ابن القيم: أصولها ست صفات وأبلغها بعضهم أكثر. وهؤلاء كلما رأوا اختلاف الرواة في قصة جعلوا ذلك وجها فصارت سبعة عشر. لكن يمكن أن تتداخل أفعال النبي صلى الله عليه وسلم وإنما هو من اختلاف الرواة. قال الحافظ: وهذا هو المعتمد. وإليك بيانها:\n(١) سواء كان الخوف من عدو أو حريق أو نحوهما، وسواء كانت في الحضر أو السفر.\n(٢) الجمهور على أن حمل السلاح أثناء الصلاة مستحب، وقال بعضهم بالوجوب."
+          },
+          {
+            "heading": "الصفة الأولى: ركعة لكل طائفة مع إتمام كل طائفة لنفسها",
+            "text": "١ - أن يكون العدو في غير جهة القبلة فيصلي الإمام في الثنائية بطائفة ركعة ثم ينتظر حتى يتموا لأنفسهم ركعة ويذهبوا فيقوموا وجاه العدو ثم تأتي الطائفة الأخرى فيصلون معه الركعة الثانية ثم ينتظر حتى يتموا لأنفسهم ركعة ويسلم بهم.\nفعن صالح بن خوات عن سهل بن أبي حثمة أن طائفة صفت مع النبي صلى الله عليه وسلم وطائفة وجاه العدو فصلى بالتي معه ركعة ثم ثبت قائما فأتموا لأنفسهم ثم انصرفوا وجاه العدو وجاءت الطائفة الأخرى فصلى بهم الركعة التي بقيت من صلاته ثم ثبت جالسا فأتموا لأنفسهم ثم سلم بهم. رواه جماعة إلا ابن ماجه."
+          },
+          {
+            "heading": "الصفة الثانية: ركعة لكل طائفة ثم القضاء",
+            "text": "٢ - أن يكون العدو في غير جهة القبلة فيصلي الإمام بطائفة (١) من الجيش ركعة والطائفة الأخرى تجاه العدو ثم تنصرف الطائفة التي صلت معه الركعة وتقوم تجاه العدو وتأتي الطائفة الأخرى فتصلي معه ركعة ثم تقضي كل طائفة لنفسها ركعة، فعن ابن عمر قال: صلى رسول الله صلى الله عليه وسلم بإحدى الطائفتين ركعة والطائفة الأخرى مواجهة للعدو ثم انصرفوا وقاموا في مقام أصحابهم مقبلين على العدو وجاء أولئك ثم صلى بهم النبي صلى الله عليه وسلم ركعة ثم سلم ثم قضى هؤلاء ركعة وهؤلاء ركعة. رواه أحمد والشيخان.\nوالظاهر أن الطائفة الثانية تتم بعد سلام الإمام من غير أن تقطع صلاتها بالحراسة فتكون ركعتاها متصلتين وأن الأولى لا تصلي الركعة الثانية إلا بعد أن تنصرف الطائفة الثانية من صلاتها إلى مواجهة العدو، فعن ابن مسعود قال: ثم سلم وقام هؤلاء (٢) فصلوا لأنفسهم ركعة ثم سلموا.\n(١) قال في الفتح: والطائفة تطلق على القليل والكثير حتى على الواحد، فلو كانوا ثلاثة ووقع لهم الخوف جاز لأحدهم أن يصلي بواحد ويحرس بواحد ثم يصلي الآخر وهو أقل ما يتصور في صلاة الخوف جماعة.\n(٢) الطائفة الثانية."
+          },
+          {
+            "heading": "الصفة الثالثة: ركعتان لكل طائفة",
+            "text": "٣ - أن يصلي الإمام بكل طائفة ركعتين فتكون الركعتان الأوليان له فرضا والركعتان الأخريان له نفلا. واقتداء المفترض بالمتنفل جائز، فعن جابر أنه صلى الله عليه وسلم صلى بطائفة من أصحابه ركعتين ثم صلى بآخرين ركعتين ثم سلم. رواه الشافعي والنسائي.\nوفي رواية لأحمد وأبي داود والنسائي قال: صلى بنا النبي صلى الله عليه وسلم صلاة الخوف فصلى ببعض أصحابه ركعتين ثم سلم ثم تأخروا وجاء الآخرون فكانوا في مقامهم فصلى بهم ركعتين ثم سلم فصار للنبي صلى الله عليه وسلم أربع ركعات وللقوم ركعتان ركعتان.\nوفي رواية أحمد والشيخين عنه قال: كنا مع النبي صلى الله عليه وسلم بذات الرقاع وأقيمت الصلاة فصلى بطائفة ركعتين ثم تأخروا وصلى بالطائفة الأخرى ركعتين فكان للنبي صلى الله عليه وسلم أربع وللقوم ركعتان."
+          }
+        ],
+        "es": [
+          {
+            "heading": "La legitimidad de la oración del temor",
+            "text": "[La oración del temor]\nLos sabios están de acuerdo en la legitimidad de la oración del temor (1), por la palabra de Dios, Altísimo: «Cuando estés con ellos [¡Oh, Mujámmad! en el campo de batalla] y establezcas la oración, que un grupo permanezca de pie contigo tomando las armas. Cuando hagan la prosternación, que ellos se pongan detrás; luego el grupo que aún no haya orado se adelante y ore contigo, tomando precauciones y portando sus armas. Los [enemigos] que niegan la verdad desean que descuiden sus armas para atacarlos sorpresivamente. No cometen falta alguna si la lluvia los molesta o están enfermos y dejan las armas [mientras rezan], pero tomen precauciones. Dios ha reservado un castigo denigrante para los que niegan la verdad.» (4:102) (2)\nDijo el imam Ahmad: Seis o siete hadices están establecidos sobre la oración del temor; de cualquiera de ellos que haga uno, es válido. Y dijo Ibn al-Qayyim: sus fundamentos son seis formas, y algunos las elevaron a más; y esos, cada vez que veían una discrepancia de los transmisores en un episodio, la tomaban como una forma distinta, y así llegaron a diecisiete. Pero es posible que los actos del Profeta, la paz y las bendiciones de Dios sean con él, se hayan solapado y que sea solo una discrepancia entre los transmisores. Dijo al-Hafiz [Ibn Hayar]: y esto es lo fiable. Y aquí van explicadas:\n(1) Sea el temor a un enemigo, a un incendio o algo semejante, y sea en residencia o en viaje.\n(2) La mayoría opina que llevar el arma durante la oración es recomendable; y algunos dijeron que es obligatorio."
+          },
+          {
+            "heading": "Primera forma: una rak‘a con cada grupo y cada uno completa por su cuenta",
+            "text": "1 - Que el enemigo no esté en dirección de la qibla: el imam, en la oración de dos rak‘as, reza una rak‘a con un grupo y luego espera hasta que completen por su cuenta una rak‘a y se vayan a ponerse frente al enemigo; luego viene el otro grupo y reza con él la segunda rak‘a, y luego espera hasta que completen por su cuenta una rak‘a y da el saludo con ellos.\nDe Salih ibn Jawwat, de Sahl ibn Abi Hathma: que un grupo se alineó con el Profeta, la paz y las bendiciones de Dios sean con él, y otro grupo [se puso] frente al enemigo; rezó con los que estaban con él una rak‘a y luego se mantuvo de pie y ellos completaron por su cuenta y se marcharon frente al enemigo; vino el otro grupo y rezó con ellos la rak‘a que le quedaba de su oración, y luego se mantuvo sentado y ellos completaron por su cuenta, y luego dio el saludo con ellos. Lo relató un grupo salvo Ibn Maya."
+          },
+          {
+            "heading": "Segunda forma: una rak‘a con cada grupo y luego la recuperación",
+            "text": "2 - Que el enemigo no esté en dirección de la qibla: el imam reza con un grupo (1) del ejército una rak‘a mientras el otro grupo está frente al enemigo; luego se retira el grupo que rezó con él la rak‘a y se pone frente al enemigo, y viene el otro grupo y reza con él una rak‘a; luego cada grupo recupera por su cuenta una rak‘a. De Ibn ‘Umar, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezó con uno de los dos grupos una rak‘a mientras el otro grupo estaba frente al enemigo; luego se retiraron y ocuparon el lugar de sus compañeros, de cara al enemigo, y vinieron aquellos, y el Profeta, la paz y las bendiciones de Dios sean con él, rezó con ellos una rak‘a y luego dio el saludo; luego estos recuperaron una rak‘a y aquellos una rak‘a». Lo relataron Ahmad y los dos Shaij.\nLo aparente es que el segundo grupo completa tras el saludo del imam sin cortar su oración para hacer guardia, de modo que sus dos rak‘as son seguidas, y que el primero no reza la segunda rak‘a hasta que el segundo grupo se retira de su oración para encararse con el enemigo. De Ibn Mas‘ud, que dijo: «Luego dio el saludo y estos (2) se levantaron y rezaron por su cuenta una rak‘a y luego saludaron».\n(1) Dijo [Ibn Hayar] en al-Fath: el término «grupo» (ta’ifa) se aplica a pocos y a muchos, incluso a uno solo; si fueran tres y les sobreviniera el temor, sería lícito que uno rezara con uno y vigilara con otro y luego rezara el otro; y es lo mínimo que cabe imaginar de una oración del temor en congregación.\n(2) El segundo grupo."
+          },
+          {
+            "heading": "Tercera forma: dos rak‘as con cada grupo",
+            "text": "3 - Que el imam rece con cada grupo dos rak‘as; las dos primeras son obligatorias para él y las dos últimas voluntarias. Y es lícito que quien hace una obligatoria siga a quien hace una voluntaria. De Yabir: que él, la paz y las bendiciones de Dios sean con él, rezó con un grupo de sus compañeros dos rak‘as, luego rezó con otros dos rak‘as y luego dio el saludo. Lo relataron ash-Shafi‘i y an-Nasa’i.\nY en una versión de Ahmad, Abu Dawud y an-Nasa’i dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, nos dirigió la oración del temor: rezó con algunos de sus compañeros dos rak‘as y dio el saludo; luego se retiraron y vinieron los otros, que se pusieron en su lugar, y rezó con ellos dos rak‘as y luego dio el saludo; así para el Profeta, la paz y las bendiciones de Dios sean con él, fueron cuatro rak‘as y para la gente dos rak‘as cada grupo».\nY en una versión de Ahmad y los dos Shaij, de él [Yabir], dijo: «Estábamos con el Profeta, la paz y las bendiciones de Dios sean con él, en Dhat ar-Riqa‘ y se pronunció la iqama; rezó con un grupo dos rak‘as, luego se retiraron, y rezó con el otro grupo dos rak‘as; así para el Profeta, la paz y las bendiciones de Dios sean con él, fueron cuatro y para la gente dos»."
+          }
+        ]
+      }
+    },
+    {
+      "id": "salat-khawf-4-6",
+      "title": {
+        "ar": "صلاة الخوف (٤-٦)",
+        "es": "La oración del temor (4-6)"
+      },
+      "summary": {
+        "ar": "الصفات الرابعة والخامسة والسادسة لصلاة الخوف: العدو في جهة القبلة، دخول الطائفتين مع الإمام، وركعة لكل طائفة.",
+        "es": "Las formas cuarta, quinta y sexta de la oración del temor: el enemigo en dirección de la qibla, las dos tropas entran con el imam, y una rak‘a por grupo."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الصفة الرابعة: العدو في جهة القبلة",
+            "text": "٤ - أن يكون العدو في جهة القبلة فيصلي الإمام بالطائفتين جميعا مع اشتراكهم في الحراسة ومتابعتهم له في جميع أركان الصلاة إلى السجود فتسجد معه طائفة وتنتظر الأخرى حتى تفرغ الطائفة الأولى ثم تسجد، وإذا فرغوا من الركعة الأولى تقدمت الطائفة المتأخرة مكان الطائفة المتقدمة وتأخرت المتقدمة.\nفعن جابر قال: (شهدت مع رسول الله صلى الله عليه وسلم صلاة الخوف فصففنا صفين خلفه، والعدو بيننا وبين القبلة، فكبر النبي صلى الله عليه وسلم فكبرنا جميعا ثم ركع وركعنا جميعا ثم رفع رأسه من الركوع ورفعنا جميعا ثم انحدر بالسجود والصف الذي يليه وقام الصف الآخر في نحر العدو، فلما قضى النبي صلى الله عليه وسلم السجود والصف الذي يليه انحدر الصف المؤخر بالسجود وقاموا، ثم تقدم الصف المؤخر وتأخر الصف المقدم، ثم ركع النبي صلى الله عليه وسلم وركعنا جميعا ثم رفع رأسه ورفعنا جميعا ثم انحدر بالسجود والصف الذي كان مؤخرا في الركعة الأولى وقام الصف المؤخر في نحر العدو، فلما قضى النبي صلى الله عليه وسلم [...] وسلمنا جميعا) رواه أحمد ومسلم والنسائي وابن ماجه والبيهقي."
+          },
+          {
+            "heading": "الصفة الخامسة: دخول الطائفتين مع الإمام",
+            "text": "٥ - أن تدخل الطائفتان مع الإمام في الصلاة جميعا، ثم تقوم إحدى الطائفتين بإزاء العدو وتصلي معه إحدى الطائفتين ركعة ثم يذهبون فيقومون في وجاه العدو، ثم تأتي الطائفة الأخرى فتصلي لنفسها ركعة والإمام قائم ثم يصلي بهم الركعة الثانية، ثم تأتي الطائفة القائمة في وجاه العدو فيصلون لأنفسهم ركعة والإمام والطائفة الثانية قاعدون ثم يسلم الإمام ويسلمون جميعا.\nفعن أبي هريرة قال: (صليت مع رسول الله صلى الله عليه وسلم صلاة الخوف عام غزوة نجد فقام إلى صلاة العصر فقامت معه طائفة، وطائفة أخرى مقابل العدو وظهورهم إلى القبلة، فكبر فكبروا جميعا - الذين معه والذين مقابل العدو - ثم ركع ركعة واحدة وركعت الطائفة التي معه ثم سجد فسجدت الطائفة التي تليه والآخرون قيام مقابل العدو ثم قام وقامت الطائفة التي معه فذهبوا إلى العدو فقابلوهم، وأقبلت الطائفة التي كانت مقابل العدو فركعوا وسجدوا ورسول الله صلى الله عليه وسلم قائم كما هو، ثم قاموا فركع ركعة أخرى وركعوا معه وسجد وسجدوا معه، ثم أقبلت الطائفة التي كانت مقابل العدو فركعوا وسجدوا ورسول الله صلى الله عليه وسلم ومن معه قعود ثم كان السلام فسلم وسلموا جميعا، فكان لرسول الله صلى الله عليه وسلم ركعتان ولكل طائفة ركعتان) رواه أحمد وأبو داود والنسائي."
+          },
+          {
+            "heading": "الصفة السادسة: ركعة لكل طائفة بلا قضاء، وصلاة المغرب",
+            "text": "٦ - أن تقتصر كل طائفة على ركعة مع الإمام فيكون للإمام ركعتان ولكل طائفة ركعة: فعن ابن عباس أن النبي صلى الله عليه وسلم صلى بذي قرد فصف الناس خلفه صفين صفا خلفه وصفا موازي العدو فصلى الذين خلفه ركعة ثم انصرف هؤلاء إلى مكان هؤلاء، وجاء دور أولئك فصلى بهم ركعة ولم يقضوا ركعة. رواه النسائي وابن حبان وصححه.\nوعنه قال: (فرض الله الصلاة على نبيكم صلى الله عليه وسلم في الحضر أربعا، وفي السفر ركعتين وفي الخوف ركعة). رواه أحمد ومسلم وأبو داود والنسائي.\nوعن ثعلبة بن زهدم قال: (كنا مع سعيد بن العاص بطبرستان فقال: أيكم صلى مع رسول الله صلى الله عليه وسلم صلاة الخوف؟ فقال حذيفة: أنا، فصلى بهؤلاء ركعة وبهؤلاء ركعة ولم يقضوا). رواه أبو داود والنسائي.\nصلاة المغرب لا يدخلها قصر ولم يقع في شيء من الأحاديث المروية في صلاة الخوف تعرض لكيفية صلاة المغرب. ولهذا اختلف العلماء: فعند الحنفية والمالكية يصلي الإمام بالطائفة الأولى ركعتين ويصلي بالطائفة الثانية ركعة؛ وأجاز الشافعي وأحمد أن يصلي بالطائفة الأولى ركعة وبالثانية ركعتين لما روي عن علي كرم الله وجهه أنه فعل ذلك."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Cuarta forma: el enemigo en dirección de la qibla",
+            "text": "4 - Que el enemigo esté en dirección de la qibla: el imam reza con los dos grupos juntos, participando todos en la guardia y siguiéndolo en todos los pilares de la oración hasta la prosternación; entonces se prosterna con él un grupo y el otro espera hasta que termine el primero y luego se prosterna; y cuando terminan la primera rak‘a, avanza el grupo posterior al lugar del grupo anterior y retrocede el anterior.\nDe Yabir, que dijo: «Presencié con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la oración del temor; nos alineamos en dos filas detrás de él, con el enemigo entre nosotros y la qibla; el Profeta, la paz y las bendiciones de Dios sean con él, dijo el takbir y lo dijimos todos; luego se inclinó y nos inclinamos todos; luego levantó la cabeza de la inclinación y la levantamos todos; luego bajó a la prosternación junto con la fila que estaba tras él, mientras la otra fila permanecía de pie frente al enemigo; cuando el Profeta, la paz y las bendiciones de Dios sean con él, terminó la prosternación junto con la fila que estaba tras él, bajó la fila de atrás a la prosternación y se levantaron; luego avanzó la fila de atrás y retrocedió la de delante; luego el Profeta, la paz y las bendiciones de Dios sean con él, se inclinó y nos inclinamos todos, levantó la cabeza y la levantamos todos; luego bajó a la prosternación junto con la fila que había quedado atrás en la primera rak‘a, y la fila posterior permaneció de pie frente al enemigo; cuando el Profeta, la paz y las bendiciones de Dios sean con él, terminó […] y saludamos todos». Lo relataron Ahmad, Muslim, an-Nasa’i, Ibn Maya y al-Bayhaqi."
+          },
+          {
+            "heading": "Quinta forma: las dos tropas entran con el imam",
+            "text": "5 - Que los dos grupos entren a la vez con el imam en la oración; luego uno de los dos grupos se pone frente al enemigo y el otro reza con él una rak‘a; luego se van y se ponen frente al enemigo; viene entonces el otro grupo y reza por su cuenta una rak‘a mientras el imam está de pie, y luego reza con ellos la segunda rak‘a; luego viene el grupo que estaba frente al enemigo y reza por su cuenta una rak‘a mientras el imam y el segundo grupo están sentados; luego el imam da el saludo y todos saludan.\nDe Abu Hurayra, que dijo: «Recé con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la oración del temor el año de la expedición de Nayd; se puso a rezar el ‘asr y se puso con él un grupo, y otro grupo frente al enemigo con la espalda hacia la qibla; dijo el takbir y lo dijeron todos —los que estaban con él y los que estaban frente al enemigo—; luego se inclinó una sola inclinación y se inclinó el grupo que estaba con él; luego se prosternó y se prosternó el grupo que estaba junto a él mientras los otros estaban de pie frente al enemigo; luego se levantó y se levantó el grupo que estaba con él, y se fueron al enemigo y lo enfrentaron; y vino el grupo que estaba frente al enemigo, que se inclinó y se prosternó mientras el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, seguía de pie como estaba; luego se levantaron e hizo otra inclinación y se inclinaron con él, y se prosternó y se prosternaron con él; luego vino el grupo que había estado frente al enemigo, y se inclinaron y se prosternaron mientras el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y los que estaban con él estaban sentados; luego vino el saludo: dio el saludo y saludaron todos. Así, para el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, fueron dos rak‘as y para cada grupo dos rak‘as». Lo relataron Ahmad, Abu Dawud y an-Nasa’i."
+          },
+          {
+            "heading": "Sexta forma: una rak‘a por grupo, sin recuperación; y la oración del magrib",
+            "text": "6 - Que cada grupo se limite a una rak‘a con el imam, de modo que el imam hace dos rak‘as y cada grupo una: de Ibn ‘Abbas: que el Profeta, la paz y las bendiciones de Dios sean con él, rezó en Dhu Qarad; la gente se alineó detrás de él en dos filas, una fila detrás de él y otra fila paralela al enemigo; rezaron los de detrás de él una rak‘a, luego estos se fueron al lugar de aquellos y vino el turno de aquellos, y rezó con ellos una rak‘a, y no recuperaron una rak‘a. Lo relataron an-Nasa’i e Ibn Hibban, que lo declaró sahih.\nY de él [Ibn ‘Abbas] dijo: «Dios impuso la oración a vuestro Profeta, la paz y las bendiciones de Dios sean con él, en residencia de cuatro rak‘as, en viaje de dos y en el temor de una». Lo relataron Ahmad, Muslim, Abu Dawud y an-Nasa’i.\nY de Tha‘laba ibn Zahdam, que dijo: «Estábamos con Sa‘id ibn al-‘As en Tabaristán y dijo: ¿Quién de vosotros rezó con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la oración del temor? Dijo Hudhayfa: Yo; y rezó con estos una rak‘a y con aquellos una rak‘a, y no recuperaron». Lo relataron Abu Dawud y an-Nasa’i.\nLa oración del magrib no admite acortamiento y ninguno de los hadices transmitidos sobre la oración del temor trata de la forma de la oración del magrib. Por ello discreparon los sabios: según los hanafíes y los malikíes, el imam reza dos rak‘as con el primer grupo y una rak‘a con el segundo; y ash-Shafi‘i y Ahmad permitieron que rece con el primer grupo una rak‘a y con el segundo dos rak‘as, por lo que se transmitió de ‘Ali, que Dios honre su rostro, que lo hizo así."
+          }
+        ]
+      }
+    },
+    {
+      "id": "salat-khawf-shiddat-talib",
+      "title": {
+        "ar": "الصلاة أثناء اشتداد الخوف، وصلاة الطالب والمطلوب",
+        "es": "La oración en el temor extremo y la oración del perseguidor y del perseguido"
+      },
+      "summary": {
+        "ar": "عند اشتداد الخوف يصلي كل واحد حسب استطاعته راجلا أو راكبا بالإيماء، ومثله الطالب والمطلوب.",
+        "es": "Cuando el temor es extremo, cada uno reza como pueda, a pie o montado, con señas; y lo mismo el perseguidor y el perseguido."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الصلاة أثناء اشتداد الخوف",
+            "text": "الصلاة أثناء اشتداد الخوف:\nإذا اشتد الخوف والتحمت الصفوف، صلى كل واحد حسب استطاعته راجلا أو راكبا مستقبلا القبلة أو غير مستقبلها يومئ بالركوع والسجود كيفما أمكن، ويجعل السجود أخفض من الركوع ويسقط عنه من الأركان ما عجز عنه.\nقال ابن عمر: وصف النبي صلى الله عليه وسلم صلاة الخوف وقال: (فإن كان خوف أشد من ذلك فرجالا وركبانا) وهو في البخاري بلفظ: (فإن كان خوف أشد من ذلك صلوا رجالا قياما على أقدامهم أو ركبانا مستقبلي القبلة وغير مستقبليها). وفي رواية لمسلم أن ابن عمر قال: فإن كان خوف أكثر من ذلك فصل راكبا أو قائما تومئ إيماء."
+          },
+          {
+            "heading": "صلاة الطالب والمطلوب",
+            "text": "[صلاة الطالب والمطلوب]\nمن كان طالبا للعدو وخاف أن يفوته صلى بالإيماء ولو ماشيا إلى غير القبلة، والمطلوب مثل الطالب في ذلك ويلحق بهما كل من منعه عدو عن الركوع والسجود أو خاف على نفسه أو أهله أو ماله من عدو أو لص أو حيوان مفترس فإنه يصلي بالإيماء إلى أي جهة توجه إليها.\nقال العراقي: ويجوز ذلك في كل هرب مباح من سيل أو حريق إذا لم يجد معدلا عنه، وكذا المدين المعسر إذا كان عاجزا عن بينة الإعسار ولو ظفر به المستحق لحبسه ولم يصدقه، وكذا إذا كان عليه قصاص يرجو العفو عنه إذا سكن الغضب بتغيبه.\nوعن عبد الله بن أنيس قال: بعثني رسول الله صلى الله عليه وسلم إلى خالد بن سفيان الهذلي وكان نحو عرفات فقال: (اذهب فاقتله) قال: فرأيته وقد حضرت صلاة العصر فقلت: إني لأخاف أن يكون بيني وبينه ما يؤخر الصلاة فانطلقت أمشي وأنا أصلي أومئ إيماء نحوه فلما دنوت منه قال لي: من أنت؟ قلت: رجل من العرب، بلغني أنك تجمع لهذا الرجل فجئتك في ذلك. فقال: إني لفي ذلك. فمشيت معه ساعة حتى إذا أمكنني علوته بسيفي حتى برد. رواه أحمد وأبو داود. وحسن الحافظ إسناده."
+          }
+        ],
+        "es": [
+          {
+            "heading": "La oración con el temor extremo",
+            "text": "La oración con el temor extremo:\nCuando el temor es extremo y las filas se traban en combate, cada uno reza según su capacidad, a pie o montado, mirando a la qibla o no, haciendo señas para la inclinación y la prosternación como pueda, haciendo la prosternación más baja que la inclinación y quedando dispensado de los pilares que no pueda cumplir.\nDijo Ibn ‘Umar: El Profeta, la paz y las bendiciones de Dios sean con él, describió la oración del temor y dijo: «Y si el temor es mayor que eso, [rezad] a pie o montados». Y está en al-Bujari con la expresión: «Si el temor es mayor que eso, rezad a pie, de pie sobre vuestros pies, o montados, mirando a la qibla o no mirándola». Y en una versión de Muslim, Ibn ‘Umar dijo: «Si el temor es aún mayor que eso, reza montado o de pie haciendo señas»."
+          },
+          {
+            "heading": "La oración del perseguidor y del perseguido",
+            "text": "[La oración del perseguidor y del perseguido]\nQuien persigue al enemigo y teme que se le escape, reza con señas aunque vaya andando y no hacia la qibla; y el perseguido es como el perseguidor en eso. Se les equipara a todo aquel a quien un enemigo impide la inclinación y la prosternación, o teme por sí mismo, su familia o su hacienda a causa de un enemigo, un ladrón o un animal feroz: reza con señas hacia donde se dirija.\nDijo al-‘Iraqi: Y esto es lícito en toda huida permitida, de una riada o de un incendio si no encuentra desvío de ello; y también el deudor insolvente si no puede probar su insolvencia y, si lo atrapara el acreedor, lo encarcelaría sin creerle; y también quien tiene sobre sí un talión y espera ser perdonado si se calma la ira ocultándose.\nY de ‘Abd Allah ibn Unays, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, me envió a Jalid ibn Sufyan al-Hudhali, que estaba hacia ‘Arafat, y dijo: “Ve y mátalo”. Dijo: Lo vi cuando ya había llegado la hora del ‘asr y dije: “Temo que entre él y yo haya algo que retrase la oración”. Fui andando y rezando, haciendo señas hacia él; cuando me acerqué me dijo: “¿Quién eres?”. Dije: “Un hombre de los árabes; me ha llegado que reúnes gente contra este hombre, y he venido a ti por ello”. Dijo: “Yo estoy en eso”. Caminé con él un rato hasta que, cuando pude, me abalancé sobre él con mi espada hasta que se enfrió». Lo relataron Ahmad y Abu Dawud, y al-Hafiz declaró hasan su cadena."
+          }
+        ]
+      }
+    }
+  ]
 }
   ]
 };
