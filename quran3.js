@@ -82,8 +82,9 @@
 
       '#quran3View .q3-night img,#quran3View .q3-night .q3-box::before{filter:invert(1) hue-rotate(180deg) brightness(.9)}' +
       '#quran3View .q3-box::before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:var(--fr,none) 0 0/100% 100% no-repeat}' +
-      '#quran3View .q3-box{position:relative;width:100%;padding-bottom:149.4%}' +
+      '#quran3View .q3-box{position:relative;width:100%;padding-bottom:147.5%}' +
       '#quran3View .q3-box img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}' +
+      '#quran3View .q3-pg{border-bottom:.32rem solid #b8924a;box-shadow:inset 0 -1px 0 rgba(0,0,0,.35)}#quran3View .q3-night .q3-pg{border-bottom-color:#4d3f22}' +
       '#quran3View .q3-cad{height:.55rem;background-size:100% 100%;background-repeat:no-repeat}' +
       '#quran3View .q3-cad1{background-image:url(quran_pages/q3_cadre1.jpg)}#quran3View .q3-cad2{background-image:url(quran_pages/q3_cadre2.jpg)}' +
       '#quran3View .q3-hd{display:flex;align-items:center;justify-content:space-between;direction:rtl;height:2.7rem;padding:0 1.6rem;gap:.35rem;font-size:calc(min(.78rem,2.75vw) * var(--q3z,1));white-space:nowrap;overflow:hidden;color:#5b3a12;background:#f6e2b8;position:relative}' +
@@ -678,10 +679,10 @@
   var SURA_START = [469,470,678,795,561,557,862,614,264,619,919,797,678,617,497,554,561,681,733,566,268,-1,327,329,739,388,562,910,-1,210,268,914,682,-1,-1,445,620,385,680,739,323,860,737,915,746,388,856,-1,443,-1,851,743,331,917,680,789,-1,385,796,-1,675,384,674,-1,-1,-1,851,327,678,739,616,383,328,852,848,267,272,849,442,914,204,-1,795,325,271,209,745,507,393,554,386,-1,736,326,682,203,854,328,204,619,203,673,-1,377,793,204,506,862,208,520,812,205,452,750];
   var posIdx = null;
   // Geometría (‰ de la imagen) de la zona de texto: las 2 primeras páginas llevan marco decorativo y letra más pequeña.
-  // Páginas nuevas (imágenes recortadas al marco, 583x871): coordenadas antiguas -> nuevas (texto: x 135..615, líneas cada 51,5 px desde y=150,25).
+  // Páginas nuevas (imágenes recortadas al marco, 583x871): coordenadas antiguas -> nuevas (texto: recorte x 76..674, y 95..977; texto x 135..615, líneas cada 51,5 px desde y=150,25).
   var NEWMAX = 102;
   function isNew(p) { return p >= 3 && p <= NEWMAX; }
-  var NW = { L: 87.5, R: 910.8, TOP: 56.5, BOT: 943.4 };
+  var NW = { L: 98.7, R: 901.3, TOP: 62.6, BOT: 938.5 };
   function mapY(y) { return NW.TOP + (y - 89) / 824 * (NW.BOT - NW.TOP); }
   function mapX(x) { return NW.L + (x - 81) / 838 * (NW.R - NW.L); }
   function remapKey(v, p) { return isNew(p) ? p * 1000 + Math.max(0, Math.round(mapY(v % 1000))) : v; }
@@ -698,7 +699,7 @@
     if (ayasRemapped || !window.Q3_AYAS) return; ayasRemapped = true;
     window.Q3_AYAS.forEach(function (su) { for (var i = 0; i < su.length; i++) { var v = su[i], p = Math.floor(v / 1000000); if (isNew(p)) su[i] = p * 1000000 + Math.round(mapY(Math.floor(v / 1000) % 1000)) * 1000 + Math.round(mapX(v % 1000)); } });
   }
-  function pcfg(pg) { return isNew(pg) ? { L: NW.L, R: NW.R, TOP: NW.TOP, BOT: NW.BOT, LH: 63.5, MK: 38.3, W: 86.4 } : pg <= 2 ? { L: 324, R: 723, TOP: 434, BOT: 667, LH: 39, MK: 32, W: 82 } : { L: 81, R: 919, TOP: 89, BOT: 913, LH: 59, MK: 39, W: 88 }; }
+  function pcfg(pg) { return isNew(pg) ? { L: NW.L, R: NW.R, TOP: NW.TOP, BOT: NW.BOT, LH: 62.7, MK: 37.4, W: 84.3 } : pg <= 2 ? { L: 324, R: 723, TOP: 434, BOT: 667, LH: 39, MK: 32, W: 82 } : { L: 81, R: 919, TOP: 89, BOT: 913, LH: 59, MK: 39, W: 88 }; }
   function glow(bx, pos) {
     if (!window.Q3_AYAS) return;
     var old = document.querySelectorAll('#q3Pages .q3-hl'), i;
