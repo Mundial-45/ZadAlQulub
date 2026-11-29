@@ -490,6 +490,178 @@ window.FiqhBooks.siyam = {
           }
         ]
       }
+    },
+    {
+      "id": "siyam-mubtilat-qada",
+      "title": {
+        "ar": "ما يبطل الصيام ويوجب القضاء",
+        "es": "Lo que invalida el ayuno y obliga a recuperarlo"
+      },
+      "summary": {
+        "ar": "قسما المبطلات، والأكل والشرب عمدا، والقيء، والحيض والنفاس، والاستمناء، ونية الفطر، والخطأ في وقت الغروب والفجر.",
+        "es": "Las dos clases de invalidantes; comer y beber a propósito, el vómito, la menstruación y el posparto, la masturbación, la intención de romper el ayuno y el error sobre el momento del ocaso o del alba."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "ما يبطل الصيام قسمان",
+            "text": "ما يبطل الصيام قسمان:\n١ - ما يبطله، ويوجب القضاء.\n٢ - وما يبطله، ويوجب القضاء، والكفارة. فأما ما يبطله، ويوجب القضاء فقط فهو ما يأتي:"
+          },
+          {
+            "heading": "(١ و ٢) الأكل والشرب عمدا",
+            "text": "(١ و ٢) الأكل، والشرب عمدا:\nفإن أكل أو شرب ناسيا، أو مخطئا، أو مكرها، فلا قضاء عليه ولا كفارة.\nفعن أبي هريرة أن النبي صلى الله عليه وسلم قال: \" من نسي - وهو صائم - فأكل أو شرب، فليتم صومه، فإنما أطعمه الله وسقاه \" . رواه الجماعة.\nوقال الترمذي: والعمل على هذا عند أكثر أهل العلم. وبه يقول سفيان الثوري والشافعي وأحمد وإسحاق.\nوروى الدارقطني والبيهقي والحاكم وقال - صحيح على شرط مسلم. عن أبي هريرة أن النبي صلى الله عليه وسلم قال: \" من أفطر في رمضان - ناسيا - فلا قضاء عليه، ولا كفارة \" .\nقال الحافظ ابن حجر: اسناده صحيح.\nوعن ابن عباس رضي الله عنهما: أن النبي صلى الله عليه وسلم قال: \" إن الله وضع عن أمتي الخطأ والنسيان، وما استكرهوا عليه \" . رواه ابن ماجه والطبراني والحاكم."
+          },
+          {
+            "heading": "(٣) القيء عمدا",
+            "text": "(٣) القئ عمدا:\nفإن غلبه القئ، فلا قضاء عليه ولا كفارة.\nفعن أبي هريرة: أن النبي صلى الله عليه وسلم قال: \" من ذرعه [\" ذرعه \" أي غلبه.] القئ فليس عليه قضاء، ومن استقاء [\" استقاء \" أي تعمد القئ واستخرجه، بثم ما يقيئه، أو بإدخال يده.] عمدا فليقض \". رواه أحمد وأبو داود، والترمذي، وابن ماجه، وابن حبان، والدارقطني، والحاكم، وصححه.\nقال الخطابي: لا أعلم خلافا بين أهل العلم، في أن من ذرعه القئ، فإنه لا قضاء عليه، ولا في أن من استقاء عامدا، فعليه القضاء."
+          },
+          {
+            "heading": "(٤، ٥) الحيض والنفاس، (٦) الاستمناء، (٧) ما لا يتغذى به، (٨) نية الفطر",
+            "text": "(٤، ٥) الحيض، والنفاس، ولو في اللحظة الاخيرة، قبل غروب الشمس، وهذا مما أجمع العلماء عليه.\n(٦) الاستمناء [\" الاستمناء \" أي تعمد إخراج المني بأي سبب من الاسباب.] ، سواء، أكان سببه تقبيل الرجل لزوجته أو ضمها إليه، أو كان باليد، فهذا يبطل الصوم، ويوجب القضاء.\nفإن كان سببه مجرد النظر، أو الفكر، فإنه مثل الاحتلام نهارا في الصيام لا يبطل الصوم، ولا يجب فيه شئ.\nوكذلك المذي، لا يؤثر في الصوم، قل، أو كثر.\n(٧) تناول ما لا يتغذى به، من المنفذ المعتاد، إلى الجوف، مثل تعاطي الملح الكثير، فهذا يفطر في قول عامة أهل العلم.\n(٨) ومن نوى الفطر - وهو صائم - بطل صومه، وإن لم يتناول مفطرا.\nفإن النية ركن من أركان الصيام، فإذا نقضها - قاصدا الفطر ومعتمدا له - انتقض صيامه لا محالة."
+          },
+          {
+            "heading": "(٩) الخطأ في وقت الغروب والفجر",
+            "text": "(٩) إذا أكل، أو شرب، أو جامع - ظانا غروب الشمس أو عدم طلوع الفجر، فظهر خلاف ذلك - فعليه القضاء، عند جمهور العلماء، ومنهم الأئمة الأربعة.\nوذهب إسحاق، وداود، وابن حزم، وعطاء، وعروة، والحسن البصري، ومجاهد: إلى أن صومه صحيح، ولاقضاء عليه.\nلقول الله تعالى: ﴿وَلَيۡسَ عَلَيۡكُمۡ جُنَاحٞ فِيمَآ أَخۡطَأۡتُم بِهِۦ وَلَٰكِن مَّا تَعَمَّدَتۡ قُلُوبُكُمۡ﴾ [الأحزاب: 5] .\nولقول رسول الله صلى الله عليه وسلم: \" إن الله وضع عن أمتي الخطأ الخ ... \". وتقدم.\nوروى عبد الرزاق قال: حدثنا معمر عن الاعمش، عن زيد بن وهب قال: \" أفطر الناس في زمن عمر بن الخطاب، فرأيت عساسا [\" عساسا \" أي أقداحا ضخاما، قيل: إن القدح نحو ثمانية أرطال.] أخرجت من بيت حفصة فشربوا ثم طلعت الشمس من سحاب فكأن ذلك شق على الناس، فقالوا: نقضي هذا اليوم، فقال عمر: لم؟ والله ما تجانفنا لاثم \" [\" ما تجانفنا \" التجانف: الميل. أي لم نمل لارتكاب الاثم.] .\nوروى البخاري عن أسماء بنت أبي بكر رضي الله عنها قالت: أفطرنا يوما من رمضان، في غيم، على عهد رسول الله صلى الله عليه وسلم، ثم طلعت الشمس.\nقال ابن تيمية:\nوهذا يدل على شيئين: (الاول) : يدل على أنه لا يستحب مع الغيم التأخير إلى أن يتيقن الغروب، فإنهم لم يفعلوا ذلك، ولم يأمرهم النبي صلى الله عليه وسلم، والصحابة - مع نبيهم - أعلم وأطوع لله ولرسوله، ممن جاء بعدهم. (والثاني) : يدل على أنه لا يجب القضاء، فإن النبي صلى الله عليه وسلم لو أمرهم بالقضاء، لشاع ذلك كما نقل فطرهم فلما لم ينقل دل على أنه لم يأمرهم به."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Dos clases de invalidantes",
+            "text": "Lo que invalida el ayuno es de dos clases:\n1. Lo que lo invalida y obliga a recuperarlo.\n2. Lo que lo invalida y obliga a recuperarlo y a expiar (kaffara).\nEn cuanto a lo que lo invalida y obliga solo a recuperarlo, es lo siguiente:"
+          },
+          {
+            "heading": "(1 y 2) Comer y beber a propósito",
+            "text": "(1 y 2) Comer y beber a propósito. Si come o bebe por olvido, por equivocación o por coacción, no tiene que recuperar el día ni expiar.\nDe Abu Hurayra: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien olvida que está ayunando y come o bebe, que complete su ayuno, pues solo Dios le ha dado de comer y de beber». Lo relató el grupo (al-yama‘a).\nDijo at-Tirmidhi: «La práctica sobre esto entre la mayoría de la gente del conocimiento es esta; y lo dicen Sufyan ath-Thawri, ash-Shafi‘i, Ahmad e Ishaq».\nAd-Daraqutni, al-Bayhaqi y al-Hakim relataron —este último dijo: «Es sahih según la condición de Muslim»— de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien rompe el ayuno en Ramadán por olvido, no tiene que recuperar el día ni expiar».\nDijo el hafiz Ibn Hayar: «Su cadena es sahih».\nDe Ibn ‘Abbas, que Dios esté complacido con ambos: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios ha perdonado a mi comunidad el error, el olvido y aquello a lo que se la obliga por la fuerza». Lo relataron Ibn Maya, at-Tabarani y al-Hakim."
+          },
+          {
+            "heading": "(3) El vómito provocado",
+            "text": "(3) El vómito provocado. Si el vómito lo vence, no tiene que recuperar el día ni expiar.\nDe Abu Hurayra: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «A quien lo vence el vómito [«dhara‘ahu»: lo venció] no le corresponde recuperar el día; y quien se provoca el vómito [«istaqa’a»: se lo provocó y lo hizo salir, sea con la garganta o introduciendo la mano] a propósito, que recupere el día». Lo relataron Ahmad, Abu Dawud, at-Tirmidhi, Ibn Maya, Ibn Hibban, ad-Daraqutni y al-Hakim, que lo dio por sahih.\nDijo al-Jattabi: «No conozco desacuerdo entre la gente del conocimiento en que a quien lo vence el vómito no le corresponde recuperar el día, ni en que quien se lo provoca a propósito debe recuperarlo»."
+          },
+          {
+            "heading": "(4 y 5) Menstruación y posparto; (6) masturbación; (7) lo que no alimenta; (8) intención de romper el ayuno",
+            "text": "(4 y 5) La menstruación y el posparto, aunque sea en el último instante antes de la puesta del sol; y esto es algo en lo que los sabios han coincidido (iyma‘).\n(6) La masturbación [«al-istimna’»: provocar a propósito la salida del semen por cualquier causa], sea que su causa haya sido que el hombre besó a su mujer o la abrazó, o que fuera con la mano: esto invalida el ayuno y obliga a recuperar el día.\nSi su causa fue solo la mirada o el pensamiento, es como la polución nocturna en el día de ayuno: no invalida el ayuno y no hay nada que hacer por ello. Del mismo modo el madhi (líquido preseminal) no afecta al ayuno, sea poco o mucho.\n(7) Tomar por la vía habitual hacia el interior lo que no alimenta, como ingerir mucha sal: esto rompe el ayuno según la mayoría de la gente del conocimiento.\n(8) Quien intenta romper el ayuno estando ayunando, su ayuno queda invalidado aunque no haya tomado nada que lo rompa. Pues la intención es un pilar del ayuno; y si la anula —con el propósito deliberado de romperlo— su ayuno se deshace sin remedio."
+          },
+          {
+            "heading": "(9) El error sobre el ocaso o el alba",
+            "text": "(9) Si come, bebe o mantiene relaciones creyendo que el sol se ha puesto o que el alba no ha salido, y resulta lo contrario, debe recuperar el día según la mayoría de los sabios, entre ellos los cuatro imames.\nIshaq, Dawud, Ibn Hazm, ‘Ata’, ‘Urwa, al-Hasan al-Basri y Mujahid sostienen que su ayuno es válido y que no tiene que recuperarlo, por la palabra de Dios, Altísimo: «No será considerado un pecado si lo hubieran hecho por error, pero sí será un pecado en caso de que lo hicieran intencionadamente» (33:5); y por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dios ha perdonado a mi comunidad el error…», que ya se citó.\nAbd ar-Razzaq relató: nos contó Ma‘mar, de al-A‘mash, de Zayd ibn Wahb, que dijo: «Los hombres rompieron el ayuno en tiempos de ‘Umar ibn al-Jattab. Vi que sacaron de la casa de Hafsa unas copas grandes [«‘isas»: vasos grandes; se dijo que una copa es de unas ocho libras] y bebieron; luego el sol salió de entre las nubes. Pareció que eso les pesó, y dijeron: “Recuperemos este día”. ‘Umar dijo: “¿Por qué? ¡Por Dios, no nos inclinamos hacia el pecado!” [«ma tayanafna»: no nos desviamos para cometer pecado]».\nAl-Bujari relató de Asma’ bint Abi Bakr, que Dios esté complacido con ella: «Rompimos el ayuno un día de Ramadán, estando nublado, en tiempos del Mensajero de Dios, la paz y las bendiciones de Dios sean con él; luego salió el sol».\nDijo Ibn Taymiyya: «Esto indica dos cosas: lo primero, que no es recomendable, con tiempo nublado, retrasar hasta tener certeza del ocaso, pues ellos no lo hicieron y el Profeta no se lo ordenó, y los Compañeros, con su Profeta, eran más sabios y más obedientes a Dios y a Su Mensajero que quienes vinieron después de ellos; lo segundo, que no es obligatorio recuperar el día, pues si el Profeta les hubiera ordenado recuperarlo, se habría difundido, como se transmitió que rompieron el ayuno; y al no transmitirse, se indica que no se lo ordenó»."
+          }
+        ]
+      }
+    },
+    {
+      "id": "siyam-jimaa-kaffara",
+      "title": {
+        "ar": "الجماع في نهار رمضان والكفارة",
+        "es": "La relación conyugal en el día de Ramadán y la expiación"
+      },
+      "summary": {
+        "ar": "حديث الواقع على امرأته في رمضان، وهل تجب الكفارة على المرأة، وترتيب الكفارة أو تخييرها، وتكرر الجماع.",
+        "es": "El hadiz del hombre que tuvo relaciones con su mujer en Ramadán, si la mujer debe expiar, el orden o la libre elección en la expiación y la repetición de la relación."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الجماع يوجب القضاء والكفارة",
+            "text": "وأما ما يبطله ويوجب القضاء، والكفارة، فهو الجماع، لا غير، عند الجمهور.\nفعن أبي هريرة قال: جاء رجل إلى النبي صلى الله عليه وسلم، فقال: هلكت يا رسول الله، قال: \" وما أهلكك؟ \" قال: وقعت على امرأتي في رمضان. فقال: \" هل تجد ما تعتق رقبة؟ \" قال: لا، قال: \" فهل تستطيع أن تصوم شهرين متتابعين \" ؟\nقال: لا.\nقال: \" فهل تجد ما تطعم ستين مسكينا \" ؟\nقال: لا.\nقال: ثم جلس فأتى النبي صلى الله عليه وسلم بعرق [\" العرق \" مكيال يسع ١٥ صاعا.] فيه تمر، فقال: \" تصدق بهذا \" .\nقال: فهل على أفقر منا؟ فما بين لابتيها [\" لابتيها \" جمع لابة. وهي الارض التي فيها حجارة سود. والمراد ما بين أطراف المدينة أفقر منا.] أهل بيت أحوج إليه منا، فضحك النبي صلى الله عليه وسلم، حتى بدت نواجذه، وقال: \" اذهب فأطعمه أهلك [إستدل بهذا، من ذهب إلى سقوط الكفارة بالاعسار، وهو أحد قولي الشافعي، ومشهور مذهب أحمد، وجزم به بعض المالكية والجمهور على أن الكفارة لا تسقط بالاعسار.] \" . رواه الجماعة."
+          },
+          {
+            "heading": "هل تجب الكفارة على المرأة",
+            "text": "ومذهب الجمهور: أن المرأة، والرجل سواء، في وجوب الكفارة عليهما ما داما قد تعمدا الجماع، مختارين، في نهار رمضان [فإن كان الصيام قضاء رمضان، أو نذرا وأفطر بالجماع، فلا كفارة في ذلك.] ناويين الصيام.\nفإن وقع الجماع نسيانا، أو لم يكونا مختارين، بان أكرها عليه، أو لم يكونا ناويين الصيام، فلا كفارة على واحد منهما.\nفإن أكرهت المرأة من الرجل، أو كانت مفطرة لعذر وجبت الكفارة عليه دونها.\nومذهب الشافعي: أنه لا كفارة على المرأة مطلقا، لافي حالة الاختيار، ولافي حالة الاكراه. وإنما يلزمها القضاء فقط.\nقال النووي: والاصح - على الجملة - وجوب كفارة واحدة عليه خاصة، عن نفسه فقط، وأنه لاشئ على المرأة، ولا يلاقيها الوجوب، لأنه حق مال مختص بالجماع، فاختص به الرجل، دون المرأة، كالمهر.\nقال أبو داود: سئل أحمد [هذه إحدى الروايتين، عن أحمد.] عمن أتى أهله في رمضان، أعليها كفارة؟\nقال: ما سمعنا أن على امرأة كفارة.\nقال في المغني: ووجه ذلك: أن النبي صلى الله عليه وسلم أمر الواطئ في رمضان أن يعتق رقبة، ولم يأمر في المرأة بشئ، مع علمه بوجود ذلك منها \" اه."
+          },
+          {
+            "heading": "ترتيب الكفارة أو تخييرها",
+            "text": "والكفارة على الترتيب المذكور في الحديث، في قول جمهور العلماء. فيجب العتق أولا، فإن عجز عنه صام شهرين متتابعين [ليس فيهما رمضان ولا أيام العيدين والتشريق.] ، فإن عجز عنه، أطعم ستين مسكينا من أوسط ما يطعم منه أهله [مذهب أحمد لكل مسكين مدمن قمح، أو نصف صاع من تمر أو شعير ونحوهما.\nوقال أبو حنيفة: من القمح نصف صاع ومن غيره صاع.\nوقال الشافعي ومالك: يطعم مدا من أي الانواع شاء.\nوهذا رأي أبي هريرة وعطاء والاوزاعي، وهو أظهر.\nفإن العرق الذي أعطي للاعرابي يسع ١٥ صاعا.] ، وانه لا يصح الانتقال من حالة إلى أخرى، إلا إذا عجز عنها.\nويذهب المالكية، ورواية لاحمد: أنه مخير بين هذه الثلاث فأيها فعل أجزأ عنه. لما روى مالك، وابن جريج، عن حميد بن عبد الرحمن، عن أبي هريرة أن رجلا أفطر في رمضان، فأمره رسول الله صلى الله عليه وسلم أن يكفر بعتق رقبة، أو صيام شهرين متتابعين، أو إطعام ستين مسكينا. رواه مسلم و \" أو \" تفيد التخيير.\nولان الكفارة بسبب المخالفة، فكانت على التخيير، ككفارة اليمين.\nقال الشوكاني:\nوقد وقع في الروايات، ما يدل على الترتيب والتخيير، والذين رووا الترتيب أكثر، ومعهم الزيادة. وجمع المهلب، والقرطبي، بين الروايات، بتعدد الواقعة.\nقال الحافظ: وهو بعيد، لان القصة واحدة، والمخرج متحد، والاصل عدم التعدد. وجمع بعضهم بحمل الترتيب على الاولوية، والتخيير على الجواز. وعكسه بعضهم. انتهى."
+          },
+          {
+            "heading": "تكرر الجماع",
+            "text": "ومن جامع عامدا في نهار رمضان ولم يكفر، ثم جامع في يوم آخر منه فعليه كفارة واحدة، عند الأحناف، ورواية عن أحمد لانها جزاء عن جناية تكرر سببها، قبل استيفائها، فتتداخل.\nوقال مالك والشافعي، ورواية عن أحمد: عليه كفارتان، لان كل يوم عبادة مستقلة، فإذا وجبت الكفارة بإفساده لم تتداخل كرمضانين.\nوقد أجمعوا على أن من جامع في نهار رمضان، عامدا وكفر، ثم جامع في يوم آخر، فعليه كفارة أخرى.\nوكذلك أجمعوا، على أن من جامع مرتين، في يوم واحد ولم يكفر عن الاول، أن عليه كفارة واحدة.\nفإن كفر عن الجماع الاول لم يكفر ثانيا، عند جمهور الأئمة.\nوقال أحمد: عليه كفارة ثانية."
+          }
+        ],
+        "es": [
+          {
+            "heading": "La relación conyugal obliga a recuperar y a expiar",
+            "text": "En cuanto a lo que lo invalida y obliga a recuperar el día y a expiar, es la relación conyugal y nada más según la mayoría.\nDe Abu Hurayra: «Vino un hombre al Profeta, la paz y las bendiciones de Dios sean con él, y dijo: “¡Estoy perdido, Mensajero de Dios!”. Dijo: “¿Qué te ha perdido?”. Dijo: “He tenido relaciones con mi mujer en Ramadán”. Dijo: “¿Tienes con qué liberar a un esclavo?”. Dijo: “No”. Dijo: “¿Puedes ayunar dos meses seguidos?”. Dijo: “No”. Dijo: “¿Tienes con qué dar de comer a sesenta pobres?”. Dijo: “No”. Dijo: Luego se sentó, y llegó al Profeta, la paz y las bendiciones de Dios sean con él, un cesto de dátiles [«‘araq»: medida con capacidad de unos quince sa‘], y dijo: “Da esto como sadaqa”. Dijo: “¿A uno más pobre que nosotros? Entre las dos lavas [«labatayha»: plural de «laba», tierra con piedras negras; se refiere a lo que hay entre los extremos de Medina] no hay casa más necesitada de ello que nosotros”. Entonces el Profeta, la paz y las bendiciones de Dios sean con él, se rio hasta que se le vieron las muelas, y dijo: “Ve y aliméntate a tu familia con ello”». Lo relató el grupo."
+          },
+          {
+            "heading": "¿Debe la mujer expiar también?",
+            "text": "La doctrina de la mayoría: la mujer y el hombre son iguales en la obligación de expiar, siempre que ambos hayan tenido la relación a propósito, por su voluntad, en el día de Ramadán y con la intención de ayunar [si el ayuno era la recuperación de Ramadán o un voto y lo rompió con la relación, no hay expiación].\nSi la relación fue por olvido, o si no lo hicieron por su voluntad —porque se les obligó— o no tenían intención de ayunar, ninguno de los dos debe expiar. Si la mujer fue forzada por el hombre, o estaba sin ayunar por una excusa, la expiación recae sobre él y no sobre ella.\nLa doctrina de ash-Shafi‘i: no hay expiación para la mujer en absoluto, ni en caso de voluntad ni en caso de coacción; solo debe recuperar el día. Dijo an-Nawawi: «Lo más sólido, en conjunto, es que corresponde una sola expiación y solo a él, por sí mismo, y que nada recae sobre la mujer, pues la obligación no la alcanza; porque es un derecho de bienes particular de la relación, y por eso es propio del hombre y no de la mujer, como la dote».\nDijo Abu Dawud: «Se le preguntó a Ahmad [esta es una de las dos versiones que se le atribuyen] sobre quien se acercó a su mujer en Ramadán: ¿tiene ella que expiar? Dijo: “No hemos oído que una mujer deba expiar”». Dijo [Ibn Qudama] en al-Mugni: «La razón de ello es que el Profeta, la paz y las bendiciones de Dios sean con él, ordenó a quien tuvo la relación en Ramadán que liberara a un esclavo y no ordenó nada respecto a la mujer, aun sabiendo que eso había ocurrido por parte de ella»."
+          },
+          {
+            "heading": "Orden o libre elección en la expiación",
+            "text": "La expiación sigue el orden mencionado en el hadiz, según la mayoría de los sabios: primero se debe liberar a un esclavo; si no puede, ayunar dos meses seguidos [en los que no estén Ramadán ni los días de las dos fiestas ni los de at-tashriq]; y si no puede, dar de comer a sesenta pobres con lo mejor de lo que se come en su casa [la doctrina de Ahmad: a cada pobre, trigo molido o medio sa‘ de dátiles, cebada y semejantes. Dijo Abu Hanifa: de trigo, medio sa‘, y de lo demás, un sa‘. Dijeron ash-Shafi‘i y Malik: un mudd de la clase que quiera; y esta es la opinión de Abu Hurayra, ‘Ata’ y al-Awza‘i, y es la más evidente, pues el cesto que se le dio al beduino tenía capacidad de quince sa‘]; y no es válido pasar de un caso a otro salvo que no pueda con el anterior.\nLos malikíes, y una versión de Ahmad, sostienen que puede elegir entre estas tres cosas, y cualquiera que haga le basta; por lo que relataron Malik e Ibn Yurayy, de Humayd ibn ‘Abd ar-Rahman, de Abu Hurayra: que un hombre rompió el ayuno en Ramadán y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le ordenó expiar liberando un esclavo, o ayunando dos meses seguidos, o dando de comer a sesenta pobres. Lo relató Muslim; y la palabra «o» indica elección. Y porque la expiación se debe a una transgresión, de modo que es de libre elección, como la expiación del juramento.\nDijo ash-Shawkani: «En las versiones hay lo que indica el orden y lo que indica la libre elección; y quienes relataron el orden son más, y con ellos está el añadido». Al-Muhallab y al-Qurtubi conciliaron las versiones diciendo que fueron sucesos distintos. Dijo el hafiz: «Eso es lejano, porque el suceso es uno, la fuente es una y lo original es que no hubo varios». Y algunos conciliaron entendiendo el orden como lo preferible y la libre elección como lo permitido; y otros lo hicieron al revés."
+          },
+          {
+            "heading": "Repetición de la relación",
+            "text": "Quien tuvo una relación a propósito en el día de Ramadán y no expió, y luego tuvo otra en otro día del mismo mes, debe una sola expiación según los hanafíes y una versión de Ahmad, porque es una pena por un delito cuya causa se repitió antes de cumplirse, y por tanto se absorben.\nDijeron Malik y ash-Shafi‘i, y una versión de Ahmad: debe dos expiaciones, porque cada día es una adoración independiente; si se debe expiar por invalidarlo, no se absorben, como dos Ramadanes.\nHan coincidido en que quien tuvo una relación a propósito en el día de Ramadán y expió, y luego tuvo otra en otro día, debe otra expiación.\nAsimismo han coincidido en que quien tuvo dos relaciones el mismo día y no expió por la primera, debe una sola expiación. Si expió por la primera, no expía por la segunda según la mayoría de los imames; y dijo Ahmad: debe una segunda expiación."
+          }
+        ]
+      }
+    },
+    {
+      "id": "siyam-qada-ramadan",
+      "title": {
+        "ar": "قضاء رمضان",
+        "es": "La recuperación de los días de Ramadán"
+      },
+      "summary": {
+        "ar": "القضاء على التراخي، وعدم اشتراط التتابع، وتأخير القضاء إلى رمضان آخر.",
+        "es": "La recuperación puede hacerse con holgura, no se exige hacerla en días seguidos, y qué ocurre si se retrasa hasta el siguiente Ramadán."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "وقت القضاء وتتابعه",
+            "text": "قضاء رمضان لا يجب على الفور، بل يجب وجوبا موسعا في أي وقت، وكذلك الكفارة.\nفقد صح عن عائشة: أنها كانت تقضي ما عليها من رمضان في شعبان [رواه أحمد ومسلم.] ولم تكن تقضيه فورا عند قدرتها على القضاء. والقضاء مثل الاداء، بمعنى أن من ترك أياما، يقضيها دون أن يزيد عليها. ويفارق القضاء الاداء، في أنه لا يلزم فيه التتابع، لقول الله تعالى: ﴿وَمَن كَانَ مَرِيضًا أَوۡ عَلَىٰ سَفَرٖ فَعِدَّةٞ مِّنۡ أَيَّامٍ أُخَرَ﴾ [البقرة: 185] . أي ومن كان مريضا، أو مسافرا فأفطر، فليصم عدة الايام، التي أفطر فيها، في أيام أخر، متتابعات أو غير متتابعات، فإن الله أطلق الصيام ولم يقيده.\nوروى الدارقطني عن ابن عمر رضي الله عنهما: أن النبي صلى الله عليه وسلم قال - في قضاء رمضان -: \" إن شاء فرق، وإن شاء تابع \" ."
+          },
+          {
+            "heading": "تأخير القضاء إلى رمضان آخر",
+            "text": "وإن أخر القضاء حتى دخل رمضان آخر، صام رمضان الحاضر، ثم يقضي بعده ما عليه، ولا فدية عليه، سواء كان التأخير لعذر، أم لغير عذر.\nوهذا مذهب الأحناف، والحسن البصري. ووافق مالك والشافعي، وأحمد، وإسحق، والأحناف: في أنه لافدية عليه، إذا كان التأخير بسبب العذر. وخالفوهم فيما إذا لم يكن له عذر في التأخير، فقالوا: عليه أن يصوم رمضان الحاضر. ثم يقضي ما عليه بعده ويفدي عما فاته عن كل يوم مدا من طعام. وليس لهم في ذلك دليل يمكن الاحتجاج به. فالظاهر ما ذهب إليه الأحناف، فانه لاشرع إلا بنص صحيح."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Cuándo y cómo recuperar",
+            "text": "La recuperación de Ramadán no es obligatoria de inmediato, sino que es obligatoria con holgura, en cualquier momento; y lo mismo la expiación.\nConsta de ‘A’isha que ella recuperaba lo que le correspondía de Ramadán en Sha‘ban [lo relataron Ahmad y Muslim], y no lo recuperaba enseguida, aunque podía hacerlo.\nLa recuperación es como el cumplimiento original, en el sentido de que quien dejó unos días los recupera sin añadir más. Se diferencia del cumplimiento en que no se exige que sea seguida, por la palabra de Dios, Altísimo: «pero quien esté enfermo o de viaje [y no ayune] deberá reponer posteriormente los días no ayunados» (2:185); es decir: quien esté enfermo o de viaje y rompa el ayuno, que ayune el número de días que rompió en otros días, seguidos o no, pues Dios dejó el ayuno sin restricción y no lo limitó.\nAd-Daraqutni relató de Ibn ‘Umar, que Dios esté complacido con ambos, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo —sobre la recuperación de Ramadán—: «Si quiere, que los separe; y si quiere, que los haga seguidos»."
+          },
+          {
+            "heading": "Retrasar la recuperación hasta otro Ramadán",
+            "text": "Si retrasó la recuperación hasta que llegó otro Ramadán, ayuna el Ramadán presente y luego recupera después lo que le debe, y no debe compensación (fidya), sea que el retraso fuera por excusa o sin ella. Esta es la doctrina de los hanafíes y de al-Hasan al-Basri.\nMalik, ash-Shafi‘i, Ahmad e Ishaq coinciden con los hanafíes en que no debe compensación si el retraso fue por una excusa; y discrepan en el caso de que no tuviera excusa para el retraso. Dijeron: debe ayunar el Ramadán presente, luego recuperar lo debido y compensar por lo que dejó, un mudd de alimento por cada día.\nY no tienen en ello una prueba que pueda tomarse como argumento. Lo evidente es lo que sostienen los hanafíes, pues no hay norma legal sin un texto sahih."
+          }
+        ]
+      }
+    },
+    {
+      "id": "siyam-man-mat-taqdir",
+      "title": {
+        "ar": "من مات وعليه صيام، والتقدير في البلاد طويلة النهار",
+        "es": "Quien muere debiendo ayunos; el cómputo en países de días muy largos o muy cortos"
+      },
+      "summary": {
+        "ar": "هل يصوم الولي عن الميت أو يطعم عنه، وحكم الصيام في البلاد التي يطول نهارها أو يقصر.",
+        "es": "Si el tutor ayuna por el difunto o alimenta por él, y la norma del ayuno en países donde el día es muy largo o muy corto."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "من مات وعليه صيام",
+            "text": "أجمع العلماء على أن من مات - وعليه فوائت من الصلاة - فإن وليه لا يصلي عنه، هو ولا غيره، وكذلك من عجز عن الصيام لا يصوم عنه أحد أثناء حياته.\nفإن مات وعليه صيام وكان قد تمكن من صيامه قبل موته فقد اختلف الفقهاء في حكمه. فذهب جمهور العلماء، منهم أبو حنيفة، ومالك، والمشهور عن الشافعي إلى أن وليه لا يصوم عنه ويطعم عنه مدا، عن كل يوم [يرى الحنيفة أن الواجب نصف صاع من قمح، وصاعا من غيره.] . والمذهب المختار عند الشافعية: أنه يستحب لوليه أن يصوم عنه، ويبرأ به الميت، ولا يحتاج إلى طعام عنه. والمراد بالولي، القريب، سواء كان عصبة، أو وارثا، أو غيرهما. ولو صام أجنبي عنه، صح، إن كان بإذن الولي، وإلا فإنه لا يصح.\nواستدلوا بما رواه أحمد، والشيخان، عن عائشة: أن النبي صلى الله عليه وسلم قال: \" من مات وعليه صيام صام عنه وليه \" زاد البزار لفظ: إن شاء [سندها حسن.] .\nوروى أحمد وأصحاب السنن: عن ابن عباس رضى الله عنهما أن رجلا جاء إلى النبي صلى الله عليه وسلم: فقال: يا رسول الله، إن أمي ماتت وعليها صيام شهر أفأقضيه عنها؟ فقال: يا رسول الله، إن أمي ماتت وعليها صيام شهر أفأقضيه عنها؟ فقال: \" لو كان على أمك دين أكنت قاضيه؟ \" قال: نعم.\nقال: \" فدين الله أحق أن يقضى \" قال النووي:\nوهذا القول هو الصحيح المختار الذي نعتقده وهو الذي صححه محققو أصحابنا الجامعون بين الفقه والحديث لهذه الاحاديث الصحيحة الصريحة."
+          },
+          {
+            "heading": "التقدير في البلاد التي يطول نهارها ويقصر ليلها",
+            "text": "التقدير في البلاد التي يطول نهارها ويقصر ليلها: اختلف الفقهاء في التقدير، في البلاد التي يطول نهارها، ويقصر ليلها، والبلاد التي يقصر نهارها، ويطول ليلها، على أي البلاد يكون؟ فقيل: يكون التقدير على البلاد المعتدلة التي وقع فيها التشريع، كمكة والمدينة، وقيل: على أقرب بلاد معتدلة إليهم."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Quien muere debiendo ayunos",
+            "text": "Los sabios han coincidido en que quien muere debiendo oraciones perdidas, su tutor (wali) no reza por él, ni él ni otro; y del mismo modo quien no puede ayunar, nadie ayuna por él en vida.\nSi murió debiendo ayunos y había podido ayunarlos antes de morir, los juristas discreparon sobre su norma.\nLa mayoría de los sabios, entre ellos Abu Hanifa, Malik y lo más conocido de ash-Shafi‘i, sostiene que su tutor no ayuna por él, sino que da de comer un mudd por cada día [los hanafíes opinan que lo debido es medio sa‘ de trigo y un sa‘ de otra cosa].\nLa doctrina elegida entre los shafi‘íes es que es recomendable que su tutor ayune por él, y con ello queda libre el difunto y no se necesita alimento por él. Por tutor se entiende el pariente, sea ‘asib, heredero u otro. Si ayunó por él un extraño, es válido si fue con permiso del tutor; y si no, no es válido.\nSe basaron en lo que relataron Ahmad y los dos Shaijs de ‘A’isha: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien muere debiendo ayuno, ayuna por él su tutor». Al-Bazzar añadió la expresión «si quiere» [su cadena es hasan].\nY relataron Ahmad y los autores de las Sunan de Ibn ‘Abbas, que Dios esté complacido con ambos: que un hombre vino al Profeta, la paz y las bendiciones de Dios sean con él, y dijo: «¡Mensajero de Dios! Mi madre murió debiendo el ayuno de un mes, ¿lo recupero por ella?». Dijo: «Si tu madre hubiera tenido una deuda, ¿la pagarías?». Dijo: «Sí». Dijo: «La deuda con Dios tiene más derecho a ser pagada».\nDijo an-Nawawi: «Esta opinión es la correcta y la elegida, la que sostenemos y la que dieron por sahih los investigadores de nuestros compañeros que reúnen el fiqh y el hadiz, por estos hadices sahih y explícitos»."
+          },
+          {
+            "heading": "El cómputo en países de día largo y noche corta",
+            "text": "El cómputo en los países donde el día es largo y la noche corta, y en los países donde el día es corto y la noche larga: los juristas discreparon sobre en qué países se debe basar.\nSe dijo: el cómputo se hace sobre los países templados en los que se dio la legislación, como La Meca y Medina. Y se dijo: sobre el país templado más cercano a ellos."
+          }
+        ]
+      }
     }
   ]
 }
