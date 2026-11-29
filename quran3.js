@@ -29,7 +29,7 @@
   function trEs() { var v = get(K_TR); return v ? v === 'es' : appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
-  function adminOk() { return true; } // Mushaf público: ya no es solo para admin
+  function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); } // Mushaf de Medina: solo admin mientras se trabaja en él
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function toast(m) { if (typeof showToast === 'function') showToast(m); }
@@ -72,6 +72,7 @@
       '<style>' +
       '#quran3View{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}' +
       '#q3Zoom{position:fixed;top:.55rem;right:.55rem;z-index:55;display:flex;gap:0;direction:ltr;align-items:center;background:rgba(255,248,230,.94);border:1px solid #c9a35a;border-radius:1.4rem;padding:0 .3rem;box-shadow:0 2px 8px rgba(0,0,0,.3)}#q3Zoom.nt{background:rgba(25,25,25,.92);border-color:#8a6d2f}#q3Zoom.nt button{color:#ffd54f}#q3Zoom button{background:transparent;border:0;color:#5b3a12;font-weight:800;font-size:1.3rem;padding:.4rem .5rem;cursor:pointer}#q3Zoom.hid{display:none}' +
+      '#q3Info{position:fixed;top:.55rem;left:.55rem;z-index:55;max-width:calc(100% - 9.5rem);display:flex;align-items:center;gap:.5rem;direction:rtl;background:rgba(255,248,230,.94);border:1px solid #c9a35a;border-radius:1.4rem;padding:.42rem .85rem;box-shadow:0 2px 8px rgba(0,0,0,.3);font-family:"Amiri Quran","Amiri",serif;font-size:1.02rem;line-height:1.2;color:#5b3a12;white-space:nowrap;overflow:hidden;pointer-events:none}#q3Info b{font-weight:700;overflow:hidden;text-overflow:ellipsis}#q3Info i{font-style:normal;opacity:.5}#q3Info.nt{background:rgba(25,25,25,.92);border-color:#8a6d2f;color:#ffd54f}#q3Info.hid{display:none}' +
       '#q3Menu{position:fixed;top:.55rem;right:.55rem;z-index:55;width:2.5rem;height:2.5rem;display:flex;align-items:center;justify-content:center;border-radius:.8rem;border:1px solid rgba(91,58,18,.35);background:rgba(246,226,184,.92);color:#5b3a12;box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}#q3Menu.hid{display:none}#q3Menu svg{width:22px;height:22px;fill:none;stroke:#5b3a12;stroke-width:2}#q3Menu svg *{fill:none;stroke:#5b3a12}' +
       '#quran3View .q3-hl{position:absolute;left:0;width:100%;top:0;height:100%;z-index:1;pointer-events:none;animation:q3glow 2.2s ease-in-out forwards}#quran3View .q3-hr{position:absolute;border-radius:.4rem;background:rgba(255,214,90,.40);box-shadow:0 0 .45rem .08rem rgba(255,214,90,.45)}@keyframes q3glow{0%{opacity:0}18%{opacity:1}60%{opacity:1}100%{opacity:0}}' +
       '#quran3View .q3-box{background:var(--q3bg,#faf0d6)}#quran3View .q3-box img,#quran3View .q3-box::before{mix-blend-mode:multiply}#q3BgPop{position:fixed;right:4.6rem;top:50%;transform:translateY(-50%);z-index:70;background:#fff8e6;border:1px solid #d9b977;border-radius:.9rem;padding:.6rem .7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);display:none;flex-direction:column;gap:.45rem;direction:ltr}#q3BgPop.open{display:flex}#q3BgPop button{display:flex;align-items:center;gap:.55rem;background:transparent;border:0;font-size:.85rem;color:#5b3a12;padding:.1rem .2rem;cursor:pointer;text-align:left}#q3BgPop i{display:inline-block;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid #c9a35a}#q3BgPop button.on i{border-color:#1f7a8c;box-shadow:0 0 0 2px #1f7a8c}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
@@ -143,6 +144,7 @@
           '<div id="q3Pages" style="width:100%"></div>' +
         '</div>' +
       '</div>' +
+      '<div id="q3Info" class="hid"><b id="q3InfoS"></b><i>·</i><span id="q3InfoH"></span></div>' +
       '<div id="q3Zoom"><button type="button" id="q3ZMinus" aria-label="A-">A-</button><button type="button" id="q3ZPlus" aria-label="A+">A+</button><button type="button" id="q3ZNight" aria-label="night" style="font-size:1.15rem">🌙</button></div>' +
       '<div id="q3Sheet"><div class="sh-h"><span id="q3ShT"></span><button type="button" class="sh-x" id="q3ShX">✕</button></div><div class="sh-b" id="q3ShB"></div><div class="sh-c" id="q3ShC"></div></div>' +
       '<div id="q3Rail">' +
@@ -316,6 +318,7 @@
     var sh = $('q3Sheet'); if (sh) sh.style.right = open ? '4.4rem' : '0';
     var mb = $('q3Menu'); if (mb) mb.classList.toggle('hid', !!open);
     var zb = $('q3Zoom'); if (zb) zb.classList.toggle('hid', !!open);
+    var ib = $('q3Info'); if (ib) ib.classList.toggle('hid', !!open || cur < 1);
   }
 
   // Zoom con dos dedos (sin botones): la anchura de las páginas cambia y se mantiene el punto central.
@@ -388,6 +391,7 @@
     pg.style.setProperty('--q3z', String(z));
     $('q3Wrap').classList.toggle('q3-night', get(K_NIGHT) === '1');
     $('q3Zoom').classList.toggle('nt', get(K_NIGHT) === '1');
+    $('q3Info').classList.toggle('nt', get(K_NIGHT) === '1');
     $('q3ZNight').textContent = get(K_NIGHT) === '1' ? '☀️' : '🌙';
     $('q3Wrap').style.setProperty('--q3bg', bgColor());
   }
@@ -447,9 +451,8 @@
     _po.observe(el);
   }
   // (las sajdas se añaden dentro de labelMarks)
-  // Cabecera de cada página: el nombre de la sura viene en la imagen (es el original del mushaf, a veces con dos suras);
-  // a la izquierda se escribe el hizb como texto, con una fuente parecida.
-  var HDR_HIZB = null;
+  // Barra flotante superior: sura y hizb de la página que se está leyendo.
+  var HDR_SURA = null, HDR_HIZB = null;
   function hdrData() {
     if (HDR_HIZB) return;
     HDR_HIZB = [];
@@ -459,18 +462,36 @@
       HDR_HIZB[p] = h;
     }
   }
-  function arNum(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(d); }); }
-  function labelHeaders() {
-    var pg = $('q3Pages'); if (!pg || !pg.firstChild) return;
-    hdrData();
-    var es = isEs();
-    for (var i = 3; i <= TOTAL; i++) {
-      var box = pg.childNodes[i - 1].childNodes[3]; if (!box) continue;
-      var h = box.querySelector('.q3-hdr');
-      if (!h) { h = mk('div', 'q3-hdr'); h.innerHTML = '<span class="q3-hdr-l"></span>'; box.appendChild(h); }
-      h.firstChild.textContent = es ? 'Hizb ' + HDR_HIZB[i] : 'الحزب ' + arNum(HDR_HIZB[i]);
+  // Sura que ocupa la parte de arriba de la página (si la primera aya que empieza es la 1.ª de su sura y está arriba, esa; si no, la anterior).
+  function suraOfPage(p) {
+    var i, last = 0;
+    for (i = 0; i < Q3S.length; i++) if (Q3S[i].page <= p) last = i;
+    if (!window.Q3_AYAS) return last;
+    if (!HDR_SURA) {
+      var fl = [], si, ai;
+      for (si = 0; si < window.Q3_AYAS.length; si++) for (ai = 0; ai < window.Q3_AYAS[si].length; ai++) { var v = window.Q3_AYAS[si][ai]; fl.push([Math.floor(v / 1000000), Math.floor(v / 1000) % 1000, v % 1000, si, ai]); }
+      HDR_SURA = []; var j = 0, prev = 0, q;
+      for (q = 1; q <= TOTAL; q++) {
+        while (j < fl.length && fl[j][0] < q) { prev = fl[j][3]; j++; }
+        var e = j < fl.length && fl[j][0] === q ? fl[j] : null;
+        HDR_SURA[q] = !e ? prev : (j === 0 || (e[4] === 0 && e[1] < 300) || (e[1] < 90 && e[2] > 800)) ? e[3] : prev;
+      }
     }
+    return HDR_SURA[p] != null ? HDR_SURA[p] : last;
   }
+  function arNum(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(d); }); }
+  function updateInfo() {
+    var ib = $('q3Info'); if (!ib) return;
+    if (cur < 1) { ib.classList.add('hid'); return; }
+    hdrData();
+    var es = isEs(), su = Q3S[suraOfPage(cur)];
+    if (!su) return;
+    $('q3InfoS').textContent = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr;
+    $('q3InfoH').textContent = es ? 'Hizb ' + HDR_HIZB[cur] : 'الحزب ' + arNum(HDR_HIZB[cur]);
+    ib.classList.remove('hid');
+    if (!window.Q3_AYAS) ayasReady();
+  }
+  function labelHeaders() { updateInfo(); }
   function pageH() { var f = $('q3Pages') && $('q3Pages').firstChild; return f ? f.getBoundingClientRect().height || 1 : 1; } // con decimales: offsetHeight redondea y el error se acumula en 638 páginas
   function appHeader(hide) { var hd = document.querySelector('header'); if (hd) hd.style.display = hide ? 'none' : ''; }
   function barBottom() { return 0; }
@@ -529,6 +550,7 @@
     $('q3PageIn').value = cur;
     $('q3Range').value = cur;
     updateStar();
+    updateInfo();
     loadWindow();
     var v = $('quran3View');
     if (window.history && window.history.replaceState && v && !v.classList.contains('hidden')) {
@@ -620,7 +642,7 @@
     if (!ayasLoading) {
       ayasLoading = true;
       var sc = document.createElement('script'); sc.src = 'quran3_ayas.js';
-      sc.onload = function () { renderResults(); };
+      sc.onload = function () { try { updateInfo(); } catch (e) {} renderResults(); };
       sc.onerror = function () { ayasLoading = false; };
       document.head.appendChild(sc);
     }
@@ -789,7 +811,7 @@
   function ensureHomeCard() {
     var q1 = document.querySelector('#homeView button[onclick="showQuranView()"]');
     var card = $('q3HomeCard');
-    if (!adminOk()) { if (card) card.remove(); if (q1) q1.style.removeProperty('display'); return; }
+    if (!adminOk()) { if (card) card.remove(); return; }
     if (!q1 || !q1.parentNode) return;
     if (!card) {
       card = mk('button', q1.className);
@@ -804,7 +826,7 @@
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Quran.webp" alt="" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span id="q3HomeTitle" class="block text-lg sm:text-xl font-extrabold"></span><span id="q3HomeSub" class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
     var sp = [$('q3HomeTitle'), $('q3HomeSub')];
-    sp[0].textContent = es ? 'El Sagrado Corán (Lectura Warsh)' : 'القرآن الكريم (برواية ورش)';
+    sp[0].textContent = es ? 'Mushaf de Medina (Warsh) ⚙️' : 'مصحف المدينة (برواية ورش) ⚙️';
     sp[1].textContent = es ? 'Lectura completa del Corán según la recitación Warsh' : 'المصحف الشريف كاملًا برواية ورش عن نافع';
   }
 

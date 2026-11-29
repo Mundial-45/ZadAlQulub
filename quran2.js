@@ -27,7 +27,7 @@
   function trEs() { var v = get(K_TR); return v ? v === 'es' : appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
-  function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); }
+  function adminOk() { return true; } // Quran 2 ya es público
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function toast(m) { if (typeof showToast === 'function') showToast(m); }
@@ -742,22 +742,21 @@
   function ensureHomeCard() {
     var base = document.querySelector('#homeView button[onclick="showQuranView()"]');
     var card = $('q2HomeCard');
-    if (true) { if (card) card.remove(); return; } // oculto: sustituido por el mushaf de Madina
     if (!base || !base.parentNode) return;
     if (!card) {
-      card = mk('button', base.className.replace(/from-amber-600|to-amber-800|hover:from-amber-700/g, '').trim());
+      card = mk('button', base.className);
       card.id = 'q2HomeCard';
       card.type = 'button';
-      card.style.cssText = 'background: linear-gradient(135deg, #b45309, #78350f) !important;';
+      card.style.cssText = 'background: linear-gradient(to bottom right, #d97706, #92400e) !important; color: #fff;';
       card.onclick = function () { open(null, true); };
       base.parentNode.insertBefore(card, base.nextSibling);
     }
+    base.style.setProperty('display', 'none', 'important'); // Quran 1 oculto: lo sustituye Quran 2
     var es = isEs();
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Quran.webp" alt="" class="home-category-icon" loading="lazy" decoding="async"></span>' +
-      '<span class="block"><span class="block text-lg sm:text-xl font-extrabold"></span><span class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
-    var sp = card.querySelectorAll('span.block span.block');
-    sp[0].textContent = es ? 'Corán (nuevo) ⚙️' : 'القرآن الكريم (جديد) ⚙️';
-    sp[1].textContent = es ? 'Prueba: lectura continua y panel lateral' : 'تجريبي: قراءة متواصلة ولوحة جانبية';
+      '<span class="block"><span id="q2HomeTitle" class="block text-lg sm:text-xl font-extrabold"></span><span id="q2HomeSub" class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
+    $('q2HomeTitle').textContent = es ? 'El Sagrado Corán (Lectura Warsh)' : 'القرآن الكريم (برواية ورش)';
+    $('q2HomeSub').textContent = es ? 'Lectura completa del Corán según la recitación Warsh' : 'المصحف الشريف كاملًا برواية ورش عن نافع';
   }
 
   var origLang = window.applyLanguageUI;
