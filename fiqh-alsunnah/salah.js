@@ -1826,6 +1826,131 @@ window.FiqhBooks.salah = {
               }
             ]
           }
+        },
+        {
+          "id": "takbir-intiqal",
+          "title": {
+            "ar": "تكبيرات الانتقال",
+            "es": "Los takbires de transición"
+          },
+          "summary": {
+            "ar": "يكبر في كل خفض ورفع وقيام وقعود إلا في الرفع من الركوع فيقول: سمع الله لمن حمده.",
+            "es": "Se pronuncia el takbir en cada descenso, ascenso, puesta en pie y sentada, salvo al incorporarse del ruku‘, donde se dice «sami‘a Llahu li-man hamidah»."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "تكبيرات الانتقال",
+                "text": "تكبيرات الانتقال: يكبر في كل رفع وخفض وقيام وقعود، إلا في الرفع من الركوع فإنه يقول: سمع الله لمن حمده، فعن ابن مسعود قال: رأيت رسول الله صلى الله عليه وسلم يكبر في كل خفض ورفع وقيام وقعود. رواه أحمد والنسائي والترمذي وصححه.\nثم قال: والعمل عليه عند أصحاب النبي صلى الله عليه وسلم، منهم أبو بكر وعمر وعثمان وعلي وغيرهم، ومن بعدهم من التابعين، وعليه عامة الفقهاء والعلماء. انتهى.\nفعن أبي بكر بن عبد الرحمن بن الحارث أنه سمع أبا هريرة يقول: كان رسول الله صلى الله عليه وسلم إذا قام إلى الصلاة يكبر حين يقوم، ثم يكبر حين يركع، ثم يقول: «سمع الله لمن حمده» حين يرفع صلبه من الركعة، ثم يقول وهو قائم: «ربنا لك الحمد» قبل أن يسجد، ثم يقول: «الله أكبر» حين يهوي ساجدا، ثم يكبر حين يرفع رأسه، ثم يكبر حين يقوم من الجلوس في اثنتين، ثم يفعل ذلك في كل ركعة حتى يفرغ من الصلاة. قال أبو هريرة: كانت هذه صلاته حتى فارق الدنيا. رواه أحمد والبخاري ومسلم وأبو داود.\nوعن عكرمة قال: قلت لابن عباس: صليت الظهر بالبطحاء خلف شيخ أحمق، فكبر اثنتين وعشرين تكبيرة، يكبر إذا سجد وإذا رفع رأسه. فقال ابن عباس: «تلك صلاة أبي القاسم صلى الله عليه وسلم». رواه أحمد والبخاري.\nويستحب أن يكون ابتداء التكبير حين يشرع في الانتقال."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Los takbires de transición",
+                "text": "Los takbires de transición: Se pronuncia el takbir en cada ascenso, descenso, puesta en pie y sentada, salvo al incorporarse del ruku‘, donde se dice: «Sami‘a Llahu li-man hamidah» (Dios escucha a quien Le alaba). Ibn Mas‘ud dijo: «Vi al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pronunciar el takbir en cada descenso, ascenso, puesta en pie y sentada». Lo relataron Ahmad, an-Nasa’i y at-Tirmidhi, que lo declaró auténtico.\nDespués dijo: «Y se actúa conforme a ello entre los compañeros del Profeta, la paz y las bendiciones de Dios sean con él, entre ellos Abu Bakr, ‘Umar, ‘Uzman, ‘Ali y otros, y entre los tabi‘un que vinieron después, y es lo que sostienen la generalidad de los alfaquíes y de los sabios». Fin de la cita.\nAbu Bakr ibn ‘Abd ar-Rahman ibn al-Harit oyó decir a Abu Hurayra: «Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se ponía en pie para rezar, pronunciaba el takbir al ponerse en pie; luego pronunciaba el takbir al inclinarse; luego decía: ‘Sami‘a Llahu li-man hamidah’ al erguir la espalda del ruku‘; luego decía estando de pie: ‘Rabbana laka l-hamd’, antes de prosternarse; luego decía: ‘Allahu akbar’ al descender para prosternarse; luego pronunciaba el takbir al levantar la cabeza; luego pronunciaba el takbir al ponerse en pie desde la sentada de las dos rak‘as. Luego hacía lo mismo en cada rak‘a hasta terminar la oración». Abu Hurayra dijo: «Así fue su oración hasta que dejó este mundo». Lo relataron Ahmad, al-Bujari, Muslim y Abu Dawud.\n‘Ikrima dijo: Le dije a Ibn ‘Abbas: «Recé el Dhuhr en al-Batha’ detrás de un viejo necio, que pronunció veintidós takbires: pronunciaba el takbir cuando se prosternaba y cuando levantaba la cabeza». Ibn ‘Abbas dijo: «¡Esa es la oración de Abu l-Qasim, la paz y las bendiciones de Dios sean con él!». Lo relataron Ahmad y al-Bujari.\nSe recomienda que el comienzo del takbir coincida con el inicio del movimiento de transición."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ruku-hayat",
+          "title": {
+            "ar": "هيئات الركوع",
+            "es": "La postura del ruku‘"
+          },
+          "summary": {
+            "ar": "الواجب في الركوع مجرد الانحناء، والسنة تسوية الرأس بالظهر ووضع اليدين على الركبتين وتفريج الأصابع.",
+            "es": "Lo obligatorio en el ruku‘ es la mera inclinación; la sunna es alinear la cabeza con la espalda, apoyar las manos en las rodillas separando los dedos y mantener los brazos alejados de los costados."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "هيئات الركوع",
+                "text": "هيئات الركوع: الواجب في الركوع مجرد الانحناء، بحيث تصل اليدان إلى الركبتين، ولكن السنة فيه تسوية الرأس بالعجز، والاعتماد باليدين على الركبتين مع مجافاتهما عن الجنبين، وتفريج الأصابع على الركبة والساق، وبسط الظهر.\nفعن عقبة بن عامر أنه ركع فجافى يديه، ووضع يديه على ركبتيه، وفرج بين أصابعه من وراء ركبتيه، وقال: «هكذا رأيت رسول الله صلى الله عليه وسلم يصلي». رواه أحمد وأبو داود والنسائي.\nوعن أبي حميد: أن النبي صلى الله عليه وسلم كان إذا ركع اعتدل، ولم يصوب رأسه ولم يقنعه (1)، ووضع يديه على ركبتيه كأنه قابض عليهما. رواه النسائي.\nوعند مسلم عن عائشة رضي الله عنها: كان إذا ركع لم يشخص رأسه ولم يصوبه، ولكن بين ذلك.\nوعن علي رضي الله عنه قال: كان رسول الله صلى الله عليه وسلم إذا ركع، لو وضع قدح من ماء على ظهره لم يهرق (2). رواه أحمد، وأبو داود في مراسيله.\nوعن مصعب بن سعد قال: صليت إلى جانب أبي، فطبقت بين كفي ثم وضعتهما بين فخذي، فنهاني عن ذلك وقال: «كنا نفعل هذا، فأمرنا أن نضع أيدينا على الركب». رواه الجماعة.\n\n(1) (يصوب): يميل به إلى أسفل. (يقنعه): يرفعه إلى أعلى.\n(2) (يهرق): يصب منه شيء، لاستواء ظهره."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La postura del ruku‘",
+                "text": "La postura del ruku‘: Lo obligatorio en el ruku‘ es la mera inclinación, de modo que las manos lleguen a las rodillas; pero la sunna consiste en alinear la cabeza con las nalgas, apoyarse con las manos en las rodillas manteniéndolas separadas de los costados, separar los dedos sobre la rodilla y la pantorrilla, y mantener la espalda extendida.\n‘Uqba ibn ‘Amir se inclinó separando las manos de los costados, puso las manos sobre las rodillas, separó los dedos por detrás de las rodillas y dijo: «Así vi rezar al Mensajero de Dios, la paz y las bendiciones de Dios sean con él». Lo relataron Ahmad, Abu Dawud y an-Nasa’i.\nAbu Humayd relató que el Profeta, la paz y las bendiciones de Dios sean con él, cuando se inclinaba se mantenía recto, sin bajar la cabeza ni levantarla (1), y ponía las manos sobre las rodillas como si las agarrara. Lo relató an-Nasa’i.\nEn Muslim, de ‘A’isha, Dios esté complacido con ella: Cuando se inclinaba, no alzaba la cabeza ni la bajaba, sino que la mantenía entre ambas posiciones.\n‘Ali, Dios esté complacido con él, dijo: «Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se inclinaba, si se hubiera puesto una copa de agua sobre su espalda no se habría derramado (2)». Lo relataron Ahmad y Abu Dawud en sus Marasil.\nMus‘ab ibn Sa‘d dijo: «Recé al lado de mi padre y junté las palmas y las puse entre mis muslos. Me lo prohibió y dijo: ‘Hacíamos esto y se nos ordenó poner las manos sobre las rodillas’». Lo relató al-Yama‘a.\n\n(1) «Yusawwib»: inclinarla hacia abajo. «Yuqni‘uhu»: levantarla hacia arriba.\n(2) «Yuhraq»: derramarse algo de ella, por estar la espalda nivelada."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ruku-dhikr",
+          "title": {
+            "ar": "الذكر في الركوع",
+            "es": "La invocación en el ruku‘"
+          },
+          "summary": {
+            "ar": "يستحب في الركوع «سبحان ربي العظيم»، وله أذكار أخرى واردة.",
+            "es": "En el ruku‘ se recomienda decir «Subhana Rabbiya l-‘Azim», y existen otras invocaciones transmitidas que se pueden añadir."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الذكر في الركوع",
+                "text": "الذكر فيه: يستحب الذكر في الركوع بلفظ «سبحان ربي العظيم». فعن عقبة بن عامر قال: لما نزلت ﴿فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ﴾ (الواقعة: 74) قال لنا النبي صلى الله عليه وسلم: «اجعلوها في ركوعكم». رواه أحمد وأبو داود وغيرهما بإسناد جيد.\nوعن حذيفة قال: صليت مع رسول الله صلى الله عليه وسلم فكان يقول في ركوعه: «سبحان ربي العظيم». رواه مسلم وأصحاب السنن.\nوأما لفظ «سبحان ربي العظيم وبحمده» فقد جاء من عدة طرق كلها ضعيفة. قال الشوكاني: ولكن هذه الطرق تتعاضد، ويصح أن يقتصر المصلي على التسبيح، أو يضيف إليه أحد الأذكار الآتية:\n1 - عن علي رضي الله عنه: أن النبي صلى الله عليه وسلم كان إذا ركع قال: «اللهم لك ركعت، وبك آمنت، ولك أسلمت، وأنت ربي، خشع سمعي وبصري ومخي وعظمي وعصبي وما استقلت به قدمي لله رب العالمين». رواه أحمد ومسلم وأبو داود وغيرهم.\n2 - عن عائشة رضي الله عنها أن رسول الله صلى الله عليه وسلم كان يقول في ركوعه وسجوده: «سبوح قدوس (1) رب الملائكة والروح».\n3 - وعن عوف بن مالك الأشجعي قال: قمت مع رسول الله صلى الله عليه وسلم ليلة، فقام فقرأ سورة البقرة (إلى أن قال) فكان يقول في ركوعه: «سبحان ذي الجبروت والملكوت والكبرياء والعظمة». رواه أبو داود والترمذي والنسائي.\n4 - وعن عائشة قالت: كان رسول الله صلى الله عليه وسلم يكثر أن يقول في ركوعه وسجوده: «سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي» يتأول القرآن (2). رواه أحمد والبخاري ومسلم وغيرهم.\n\n(1) (سبوح قدوس): الفصيح منها ضم الأول، وهما خبر لمبتدأ محذوف تقديره: أنت. ومعناهما: أنت منزه ومطهر عن كل ما لا يليق بجلالك.\n(2) (يتأول القرآن): أي يعمل بقول الله تعالى: ﴿فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ﴾ (النصر: 3)."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La invocación en el ruku‘",
+                "text": "La invocación en el ruku‘: Se recomienda invocar en el ruku‘ con la fórmula «Subhana Rabbiya l-‘Azim» (Glorificado sea mi Señor, el Grandioso). ‘Uqba ibn ‘Amir dijo: «Cuando fue revelado: ‹Glorifica el nombre de tu Señor, el Grandioso› (Corán 56:74, Al-Waqi‘a), el Profeta, la paz y las bendiciones de Dios sean con él, nos dijo: ‘Ponedlo en vuestro ruku‘’». Lo relataron Ahmad, Abu Dawud y otros con una cadena buena.\nHudhayfa dijo: «Recé con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y decía en su ruku‘: ‘Subhana Rabbiya l-‘Azim’». Lo relataron Muslim y los autores de las Sunan.\nEn cuanto a la fórmula «Subhana Rabbiya l-‘Azimi wa bi-hamdih», ha llegado por varias vías, todas débiles. Dijo ash-Shawkani: «Pero estas vías se refuerzan entre sí, y es válido que el orante se limite a la glorificación o le añada una de las siguientes invocaciones:\n1 - De ‘Ali, Dios esté complacido con él: cuando el Profeta, la paz y las bendiciones de Dios sean con él, se inclinaba decía: ‘Allahumma laka raka‘tu, wa bika amantu, wa laka aslamtu, wa Anta Rabbi, khasha‘a sam‘i wa basari wa mukhkhi wa ‘azmi wa ‘asabi wa ma stalaqqat bihi qadami li-Llahi Rabbi l-‘alamin’ (Dios mío, ante Ti me incliné, en Ti creí y a Ti me sometí; Tú eres mi Señor; se humillaron mi oído, mi vista, mi médula, mis huesos, mis nervios y aquello que sostienen mis pies, ante Dios, Señor de los mundos). Lo relataron Ahmad, Muslim, Abu Dawud y otros.\n2 - De ‘A’isha, Dios esté complacido con ella: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decía en su ruku‘ y en su prosternación: ‘Subbuhun qudduson (1) Rabbu l-mala’ikati wa r-ruh’ (Glorificado y Santísimo, Señor de los ángeles y del Espíritu).\n3 - ‘Awf ibn Malik al-Ashya‘i dijo: «Me puse en pie una noche con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él; se puso a rezar y recitó la sura Al-Baqara (hasta que dijo) y decía en su ruku‘: ‘Subhana dhi l-yabaruti wa l-malakuti wa l-kibriya’i wa l-‘azama’ (Glorificado sea el Dueño del poder, del reino, de la grandeza y de la majestad)». Lo relataron Abu Dawud, at-Tirmidhi y an-Nasa’i.\n4 - ‘A’isha dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decía a menudo en su ruku‘ y en su prosternación: ‘Subhanaka Llahumma Rabbana wa bi-hamdika, Allahumma gfir li’ (Glorificado seas, Dios nuestro, Señor nuestro, y alabado; Dios mío, perdóname), poniendo en práctica el Corán (2)». Lo relataron Ahmad, al-Bujari, Muslim y otros.\n\n(1) «Subbuh quddus»: la forma correcta es con damma en la primera letra; ambas son predicado de un sujeto omitido, «Tú». Significan: Tú eres exaltado y purificado de todo lo que no conviene a Tu majestad.\n(2) «Yata’awwal al-Qur’an»: es decir, ponía en práctica las palabras de Dios, enaltecido sea: «glorifica alabando a tu Señor y pide Su perdón» (Corán 110:3, An-Nasr)."
+              }
+            ]
+          }
+        },
+        {
+          "id": "raf-ruku-adhkar",
+          "title": {
+            "ar": "أذكار الرفع من الركوع والاعتدال",
+            "es": "Invocaciones al incorporarse del ruku‘"
+          },
+          "summary": {
+            "ar": "يقول عند الرفع: سمع الله لمن حمده، وعند الاستواء: ربنا ولك الحمد، مع زيادات مستحبة.",
+            "es": "Al incorporarse se dice «sami‘a Llahu li-man hamidah» y, ya erguido, «Rabbana wa laka l-hamd», con adiciones recomendadas; se exponen las posturas sobre si el que sigue al imam dice ambas."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "أذكار الرفع من الركوع والاعتدال",
+                "text": "أذكار الرفع من الركوع والاعتدال: يستحب للمصلي - إماما أو مأموما أو منفردا - أن يقول عند الرفع من الركوع: «سمع الله لمن حمده»، فإذا استوى قائما فليقل: «ربنا ولك الحمد»، أو: «اللهم ربنا ولك الحمد». فعن أبي هريرة أن النبي صلى الله عليه وسلم كان يقول: «سمع الله لمن حمده» حين يرفع صلبه من الركعة، ثم يقول وهو قائم: «ربنا ولك الحمد». رواه أحمد والشيخان.\nوفي البخاري من حديث أنس: «وإذا قال: سمع الله لمن حمده، فقولوا: اللهم ربنا ولك الحمد».\nيرى بعض العلماء أن المأموم لا يقول «سمع الله لمن حمده»، بل إذا سمعها من الإمام يقول: «اللهم ربنا ولك الحمد»، لهذا الحديث، ولحديث أبي هريرة عند أحمد وغيره أن رسول الله صلى الله عليه وسلم قال: «إذا قال الإمام: سمع الله لمن حمده، فقولوا: اللهم ربنا ولك الحمد، فإن من وافق قوله قول الملائكة غفر له ما تقدم من ذنبه».\nولكن قول رسول الله صلى الله عليه وسلم: «صلوا كما رأيتموني أصلي» يقتضي أن يجمع كل مصل بين التسميع والتحميد وإن كان مأموما. ويجاب عما استدل به القائلون بأن المأموم لا يجمع بينهما، بل يأتي بالتحميد فقط، بما ذكره النووي، قال: قال أصحابنا: معناه قولوا «ربنا لك الحمد» مع ما قد علمتموه من قول «سمع الله لمن حمده». وإنما خص هذا بالذكر لأنهم كانوا يسمعون جهر النبي صلى الله عليه وسلم بـ«سمع الله لمن حمده»، فإن السنة فيه الجهر، ولا يسمعون قوله «ربنا لك الحمد» لأنه يأتي به سرا. وكانوا يعلمون قوله صلى الله عليه وسلم: «صلوا كما رأيتموني أصلي» مع قاعدة التأسي به صلى الله عليه وسلم مطلقا، وكانوا يوافقون في «سمع الله لمن حمده» فلم يحتج إلى الأمر به، ولا يعرفون «ربنا لك الحمد» فأمروا به.\nهذا أقل ما يقتصر عليه في التحميد حين الاعتدال، ويستحب الزيادة على ذلك بما جاء في الأحاديث الآتية:\n1 - عن رفاعة بن رافع قال: كنا نصلي يوما وراء النبي صلى الله عليه وسلم، فلما رفع رسول الله صلى الله عليه وسلم رأسه من الركعة وقال: «سمع الله لمن حمده» قال رجل وراءه: «ربنا لك الحمد حمدا كثيرا طيبا مباركا فيه». فلما انصرف رسول الله صلى الله عليه وسلم قال: «من المتكلم آنفا؟» قال الرجل: أنا يا رسول الله. فقال رسول الله صلى الله عليه وسلم: «لقد رأيت بضعة (1) وثلاثين ملكا يبتدرونها، أيهم يكتبها أولا». رواه أحمد والبخاري ومالك وأبو داود.\n2 - وعن علي رضي الله عنه أن رسول الله صلى الله عليه وسلم كان إذا رفع من الركعة قال: «سمع الله لمن حمده، وربنا ولك الحمد ملء (2) السموات والأرض وما بينهما، وملء ما شئت من شيء بعد». رواه أحمد ومسلم وأبو داود والترمذي.\n3 - وعن عبد الله بن أبي أوفى عن النبي صلى الله عليه وسلم أنه كان يقول - وفي لفظ: يدعو - إذا رفع رأسه من الركوع: «اللهم لك الحمد ملء السماء وملء الأرض وملء ما شئت من شيء بعد، اللهم طهرني بالثلج والبرد والماء البارد، اللهم طهرني من الذنوب ونقني منها كما ينقى الثوب الأبيض من الوسخ». رواه أحمد ومسلم وأبو داود وابن ماجه. ومعنى الدعاء: طلب الطهارة الكاملة.\n4 - وعن أبي سعيد الخدري قال: كان رسول الله صلى الله عليه وسلم إذا قال: «سمع الله لمن حمده» قال: «اللهم ربنا لك الحمد ملء السموات وملء الأرض وملء ما شئت من شيء بعد، أهل الثناء والمجد (3)، أحق ما قال العبد، وكلنا لك عبد، لا مانع لما أعطيت، ولا معطي لما منعت، ولا ينفع ذا الجد منك الجد». رواه مسلم وأحمد وأبو داود.\n5 - وصح عنه صلى الله عليه وسلم أنه كان يقول بعد «سمع الله لمن حمده»: «لربي الحمد، لربي الحمد»، حتى يكون اعتداله قدر ركوعه.\n\n(1) (البضع): من الثلاثة إلى العشرة.\n(2) (ملء): بفتح الميم وسكون اللام وبعدها همزة، هذا هو المشهور؛ أي لو جسم الحمد لملأ السموات والأرض وما بينهما لعظمه.\n(3) (أهل الثناء والمجد): أهل منصوب على النداء أو الاختصاص، أي: يا أهل الثناء! أو أمدح أهل الثناء. (الجد): بفتح الجيم على المشهور: الحظ والعظمة والغنى؛ أي لا ينفعه ذلك، وإنما ينفعه العمل الصالح."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Invocaciones al incorporarse del ruku‘",
+                "text": "Invocaciones al incorporarse del ruku‘: Se recomienda al orante —sea imam, quien sigue al imam o quien reza solo— decir al incorporarse del ruku‘: «Sami‘a Llahu li-man hamidah», y cuando ya está erguido: «Rabbana wa laka l-hamd» o «Allahumma Rabbana wa laka l-hamd». Abu Hurayra relató que el Profeta, la paz y las bendiciones de Dios sean con él, decía: «Sami‘a Llahu li-man hamidah» al erguir la espalda del ruku‘, y luego decía, estando de pie: «Rabbana wa laka l-hamd». Lo relataron Ahmad y los dos Sheij (al-Bujari y Muslim).\nEn al-Bujari, en el hadiz de Anas: «Y cuando diga: ‹Sami‘a Llahu li-man hamidah›, decid: ‹Allahumma Rabbana wa laka l-hamd›».\nAlgunos sabios opinan que quien sigue al imam no dice «sami‘a Llahu li-man hamidah», sino que, cuando la oye del imam, dice «Allahumma Rabbana wa laka l-hamd», por este hadiz y por el de Abu Hurayra en Ahmad y otros, según el cual el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Cuando el imam diga: ‹Sami‘a Llahu li-man hamidah›, decid: ‹Allahumma Rabbana wa laka l-hamd›, pues a quien su dicho coincida con el dicho de los ángeles se le perdonará lo que haya cometido antes».\nPero las palabras del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Rezad como me habéis visto rezar» exigen que todo orante reúna la glorificación y la alabanza, aunque siga al imam. A lo que alegan quienes sostienen que quien sigue al imam no reúne ambas, sino que dice solo la alabanza, se responde con lo que mencionó an-Nawawi: «Dijeron nuestros compañeros: su significado es: decid ‹Rabbana laka l-hamd› además de lo que ya conocéis de decir ‹sami‘a Llahu li-man hamidah›. Solo se especificó esto porque oían al Profeta, la paz y las bendiciones de Dios sean con él, decir en voz alta ‹sami‘a Llahu li-man hamidah› —pues la sunna en ello es la voz alta— y no oían su ‹Rabbana laka l-hamd›, porque lo decía en voz baja. Conocían las palabras del Profeta, la paz y las bendiciones de Dios sean con él, ‹Rezad como me habéis visto rezar›, junto con la regla de seguirle en todo; y coincidían en ‹sami‘a Llahu li-man hamidah›, de modo que no hizo falta ordenarlo, mientras que no conocían ‹Rabbana laka l-hamd›, y por eso se les ordenó».\nEsto es lo mínimo con que basta en la alabanza al erguirse, y se recomienda añadir más con lo que ha llegado en los siguientes hadices:\n1 - Rifa‘a ibn Rafi‘ dijo: «Un día rezábamos detrás del Profeta, la paz y las bendiciones de Dios sean con él. Cuando el Mensajero de Dios levantó la cabeza del ruku‘ y dijo: ‹Sami‘a Llahu li-man hamidah›, un hombre detrás de él dijo: ‹Rabbana laka l-hamdu hamdan kazhiran tayyiban mubarakan fih› (Señor nuestro, Tuya es la alabanza, una alabanza abundante, buena y bendecida). Cuando el Mensajero de Dios terminó, dijo: ‹¿Quién ha hablado hace un momento?›. El hombre dijo: ‹Yo, Mensajero de Dios›. Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: ‹He visto a unos treinta y tantos (1) ángeles apresurándose para ver cuál de ellos la escribía primero›». Lo relataron Ahmad, al-Bujari, Malik y Abu Dawud.\n2 - ‘Ali, Dios esté complacido con él: cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se incorporaba del ruku‘ decía: «Sami‘a Llahu li-man hamidah, wa Rabbana wa laka l-hamdu mil’a (2) s-samawati wa l-ardi wa ma baynahuma, wa mil’a ma shi’ta min shay’in ba‘d» (Dios escucha a quien Le alaba; Señor nuestro, Tuya es la alabanza, que llena los cielos y la tierra y lo que hay entre ambos, y llena lo que Tú quieras después). Lo relataron Ahmad, Muslim, Abu Dawud y at-Tirmidhi.\n3 - ‘Abd Allah ibn Abi Awfa relató que el Profeta, la paz y las bendiciones de Dios sean con él, decía —y según otra versión, invocaba— cuando levantaba la cabeza del ruku‘: «Allahumma laka l-hamdu mil’a s-sama’i wa mil’a l-ardi wa mil’a ma shi’ta min shay’in ba‘d. Allahumma tahhirni bi-th-thalji wa l-baradi wa l-ma’i l-barid. Allahumma tahhirni mina dh-dhunubi wa naqqini minha kama yunaqqa th-thawbu l-abyadu mina d-dansi» (Dios mío, Tuya es la alabanza, que llena el cielo y la tierra y llena lo que Tú quieras después. Dios mío, purifícame con la nieve, el granizo y el agua fría; Dios mío, purifícame de los pecados y límpiame de ellos como se limpia de suciedad el vestido blanco). Lo relataron Ahmad, Muslim, Abu Dawud e Ibn Maya. El sentido de la súplica es pedir la purificación completa.\n4 - Abu Sa‘id al-Judri dijo: «Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decía: ‹Sami‘a Llahu li-man hamidah›, decía: ‹Allahumma Rabbana laka l-hamdu mil’a s-samawati wa mil’a l-ardi wa mil’a ma shi’ta min shay’in ba‘d; ahla th-thana’i wa l-mayd (3), ahaqqu ma qala l-‘abd, wa kulluna laka ‘abd; la mani‘a li-ma a‘tayta, wa la mu‘tiya li-ma mana‘ta, wa la yanfa‘u dha l-yaddi minka l-yadd› (Dios nuestro, Señor nuestro, Tuya es la alabanza, que llena los cielos y la tierra y llena lo que Tú quieras después; Dueño de la alabanza y de la gloria, lo más verdadero que ha dicho el siervo —y todos somos Tus siervos—: nadie puede impedir lo que Tú das, nadie puede dar lo que Tú impides, y a quien tiene fortuna de nada le sirve su fortuna ante Ti)». Lo relataron Muslim, Ahmad y Abu Dawud.\n5 - Es auténtico que él, la paz y las bendiciones de Dios sean con él, decía después de «sami‘a Llahu li-man hamidah»: «Li-Rabbi l-hamd, li-Rabbi l-hamd», hasta que su incorporación duraba lo que su ruku‘.\n\n(1) «Bid‘a»: de tres a diez.\n(2) «Mil’»: con fatha en la mim y sukun en el lam, seguido de hamza; es lo más conocido. Significa que, si la alabanza se materializara, llenaría por su grandeza los cielos, la tierra y lo que hay entre ambos.\n(3) «Ahl ath-thana’ wa l-mayd»: ‹ahl› está en caso vocativo o de ponderación, es decir: «¡Oh Dueño de la alabanza!» o «elogio al Dueño de la alabanza». «Al-Yadd» (con fatha en la yim, lo más conocido): fortuna, grandeza y riqueza; es decir, eso no le beneficia, solo le beneficia la obra buena."
+              }
+            ]
+          }
+        },
+        {
+          "id": "huwi-sujud",
+          "title": {
+            "ar": "كيفية الهوي إلى السجود والرفع منه",
+            "es": "Cómo descender a la prosternación y levantarse de ella"
+          },
+          "summary": {
+            "ar": "اختلف العلماء: هل توضع الركبتان قبل اليدين (الجمهور) أم اليدان قبل الركبتين (مالك والأوزاعي وابن حزم).",
+            "es": "La mayoría prefiere apoyar las rodillas antes que las manos; Malik, al-Awza‘i e Ibn Hazm prefieren las manos antes que las rodillas, y al levantarse hay la misma discrepancia."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "كيفية الهوي إلى السجود والرفع منه",
+                "text": "كيفية الهوي إلى السجود والرفع منه: ذهب الجمهور إلى استحباب وضع الركبتين قبل اليدين، حكاه ابن المنذر عن عمر والنخعي ومسلم بن يسار وسفيان الثوري وأحمد وإسحاق وأصحاب الرأي، قال: وبه أقول. انتهى. وحكاه أبو الطيب عن عامة الفقهاء.\nوقال ابن القيم: وكان صلى الله عليه وسلم يضع ركبتيه قبل يديه، ثم يديه بعدهما، ثم جبهته وأنفه. هذا هو الصحيح الذي رواه شريك عن عاصم بن كليب عن أبيه عن وائل بن حجر قال: رأيت رسول الله صلى الله عليه وسلم إذا سجد وضع ركبتيه قبل يديه، وإذا نهض رفع يديه قبل ركبتيه. ولم يرو في فعله ما يخالف ذلك. انتهى.\nوذهب مالك والأوزاعي وابن حزم إلى استحباب وضع اليدين قبل الركبتين، وهو رواية عن أحمد. قال الأوزاعي: أدركت الناس يضعون أيديهم قبل ركبهم. وقال ابن أبي داود: وهو قول أصحاب الحديث.\nوأما كيفية الرفع من السجود حين القيام إلى الركعة الثانية فهو على الخلاف أيضا، فالمستحب عند الجمهور أن يرفع يديه ثم ركبتيه، وعند غيرهم يبدأ برفع ركبتيه قبل يديه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Cómo descender a la prosternación y levantarse de ella",
+                "text": "Cómo descender a la prosternación y levantarse de ella: La mayoría sostiene que se recomienda apoyar las rodillas antes que las manos. Ibn al-Mundhir lo transmitió de ‘Umar, an-Naja‘i, Muslim ibn Yasar, Sufyan az-Zawri, Ahmad, Ishaq y la gente del ra’y, y dijo: «Y yo digo lo mismo». Fin de la cita. Abu t-Tayyib lo transmitió de la generalidad de los alfaquíes.\nDijo Ibn al-Qayyim: «El Profeta, la paz y las bendiciones de Dios sean con él, ponía las rodillas antes que las manos, luego las manos tras ellas, luego la frente y la nariz. Esto es lo correcto, y lo relató Sharik, de ‘Asim ibn Kulayb, de su padre, de Wa’il ibn Hujr: ‹Vi al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que cuando se prosternaba ponía las rodillas antes que las manos, y cuando se levantaba alzaba las manos antes que las rodillas›. No se ha transmitido de su proceder nada que lo contradiga». Fin de la cita.\nMalik, al-Awza‘i e Ibn Hazm sostienen que se recomienda apoyar las manos antes que las rodillas, y es una versión de Ahmad. Dijo al-Awza‘i: «Alcancé a la gente poniendo las manos antes que las rodillas». E Ibn Abi Dawud dijo: «Es el dicho de la gente del hadiz».\nEn cuanto a cómo levantarse de la prosternación al ponerse en pie para la segunda rak‘a, también hay discrepancia: lo recomendado según la mayoría es levantar primero las manos y luego las rodillas, mientras que según otros se empieza levantando las rodillas antes que las manos."
+              }
+            ]
+          }
         }
       ]
     }
