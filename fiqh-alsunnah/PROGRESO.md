@@ -104,7 +104,7 @@ Notas del índice:
 | Zakat | zakat | parcial (sesión Z1): secciones «أصل الزكاة» (4 temas), «من تجب عليه» (2), «النقدين والدين والحلي» (3), «التجارة والزروع» (2: tijara, zuruu-wujub); la sección «مصارف» sigue esqueleto | Shamela 9486, web ids 322-347 (النص); aleyas: QuranEnc API spanish_garcia (Hafs/Isa García) | Continuar desde https://shamela.ws/book/9486/347 (نصاب زكاة الزروع والثمار; luego مقدار الواجب, زكاة الأنعام, المعادن والركاز, مصارف الزكاة…) |
 | Ayuno | siyam | parcial (sesión S32): siyam-sabiq-section hasta id 458 (+4 temas: الأيام المنهي عن صيامها, صيام التطوع, آداب الصيام, مباحات الصيام); sigue «ما يبطل الصيام» (id 459) | pendiente (Shamela 9486, tema 5) | |
 | Hajj y Umra | hajj | esqueleto | pendiente (Shamela 9486, tema 8) | |
-| Funerales (Janaiz) | janaiz | por crear | pendiente (Shamela 9486, tema 6) | |
+| Funerales (Janaiz) | janaiz | en curso (11:05 París, sesión J1) | pendiente (Shamela 9486, tema 6) | |
 | Resto | — | ver índice arriba | pendiente | |
 
 ## Registro de sesiones
@@ -208,3 +208,5 @@ Notas del índice:
 - zakat (sesión Z2): hadices de Abu Hurayra y Abu Sa‘id (5 awsuq; el de Abu Sa‘id munqati‘ según Sabiq), Mu‘adh (Bayhaqi/Hakim), Ibn ‘Umar (Bujari), Ibn Mas‘ud («لا يجتمع عشر وخراج», débil), Abu Hurayra («منعت العراق…», Muslim), Abu Humayd (jars de Tabuk), Sahl ibn Abi Hathma (Ahmad, Sunan, Hakim, Ibn Hibban), Makhul (Abu ‘Ubayd), Sahl ibn Hunayf (Abu Dawud/Nasa’i), al-Bara’ (Tirmidhi) tal como los atribuye Sabiq, sin cotejar en Dorar/Sunnah.com.
 - zakat (sesión Z2b): hadices de Anas/Abu Bakr (carta de la sadaqa de camellos, ibn ‘Umar vía az-Zuhri/Salim), ‘Abd Allah ibn Mu‘awiya al-Ghadiri (Abu Dawud/Tabarani), Sufyan ath-Thaqafi (‘Umar), hadices de awqas de camellos/vacas/ovejas tal como los atribuye Sabiq, sin cotejar en Dorar/Sunnah.com.
 - zakat (sesión Z2c): hadices de ‘Ali (Ahmad/Abu Dawud: perdón de caballos y esclavos), Abu Hurayra (asnos; «العجماء جرحها جبار…»), Haritha ibn Mudarrib, Sulayman ibn Yasar (Malik), Sufyan ath-Thaqafi, Suwayd ibn Gafala (Ahmad/Abu Dawud/Nasa’i; Hilal ibn Habbab discutido), Anas/Abu Bakr (Bujari) tal como los atribuye Sabiq, sin cotejar en Dorar/Sunnah.com. La aleya 9:72 es la que se eligió para «جنات عدن» (Sabiq no da referencia).
+
+- 2026-11-29 (sesión J1, 11:05 París): janaiz EN CURSO desde Shamela 9486 web id 479 (الجنائز).
