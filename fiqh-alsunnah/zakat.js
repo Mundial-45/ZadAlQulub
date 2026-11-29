@@ -189,6 +189,125 @@ window.FiqhBooks.zakat = {
       ]
     },
     {
+      "id": "obligation",
+      "title": {
+        "ar": "من تجب عليه الزكاة وأحكام أدائها",
+        "es": "Sobre quién recae el zakat y normas de su pago"
+      },
+      "intro": {
+        "ar": "شروط وجوب الزكاة ومن تجب عليه، وأحكام النية والوقت والتعجيل والدعاء.",
+        "es": "Condiciones de la obligación del zakat, a quién obliga y normas sobre la intención, el momento, el adelanto y la súplica."
+      },
+      "topics": [
+        {
+          "id": "conditions",
+          "title": {
+            "ar": "على من تجب الزكاة وشروط النصاب والحول وزكاة الصبي والمجنون",
+            "es": "Sobre quién recae el zakat; condiciones del nisab y del año; el zakat del niño y del demente"
+          },
+          "summary": {
+            "ar": "تجب على المسلم الحر المالك للنصاب الفاضل عن الحاجات الأصلية بعد مرور الحول، مع خلاف الفقهاء في انقطاع الحول، وفي زكاة مال الصبي والمجنون.",
+            "es": "Recae sobre el musulmán libre que posee el nisab, excedente de las necesidades básicas, tras el paso del año; con las discrepancias de los juristas sobre la interrupción del año y sobre el zakat del patrimonio del niño y del demente."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "(٥) على من تجب؟",
+                "text": "تجب الزكاة على المسلم الحر المالك للنصاب، من أي نوع من أنواع المال الذي تجب فيه الزكاة.\nويشترط في النصاب:\n١ - أن يكون فاضلا عن الحاجات الضرورية التي لا غنى للمرء عنها، كالمطعم، والملبس، والمسكن، والمركب، وآلات الحرفة.\n٢ - وأن يحول عليه الحول الهجري، ويعتبر ابتداؤه من يوم ملك النصاب، ولا بد من كماله في الحول كله. فلو نقص أثناء الحول ثم كمل اعتبر ابتداء الحول من يوم كماله."
+              },
+              {
+                "heading": "اشتراط كمال النصاب في الحول (النووي)",
+                "text": "قال النووي: مذهبنا، ومذهب مالك، وأحمد، والجمهور: أنه يشترط في المال الذي يجب الزكاة في عينه - ويعتبر فيه الحول، كالذهب، والفضة والماشية - وجود النصاب في جميع الحول، فإن نقص النصاب في لحظة من الحول انقطع الحول. فإن كمل بعد ذلك استؤنف الحول من حين يكمل النصاب.\nوقال أبو حنيفة: المعتبر وجود النصاب في أول الحول وآخره، ولا يضر نقصه بينهما، حتى لو كان معه مائتا درهم، فتلفت كلها في أثناء الحول إلا درهما، أو أربعون شاة، فتلفت في أثناء الحول إلا شاة، ثم ملك في آخر الحول تمام المائتين وتمام الأربعين، وجبت الزكاة الجميع (١).\nوهذا الشرط لا يتناول زكاة الزروع والثمار فإنها تجب يوم الحصاد قال الله تعالى: ﴿وَءَاتُواْ حَقَّهُۥ يَوۡمَ حَصَادِهِۦ﴾ [الأنعام: 141].\nوقال العبدري: أموال الزكاة ضربان، أحدهما ما هو نماء في نفسه، كالحبوب، والثمار، فهذا تجب الزكاة فيه، لوجوده. والثاني ما يرصد للنماء كالدراهم، والدنانير، وعروض التجارة، والماشية، فهذا يعتبر فيه الحول، فلا زكاة في نصابه حتى يحول عليه الحول، وبه قال الفقهاء كافة، انتهى، من المجموع للنووي.\n(١) لو باع النصاب في أثناء الحول أو أبدله بغير جنسه انقطع حول الزكاة واستأنف حولا آخر."
+              },
+              {
+                "heading": "(٦) الزكاة في مال الصبي والمجنون",
+                "text": "يجب على ولي الصبي والمجنون أن يؤدي الزكاة عنهما من مالهما، إذا بلغ نصابا.\nفعن عمرو بن شعيب عن أبيه عن جده عن عبد الله بن عمرو، أن رسول الله صلى الله عليه وسلم قال: »من ولي يتيما له مال فليتجر له ولا يتركه حتى تأكله الصدقة (١)« وإسناده ضعيف، قال الحافظ: وله شاهد مرسل عند الشافعي. وأكده الشافعي بعموم الأحاديث الصحيحة في إيجاب الزكاة مطلقا.\nوكانت عائشة رضي الله عنها تخرج زكاة أيتام كانوا في حجرها.\nقال الترمذي: اختلف أهل العلم في هذا: فرأى غير واحد من أصحاب النبي صلى الله عليه وسلم في مال اليتيم زكاة، منهم عمر، وعلي، وعائشة، وابن عمر، وبه يقول مالك، والشافعي وأحمد، وإسحق. وقالت طائفة: ليس في مال اليتيم زكاة، وبه يقول سفيان وابن المبارك.\n(١) أي الزكاة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "(5) ¿Sobre quién recae?",
+                "text": "El zakat recae sobre el musulmán libre que posee el nisab, de cualquier tipo de bien sobre el que sea obligatorio el zakat.\nSe exige del nisab:\n1 - Que sea excedente de las necesidades básicas de las que nadie puede prescindir, como el alimento, la vestimenta, la vivienda, la montura [medio de transporte] y las herramientas del oficio.\n2 - Que transcurra sobre él el año lunar [hiyrí], contado desde el día en que se posee el nisab, y es necesario que esté completo durante todo el año. Si disminuye durante el año y luego se completa, el comienzo del año se cuenta desde el día en que se completó."
+              },
+              {
+                "heading": "Exigencia de que el nisab esté completo durante el año (an-Nawawi)",
+                "text": "Dijo an-Nawawi: Nuestra escuela, la de Malik, la de Ahmad y la de la mayoría sostienen que, en el bien cuyo zakat es obligatorio sobre su propia sustancia —y en el que se tiene en cuenta el año, como el oro, la plata y el ganado—, se exige que el nisab exista durante todo el año; si el nisab disminuye en un solo instante del año, el año se interrumpe, y si luego se completa, se inicia un nuevo año desde que el nisab se completa.\nY dijo Abu Hanifa: Lo que cuenta es que el nisab exista al principio y al final del año, y no perjudica que disminuya entre ambos; de modo que si tuviera doscientos dírhams y se le perdieran todos durante el año salvo un dírham, o cuarenta ovejas y se le perdieran durante el año salvo una, y luego al final del año poseyera el total de los doscientos y el total de las cuarenta, se debe el zakat sobre todo [1].\nEsta condición no abarca el zakat de los cultivos y los frutos, pues se debe el día de la cosecha. Dijo Dios, el Altísimo: «el día de la cosecha den la parte que corresponde [a los pobres]» (Corán 6:141, Al-An‘am).\nDijo al-‘Abdari: Los bienes zakatables son de dos clases: una, lo que es en sí mismo crecimiento, como los granos y los frutos, y sobre eso se debe el zakat por su existencia; la otra, lo que se destina al crecimiento, como los dírhams, los dinares, las mercancías de comercio y el ganado, en lo cual se tiene en cuenta el año, de modo que no hay zakat sobre su nisab hasta que transcurra el año; esto dijeron todos los juristas. Fin de lo tomado de al-Maymu‘ de an-Nawawi.\n[1] Si vende el nisab durante el año o lo cambia por otro género, se interrumpe el año del zakat y empieza otro año."
+              },
+              {
+                "heading": "(6) El zakat sobre los bienes del niño y del demente",
+                "text": "El tutor del niño y del demente debe pagar el zakat en su nombre con sus bienes, si alcanzan el nisab.\nDe ‘Amr ibn Shu‘ayb, de su padre, de su abuelo, de ‘Abd Allah ibn ‘Amr, que el Mensajero de Dios (que Dios le bendiga y le dé paz) dijo: «Quien se haga cargo de un huérfano que tenga bienes, que comercie con ellos para él y no los deje hasta que se los coma la sadaqa [1]». Su cadena es débil; dijo al-Hafiz [Ibn Hayar]: Tiene un testimonio corroborante mursal en ash-Shafi‘i. Y ash-Shafi‘i lo reforzó con la generalidad de los hadices sahih que hacen obligatorio el zakat sin restricción.\n‘A’isha (que Dios esté complacida con ella) sacaba el zakat de los huérfanos que estaban bajo su tutela.\nDijo at-Tirmidhi: Los sabios discreparon en esto: más de uno de los compañeros del Profeta (que Dios le bendiga y le dé paz) consideró que el patrimonio del huérfano está sujeto a zakat, entre ellos ‘Umar, ‘Ali, ‘A’isha e Ibn ‘Umar; y lo sostienen Malik, ash-Shafi‘i, Ahmad e Ishaq. Y un grupo dijo que no hay zakat sobre el patrimonio del huérfano; es lo que dicen Sufyan e Ibn al-Mubarak.\n[1] Es decir, el zakat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "duties",
+          "title": {
+            "ar": "زكاة المدين، ومن مات وعليه زكاة، والنية، ووقت الأداء وتعجيله، والدعاء للمزكي",
+            "es": "El zakat del deudor, de quien muere debiéndolo, la intención, el momento de pagarlo y su adelanto, y la súplica por quien lo paga"
+          },
+          "summary": {
+            "ar": "أحكام أداء الزكاة: المالك المدين، ومن مات وعليه زكاة، واشتراط النية، ووجوب المبادرة بالأداء وجواز تعجيله مع خلاف الفقهاء، واستحباب الدعاء للمزكي.",
+            "es": "Normas del pago: el propietario endeudado, quien muere debiendo zakat, la exigencia de la intención, la obligación de pagar sin demora y la licitud de adelantarlo con discrepancia de los juristas, y la recomendación de suplicar por quien lo paga."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "(٧) المالك المدين",
+                "text": "من كان في يده مال تجب الزكاة فيه - وهو مدين أخرج منه ما يفي بدينه وزكى الباقي، إن بلغ نصابا، وإن لم يبلغ النصاب فلا زكاة فيه، لأنه في هذه الحالة فقير والرسول صلى الله عليه وسلم يقول: »لا صدقة إلا عن ظهر غني« رواه أحمد. وذكره البخاري معلقا.\nوقال الرسول صلى الله عليه وسلم: »تؤخذ من أغنيائهم وترد على فقرائهم«. ويستوي في ذلك الدين الذي عليه لله، أو للعباد، ففي الحديث: »فدين الله أحق بالقضاء« وسيأتي."
+              },
+              {
+                "heading": "(٨) من مات وعليه الزكاة",
+                "text": "من مات وعليه الزكاة، فإنها تجب في ماله (١) وتقدم على الغرماء (٢) والوصية والورثة، لقول الله تعالى في المواريث: ﴿مِنۢ بَعۡدِ وَصِيَّةٖ يُوصِي بِهَآ أَوۡ دَيۡنٍ﴾ [النساء: 11] والزكاة دين قائم لله تعالى.\nفعن ابن عباس رضي الله عنهما: أن رجلا جاء إلى رسول الله صلى الله عليه وسلم فقال: إن أمي ماتت وعليها صوم شهر، أفأقضيه عنها؟ فقال: »لو كان على أمك دين أكنت قاضيه عنها؟!« قال: نعم. قال: »فدين الله أحق أن يقضى«. رواه الشيخان.\n(١) هذا مذهب الشافعي وأحمد وإسحاق وأبي ثور.\n(٢) (الغرماء) أي الدائنون."
+              },
+              {
+                "heading": "(٩) شرط النية في أداء الزكاة",
+                "text": "الزكاة عبادة، فيشترط لصحتها النية، وذلك أن يقصد المزكي عند أدائها وجه الله، ويطلب بها ثوابه ويجزم بقلبه أنها الزكاة المفروضة عليه. قال الله تعالى: ﴿وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ﴾ [البينة: 5].\nوفي الصحيح: أن النبي صلى الله عليه وسلم قال: »إنما الأعمال بالنيات وإنما لكل امرئ ما نوى«. واشترط مالك والشافعي: النية عند الأداء. وعند أبي حنيفة: أن النية تجب عند الأداء أو عند عزل الواجب. وجوز أحمد تقديمها على الأداء زمنا يسيرا."
+              },
+              {
+                "heading": "(١٠) أداؤها وقت الوجوب",
+                "text": "يجب إخراج الزكاة فورا عند وجوبها، ويحرم تأخير أدائها عن وقت الوجوب، إلا إذا لم يتمكن من أدائها فيجوز له التأخير حتى يتمكن.\nلما رواه أحمد والبخاري عن عقبة بن الحارث قال: صليت مع رسول الله صلى الله عليه وسلم العصر، فلما سلم، قام سريعا فدخل على بعض نسائه. ثم خرج، ورأى ما في وجوه القوم من تعاجبهم لسرعته، قال: »ذكرت وأنا في الصلاة تبرا (١) عندنا، فكرهت أن يمسي أو يبيت عندنا، فأمرت بقسمته« (٢).\nوروى الشافعي، والبخاري في التاريخ عن عائشة، أن النبي صلى الله عليه وسلم قال: »ما خالطت الصدقة مالا قط إلا أهلكته«. رواه الحميدي وزاد، قال: »يكون قد وجب عليك في مالك صدقة فلا تخرجها، فيهلك الحرام الحلال«.\n(١) التبر: قال الجوهري: لا يقال إلا للذهب وقد قاله بعضهم في الفضة.\n(٢) قال ابن بطال: فيه أن الخير ينبغي أن يبادر به فإن الآفات تعرض والموانع تمنع، والموت لا يؤمن، والتسويف غير محمود."
+              },
+              {
+                "heading": "(١١) التعجيل بأدائها",
+                "text": "يجوز تعجيل الزكاة وأداؤها قبل الحول ولو لعامين.\nفعن الزهري: أنه كان لا يرى بأسا أن يعجل زكاته قبل الحول. وسئل الحسن عن رجل أخرج ثلاث سنين، يجزيه؟ قال: يجزيه.\nقال الشوكاني: وإلى ذلك ذهب الشافعي وأحمد وأبو حنيفة وبه قال الهادي، والقاسم، قال المؤيد بالله: وهو أفضل. وقال مالك، وربيعة، وسفيان الثوري، وداود، وأبو عبيد بن الحارث، ومن أهل البيت، الناصر: إنه لا يجزئ حتى يحول الحول. واستدلوا بالأحاديث التي فيها تعلق الوجوب بالحول وقد تقدمت، وتسليم ذلك لا يضر من قال بصحة التعجيل لأن الوجوب متعلق بالحول فلا نزاع، وإنما النزاع في الإجزاء قبله. انتهى.\nقال ابن رشد: وسبب الخلاف، هل هي عبادة أو حق واجب للمساكين؟ فمن قال: إنها عبادة، وشبهها بالصلاة، لم يجز إخراجها قبل الوقت، ومن شبهها بالحقوق الواجبة المؤجلة، أجاز إخراجها قبل الأجل على جهة التطوع. وقد احتج الشافعي لرأيه بحديث علي رضي الله عنه: أن النبي صلى الله عليه وسلم استسلف صدقة العباس قبل محلها، انتهى."
+              },
+              {
+                "heading": "(١٢) الدعاء للمزكي",
+                "text": "يستحب الدعاء للمزكي عند أخذ الزكاة منه.\nلقول الله تعالى: ﴿خُذۡ مِنۡ أَمۡوَٰلِهِمۡ صَدَقَةٗ تُطَهِّرُهُمۡ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيۡهِمۡۖ إِنَّ صَلَوٰتَكَ سَكَنٞ لَّهُمۡ﴾ [التوبة: 103].\nوعن عبد الله بن أبي أوفى أن رسول الله صلى الله عليه وسلم كان إذا أتي بصدقة قال: »اللهم صل عليهم«. وأن أبي أتاه بصدقة فقال: »اللهم صل على آل أبي أوفى«. رواه أحمد وغيره.\nوروى النسائي عن وائل بن حجر قال، قال رسول الله صلى الله عليه وسلم - في رجل بعث بناقة حسنة في الزكاة -: »اللهم بارك فيه وفي إبله«.\nقال الشافعي: السنة للإمام - إذا أخذ الصدقة - أن يدعو للمتصدق، ويقول: آجرك الله فيما أعطيت، وبارك لك فيما أبقيت.\n(وصل عليهم) أي ادع لهم."
+              }
+            ],
+            "es": [
+              {
+                "heading": "(7) El propietario endeudado",
+                "text": "Quien tiene en su poder un bien sujeto a zakat y está endeudado, extrae de él lo que cubra su deuda y paga el zakat del resto si alcanza el nisab; y si no alcanza el nisab, no hay zakat sobre él, porque en ese caso es pobre, y el Mensajero (que Dios le bendiga y le dé paz) dijo: «No hay sadaqa [obligatoria] sino a partir de la riqueza [de quien conserva lo necesario]». Lo transmitió Ahmad; y al-Bujari lo menciona como mu‘allaq.\nY dijo el Mensajero (que Dios le bendiga y le dé paz): «Se toma de sus ricos y se devuelve a sus pobres». En esto es igual la deuda que se tiene con Dios o con los siervos, pues en el hadiz: «La deuda de Dios es más digna de ser saldada», que se verá más adelante."
+              },
+              {
+                "heading": "(8) Quien muere debiendo zakat",
+                "text": "Quien muere debiendo zakat, este se debe sobre su patrimonio [1] y se salda antes que a los acreedores [2], el legado y los herederos, por lo que dijo Dios, el Altísimo, en las herencias: «Esto luego de cumplir con sus legados y pagar sus deudas.» (Corán 4:11, An-Nisa’) Y el zakat es una deuda vigente con Dios, el Altísimo.\nDe Ibn ‘Abbas (que Dios esté complacido con ambos): Un hombre vino al Mensajero de Dios (que Dios le bendiga y le dé paz) y dijo: «Mi madre ha muerto y le debía un mes de ayuno, ¿lo cumplo en su nombre?». Dijo: «Si tu madre hubiera tenido una deuda, ¿la saldarías por ella?». Dijo: «Sí». Dijo: «Pues la deuda de Dios es más digna de ser saldada». Lo transmitieron los dos Shaykhs.\n[1] Esta es la opinión de ash-Shafi‘i, Ahmad, Ishaq y Abu Zawr.\n[2] «Ghurama’»: los acreedores."
+              },
+              {
+                "heading": "(9) La condición de la intención en el pago del zakat",
+                "text": "El zakat es un acto de adoración, por lo que se exige para su validez la intención: que quien lo paga tenga al pagarlo la intención de agradar a Dios, busque Su recompensa y esté firmemente convencido en su corazón de que es el zakat obligatorio que le corresponde. Dijo Dios, el Altísimo: «En la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión.» (Corán 98:5, Al-Bayyina).\nY en el Sahih: que el Profeta (que Dios le bendiga y le dé paz) dijo: «Las obras valen por las intenciones, y cada cual tendrá lo que se proponga». Malik y ash-Shafi‘i exigen la intención en el momento del pago. Según Abu Hanifa, la intención es obligatoria al pagar o al separar lo debido. Y Ahmad permitió adelantarla al pago por un breve tiempo."
+              },
+              {
+                "heading": "(10) Pagarlo cuando se hace obligatorio",
+                "text": "Es obligatorio sacar el zakat de inmediato cuando se hace exigible, y está prohibido retrasar su pago más allá del momento en que se debe, salvo que no pueda pagarlo, en cuyo caso se le permite retrasarlo hasta que pueda.\nPor lo que transmitieron Ahmad y al-Bujari de ‘Uqba ibn al-Harit, que dijo: Recé la oración de la tarde con el Mensajero de Dios (que Dios le bendiga y le dé paz); cuando dio la paz, se levantó rápidamente y entró donde una de sus mujeres. Luego salió, y al ver en los rostros de la gente su extrañeza por su rapidez, dijo: «Recordé, estando en la oración, un trozo de oro sin acuñar [1] que teníamos en casa, y me desagradó que se hiciera de noche o pernoctara en nuestra casa; así que ordené repartirlo» [2].\nTransmitieron ash-Shafi‘i y al-Bujari en at-Tarij, de ‘A’isha, que el Profeta (que Dios le bendiga y le dé paz) dijo: «La sadaqa nunca se mezcló con un bien sin que lo arruinara». Lo transmitió al-Humaydi, que añadió: Dijo: «Es que te era obligatoria una sadaqa sobre tu patrimonio y no la sacas, y lo ilícito arruina lo lícito».\n[1] «Tibr»: dijo al-Yawhari: se dice solo del oro, aunque algunos lo han dicho de la plata.\n[2] Dijo Ibn Battal: En ello [se aprende] que al bien conviene apresurarse, pues se presentan calamidades y obstáculos, la muerte no es de fiar y la dilación no es loable."
+              },
+              {
+                "heading": "(11) Adelantar su pago",
+                "text": "Es lícito adelantar el zakat y pagarlo antes del año, incluso por dos años.\nDe az-Zuhri: no veía inconveniente en adelantar su zakat antes del año. Y se preguntó a al-Hasan por un hombre que sacó [el zakat de] tres años: ¿le basta? Dijo: le basta.\nDijo ash-Shawkani: A esto se inclinaron ash-Shafi‘i, Ahmad y Abu Hanifa, y lo sostienen al-Hadi y al-Qasim; dijo al-Mu’ayyad bi-llah: y es lo mejor. Y dijeron Malik, Rabi‘a, Sufyan az-Zawri, Dawud, Abu ‘Ubayd ibn al-Harit y, de entre la Gente de la Casa, an-Nasir: que no basta hasta que transcurra el año. Se apoyaron en los hadices en los que la obligación depende del año, que ya se vieron; y concederlo no perjudica a quien sostiene la validez del adelanto, pues la obligación depende del año y no hay disputa en ello: la disputa está en la validez [del pago] antes de él. Fin.\nDijo Ibn Rushd: La causa de la discrepancia es si es un acto de adoración o un derecho debido a los pobres. Quien dijo que es adoración y lo asemejó a la oración, no permitió sacarlo antes de su tiempo; y quien lo asemejó a los derechos obligatorios con plazo, permitió sacarlo antes del plazo a título voluntario. Y ash-Shafi‘i se apoyó para su opinión en el hadiz de ‘Ali (que Dios esté complacido con él): que el Profeta (que Dios le bendiga y le dé paz) tomó por adelantado la sadaqa de al-‘Abbas antes de su vencimiento. Fin."
+              },
+              {
+                "heading": "(12) La súplica por quien paga el zakat",
+                "text": "Se recomienda suplicar por quien paga el zakat cuando se le toma.\nPor lo que dijo Dios, el Altísimo: «[¡Oh, Mujámmad!] Toma una parte de sus bienes materiales [como zakat] para expurgarles [con ello sus pecados] y purificarlos [de la avaricia], y ruega por ellos, que tus súplicas les transmiten paz.» (Corán 9:103, At-Tawba).\nDe ‘Abd Allah ibn Abi Awfà: cuando se le traía una sadaqa al Mensajero de Dios (que Dios le bendiga y le dé paz), decía: «¡Oh Dios, bendícelos!». Y mi padre le trajo una sadaqa y dijo: «¡Oh Dios, bendice a la familia de Abu Awfà!». Lo transmitió Ahmad y otros.\nTransmitió an-Nasa’i de Wa’il ibn Huyr que dijo el Mensajero de Dios (que Dios le bendiga y le dé paz) —sobre un hombre que envió una camella hermosa como zakat—: «¡Oh Dios, bendícelo a él y a sus camellos!».\nDijo ash-Shafi‘i: Es sunna para el imam, cuando toma la sadaqa, suplicar por el donante y decir: «Que Dios te recompense por lo que diste y te bendiga en lo que conservas».\n(«Wa-salli ‘alayhim»: es decir, suplica por ellos.)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "wealth",
       "title": {
         "ar": "الأموال الزكوية",
