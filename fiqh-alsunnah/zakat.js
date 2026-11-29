@@ -1055,6 +1055,195 @@ window.FiqhBooks.zakat = {
               }
             ]
           }
+        },
+        {
+          "id": "rikaz-ahkam",
+          "title": {
+            "ar": "أحكام الركاز وما يخرج من البحر",
+            "es": "Normas del rikaz y de lo que sale del mar"
+          },
+          "summary": {
+            "ar": "قول ابن القيم في «المعدن جبار»، وصفة الركاز ومكانه والواجب فيه ومصرفه، وزكاة الخارج من البحر.",
+            "es": "Dicho de Ibn al-Qayyim sobre «el ma‘din es no resarcible», qué es rikaz, dónde se halla, lo debido en él y su destino, y lo que sale del mar."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "قول ابن القيم في «المعدن جبار»",
+                "text": "وقال ابن القيم: وفي قوله: (المعدن جبار) قولان: (أحدهما) أنه إذا استأجر من يحفر له معدنا، فسقط عليه، فقتله، فهو جبار.\nويؤيد هذا القول اقترانه بقوله: البئر جبار، والعجماء جبار.\n(والثاني) أنه لا زكاة فيه.\nويؤيد هذا القول، اقترانه بقوله: (وفي الزكاة الخمس) ففرق بين المعدن، والركاز، فأوجب الخمس في الركاز، لانه مال مجموع يؤخذ بغير كلفة ولا تعب، وأسقطها عن المعدن، لانه يحتاج إلى كلفة، وتعب، في استخراجه."
+              },
+              {
+                "heading": "صفة الركاز الذي تجب فيه الزكاة",
+                "text": "صفة الركاز الذي يتعلق به وجوب الزكاة:\nالركاز الذي يجب فيه الخمس، هو كل ما كان مالا، كالذهب والفضة، والحديد، والرصاص، والصفر، والانية، وما أشبه ذلك.\nوهو مذهب الاحناف، والحنابلة، وإسحق، وابن المنذر، ورواية عن مالك، وأحد قولي الشافعي.\nوله قول آخر: أن الخمس لا يجب إلا في الاثمان: الذهب والفضة."
+              },
+              {
+                "heading": "مكان وجود الركاز",
+                "text": "مكانه: لا يخلو موضعه من الاقسام الاتية:\n١ - أن يجده في موات، أو في أرض لا يعلم لها مالك، ولو على وجهها، أو في طريق غير مسلوك، أو قرية خراب، ففيه الخمس بلا خلاف، والاربعة الاخماس له.\nلما رواه النسائي عن عمرو بن شعيب عن أبيه عن جده قال: سئل رسول الله صلى الله عليه وسلم عن اللقطة فقال: (ما كان في طريق مأتي (١) : أو قرية عامرة، فعرفها سنة، فإن جاء صاحبها، وإلا فلك (٢) ، وما لم يكن في طريق مأتي، ولا قرية عامرة: ففيه وفي الركاز الخمس) .\n(١) (مأتي) : أي مسلوك.\n(٢) أي إن لم يعرف صاحبها، فهي لمن وجدها إن كان فقيرا، وإلا تصدق بها.\n٢ - أن يجده في ملكه المنتقل إليه، فهو له، لان الركاز مودع في الارض، فلا يملك مملكها وإنما يملك بالظهور عليه فينزل منزلة المباحات، من الحشيش، والحطب، والصيد الذي يجده في أرض غيره، فيكون أحق به إلا إذا ادعى المالك الذي انتقل الملك عنه: أنه له، فالقول قوله: لان يده كانت عليه، لكونها على محله.\nوإن لم يدعه فهو لواجده، وهذا رأي أبي يوسف والاصح عند الحنابلة.\nوقال الشافعي: هو للمالك قبله، إن اعترف به وإلا فهو لمن قبله كذلك، إلى أول مالك.\nوإن انتقلت الدار بالميراث حكم أنه ميراث، فإن اتفقت الورثة على أنه لم يكن لمورثهم، فهو لاول مالك.\nفإن لم يعرف أول مالك، فهو كالمال الضائع الذي لا يعرف له مالك.\nوقال أبو حنيفة ومحمد: هو لاول مالك للارض، أو لورثته، إن عرف، وإلا وضع في بيت المال.\n٣ - أن يجده في ملك مسلم، أو ذمي، فهو لصاحب الملك عند أبي حنيفة ومحمد، ورواية عن أحمد.\nونقل عن أحمد أنه لواجده، وهو قول الحسن بن صالح وأبي ثور واستحسنه أبو يوسف، لما تقدم من أن الركاز لا يملك بملك الارض، إلا إن ادعاه المالك، فالقول قوله، لان يده عليه تبعا للملك، وإن لم يدعه فهو لواجده.\nوقال الشافعي: هو للمالك ان اعترف به وإلا فهو لاول مالك."
+              },
+              {
+                "heading": "الواجب في الركاز",
+                "text": "الواجب في الركاز:\nتقدم أن الركاز هو ما كان من دفن الجاهلية، وأن الواجب فيه الخمس، وأما الاربعة الاخماس الباقية، فهي لاقدم مالك للارض إن عرف، وإن كان ميتا فلورثته، إن عرفوا، وإلا وضع في بيت المال.\nوهذا مذهب أبي حنيفة ومالك والشافعي ومحمد.\nوقال أحمد وأبو يوسف: هو لمن وجده، هذا ما لم يدعه مالك الارض.\nفإن ادعى أنه ملكه، فالقول قوله اتفاقا.\nويجب الخمس في قليله وكثيره، من غير اعتبار نصاب فيه.\nعند أبي حنيفة، وأحمد، وأصح الروايتين عن مالك، وعند الشافعي في الجديد: يعتبر النصاب فيه.\nوأما الحول، فإنه لا يشترط بلا خلاف."
+              },
+              {
+                "heading": "على من يجب الخمس ومصرفه",
+                "text": "على من يجب الخمس: جمهور العلماء: على أن الخمس واجب على من وجده، من مسلم، وذمي، وكبير، وصغير، وعاقل، ومجنون، إلا أن ولي الصغير والمجنون هو الذي يتولى الاخراج عنهما.\nقال ابن المنذر: أجمع كل من نحفظ عنه من أهل العلم على أن الذمي في الركاز يجده: الخمس، قاله مالك، وأهل المدينة، والثوري، والاوزاعي وأهل العراق، وأصحاب الرأي، وغيرهم.\nوقال الشافعي: لا يجب الخمس إلا على من تجب عليه الزكاة لانه زكاة.\nمصرف الخمس: مصرف الخمس - عند الشافعي - مصرف الزكاة.\nلما رواه أحمد، والبيهقي عن بشر الخثعمي، عن رجل من قومه قال: سقطت علي جرة من دير قديم بالكوفة، عند جباية بشر، فيها أربعة آلاف درهم، فذهبت بها إلى علي رضي الله عنه، فقال: اقسمها خمسة أخماس، فقسمتها، فأخذ علي منها خمسا، وأعطاني أربعة أخماس، فلما أدبرت دعاني فقال: في جيرانك فقراء ومساكين؟ قلت: نعم، قال: فخذها، فاقسمها بينهم.\nويرى أبو حنيفة، ومالك، وأحمد، أن مصرفه مصرف الفئ، لما رواه الشعبي: (أن رجلا وجد ألف دينار مدفونة، خارجا من المدينة فأتى بها عمر بن الخطاب رضي الله عنه، فأخذ منها الخمس، مائتي دينار، ودفع إلى الرجل بقيتها، وجعل عمر رضي الله عنه يقسم المائتين، بين من حضره من المسلمين، إلى أن أفضل منها فضلة، فقال: أين صاحب الدنانير؟ فقام إليه، فقال عمر: خذ هذه الدنانير فهي لك) .\nوفي المغني: ولو كانت زكاة لخص بها، أهلها، ولم يرده على واجده، ولانه يجب على الذمي، والزكاة لا تجب عليه."
+              },
+              {
+                "heading": "زكاة الخارج من البحر",
+                "text": "زكاة الخارج من البحر الجمهور: على أنه لا تجب الزكاة في كل ما يخرج من البحر، من لؤلؤ، ومرجان، وزبرجد، وعنبر، وسمك، وغيره إلا في إحدى الروايتين عن أحمد: إذا بلغ ما يخرج من ذلك نصابا، ففيه الزكاة.\nووافقه أبو يوسف، في اللؤلؤ، والعنبر.\nقال ابن عباس رضي الله عنهما: ليس في العنبر زكاة، وإنما هو شئ دسره (١) البحر.\nوقال جابر: ليس في العنبر زكاة، إنما هو غنيمة لمن أخذه."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Lo que dijo Ibn al-Qayyim sobre «el ma‘din es no resarcible»",
+                "text": "Dijo Ibn al-Qayyim: En Su dicho «el ma‘din es ŷubar [no resarcible]» hay dos opiniones. (La primera) que si alguien contrata a un hombre para que le excave un ma‘din, y este se derrumba sobre el trabajador y lo mata, es ŷubar. A esta opinión la respalda que va unido a Su dicho: «el pozo es ŷubar y el daño del animal suelto es ŷubar». (La segunda) que en él no hay zakat. A esta opinión la respalda que va unido a Su dicho «y en el zakat, el quinto»: distinguió así entre el ma‘din y el rikaz; obligó el quinto en el rikaz porque es un bien acumulado que se toma sin esfuerzo ni fatiga, y lo eximió del ma‘din porque requiere esfuerzo y fatiga para extraerlo."
+              },
+              {
+                "heading": "Qué es el rikaz sujeto a zakat",
+                "text": "El rikaz en el que es obligatorio el quinto es todo aquello que sea un bien: como el oro, la plata, el hierro, el plomo, el latón, los recipientes y cosas parecidas. Es la doctrina de los hanafíes y los hanbalíes, de Ishaq y de Ibn al-Mundhir, una transmisión de Malik y una de las dos opiniones de ash-Shafi‘i. Este tiene otra opinión: que el quinto solo es obligatorio en las monedas: el oro y la plata."
+              },
+              {
+                "heading": "Dónde se encuentra",
+                "text": "Su lugar no se sale de los casos siguientes:\n1. Que lo encuentre en tierra muerta o en una tierra de la que no se conoce dueño —aunque esté a flor de tierra—, o en un camino no transitado, o en una aldea en ruinas: en ese caso el quinto es obligatorio sin discrepancia, y los cuatro quintos son para él. Por lo que transmitió an-Nasa’i de ‘Amr ibn Shu‘ayb, de su padre, de su abuelo, que dijo: «Se preguntó al Mensajero de Dios (que Dios le bendiga y le dé paz) por el objeto perdido, y dijo: “Lo que esté en un camino transitado (1) o en una aldea habitada, anúncialo durante un año; si viene su dueño [se le devuelve], y si no, es tuyo (2). Y lo que no esté en un camino transitado ni en una aldea habitada: en eso y en el rikaz va el quinto”».\n(1) «Ma’ti»: es decir, transitado.\n(2) Es decir, si no se conoce a su dueño, es de quien lo encontró si es pobre; y si no, que lo dé en sadaqa.\n2. Que lo encuentre en una propiedad suya que le ha pasado [por compra o herencia]: es suyo, porque el rikaz está depositado en la tierra y no lo posee quien posee la tierra, sino que se adquiere al dar con él, con lo que queda en la misma situación que las cosas permitidas —la hierba, la leña, la caza— que uno encuentra en tierra ajena, de las que es el más merecedor. Salvo que el propietario anterior, de quien pasó la propiedad, alegue que es suyo: entonces se cree su palabra, porque su mano estaba sobre ello al estar sobre su lugar. Y si no lo reclama, es de quien lo encontró; esta es la opinión de Abu Yusuf y la más sólida entre los hanbalíes. Ash-Shafi‘i dijo: es del propietario anterior si lo reconoce; y si no, del anterior a este, y así hasta el primer propietario. Si la casa pasó por herencia, se juzga que es herencia; si los herederos coinciden en que no era de su causante, es del primer propietario; y si no se conoce al primer propietario, es como el bien perdido cuyo dueño se ignora. Abu Hanifa y Muhammad dijeron: es del primer propietario de la tierra o de sus herederos, si se conoce; y si no, se entrega al tesoro público (bayt al-mal).\n3. Que lo encuentre en propiedad de un musulmán o de un dhimmi: es del dueño de la propiedad según Abu Hanifa y Muhammad, y una transmisión de Ahmad. De Ahmad se transmitió también que es de quien lo encontró, y es la opinión de al-Hasan ibn Salih y de Abu Zawr, que Abu Yusuf juzgó preferible, por lo dicho antes de que el rikaz no se posee por poseer la tierra, salvo que el dueño lo reclame, en cuyo caso se cree su palabra, pues su mano está sobre ello como consecuencia de la propiedad; y si no lo reclama, es de quien lo encontró. Ash-Shafi‘i dijo: es del dueño si lo reconoce; y si no, del primer propietario."
+              },
+              {
+                "heading": "Lo que se debe en el rikaz",
+                "text": "Ya se dijo que el rikaz es lo enterrado en la época preislámica y que lo debido en él es el quinto. En cuanto a los cuatro quintos restantes, son para el más antiguo propietario de la tierra si se conoce; si ha muerto, para sus herederos si se conocen; y si no, se entregan al tesoro público. Es la doctrina de Abu Hanifa, Malik, ash-Shafi‘i y Muhammad. Ahmad y Abu Yusuf dijeron: es de quien lo encontró, mientras no lo reclame el dueño de la tierra; si alega que es suyo, se cree su palabra por unanimidad.\nEl quinto es obligatorio sobre lo poco y lo mucho, sin considerar nisab, según Abu Hanifa, Ahmad y la más sólida de las dos transmisiones de Malik; según ash-Shafi‘i en su opinión nueva, se considera el nisab. En cuanto al paso del año, no se exige sin discrepancia."
+              },
+              {
+                "heading": "Sobre quién recae el quinto y a qué se destina",
+                "text": "La mayoría de los sabios sostiene que el quinto es obligatorio para quien lo encuentre, sea musulmán o dhimmi, adulto o menor, cuerdo o demente; solo que el tutor del menor y del demente es quien lo entrega en su nombre. Dijo Ibn al-Mundhir: Todos aquellos de quienes recordamos algo entre la gente de ciencia coinciden en que el dhimmi que encuentra rikaz debe el quinto; lo dijeron Malik, la gente de Medina, ath-Thawri, al-Awza‘i, la gente de Iraq, los compañeros del ra’y y otros. Ash-Shafi‘i dijo: el quinto solo es obligatorio a quien le es obligatorio el zakat, porque es zakat.\nDestino del quinto: según ash-Shafi‘i es el destino del zakat, por lo que transmitieron Ahmad y al-Bayhaqi de Bishr al-Jat‘ami, de un hombre de su pueblo, que dijo: «Cayó sobre mí una jarra de un monasterio antiguo de Kufa, cerca del lugar donde cobraba Bishr; contenía cuatro mil dirhams. Se la llevé a ‘Ali (que Dios esté complacido con él), que dijo: “Divídela en cinco quintos”. Lo hice, y ‘Ali tomó un quinto y me dio cuatro quintos. Cuando me volví, me llamó y dijo: “¿Hay en tu vecindad pobres y necesitados?”. Dije: “Sí”. Dijo: “Pues tómalo y repártelo entre ellos”».\nAbu Hanifa, Malik y Ahmad opinan que su destino es el del fay’ (botín sin combate), por lo que transmitió ash-Sha‘bi: «Un hombre encontró mil dinares enterrados fuera de Medina y se los llevó a ‘Umar ibn al-Jattab (que Dios esté complacido con él), quien tomó de ellos el quinto, doscientos dinares, y entregó el resto al hombre. ‘Umar se puso a repartir los doscientos entre los musulmanes presentes hasta que sobró un resto, y dijo: “¿Dónde está el dueño de los dinares?”. Se levantó, y ‘Umar dijo: “Toma estos dinares, son tuyos”».\nEn al-Mughni: si fuera zakat, se reservaría para sus destinatarios y no se devolvería a quien lo encontró; además, es obligatorio para el dhimmi, y el zakat no le es obligatorio."
+              },
+              {
+                "heading": "El zakat de lo que sale del mar",
+                "text": "La mayoría sostiene que no es obligatorio el zakat en nada de lo que sale del mar: perlas, coral, crisólito, ámbar gris, pescado y otros; salvo en una de las dos transmisiones de Ahmad: si lo que se extrae de ello alcanza un nisab, hay zakat. Abu Yusuf coincidió con él en las perlas y el ámbar gris. Dijo Ibn ‘Abbas (que Dios esté complacido con ambos): «No hay zakat en el ámbar gris; es solo algo que el mar arroja (1)». Y dijo Yabir: «No hay zakat en el ámbar gris; es solo botín para quien lo toma».\n(1) «Dasarahu»: es decir, lo arrojó el mar."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ahkam-amma",
+      "title": {
+        "ar": "أحكام عامة في أداء الزكاة",
+        "es": "Normas generales sobre el pago del zakat"
+      },
+      "topics": [
+        {
+          "id": "mal-mustafad",
+          "title": {
+            "ar": "المال المستفاد",
+            "es": "El bien adquirido durante el año"
+          },
+          "summary": {
+            "ar": "المال المستفاد أثناء الحول وأقسامه الثلاثة.",
+            "es": "El bien adquirido durante el año y sus tres casos."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "المال المستفاد",
+                "text": "من استفاد مالا، مما يعتبر فيه الحول - ولا مال له سواه - وبلغ نصابا، أو كان له مال من جنسه ولا يبلغ نصابا، فبلغ بالمستفاد نصابا، انعقد عليه حول الزكاة من حينئذ.\nفإذا تم حول وجبت الزكاة فيه.\nوإن كان عنده نصاب لم يخل المستفاد من ثلاثة أقسام.\n١ - أن يكون المال المستفاد من نمائه، كربح التجارة، ونتاج الحيوان، وهذا يتبع الاصل في حوله، وزكاته.\nفمن كان عنده من عروض التجارة، أو الحيوان، ما يبلغ نصابا،\nفربحت العروض، وتوالد الحيوان أثناء الحول، وجب إخراج الزكاة عن الجميع: الاصل، والمستفاد.\nوهذا لا خلاف فيه.\n(١) (دسره) أي قذفه البحر.\n٢ - أن يكون المستفاد من جنس النصاب، ولم يكن متفرعا عنه أو متولدا منه - بأن استفاده بشراء أو هبة أو ميراث - فقال أبو حنيفة يضم المستفاد إلى النصاب، ويكون تابعا له في الحول، والزكاة، وتزكى الفائدة مع الاصل.\nوقال الشافعي وأحمد: يتبع المستفاد الاصل في النصاب، ويستقبل به حول جديد، سواء كان الاصل نقدا، أم حيوانا.\nمثل أن يكون عنده مائتا درهم، ثم استفاد في أثناء الحول أخرى فإنه يزكي كلا منهما، عند تمام حوله.\nورأي مالك مثل رأي أبي حنيفة، في الحيوان، ومثل رأي الشافعي وأحمد في النقدين.\n٣ - أن يكون المستفاد من غير جنس ما عنده.\nفهذا لا يضم إلى ما عنده في حول، ولا نصاب، بل إن كان نصابا استقل به حولا، وزكاه آخر الحول، وإلا فلا شئ فيه، وهذا قول جمهور العلماء."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El bien adquirido durante el año",
+                "text": "Quien adquiere un bien en el que se considera el año —y no tiene otro— y alcanza el nisab, o tenía un bien de su misma clase que no alcanzaba el nisab y con lo adquirido lo alcanza, el año del zakat se inicia desde ese momento; cuando se cumple el año, el zakat es obligatorio. Si ya tenía un nisab, lo adquirido no se sale de tres casos:\n1. Que lo adquirido proceda del crecimiento del propio bien, como el beneficio del comercio o las crías del ganado: sigue al capital en su año y en su zakat. Quien tenga mercancías de comercio o ganado que alcancen el nisab, y las mercancías den beneficio o el ganado se reproduzca durante el año, debe entregar el zakat de todo: del capital y de lo adquirido. En esto no hay discrepancia.\n2. Que lo adquirido sea de la misma clase que el nisab pero no derive ni nazca de él —por haberlo adquirido por compra, donación o herencia—: Abu Hanifa dijo que se suma lo adquirido al nisab y le sigue en el año y en el zakat, de modo que se paga el zakat de la ganancia junto con el capital. Ash-Shafi‘i y Ahmad dijeron: lo adquirido sigue al capital en cuanto al nisab, pero se le abre un año nuevo, sea el capital dinero o ganado; por ejemplo, quien tiene doscientos dirhams y durante el año adquiere otros doscientos, paga el zakat de cada cantidad al cumplirse su año. La opinión de Malik es como la de Abu Hanifa en el ganado, y como la de ash-Shafi‘i y Ahmad en las dos monedas.\n3. Que lo adquirido sea de clase distinta a la que posee: no se suma a lo que tiene ni en el año ni en el nisab; si alcanza un nisab, cuenta con su propio año y paga su zakat al final del mismo; y si no, no hay nada en él. Es la opinión de la mayoría de los sabios."
+              }
+            ]
+          }
+        },
+        {
+          "id": "zakat-dhimma",
+          "title": {
+            "ar": "وجوب الزكاة في الذمة وهلاك المال وضياعها",
+            "es": "El zakat como deuda y la pérdida del bien o del zakat"
+          },
+          "summary": {
+            "ar": "هل الزكاة في عين المال أم في الذمة، وحكم هلاك المال أو ضياع الزكاة بعد عزلها، وتأخيرها.",
+            "es": "Si el zakat recae sobre el bien o sobre la responsabilidad, y qué ocurre si se pierde el bien o el zakat separado, o se retrasa."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "وجوب الزكاة في الذمة لا في عين المال",
+                "text": "مذهب الاحناف، ومالك، ورواية عن الشافعي وأحمد: أن الزكاة واجبة في عين المال.\nوالقول الثاني للشافعي، وأحمد: أنها واجبة في ذمة صاحب المال لا في عين المال.\nوفائدة الخلاف تظهر، فيمن ملك مائتي درهم مثلا، ومضى عليها حولان دون أن تزكى.\nفمن قال: إن الزكاة واجبة في العين، قال: إنها تزكى لعام واحد فقط، لانها بعد العام الاول، تكون قد نقصت عن النصاب قدر الواجب فيها، وهو خمسة دراهم.\nومن قال: إنها واجبة في الذمة، قال إنها تزكى زكاتين، لكل حول زكاة، لان الزكاة وجبت في الذمة، فلم تؤثر في نقص النصاب.\nورجح ابن حزم وجوبها في الذمة، فقال: لا خلاف بين أحد من الامة - من زمننا إلى زمن رسول الله صلى الله عليه وسلم - في أن من وجبت عليه زكاة بر، أو شعير، أو تمر، أو ذهب، أو إبل، أو بقر، أو غنم، فأعطى زكاته الواجبة عليه، من غير ذلك الزرع، ومن غير ذلك التمر، ومن غير ذلك الذهب، ومن غير تلك الفضة، ومن غير تلك الابل، ومن غير تلك البقر، ومن غير تلك الغنم، فإنه لا يمنع ذلك، ولا يكره ذلك له، بل سواء أعطى من تلك العين، أو مما عنده من غيرها، أو مما يشترى، أو مما يوهب، أو مما يستقرض.\nفصح يقينا: أن الزكاة في الذمة، لا في العين، إذ لو كانت في العين، لم يحل له ألبتة، أن يعطي من غيرها، ولوجب منعه من ذلك كما يمنع من له شريك في شئ من كل ذلك أن يعطي شريكه، من غير العين، التي هم فيها شركاء، إلا بتراضيهما، وعلى حكم البيع.\nوأيضا فلو كانت الزكاة في عين المال، لكانت لا تخلو من أحد وجهين لا ثالث لهما.\nوذلك إما أن تكون الزكاة في كل جزء من أجزاء ذلك المال، أو تكون في شئ منه بغير عينه.\nفلو كانت في كل جزء منه لحرم عليه أن يبيع منه رأسا، أو حبة فما فوقها، لان أهل الصدقات في ذلك الجزء شركاء ولحرم عليه أن يأكل منها شيئا لما ذكرناه، وهذا باطل بلا خلاف، وللزمه أيضا أن لا يخرج الشاة إلا بقيمة مصححة مما بقي، كما يفعل في الشركات ولا بد.\nوإن كانت الزكاة في شئ منه بغير عينه فهذا باطل.\nوكان يلزم أيضا مثل ذلك، سواء سواء.\nلانه كان لا يدري، لعله يبيع أو يأكل الذي هو حق أهل الصدقة؟ فصح ما قلنا يقينا."
+              },
+              {
+                "heading": "هلاك المال بعد وجوب الزكاة وقبل الأداء",
+                "text": "إذا استقر وجوب الزكاة في المال، بأن حال عليه الحول، أو حان حصاده، وتلف المال قبل أداء زكاته، أو تلف بعضه، فالزكاة كلها واجبة في ذمة صاحب المال سواء كان التلف بتفريط منه، أو بغير تفريط.\nوهذا معنى، على أن الزكاة واجبة في الذمة، وهو رأي ابن حزم، ومشهور مذهب أحمد.\nويرى أبو حنيفة: أنه إذا تلف المال كله، بدون تعد من صاحبه، سقطت الزكاة، وإن هلك بعضه، سقطت حصيته، بناء على تعلق الزكاة بعين المال، أما إذا هلك بسبب تعد منه، فإن الزكاة لا تسقط.\nوقال الشافعي والحسن بن صالح، وإسحق، وأبو ثور، وابن المنذر: إن تلف النصاب قبل التمكن من الاداء سقطت الزكاة، وإن تلف بعده لم تسقط.\nورجح ابن قدامة هذا الرأي فقال: والصحيح - إن شاء الله - أن الزكاة تسقط بتلف المال، إذا لم يفرط في الاداء، لانها تجب على سبيل المواساة، فلا تجب على وجه يجب أداؤها مع عدم المال، وفقر من تجب عليه ومعنى التفريط، أن يتمكن من إخراجها فلا يخرجها، وإن لم يتمكن من إخراجها، فليس بمفرط، سواء كان ذلك لعدم المستحق، أو لبعد المال عنه، أو لكون الفرض لا يوجد في المال، ويحتاج إلى شرائه فلم يجد ما يشتريه أو كان في طلب الشراء، أو نحو ذلك.\nوإن قلنا بوجوبها بعد تلف المال فأمكن المالك أداؤها أداها، وإلا أنظر بها إلى ميسرته، وتمكنه من أدائها، من غير مضرة عليه، لانه لزم إنظاره بدين الادمي، فبالزكاة التي هي حق الله تعالى، أولى."
+              },
+              {
+                "heading": "ضياع الزكاة بعد عزلها",
+                "text": "لو عزل الزكاة ليدفعها إلى مستحقيها، فضاعت كلها، أو بعضها، فعليه إعادتها، لانها في ذمته حتى يوصلها إلى من أمره الله بإيصالها إليه.\nقال ابن حزم: وروينا من طريق ابن أبي شيبة، عن حفص بن غياث، وجرير، والمعتمر بن سليمان التيمي، وزيد بن الحباب، وعبد الوهاب بن عطاء.\nقال حفص: عن هشام بن حسان، عن الحسن البصري.\nوقال جرير: عن المغيرة عن أصحابه.\nوقال المعتمر: عن معمر عن حماد، وقال زيد: عن شعبة عن الحكم.\nوقال عبد الوهاب: عن ابن أبي عروبة، عن حماد عن إبراهيم النخعي.\nثم اتفقوا كلهم فيمن أخرج زكاة ماله، فضاعت: أنها لا تجزئ عنه.\nوعليه إخراجها ثانية.\nقال: وروينا عن عطاء: أنها تجزئ عنه."
+              },
+              {
+                "heading": "تأخير الزكاة لا يسقطها",
+                "text": "من مضى عليه سنون، ولم يرد ما عليه من زكاة، لزمه إخراج الزكاة عن جميعها، سواء علم وجوب الزكاة، أم لم يعلم، وسواء كان في دار الاسلام أو في دار الحرب (١) .\nوقال ابن المنذر: لو غلب أهل البغي على بلد، ولم يؤد أهل ذلك البلد الزكاة أعواما، ثم ظفر بهم الامام، أخذ منهم زكاة الماضي، في قول مالك، والشافعي، وأبي ثور."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El zakat es deuda del propietario, no de la propia especie del bien",
+                "text": "Según los hanafíes, Malik y una transmisión de ash-Shafi‘i y de Ahmad, el zakat es obligatorio sobre la propia especie del bien. La segunda opinión de ash-Shafi‘i y de Ahmad es que es obligatorio en la responsabilidad (dhimma) del dueño del bien y no en la propia especie. El fruto de la discrepancia aparece en quien posee, por ejemplo, doscientos dirhams y pasan dos años sin haberlos purificado con el zakat: quien dice que el zakat es obligatorio sobre la especie, dice que se paga solo por un año, pues tras el primer año el bien ha disminuido por debajo del nisab en la cantidad debida, que son cinco dirhams; quien dice que es obligatorio en la responsabilidad, dice que se pagan dos zakats, uno por cada año, porque el zakat se debe en la responsabilidad y no reduce el nisab.\nIbn Hazm dio preferencia a que es obligatorio en la responsabilidad. Dijo: No hay discrepancia entre nadie de la comunidad —desde nuestro tiempo hasta el del Mensajero de Dios (que Dios le bendiga y le dé paz)— en que quien debe el zakat del trigo, la cebada, los dátiles, el oro, los camellos, las vacas o las ovejas, y paga el zakat que le es obligatorio de otra cosa distinta a ese cultivo, a esos dátiles, a ese oro, a esa plata, a esos camellos, esas vacas o esas ovejas, no se le impide ni se le desaconseja: da lo mismo que dé de esa especie o de lo que tenga de otra, o de lo que compre, de lo que le regalen o de lo que tome prestado. Queda por tanto cierto que el zakat está en la responsabilidad y no en la especie; pues si estuviera en la especie, no le sería lícito en absoluto dar de otra y habría que impedírselo, como se impide a quien tiene un socio en algo de eso dar a su socio de otra cosa distinta de la especie compartida, salvo con el consentimiento de ambos y bajo las reglas de la venta.\nAdemás, si el zakat estuviera en la especie del bien, no se saldría de uno de dos casos, sin tercero: o que estuviera en cada parte de ese bien, o en algo de él sin concretar. Si estuviera en cada parte, le estaría prohibido vender una cabeza o un solo grano, porque los destinatarios de la sadaqa serían socios en esa parte, y le estaría prohibido comer algo de ello por lo mismo, lo cual es falso sin discrepancia; y le obligaría también a no entregar la oveja sino con un valor corregido sobre lo que queda, como se hace en las sociedades, necesariamente. Y si estuviera en algo sin concretar, también es falso, y se seguiría lo mismo exactamente, porque no sabría si acaso vende o come lo que es derecho de los destinatarios de la sadaqa. Queda así cierto, con certeza, lo que dijimos."
+              },
+              {
+                "heading": "Pérdida del bien tras ser obligatorio el zakat y antes de pagarlo",
+                "text": "Si el zakat ya es obligatorio sobre el bien —por haberse cumplido el año o por haber llegado el momento de la cosecha— y el bien se pierde antes de pagar su zakat, o se pierde parte, todo el zakat sigue siendo obligatorio en la responsabilidad del dueño, haya sido la pérdida por negligencia suya o no. Esto se deriva de que el zakat es obligatorio en la responsabilidad; es la opinión de Ibn Hazm y la doctrina conocida de Ahmad.\nAbu Hanifa opina que si se pierde todo el bien sin transgresión de su dueño, cae el zakat; y si se pierde parte, cae la proporción correspondiente, según su principio de que el zakat se vincula a la propia especie del bien; pero si se perdió por una transgresión suya, el zakat no cae.\nAsh-Shafi‘i, al-Hasan ibn Salih, Ishaq, Abu Zawr e Ibn al-Mundhir dijeron: si el nisab se pierde antes de poder pagarlo, el zakat cae; y si se pierde después, no cae.\nIbn Qudama dio preferencia a esta opinión y dijo: Lo correcto —si Dios quiere— es que el zakat cae con la pérdida del bien si no hubo negligencia en pagarlo, porque es obligatorio a modo de apoyo solidario, y no es obligatorio de forma que haya que pagarlo sin tener bienes y siendo pobre quien debe. Negligencia significa que pudo sacarlo y no lo sacó; si no pudo sacarlo, no es negligente, ya sea por no haber destinatario, por estar el bien lejos de él, o porque la res exigida no se encuentra en el bien y necesita comprarla y no halló qué comprar, o estaba buscando comprarla, y similares. Y si decimos que es obligatorio tras la pérdida del bien, entonces, si el dueño puede pagarlo, lo paga; y si no, se le concede plazo hasta que tenga holgura y pueda pagarlo sin perjuicio para él, pues es obligatorio dar plazo en una deuda con una persona, con mayor razón en el zakat, que es derecho de Dios, el Altísimo."
+              },
+              {
+                "heading": "Pérdida del zakat tras separarlo",
+                "text": "Si alguien separó el zakat para entregarlo a sus destinatarios y se perdió todo o parte, debe reponerlo, porque está en su responsabilidad hasta que lo haga llegar a quien Dios le ordenó que se lo hiciera llegar.\nDijo Ibn Hazm: Transmitimos por la vía de Ibn Abi Shayba, de Hafs ibn Gayyath, Yarir, al-Mu‘tamir ibn Sulayman at-Taymi, Zayd ibn al-Hubab y ‘Abd al-Wahhab ibn ‘Ata’. Dijo Hafs: de Hisham ibn Hassan, de al-Hasan al-Basri. Dijo Yarir: de al-Mugira, de sus compañeros. Dijo al-Mu‘tamir: de Ma‘mar, de Hammad. Dijo Zayd: de Shu‘ba, de al-Hakam. Dijo ‘Abd al-Wahhab: de Ibn Abi ‘Aruba, de Hammad, de Ibrahim an-Naja‘i: luego coincidieron todos en que quien sacó el zakat de su bien y este se perdió, no le es suficiente y debe sacarlo de nuevo. Dijo: y transmitimos de ‘Ata’ que sí le es suficiente."
+              },
+              {
+                "heading": "Retrasar el zakat no lo anula",
+                "text": "Quien deja pasar años sin pagar lo que debe de zakat, debe sacar el zakat de todos ellos, sepa que el zakat era obligatorio o no, y esté en tierra del Islam o en tierra de guerra (1). Dijo Ibn al-Mundhir: si la gente de la rebelión se impone en una ciudad y los habitantes no pagan el zakat durante años, y luego el imam los vence, toma de ellos el zakat del pasado, según Malik, ash-Shafi‘i y Abu Zawr.\n(1) Es la doctrina de ash-Shafi‘i."
+              }
+            ]
+          }
+        },
+        {
+          "id": "qima-mushtarak-firar",
+          "title": {
+            "ar": "دفع القيمة والمال المشترك والفرار من الزكاة",
+            "es": "Pagar el valor, el bien en común y la huida del zakat"
+          },
+          "summary": {
+            "ar": "حكم إخراج القيمة بدل العين، والمال المشترك بين الشركاء، والفرار من الزكاة.",
+            "es": "Norma de pagar el valor en lugar de la especie, el bien común entre socios y la huida del zakat."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "دفع القيمة بدل العين",
+                "text": "لا يجوز دفع القيمة بدل العين المنصوص عليها في الزكوات إلا عند عدمها، وعدم الجنس.\nوذلك لان الزكاة عبادة، ولا يصح أداء العبادة إلا على الجهة المأمور بها شرعا، وليشارك الفقراء الاغنياء في أعيان الاموال.\nوفي حديث معاذ: أن النبي صلى الله عليه وسلم بعثه إلى اليمن، فقال: \" خذ الحب من الحب، والشاة من الغنم، والبعير من الابل، والبقرة من البقر \". رواه أبو داود، وابن ماجه، والبيهقي، والحاكم. وفيه انقطاع، فإن عطاء لم يسمع معاذا.\nقال الشوكاني: (الحق أن الزكاة واجبة من العين، لا يعدل عنها إلى القيمة إلا لعذر) .\nوجوز أبو حنيفة إخراج القيمة، سواء قدر على العين أم لم يقدر، فإن الزكاة حق الفقير، ولا فرق بين القيمة والعين عنده.\nوقد روى البخاري - معلقا بصيغة الجزم - ان معاذا قال لاهل اليمن: ايتوني بعرض ثياب.\n(١) هذا مذهب الشافعي.\nخميص (١) . أو لبيس في الصدقة مكان الشعير والذرة، أهون عليكم. وخير لاصحاب النبي صلى الله عليه وسلم بالمدينة."
+              },
+              {
+                "heading": "الزكاة في المال المشترك",
+                "text": "إذا كان المال مشتركا بين شريكين، أو أكثر، لا تجب الزكاة على واحد منهم، حتى يكون لكل واحد منهم نصاب كامل، في قول أكثر أهل العلم.\nهذا في غير الخلطة في الحيوان التي تقدم الكلام عليها والخلاف فيها."
+              },
+              {
+                "heading": "الفرار من الزكاة",
+                "text": "ذهب مالك، وأحمد، والاوزاعي، وإسحاق، وأبو عبيد إلى أن من ملك نصابا، من أي نوع من أنواع المالك، فباعه قبل الحول، أو وهبه، أو أتلف جزءا منه، بقصد الفرار من الزكاة لم تسقط الزكاة عنه، وتؤخذ منه في آخر الحول إذا كان تصرفه هذا، عند أقرب الوجوب، ولو فعل ذلك في أول الحول لم تجب الزكاة، لان ذلك ليس بمظنة للفرار.\nوقال أبو حنيفة والشافعي: تسقط عنه الزكاة، لانه نقص قبل تمام الحول، ويكون مسيئا وعاصيا لله، بهروبه منها.\nاستدل الاولون بقول الله تعالى: ﴿إِنَّا بَلَوۡنَٰهُمۡ كَمَا بَلَوۡنَآ أَصۡحَٰبَ ٱلۡجَنَّةِ إِذۡ أَقۡسَمُواْ لَيَصۡرِمُنَّهَا مُصۡبِحِينَ (٢) وَلَا يَسۡتَثۡنُونَ (٣) فَطَافَ عَلَيۡهَا طَآئِفٞ مِّن رَّبِّكَ وَهُمۡ نَآئِمُونَ فَأَصۡبَحَتۡ كَٱلصَّرِيمِ﴾ [القلم: 17-20] (٤) فعاقبهم الله بذلك، لفرارهم من الصدقة.\nولانه قصد إسقاط نصيب من انعقد سبب استحقاقه فلم يسقط، كما لو طلق امرأته، في مرض موته.\nولانه لما قصد قصدا فاسدا، اقتضت الحكمة معاقبته بنقيض مقصوده، كمن قتل مورثه، لاستعجال ميراثه، عاقبه الشارع بالحرمان.\n(١) \" الخميص \" الثوب من الخز له علمان.\n(٢) (ليصرمنها) يقطعون ثمارها وقت الصباح.\n(٣) يقولون: إن شاء الله.\n(٤) (الصريم) الليل المظلم."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Pagar el valor en lugar de la especie",
+                "text": "No es lícito pagar el valor en lugar de la especie expresamente señalada en los zakats, salvo a falta de ella y de su género; porque el zakat es un acto de adoración, y no es válido realizar un acto de adoración sino en la forma ordenada por la ley, y para que los pobres compartan con los ricos las propias especies de los bienes. En el hadiz de Mu‘adh: el Profeta (que Dios le bendiga y le dé paz) lo envió al Yemen y dijo: «Toma el grano del grano, la oveja del rebaño, el camello de los camellos y la vaca de las vacas». Lo transmitieron Abu Dawud, Ibn Maya, al-Bayhaqi y al-Hakim; tiene una interrupción, pues ‘Ata’ no oyó a Mu‘adh.\nDijo ash-Shawkani: «Lo correcto es que el zakat es obligatorio de la especie y no se sustituye por el valor salvo por una excusa».\nAbu Hanifa permitió sacar el valor, pueda o no sacar la especie, pues el zakat es derecho del pobre y para él no hay diferencia entre el valor y la especie.\nAl-Bujari transmitió —en forma suspendida (mu‘allaq) con fórmula categórica— que Mu‘adh dijo a la gente del Yemen: «Traedme ropa de abrigo, jamis (1) o labis, en lugar de cebada y maíz en la sadaqa: es más fácil para vosotros y mejor para los compañeros del Profeta (que Dios le bendiga y le dé paz) en Medina».\n(1) «Al-jamis»: prenda de seda con dos franjas."
+              },
+              {
+                "heading": "El zakat del bien en común",
+                "text": "Si el bien es común entre dos socios o más, el zakat no es obligatorio a ninguno hasta que cada uno tenga un nisab completo, según la mayoría de los sabios. Esto es aparte de la «jilta» (mezcla) en el ganado, de la que ya se habló y sobre la que hay discrepancia."
+              },
+              {
+                "heading": "Huir del zakat",
+                "text": "Malik, Ahmad, al-Awza‘i, Ishaq y Abu ‘Ubayd sostuvieron que quien posee un nisab de cualquier clase de bienes y lo vende antes del año, o lo regala, o destruye parte de él con la intención de huir del zakat, no queda eximido: se le toma al final del año, si hizo esa operación cerca del momento en que se vuelve obligatorio; si lo hizo al comienzo del año no es obligatorio el zakat, porque eso no hace sospechar que fuera para huir. Abu Hanifa y ash-Shafi‘i dijeron: el zakat cae porque disminuyó antes de cumplirse el año; y es un malhechor y un desobediente a Dios por su huida.\nLos primeros argumentaron con Su dicho, el Altísimo: «[A los que te desmienten] los he puesto a prueba [con la prosperidad], como probé a los dueños del huerto, cuando juraron recoger sus frutos por la mañana (1) y no dejar nada a los pobres. (2) Pero un castigo enviado por tu Señor azotó el huerto mientras dormían, dejándolo devastado.» (Corán 68:17-20, Al-Qalam) (3). Dios los castigó así por huir de la sadaqa. Y porque pretendió anular la parte de quien ya se había establecido la causa de su derecho, y no se anula, como quien repudia a su mujer en la enfermedad de la que muere; y porque, al tener una intención corrupta, la sabiduría exige castigarle con lo contrario de lo que pretendía, como a quien mata a su causante para adelantar su herencia, a quien el legislador castiga privándole de ella.\n(1) «Layasrimunnaha»: cortar sus frutos por la mañana.\n(2) Es decir, sin decir «si Dios quiere».\n(3) «As-sarim»: la noche oscura."
+              }
+            ]
+          }
         }
       ]
     },
