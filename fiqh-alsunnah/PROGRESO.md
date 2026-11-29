@@ -124,6 +124,8 @@ Notas del índice:
 
 - 2026-11-28 (sesión 10, 23:50 UTC): salah, págs. web 116-120 de Shamela (ids 116-120 = pp. impresas 121-124): 1 tema nuevo en «الأذان والإقامة» (أذان غير المؤذن الراتب وما أضيف إلى الأذان) y nueva sección «شروط الصلاة» con 2 temas (العلم بدخول الوقت y الطهارة del hadaz con 5:6; طهارة البدن والثوب والمكان con 74:4 y Shawkani/Rawda). Aleyas literales de QuranEnc (spanish_garcia). Erratas corregidas: «بكز»→«بكر», «باختيار الثقة»→«باخبار الثقة», «ناقض»→«ناقش», «وإما أن صلاته»→«وأما أن», «١٥ - الجهر»→«5 - الجهر», «بليل كثير» (nota 1), hamzas normalizadas. sw.js zad-v149, fiqh_admin.js ?v=20261128h. Dorar/Sunnah.com no consultados. Queda: salah desde p.125 impresa (id 120: 4. سترة العورة, حد العورة...), luego استقبال القبلة, النية, كيفية الصلاة..., zakat...
 
+- 2026-11-29 (sesión 11): EN CURSO (hora UTC en el commit): salah desde id 120 (سترة العورة...).
+
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
