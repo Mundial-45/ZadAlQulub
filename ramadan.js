@@ -31,6 +31,9 @@ const ramadanData = [
     "explanationEs": "¡Oh, creyentes! Se les prescribe el ayuno al igual que fue prescrito a quienes los precedieron, para que alcancen la piedad",
     "note": "سُورَةُ الْبَقَرَةِ (2:183)",
     "noteEs": "Sura Al-Baqara (2:183)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002183.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "غَايَةُ الصِّيَامِ هِيَ التَّقْوَى: أَنْ يَجْعَلَ الْعَبْدُ بَيْنَهُ وَبَيْنَ مَا يَكْرَهُ اللَّهُ وِقَايَةً. وَالنِّدَاءُ بِـ«يَا أَيُّهَا الَّذِينَ آمَنُوا» تَشْرِيفٌ وَتَحْفِيزٌ، وَقَوْلُهُ «كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ» يُؤْنِسُ الْقَلْبَ: فَالْعِبَادَةُ مَعْرُوفَةٌ عِنْدَ الْأُمَمِ قَبْلَنَا، وَهِيَ مَدْرَسَةٌ لِتَرْبِيَةِ النَّفْسِ عَلَى الصَّبْرِ وَضَبْطِ الشَّهَوَاتِ.",
     "sharhEs": "La meta del ayuno es la conciencia de Allah (taqwa): poner una barrera entre uno mismo y lo que Allah desaprueba. La llamada «¡Oh, creyentes!» honra y anima, y recordar que se prescribió a las comunidades anteriores consuela: es una escuela conocida de educación del alma en la paciencia y el dominio de los deseos.",
@@ -43,6 +46,9 @@ const ramadanData = [
     "explanationEs": "En el mes de Ramadán fue revelado el Corán como guía para la humanidad y evidencia de la guía y el criterio. Quien presencie la llegada de [la Luna nueva de] el mes deberá ayunar, pero quien esté enfermo o de viaje [y no ayune] deberá reponer posteriormente los días no ayunados y así completar el mes. Dios desea facilitarles las cosas y no dificultárselas; alaben y agradezcan a Dios por haberlos guiado",
     "note": "سُورَةُ الْبَقَرَةِ (2:185)",
     "noteEs": "Sura Al-Baqara (2:185)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002185.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "فِي الْآيَةِ ثَلَاثُ رَسَائِلَ: شَرَفُ الشَّهْرِ بِنُزُولِ الْقُرْآنِ فِيهِ، وَوُجُوبُ الصَّوْمِ عَلَى مَنْ شَهِدَهُ، وَالتَّيْسِيرُ: «يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ». وَخِتَامُهَا بِإِكْمَالِ الْعِدَّةِ وَالتَّكْبِيرِ وَالشُّكْرِ، فَالصِّيَامُ يَنْتَهِي بِذِكْرٍ وَشُكْرٍ لَا بِفَرَحٍ غَافِلٍ.",
     "sharhEs": "La aleya trae tres mensajes: la nobleza del mes por haberse revelado en él el Corán, la obligación de ayunar para quien lo alcanza, y la facilidad («Allah desea para ustedes lo fácil»). Concluye con completar el número de días, glorificar y agradecer: el ayuno termina en recuerdo y gratitud, no en una alegría distraída.",
@@ -141,6 +147,9 @@ const ramadanData = [
     "explanationEs": "Durante las noches del mes de ayuno les es lícito mantener relaciones [maritales] con sus mujeres. Ellas son su vestimenta, y ustedes la vestimenta de ellas. Dios sabe que se engañaban a sí mismos, por eso los perdonó y les hizo esta concesión. Ahora pueden mantener relaciones con ellas y aprovechar lo que Dios les ha prescrito. Coman y beban hasta que se distinga el hilo blanco [la luz del alba] del hilo negro [la oscuridad de la noche], y luego completen el ayuno hasta la noche, y no mantengan relaciones con ellas si están haciendo el retiro espiritual en las mezquitas. Éstos son los límites de Dios, no los transgredan. Así aclara Dios Sus signos a la gente para que alcancen la piedad",
     "note": "سُورَةُ الْبَقَرَةِ (2:187)",
     "noteEs": "Sura Al-Baqara (2:187)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002187.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "تَحْدِيدُ وَقْتِ الصِّيَامِ بِالْفَجْرِ وَاللَّيْلِ بَيَانٌ لِلْحُدُودِ بِرِفْقٍ: يَحِلُّ الْأَكْلُ وَالشُّرْبُ إِلَى أَنْ يَتَبَيَّنَ الْفَجْرُ، ثُمَّ يُتَمُّ الصِّيَامُ إِلَى اللَّيْلِ. وَفِيهَا ذِكْرُ الِاعْتِكَافِ فِي الْمَسَاجِدِ وَتَحْذِيرٌ مِنْ تَعَدِّي الْحُدُودِ.",
     "sharhEs": "La aleya fija con suavidad los límites: se puede comer y beber hasta que se distingue el alba, y se completa el ayuno hasta la noche. Menciona también el retiro (itikaf) en las mezquitas y advierte de no sobrepasar los límites de Allah.",
@@ -153,6 +162,9 @@ const ramadanData = [
     "explanationEs": "Son días contados [el mes de Ramadán]. Quien esté enfermo o de viaje y no ayune, deberá reponer posteriormente los días no ayunados. Quienes puedan [pero con mucha dificultad por la vejez] y no lo hagan, deberán alimentar a un pobre [por cada día no ayunado]. Pero quien voluntariamente alimente a más de un pobre, será más beneficioso para él. Y ayunar es mejor para ustedes, si supieran",
     "note": "سُورَةُ الْبَقَرَةِ (2:184)",
     "noteEs": "Sura Al-Baqara (2:184)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002184.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "الرُّخْصَةُ لِلْمَرِيضِ وَالْمُسَافِرِ بِالْقَضَاءِ دَلِيلٌ عَلَى رَحْمَةِ الشَّرِيعَةِ. وَالْفِدْيَةُ لِمَنْ لَا يَسْتَطِيعُ الصَّوْمَ اسْتِطَاعَةً دَائِمَةً كَالشَّيْخِ الْكَبِيرِ. وَمَنْ تَطَوَّعَ بِالزِّيَادَةِ فَهُوَ خَيْرٌ لَهُ.",
     "sharhEs": "La facilidad para el enfermo y el viajero (recuperar los días) muestra la misericordia de la ley. La compensación con alimento (fidya) es para quien no puede ayunar de forma permanente, como el anciano. Quien añade de más por iniciativa propia, obtiene un bien mayor.",
@@ -339,6 +351,13 @@ const ramadanData = [
     "explanationEs": "Comencé la revelación [del Corán] en la noche de la predestinación. ¿Y qué te hará comprender la importancia de la noche de la predestinación? [Adorar a Dios] la noche de la predestinación es superior en recompensa a hacerlo durante mil meses. Esta noche descienden los ángeles y el espíritu [el ángel Gabriel] con órdenes de su Señor para todos los asuntos. Es una noche de paz y seguridad hasta el comienzo del alba",
     "note": "سُورَةُ الْقَدْرِ (97:1-5)",
     "noteEs": "Sura Al-Qadr (97:1-5)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/097001.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/097002.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/097003.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/097004.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/097005.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "السُّورَةُ كُلُّهَا فِي بَيَانِ شَرَفِ اللَّيْلَةِ: نُزُولُ الْقُرْآنِ فِيهَا، وَأَنَّهَا خَيْرٌ مِنْ أَلْفِ شَهْرٍ، وَتَنَزُّلُ الْمَلَائِكَةِ وَالرُّوحِ بِأَمْرِ اللَّهِ، وَأَنَّهَا سَلَامٌ حَتَّى مَطْلَعِ الْفَجْرِ. فَقِيَامُهَا بِإِخْلَاصٍ يَعْدِلُ عُمُرًا مِنَ الْعِبَادَةِ.",
     "sharhEs": "La sura entera trata de la nobleza de esa noche: en ella descendió el Corán, es mejor que mil meses, descienden los ángeles y el Espíritu por orden de Allah, y es paz hasta el amanecer. Vivirla con sinceridad equivale a toda una vida de adoración.",
@@ -351,6 +370,10 @@ const ramadanData = [
     "explanationEs": "que he revelado en una noche bendita: ¡Les he advertido! En ella se decreta sabiamente cada asunto",
     "note": "سُورَةُ الدُّخَانِ (44:3-4)",
     "noteEs": "Sura Ad-Dujan (44:3-4)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/044003.mp3",
+     "https://everyayah.com/data/Alafasy_128kbps/044004.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "اللَّيْلَةُ الْمُبَارَكَةُ فِيهَا يُفَصَّلُ مَا يَكُونُ فِي السَّنَةِ مِنَ الْأَقْدَارِ بِحِكْمَةِ اللَّهِ. فَاللَّيْلَةُ فُرْصَةٌ لِطَلَبِ الْخَيْرِ وَالْعَافِيَةِ وَحُسْنِ الْخَاتِمَةِ.",
     "sharhEs": "En esa noche bendita se detalla con sabiduría lo decretado para el año. Es una oportunidad para pedir bien, bienestar y un buen final.",
@@ -444,6 +467,9 @@ const ramadanData = [
     "explanationEs": "o un poco más, y recita el Corán claramente y meditando en su significado",
     "note": "سُورَةُ الْمُزَّمِّلِ (73:4)",
     "noteEs": "Sura Al-Muzzammil (73:4)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/073004.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "أَمْرٌ بِالتَّرْتِيلِ: الْقِرَاءَةُ الْمُتَأَنِّيَةُ الَّتِي تَفْهَمُ وَتَتَأَمَّلُ، لَا السُّرْعَةُ الَّتِي تُضَيِّعُ الْمَعْنَى. وَالْخَتْمَةُ الْقَصِيرَةُ لَا تَمْنَعُ مِنْ مُرَاجَعَةٍ أَبْطَأَ لِلتَّدَبُّرِ.",
     "sharhEs": "Es una orden de recitar pausadamente, comprendiendo y meditando, no con una prisa que pierde el sentido. Una lectura completa rápida no impide repasar más despacio para reflexionar.",
@@ -456,6 +482,9 @@ const ramadanData = [
     "explanationEs": "Este Libro que te revelo [¡oh, Mujámmad!] encierra grandes bendiciones, para que mediten sobre sus signos y reflexionen los dotados de intelecto",
     "note": "سُورَةُ ص (38:29)",
     "noteEs": "Sura Sad (38:29)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/038029.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "الْمَقْصُودُ مِنَ الْإِنْزَالِ التَّدَبُّرُ وَالتَّذَكُّرُ، فَالْقُرْآنُ كِتَابُ حَيَاةٍ لَا كِتَابُ بَرَكَةٍ فَقَطْ. وَمَنْ قَرَأَ بِتَدَبُّرٍ ثَبَتَ الْأَثَرُ فِي قَلْبِهِ بَعْدَ رَمَضَانَ.",
     "sharhEs": "El propósito de la revelación es meditar y recordar: el Corán es un libro para vivir, no solo para obtener bendición. Quien lo lee con reflexión conserva su huella en el corazón después de Ramadán.",
@@ -495,6 +524,9 @@ const ramadanData = [
     "explanationEs": "El ejemplo de quienes contribuyen con su dinero por la causa de Dios es como el de un grano que produce siete espigas, cada espiga contiene cien granos. Así Dios multiplica [la recompensa] de quien Él quiere. Dios es el Más Generoso, todo lo sabe",
     "note": "سُورَةُ الْبَقَرَةِ (2:261)",
     "noteEs": "Sura Al-Baqara (2:261)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002261.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "صُورَةٌ حَيَّةٌ لِمُضَاعَفَةِ الْأَجْرِ: حَبَّةٌ تُنْبِتُ سَبْعَ سَنَابِلَ، فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ. وَالْإِنْفَاقُ فِي رَمَضَانَ أَعْظَمُ لِأَنَّ الزَّمَانَ يُضَاعِفُ.",
     "sharhEs": "Una imagen viva de la multiplicación de la recompensa: un grano que da siete espigas, con cien granos en cada una. Gastar en Ramadán tiene más valor porque el tiempo mismo multiplica.",
@@ -599,6 +631,9 @@ const ramadanData = [
     "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
     "noteEs": "Sura Al-Baqara (2:186)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002186.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "الْآيَةُ جَاءَتْ فِي وَسَطِ آيَاتِ الصِّيَامِ لِتَقُولَ إِنَّ الصَّائِمَ قَرِيبٌ مِنْ رَبِّهِ. وَجَوَابُ السُّؤَالِ بِلَا «قُلْ» يَدُلُّ عَلَى شِدَّةِ الْقُرْبِ: لَا وَاسِطَةَ بَيْنَ الْعَبْدِ وَرَبِّهِ.",
     "sharhEs": "La aleya aparece en medio de las del ayuno para decir que quien ayuna está cerca de su Señor. Que la respuesta no lleve «di» indica la proximidad: no hay intermediario entre el siervo y su Señor.",
@@ -611,6 +646,9 @@ const ramadanData = [
     "explanationEs": "Y [recuerden] cuando Abraham e Ismael levantaron los cimientos de La Casa, dijeron: \"¡Oh, Señor! Acepta nuestra obra. Tú eres el que todo lo oye, todo lo sabe",
     "note": "سُورَةُ الْبَقَرَةِ (2:127)",
     "noteEs": "Sura Al-Baqara (2:127)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002127.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "دُعَاءُ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَهُمَا يَبْنِيَانِ الْبَيْتَ: عَمَلٌ كَبِيرٌ ثُمَّ خَوْفٌ مِنْ عَدَمِ الْقَبُولِ. فَهَكَذَا يَصْنَعُ الْمُؤْمِنُ فِي نِهَايَةِ رَمَضَانَ: يَجْتَهِدُ ثُمَّ يَسْأَلُ الْقَبُولَ.",
     "sharhEs": "Súplica de Ibrahim e Ismail mientras levantaban la Casa: una gran obra y luego el temor de que no sea aceptada. Así hace el creyente al final de Ramadán: se esfuerza y después pide aceptación.",
@@ -623,6 +661,9 @@ const ramadanData = [
     "explanationEs": "Pero entre ellos hay quienes dicen: \"¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego",
     "note": "سُورَةُ الْبَقَرَةِ (2:201)",
     "noteEs": "Sura Al-Baqara (2:201)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/002201.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "أَجْمَعُ دُعَاءٍ لِلدُّنْيَا وَالْآخِرَةِ، وَكَانَ النَّبِيُّ ﷺ يُكْثِرُ مِنْهُ. تُنَاسِبُ كُلَّ مَقَامٍ وَكُلَّ حَاجَةٍ.",
     "sharhEs": "La súplica más completa para este mundo y el otro; el Profeta ﷺ la repetía mucho. Sirve para cualquier situación y necesidad.",
@@ -635,6 +676,9 @@ const ramadanData = [
     "explanationEs": "¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:193)",
     "noteEs": "Sura Aal Imran (3:193)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/003193.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "سُؤَالُ الْمَغْفِرَةِ وَتَكْفِيرِ السَّيِّئَاتِ وَحُسْنِ الْخَاتِمَةِ مَعَ الْأَبْرَارِ. يَنْبَغِي أَنْ يَسْأَلَهُ الصَّائِمُ فِي سَحَرِهِ.",
     "sharhEs": "Pide perdón, que se borren las faltas y un buen final con los justos. Conviene que el que ayuna lo pida en la hora previa al alba.",
@@ -647,6 +691,9 @@ const ramadanData = [
     "explanationEs": "Ellos dijeron [arrepentidos]: \"¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y nos tienes misericordia, seremos de los perdidos",
     "note": "سُورَةُ الْأَعْرَافِ (7:23)",
     "noteEs": "Sura Al-Araf (7:23)",
+    "audioUrls": [
+     "https://everyayah.com/data/Alafasy_128kbps/007023.mp3"
+    ],
     "isAyah": true,
     "sharhAr": "دُعَاءُ آدَمَ وَحَوَّاءَ بَعْدَ الْخَطِيئَةِ: اعْتِرَافٌ بِالظُّلْمِ وَطَلَبٌ لِلْمَغْفِرَةِ، وَهُوَ بَابُ التَّوْبَةِ. وَالتَّوْبَةُ مِنْ أَجَلِّ مَا يَنْبَغِي فِي رَمَضَانَ.",
     "sharhEs": "Súplica de Adán y Hawwa tras su falta: reconocer el error y pedir perdón, la puerta del arrepentimiento. Arrepentirse es de lo más valioso que hacer en Ramadán.",
