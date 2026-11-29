@@ -1059,6 +1059,195 @@ window.FiqhBooks.salah = {
               }
             ]
           }
+        },
+        {
+          "id": "awra-men",
+          "title": {
+            "ar": "سترة العورة وحد العورة من الرجل",
+            "es": "Cubrir la ‘awra y límite de la ‘awra del hombre"
+          },
+          "summary": {
+            "ar": "الشرط الرابع: ستر العورة، وحد عورة الرجل، وأدلة من لم يعد الفخذ عورة ومن عدها عورة.",
+            "es": "La cuarta condición: cubrir la ‘awra, el límite de la ‘awra del hombre y las pruebas de quienes no consideran el muslo ‘awra y de quienes sí."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "4 - سترة العورة",
+                "text": "سترة العورة: لقول الله تعالى: ﴿يَٰبَنِيٓ ءَادَمَ خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ﴾ [الأعراف: 31] (1) والمراد بالزينة ما يستر العورة، والمسجد: الصلاة، أي: استروا عورتكم عند كل صلاة.\nوعن سلمة بن الأكوع رضي الله عنه قال: قلت: يا رسول الله، أفأصلي في القميص؟ قال: «نعم، زره ولو بشوكة». رواه البخاري في تاريخه وغيره.\n\n(1) سورة الأعراف، آية 31."
+              },
+              {
+                "heading": "حد العورة من الرجل",
+                "text": "العورة التي يجب على الرجل سترها عند الصلاة: القبل والدبر، أما ما عداهما من الفخذ والسرة والركبة فقد اختلفت فيها الأنظار تبعا لتعارض الآثار، فمن قائل بأنها ليست عورة، ومن ذاهب إلى أنها عورة."
+              },
+              {
+                "heading": "حجة من يرى أنها ليست عورة",
+                "text": "استدل القائلون بأن السرة والفخذ والركبة ليست بعورة بهذه الأحاديث:\n1 - عن عائشة رضي الله عنها: أن رسول الله صلى الله عليه وسلم كان جالسا كاشفا عن فخذه، فاستأذن أبو بكر فأذن له وهو على حاله، ثم استأذن عمر فأذن له وهو على حاله، ثم استأذن عثمان فأرخى عليه ثيابه. فلما قاموا قلت: يا رسول الله، استأذن أبو بكر وعمر فأذنت لهما وأنت على حالك، فلما استأذن عثمان أرخيت عليك ثيابك؟ فقال: «يا عائشة، ألا أستحي من رجل والله إن الملائكة لتستحي منه». رواه أحمد، وذكره البخاري تعليقا.\n2 - وعن أنس: «أن النبي صلى الله عليه وسلم يوم خيبر حسر الإزار عن فخذه، حتى إني لأنظر إلى بياض فخذه». رواه أحمد والبخاري.\nقال ابن حزم: فصح أن الفخذ ليست عورة، ولو كانت عورة لما كشفها الله عز وجل عن رسول الله صلى الله عليه وسلم المطهر المعصوم من الناس في حال النبوة والرسالة، ولا أراها أنس بن مالك ولا غيره، وهو تعالى قد عصمه من كشف العورة في حال الصبا وقبل النبوة؛ ففي الصحيحين عن جابر أن رسول الله صلى الله عليه وسلم كان ينقل معهم الحجارة للكعبة وعليه إزاره، فقال له عمه العباس: يا ابن أخي، لو حللت إزارك فجعلته على منكبك دون الحجارة؟ قال: فحله وجعله على منكبه، فسقط مغشيا عليه، فما رئي بعد ذلك اليوم عريانا.\n3 - وعن مسلم، عن أبي العالية البراء قال: إن عبد الله بن الصامت ضرب فخذي وقال: إني سألت أبا ذر فضرب فخذي كما ضربت فخذك، وقال: إني سألت رسول الله صلى الله عليه وسلم كما سألتني، فضرب فخذي كما ضربت فخذك وقال: «صل الصلاة لوقتها» إلى آخر الحديث.\nقال ابن حزم: فلو كانت الفخذ عورة لما مسها رسول الله صلى الله عليه وسلم من أبي ذر أصلا بيده المقدسة، ولو كانت الفخذ عورة عند أبي ذر لما ضرب عليها بيده، وكذلك عبد الله بن الصامت وأبو العالية. وما يستحل لمسلم أن يضرب بيده على قبل إنسان على الثياب، ولا على حلقة دبر إنسان على الثياب، ولا على بدن امرأة أجنبية على الثياب، البتة.\n4 - ثم ذكر ابن حزم بإسناده إلى جبير بن الحويرث أنه نظر إلى فخذ أبي بكر وقد انكشفت، وأن أنس بن مالك أتى قيس بن شماس وقد حسر عن فخذيه."
+              },
+              {
+                "heading": "حجة من يرى أنها عورة",
+                "text": "واستدل القائلون بأنها عورة بهذين الحديثين:\n1 - عن محمد بن جحش قال: مر رسول الله صلى الله عليه وسلم على معمر وفخذاه مكشوفتان، فقال: «يا معمر، غط فخذيك، فإن الفخذين عورة». رواه أحمد والحاكم، والبخاري في تاريخه، وعلقه في صحيحه.\n2 - وعن جرهد قال: مر رسول الله صلى الله عليه وسلم وعلي بردة وقد انكشفت فخذي، فقال: «غط فخذيك، فإن الفخذ عورة». رواه مالك وأحمد وأبو داود والترمذي وقال: حسن، وذكره البخاري في صحيحه معلقا.\nهذا هو ما استدل به كل من الفريقين، وللناظر في هذا أن يختار أي الرأيين، وإن كان الأحوط في الدين أن يستر المصلي ما بين سرته وركبته ما أمكن ذلك.\nقال البخاري: حديث أنس أسند، وحديث جرهد أحوط. أي: حديث أنس المتقدم أصح إسنادا."
+              }
+            ],
+            "es": [
+              {
+                "heading": "4 - Cubrir la ‘awra",
+                "text": "Cubrir la ‘awra, por la palabra de Dios, el Altísimo: «¡Oh, hijos de Adán! Vistan con elegancia cuando acudan a las mezquitas.» (Corán 7:31, Al-A‘raf) (1) Por «adorno» se entiende lo que cubre la ‘awra, y por «mezquita», la oración; es decir: cubran su ‘awra en cada oración.\nDe Salama ibn al-Akwa‘, que Dios esté complacido con él: «Dije: “¡Mensajero de Dios! ¿Puedo rezar con la camisa?”. Dijo: “Sí, abróchala aunque sea con una espina”». Lo relató al-Bujari en su Tarij y otros.\n\n(1) Sura Al-A‘raf, aleya 31."
+              },
+              {
+                "heading": "Límite de la ‘awra del hombre",
+                "text": "La ‘awra que el hombre debe cubrir al rezar es el pudendo y el ano. En cuanto a lo demás —el muslo, el ombligo y la rodilla—, los pareceres han diferido a causa de la contradicción de las transmisiones: unos dicen que no son ‘awra y otros sostienen que sí lo son."
+              },
+              {
+                "heading": "Argumento de quienes opinan que no es ‘awra",
+                "text": "Quienes sostienen que el ombligo, el muslo y la rodilla no son ‘awra se apoyan en estos hadices:\n1 - De Aisha, que Dios esté complacido con ella: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, estaba sentado con el muslo descubierto; Abu Bakr pidió permiso y se lo concedió estando él en la misma postura; luego pidió permiso ‘Umar y se lo concedió estando en la misma postura; luego pidió permiso ‘Uzman y se echó la ropa encima. Cuando se fueron, dije: «¡Mensajero de Dios! Abu Bakr y ‘Umar pidieron permiso y se lo concediste estando tú como estabas, y cuando pidió permiso ‘Uzman te echaste la ropa encima». Dijo: «¡Aisha! ¿Acaso no he de avergonzarme de un hombre del que, por Dios, los ángeles se avergüenzan?». Lo relató Ahmad, y al-Bujari lo mencionó como transmisión suspendida (mu‘allaq).\n2 - De Anas: «El Profeta, la paz y las bendiciones de Dios sean con él, el día de Jaybar se subió el izar de su muslo, hasta el punto de que yo veía la blancura de su muslo». Lo relataron Ahmad y al-Bujari.\nDijo Ibn Hazm: «Queda, pues, probado que el muslo no es ‘awra; si lo fuera, Dios, ensalzado sea, no lo habría descubierto a Su Mensajero, la paz y las bendiciones de Dios sean con él, purificado y protegido entre los hombres, en la etapa de la profecía y la misión, ni se lo habría mostrado a Anas ibn Malik ni a otro. Y Él, ensalzado sea, lo preservó de descubrir la ‘awra incluso en la infancia y antes de la profecía: en los dos Sahih, de Yabir, el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, transportaba con ellos piedras para la Kaaba con su izar puesto, y su tío al-‘Abbas le dijo: “Sobrino, si te desataras el izar y lo pusieras sobre tu hombro, bajo las piedras...”. Se lo desató y se lo puso sobre el hombro, y cayó desmayado; después de aquel día nunca se le vio desnudo».\n3 - Y de Muslim, de Abu l-‘Aliya al-Barra’: «‘Abd Allah ibn as-Samit me golpeó el muslo y dijo: “Pregunté a Abu Dharr y me golpeó el muslo como yo te he golpeado el tuyo, y dijo: ‘Pregunté al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, como tú me has preguntado, y me golpeó el muslo como yo te he golpeado el tuyo, y dijo: «Haz la oración a su hora»’”», hasta el final del hadiz.\nDijo Ibn Hazm: «Si el muslo fuera ‘awra, el Mensajero de Dios no lo habría tocado a Abu Dharr con su mano bendita en absoluto; y si el muslo fuera ‘awra para Abu Dharr, no lo habría golpeado con la mano, y lo mismo ‘Abd Allah ibn as-Samit y Abu l-‘Aliya. A ningún musulmán le es lícito golpear con la mano el pudendo de una persona por encima de la ropa, ni el ano de una persona por encima de la ropa, ni el cuerpo de una mujer ajena por encima de la ropa, de ningún modo».\n4 - Luego Ibn Hazm mencionó, con su cadena hasta Yubayr ibn al-Huwayrisz, que este vio el muslo de Abu Bakr descubierto, y que Anas ibn Malik fue a ver a Qays ibn Shammas, que se había subido la ropa de los muslos."
+              },
+              {
+                "heading": "Argumento de quienes opinan que sí es ‘awra",
+                "text": "Quienes sostienen que sí es ‘awra se apoyan en estos dos hadices:\n1 - De Muhammad ibn Yahsh: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pasó junto a Ma‘mar, que tenía los muslos descubiertos, y dijo: «¡Ma‘mar! Cubre tus muslos, pues los muslos son ‘awra». Lo relataron Ahmad y al-Hakim; al-Bujari, en su Tarij, y lo mencionó como transmisión suspendida en su Sahih.\n2 - De Yarhad: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pasó cuando yo llevaba una burda y se me había descubierto el muslo, y dijo: «Cubre tu muslo, pues el muslo es ‘awra». Lo relataron Malik, Ahmad, Abu Dawud y at-Tirmidhi, que dijo: «Hasan»; y al-Bujari lo mencionó en su Sahih como transmisión suspendida.\nEsto es lo que han alegado los dos bandos; a quien examine el asunto le cabe elegir cualquiera de las dos opiniones, aunque lo más prudente en la religión es que quien reza cubra lo que hay entre el ombligo y la rodilla en la medida de lo posible.\nDijo al-Bujari: «El hadiz de Anas es más sólido en la cadena (asnad), y el hadiz de Yarhad es más prudente (ahwat)»; es decir, el hadiz de Anas, antes citado, es el de cadena más auténtica."
+              }
+            ]
+          }
+        },
+        {
+          "id": "awra-women",
+          "title": {
+            "ar": "حد العورة من المرأة",
+            "es": "Límite de la ‘awra de la mujer"
+          },
+          "summary": {
+            "ar": "بدن المرأة كله عورة ما عدا الوجه والكفين، وأدلة ذلك من القرآن والسنة وآثار الصحابة.",
+            "es": "Todo el cuerpo de la mujer es ‘awra salvo el rostro y las manos; pruebas del Corán, la Sunna y los dichos de los compañeros."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "حد العورة من المرأة",
+                "text": "بدن المرأة كله عورة يجب عليها ستره، ما عدا الوجه والكفين. قال الله تعالى: ﴿وَلَا يُبۡدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنۡهَاۖ﴾ [النور: 31]، أي: ولا يظهرن مواضع الزينة إلا الوجه والكفين، كما جاء ذلك صحيحا عن ابن عباس وابن عمر وعائشة.\nوعنها: أن النبي صلى الله عليه وسلم قال: «لا يقبل الله صلاة حائض (1) إلا بخمار». رواه الخمسة إلا النسائي، وصححه ابن خزيمة والحاكم، وقال الترمذي: حديث حسن.\nوعن أم سلمة: أنها سألت النبي صلى الله عليه وسلم: أتصلي المرأة في درع (2) وخمار بغير إزار؟ قال: «إذا كان الدرع سابغا يغطي ظهور قدميها». رواه أبو داود، وصحح الأئمة وقفه (3).\nوعن عائشة أنها سئلت: في كم تصلي المرأة من الثياب؟ فقالت للسائل: سل علي بن أبي طالب ثم ارجع إلي فأخبرني. فأتى عليا فسأله، فقال: في الخمار والدرع السابغ. فرجع إلى عائشة فأخبرها، فقالت: صدق.\n\n(1) الحائض: أي البالغة، والخمار: غطاء الرأس.\n(2) الدرع: القميص.\n(3) صحح الأئمة وقفه؛ لأنه ليس من كلام أم سلمة، ومثل هذا له حكم المرفوع إلى النبي صلى الله عليه وسلم."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Límite de la ‘awra de la mujer",
+                "text": "Todo el cuerpo de la mujer es ‘awra y debe cubrirlo, salvo el rostro y las manos. Dijo Dios, el Altísimo: «…no muestren de sus atractivos [en público] más de lo que es obvio…» (Corán 24:31, An-Nur), es decir: que no muestren los lugares del adorno salvo el rostro y las manos, como se transmitió con cadena auténtica de Ibn ‘Abbas, Ibn ‘Umar y Aisha.\nY de ella (Aisha): el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios no acepta la oración de una mujer púber (1) sin velo (jimar)». Lo relataron los Cinco, salvo an-Nasa’i; lo consideró auténtico Ibn Juzayma y también al-Hakim, y at-Tirmidhi dijo: «Hadiz hasan».\nDe Umm Salama: ella preguntó al Profeta, la paz y las bendiciones de Dios sean con él: «¿Puede la mujer rezar con una túnica (2) y un velo, sin izar?». Dijo: «Si la túnica es amplia y cubre el empeine de sus pies». Lo relató Abu Dawud, y los imames consideraron correcto que es mawquf (3).\nDe Aisha: le preguntaron: «¿Con cuántas prendas reza la mujer?». Dijo al que preguntaba: «Pregunta a ‘Ali ibn Abi Talib y luego vuelve y dímelo». Fue a ‘Ali y le preguntó, y dijo: «Con el velo y la túnica amplia». Volvió a Aisha y se lo comunicó, y dijo: «Dijo la verdad».\n\n(1) «Hā’id» (lit. «la que menstrúa»): es decir, la púber; el jimar es el cubrecabezas.\n(2) «Dir‘»: la camisa larga.\n(3) Los imames consideraron correcto que sea mawquf (dicho de la compañera) porque no es palabra de Umm Salama; algo así tiene el valor de lo elevado al Profeta, la paz y las bendiciones de Dios sean con él."
+              }
+            ]
+          }
+        },
+        {
+          "id": "awra-clothes",
+          "title": {
+            "ar": "ما يجب من الثياب وما يستحب وكشف الرأس",
+            "es": "La ropa obligatoria y recomendada; la cabeza descubierta"
+          },
+          "summary": {
+            "ar": "الواجب من الثياب ما يستر العورة، واستحباب التجمل والصلاة في ثوبين، وحكم كشف الرأس.",
+            "es": "Lo obligatorio es la prenda que cubre la ‘awra; se recomienda embellecerse y rezar con dos prendas; y el caso de la cabeza descubierta."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "ما يجب من الثياب",
+                "text": "الواجب من الثياب ما يستر العورة، وإن كان الساتر ضيقا يحدد العورة. فإن كان خفيفا يبين لون الجلد من ورائه فيعلم بياضه أو حمرته لم تجز الصلاة فيه. ويجوز الصلاة في الثوب الواحد، كما تقدم في حديث سلمة بن الأكوع.\nوعن أبي هريرة أن رسول الله صلى الله عليه وسلم سئل عن الصلاة في ثوب واحد، فقال: «أو لكلكم ثوبان؟». رواه مسلم ومالك وغيرهما."
+              },
+              {
+                "heading": "ما يستحب من الثياب",
+                "text": "ويستحب أن يصلي في ثوبين أو أكثر، وأن يتجمل ويتزين ما أمكن ذلك.\nفعن ابن عمر رضي الله عنهما عن رسول الله صلى الله عليه وسلم قال: «إذا صلى أحدكم (1) فليلبس ثوبيه، فإن الله أحق من تزين له، فإن لم يكن له ثوبان فليتزر إذا صلى، ولا يشتمل أحدكم في صلاته اشتمال اليهود». رواه الطبراني والبيهقي.\nوروى عبد الرزاق: أن أبي بن كعب وعبد الله بن مسعود اختلفا، فقال أبي: الصلاة في الثوب الواحد غير مكروهة، وقال ابن مسعود: إنما كان ذلك وفي الثياب قلة. فقام عمر على المنبر فقال: القول ما قال أبي، ولم يأل (2) ابن مسعود. إذا وسع الله فأوسعوا: جمع رجل عليه ثيابه؛ صلى رجل في إزار ورداء، في إزار وقميص، في إزار وقباء، في سراويل ورداء، في سراويل وقميص، في سراويل وقباء، في تبان وقباء، في تبان وقميص. قال: وأحسبه قال: في تبان ورداء. وهو في البخاري بدون ذكر السبب.\nوعن بريدة قال: نهى رسول الله صلى الله عليه وسلم أن يصلي الرجل في لحاف (3) واحد لا يتوشح به، ونهى أن يصلي الرجل في سراويل وليس عليه رداء. رواه أبو داود والبيهقي.\nوعن الحسن بن علي رضي الله عنهما: أنه كان إذا قام إلى الصلاة لبس أجود ثيابه، فسئل عن ذلك فقال: إن الله جميل يحب الجمال، فأتجمل لربي، وهو يقول: ﴿يَٰبَنِيٓ ءَادَمَ خُذُواْ زِينَتَكُمۡ عِندَ كُلِّ مَسۡجِدٖ﴾ [الأعراف: 31].\n\n(1) إذا صلى أحدكم: أي أراد أن يصلي.\n(2) يأل: أي يقصر. والقباء: القفطان. والتبان: سراويل من جلد ليس له رجلان، وهو لبس المصارعين.\n(3) في لحاف: أي في ثوب يلتحف به."
+              },
+              {
+                "heading": "كشف الرأس في الصلاة",
+                "text": "روى ابن عساكر عن ابن عباس: أن النبي صلى الله عليه وسلم كان ربما نزع قلنسوته فجعلها سترة بين يديه.\nوعند الحنفية أنه لا بأس بصلاة الرجل حاسر الرأس، واستحبوا ذلك إذا كان للخشوع. ولم يرد دليل بأفضلية تغطية الرأس في الصلاة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La ropa obligatoria",
+                "text": "Lo obligatorio en cuanto a ropa es lo que cubre la ‘awra, aunque la prenda sea ceñida y marque la forma de la ‘awra. Si es tan fina que deja ver el color de la piel por debajo, de modo que se distingue su blancura o su rojez, no es válida la oración con ella. Es lícito rezar con una sola prenda, como se dijo en el hadiz de Salama ibn al-Akwa‘.\nDe Abu Hurayra: preguntaron al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, por la oración con una sola prenda y dijo: «¿Acaso todos ustedes tienen dos prendas?». Lo relataron Muslim, Malik y otros."
+              },
+              {
+                "heading": "La ropa recomendada",
+                "text": "Se recomienda rezar con dos prendas o más, y embellecerse y arreglarse en la medida de lo posible.\nDe Ibn ‘Umar, que Dios esté complacido con ambos, del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando uno de ustedes vaya a rezar (1), que se ponga sus dos prendas, pues Dios es más digno de que uno se arregle para Él; y si no tiene dos prendas, que se ponga el izar al rezar, y que ninguno de ustedes se envuelva en su oración como se envuelven los judíos». Lo relataron at-Tabarani y al-Bayhaqi.\nRelató ‘Abd ar-Razzaq: Ubayy ibn Ka‘b y ‘Abd Allah ibn Mas‘ud discreparon; dijo Ubayy: «Rezar con una sola prenda no es reprobable», y dijo Ibn Mas‘ud: «Eso era cuando había escasez de ropa». ‘Umar se puso en pie en el minbar y dijo: «Tiene razón Ubayy, y Ibn Mas‘ud no se ha quedado corto (2). Cuando Dios da holgura, tengan holgura: que cada hombre reúna sus ropas. Que rece un hombre con izar y manto, con izar y camisa, con izar y qaba’, con calzón y manto, con calzón y camisa, con calzón y qaba’, con tubban y qaba’, con tubban y camisa». Dijo: «Y creo que dijo también: con tubban y manto». Está en al-Bujari sin mencionar el motivo.\nDe Burayda: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió que el hombre rece con una sola manta (3) sin ceñírsela sobre los hombros, y prohibió que el hombre rece en calzón sin llevar manto. Lo relataron Abu Dawud y al-Bayhaqi.\nDe al-Hasan ibn ‘Ali, que Dios esté complacido con ambos: cuando se levantaba para rezar se ponía sus mejores ropas, y al preguntársele por ello dijo: «Dios es bello y ama la belleza, así que me embellezco para mi Señor, y Él dice: “¡Oh, hijos de Adán! Vistan con elegancia cuando acudan a las mezquitas.” (Corán 7:31)».\n\n(1) «Cuando uno de ustedes vaya a rezar»: es decir, quiera rezar.\n(2) «Yaʼlu»: es decir, no se quedó corto. «Qaba’»: caftán. «Tubban»: calzón de cuero sin perneras, ropa de los luchadores.\n(3) «Lihaf»: prenda con la que uno se arropa."
+              },
+              {
+                "heading": "La cabeza descubierta en la oración",
+                "text": "Ibn ‘Asakir relató de Ibn ‘Abbas: el Profeta, la paz y las bendiciones de Dios sean con él, a veces se quitaba el casquete y lo ponía como sutra delante de él.\nSegún los hanafíes, no hay inconveniente en que el hombre rece con la cabeza descubierta, y lo consideran recomendable si es para lograr el recogimiento. No ha llegado prueba de que sea preferible cubrirse la cabeza en la oración."
+              }
+            ]
+          }
+        },
+        {
+          "id": "qibla",
+          "title": {
+            "ar": "استقبال القبلة",
+            "es": "Orientarse hacia la alquibla"
+          },
+          "summary": {
+            "ar": "الشرط الخامس: وجوب استقبال القبلة، وحكم المشاهد لها وغير المشاهد، ومن خفيت عليه القبلة.",
+            "es": "La quinta condición: la obligación de orientarse hacia la alquibla, el caso de quien ve la Kaaba y de quien no, y de quien desconoce la dirección."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "5 - استقبال القبلة",
+                "text": "اتفق العلماء على أنه يجب على المصلي أن يستقبل المسجد الحرام عند الصلاة، لقول الله تعالى: ﴿فَوَلِّ وَجۡهَكَ شَطۡرَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِۚ وَحَيۡثُ مَا كُنتُمۡ فَوَلُّواْ وُجُوهَكُمۡ شَطۡرَهُۥۗ﴾ [البقرة: 144] (1)\nوعن البراء قال: صلينا مع النبي صلى الله عليه وسلم ستة عشر شهرا أو سبعة عشر شهرا نحو بيت المقدس، ثم صرفنا نحو الكعبة. رواه مسلم.\n\n(1) سورة البقرة، آية 144."
+              },
+              {
+                "heading": "حكم المشاهد للكعبة وغير المشاهد لها",
+                "text": "المشاهد للكعبة يجب عليه أن يستقبل عينها، والذي لا يستطيع مشاهدتها يجب عليه أن يستقبل جهتها؛ لأن هذا هو المقدور عليه، و﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ﴾ [البقرة: 286].\nوعن أبي هريرة أن النبي صلى الله عليه وسلم قال: «ما بين المشرق والمغرب قبلة». رواه ابن ماجه والترمذي وقال: حسن صحيح، وقواه البخاري. هذا بالنسبة لأهل المدينة ومن جرى مجراهم كأهل الشام والجزيرة والعراق. وأما أهل مصر فقبلتهم بين المشرق والجنوب، وأما اليمن فالمشرق يكون عن يمين المصلي والمغرب عن يساره، والهند يكون المشرق خلف المصلي والمغرب أمامه، وهكذا."
+              },
+              {
+                "heading": "بم تعرف القبلة؟",
+                "text": "كل بلد له أدلة تختص به يعرف بها القبلة. ومن ذلك المحاريب التي نصبها المسلمون في المساجد، وكذلك بيت الإبرة (البوصلة)."
+              },
+              {
+                "heading": "حكم من خفيت عليه القبلة",
+                "text": "من خفيت عليه أدلة القبلة، لغيم أو ظلمة مثلا، وجب عليه أن يسأل من يدله عليها، فإن لم يجد من يسأله اجتهد وصلى إلى الجهة التي إليها اجتهاده، وصلاته صحيحة ولا إعادة عليه، حتى ولو تبين له خطؤه بعد الفراغ من الصلاة. فإن تبين له الخطأ أثناء الصلاة استدار إلى القبلة ولا يقطع صلاته.\nفعن ابن عمر رضي الله عنهما قال: بينما الناس بقباء في صلاة الصبح، إذ جاءهم آت فقال: إن النبي صلى الله عليه وسلم قد أنزل عليه الليلة قرآن، وقد أمر أن يستقبل الكعبة فاستقبلوها. وكانت وجوههم إلى الشام فاستداروا إلى الكعبة. متفق عليه.\nثم إذا صلى بالاجتهاد إلى جهة لزمه إعادة الاجتهاد إذا أراد صلاة أخرى، فإن تغير اجتهاده عمل بالثاني، ولا يعيد ما صلى بالأول."
+              }
+            ],
+            "es": [
+              {
+                "heading": "5 - Orientarse hacia la alquibla",
+                "text": "Los sabios coinciden en que quien reza debe orientarse hacia la Mezquita Sagrada al rezar, por la palabra de Dios, el Altísimo: «…oriéntate hacia la Mezquita Sagrada [de La Meca]. Y donde quiera que estén, oriéntense hacia ella.» (Corán 2:144, Al-Baqara) (1)\nDe al-Bara’: «Rezamos con el Profeta, la paz y las bendiciones de Dios sean con él, dieciséis o diecisiete meses hacia Bayt al-Maqdis; luego se nos volvió hacia la Kaaba». Lo relató Muslim.\n\n(1) Sura Al-Baqara, aleya 144."
+              },
+              {
+                "heading": "Quien ve la Kaaba y quien no la ve",
+                "text": "Quien ve la Kaaba debe orientarse hacia ella misma; quien no puede verla debe orientarse hacia su dirección, pues eso es lo que está a su alcance y «Dios no exige a nadie por encima de sus posibilidades…» (Corán 2:286, Al-Baqara).\nDe Abu Hurayra: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Lo que hay entre el oriente y el occidente es alquibla». Lo relataron Ibn Maŷa y at-Tirmidhi, que dijo: «Hasan sahih», y al-Bujari lo reforzó. Esto vale para la gente de Medina y quienes están en su situación, como la gente de Siria, la Yazira y Irak. En cuanto a la gente de Egipto, su alquibla está entre el oriente y el sur; en Yemen, el oriente queda a la derecha de quien reza y el occidente a su izquierda; y en la India, el oriente queda a espaldas de quien reza y el occidente delante de él; y así sucesivamente."
+              },
+              {
+                "heading": "¿Cómo se conoce la alquibla?",
+                "text": "Cada país tiene indicios propios por los que se conoce la alquibla. Entre ellos, los mihrabs que los musulmanes han levantado en las mezquitas, y también la brújula."
+              },
+              {
+                "heading": "Quien desconoce la dirección de la alquibla",
+                "text": "A quien se le ocultan los indicios de la alquibla, por nubes u oscuridad, por ejemplo, le es obligatorio preguntar a quien pueda indicársela; si no encuentra a quién preguntar, se esfuerza en deducirla (iytihad) y reza hacia la dirección a la que llegue su esfuerzo; su oración es válida y no tiene que repetirla, incluso si después de terminar la oración se le aclara que se equivocó. Si el error se le aclara durante la oración, se gira hacia la alquibla y no corta su oración.\nDe Ibn ‘Umar, que Dios esté complacido con ambos: «Mientras la gente estaba en Quba’ en la oración del subh, vino a ellos un hombre y dijo: “Esta noche se ha revelado al Profeta, la paz y las bendiciones de Dios sean con él, un pasaje del Corán, y se le ha ordenado orientarse hacia la Kaaba; oriéntense hacia ella”. Sus rostros estaban hacia Siria y se giraron hacia la Kaaba». Acordado (Bujari y Muslim).\nLuego, si rezó por su esfuerzo hacia una dirección, debe repetir el esfuerzo cuando quiera hacer otra oración; si su conclusión cambia, actúa según la segunda y no repite lo que rezó con la primera."
+              }
+            ]
+          }
+        },
+        {
+          "id": "qibla-exemptions",
+          "title": {
+            "ar": "متى يسقط الاستقبال",
+            "es": "Cuándo se omite la orientación hacia la alquibla"
+          },
+          "summary": {
+            "ar": "حالات سقوط استقبال القبلة: نافلة الراكب، والمكره والمريض والخائف.",
+            "es": "Casos en que se dispensa la orientación: la oración voluntaria del jinete y la de quien está coaccionado, enfermo o con miedo."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "متى يسقط الاستقبال",
+                "text": "استقبال القبلة فريضة، لا يسقط إلا في الأحوال الآتية:\n1 - صلاة النفل للراكب: يجوز للراكب أن يتنفل على راحلته، يومئ بالركوع والسجود، ويكون سجوده أخفض من ركوعه، وقبلته حيث اتجهت دابته. فعن عامر بن ربيعة قال: رأيت رسول الله صلى الله عليه وسلم يصلي على راحلته حيث توجهت به. رواه البخاري ومسلم، وزاد البخاري: يومئ، والترمذي: ولم يكن يصنعه في المكتوبة (1). وعند أحمد ومسلم والترمذي: أن النبي صلى الله عليه وسلم كان يصلي على راحلته وهو مقبل من مكة إلى المدينة حيثما توجهت به، وفيه نزلت: ﴿فَأَيۡنَمَا تُوَلُّواْ فَثَمَّ وَجۡهُ ٱللَّهِۚ﴾ [البقرة: 115]. وعن إبراهيم النخعي قال: كانوا يصلون في رحالهم ودوابهم حيثما توجهت. وقال ابن حزم: وهذه حكاية عن الصحابة والتابعين، عموما في الحضر والسفر.\n2 - صلاة المكره والمريض والخائف: الخائف والمكره والمريض يجوز لهم الصلاة لغير القبلة إذا عجزوا عن استقبالها؛ فإن الرسول صلى الله عليه وسلم يقول: «إذا أمرتكم بأمر فأتوا منه ما استطعتم». وفي قول الله تعالى: ﴿فَإِنۡ خِفۡتُمۡ فَرِجَالًا أَوۡ رُكۡبَانٗاۖ﴾ [البقرة: 239] قال ابن عمر رضي الله عنهما: مستقبلي القبلة أو غير مستقبليها. رواه البخاري.\n\n(1) المكتوبة: الفريضة. والإيماء: الإشارة بالرأس إلى السجود."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Cuándo se omite la orientación",
+                "text": "Orientarse hacia la alquibla es una obligación que solo se omite en los casos siguientes:\n1 - La oración voluntaria del jinete: es lícito que el jinete rece voluntariamente sobre su montura, indicando con gestos el ruku‘ y la prosternación, haciendo la prosternación más baja que la inclinación; su alquibla es hacia donde se dirija su montura. De ‘Amir ibn Rabi‘a: «Vi al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezar sobre su montura hacia donde esta se dirigiera». Lo relataron al-Bujari y Muslim; al-Bujari añadió: «indicando con gestos»; y at-Tirmidhi: «Pero no lo hacía en la oración obligatoria (1)». Y según Ahmad, Muslim y at-Tirmidhi: el Profeta, la paz y las bendiciones de Dios sean con él, rezaba sobre su montura mientras volvía de La Meca a Medina hacia donde esta se dirigiera, y sobre ello descendió: «…adondequiera que dirijan el rostro [durante la oración], allí se encuentra el rostro de Dios.» (Corán 2:115, Al-Baqara). Y de Ibrahim an-Naja‘i: «Rezaban en sus albardas y sobre sus monturas hacia donde estas se dirigieran». Dijo Ibn Hazm: «Esto es una narración sobre los compañeros y los seguidores, en general, tanto en la residencia como en el viaje».\n2 - La oración de quien está coaccionado, enfermo o con miedo: a quien tiene miedo, a quien está coaccionado y al enfermo les es lícito rezar sin orientarse hacia la alquibla si no pueden orientarse; pues el Mensajero, la paz y las bendiciones de Dios sean con él, dice: «Cuando les ordene algo, hagan de ello lo que puedan». Y respecto a la palabra de Dios: «Si tienen temor [en una situación de peligro], pueden orar de pie o montados» (Corán 2:239, Al-Baqara), dijo Ibn ‘Umar, que Dios esté complacido con ambos: «Orientados hacia la alquibla o no orientados». Lo relató al-Bujari.\n\n(1) «Al-maktuba»: la oración obligatoria. «Al-ima’»: indicar con la cabeza el gesto hacia la prosternación."
+              }
+            ]
+          }
         }
       ]
     },
