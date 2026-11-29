@@ -828,6 +828,192 @@ window.FiqhBooks.hajj = {
        }
       ]
      }
+    },
+    {
+     "id": "hajj-talbiya-mawatin",
+     "title": {
+      "ar": "مواطن التلبية ووقتها والصلاة على النبي بعدها",
+      "es": "Lugares y tiempo de la talbiya; bendiciones por el Profeta tras ella"
+     },
+     "summary": {
+      "ar": "مواطن استحباب التلبية، ووقت قطعها للحاج والمعتمر، والصلاة على النبي بعدها.",
+      "es": "Cuándo es recomendable la talbiya, hasta cuándo se pronuncia para el hayy y la umra y la petición de bendiciones por el Profeta."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "تتمة رفع الصوت",
+        "text": "وقال عطاء: يرفع الرجال أصواتهم.\nوأما المرأة فتسمع نفسها، ولا ترفع صوتها."
+       },
+       {
+        "heading": "المواطن التي تستحب فيها",
+        "text": "تستحب التلبية في مواطن: عند الركوب، أو النزول، وكلما علا شرفا (١)\nأو هبط واديا (٢) ، أو لفي ركبا، وفي دبر كل صلاة، وبالاسحار.\nقال الشافعي: ونحن نستحبها على كل حال."
+       },
+       {
+        "heading": "وقتها",
+        "text": "يبدأ المحرم بالتلبية من وقت الاحرام، إلى رمي جمرة العقبة يوم النحر، باول حصاة ثم يقطعها.\nفإن رسول الله صلى الله عليه وسلم، لم يزل يلبي حتى بلغ الجمرة. رواه الجماعة.\nوهذا مذهب الثوري، والاحناف، والشافعي وجمهور العلماء.\nوقال أحمد، وإسحاق: يلبي حتى يرمي الجمرات جميعها، ثم يقطعها.\nوقال مالك: يلبي حتى تزول الشمس من يوم عرفة ثم يقطعها. هـ\nذا بالنسبة للحج.\nوأما المعتمر فيلبي حتى يستلم الحجر الاسود.\nفعن ابن عباس رضي الله عنهما: أن النبي صلى الله عليه وسلم كان يمسك عن التلبية في العمرة إذا استلم الحجر.\nرواه الترمذي، وقال: حديث حسن صحيح والعمل عليه عند أكثر أهل العلم (٣) ."
+       },
+       {
+        "heading": "الصلاة على النبي والدعاء بعد التلبية",
+        "text": "عن القاسم بن محمد بن أبي بكر، قال: يستحب للرجل - إذا فرغ من تلبينه - أن يصلي على النبي صلى الله عليه وسلم.\nوكان النبي صلى الله عليه وسلم إذا فرغ من تلبيته سأل الله مغفرته ورضوانه، واستعقه من الناس.\nرواه الطبراني وغيره.\n[الحواشي: (١) \" الشرف \" المكان المرتفع. (٢) \" الوادي \" المكان المنخفض. (٣) قال إذا أحرم من الميقات قطع التلبية بدخول الحرم. وإن أحرم من الجعرانة أو التنعيم قطعها إذا دخل بيوت مكة]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Continuación: elevar la voz",
+        "text": "Dijo ‘Ata’: los hombres elevan sus voces; en cuanto a la mujer, se oye a sí misma y no eleva la voz."
+       },
+       {
+        "heading": "Lugares donde es recomendable",
+        "text": "Es recomendable la talbiya en varias circunstancias: al montar o desmontar, cada vez que sube a un lugar elevado (1) o baja a un valle (2), cuando se encuentra con una caravana, tras cada oración y al amanecer. Dijo ash-Shafi‘i: nosotros la consideramos recomendable en toda circunstancia."
+       },
+       {
+        "heading": "Su tiempo",
+        "text": "El muhrim comienza la talbiya desde el momento del ihram hasta la lapidación de la Yamrat al-‘Aqaba el día del sacrificio: con la primera piedra la interrumpe. Pues el Mensajero de Dios no dejó de pronunciar la talbiya hasta llegar a la yamra; lo transmitió el grupo. Esta es la doctrina de ath-Thawri, los hanafíes, ash-Shafi‘i y la mayoría de los sabios. Dijeron Ahmad e Ishaq: pronuncia la talbiya hasta que lapida todas las yamras y entonces la interrumpe. Dijo Malik: pronuncia la talbiya hasta que el sol pasa el cenit el día de ‘Arafa y entonces la interrumpe. Esto es en cuanto al hayy.\nEn cuanto al mu‘tamir (quien hace la umra), pronuncia la talbiya hasta que toca la Piedra Negra. De Ibn ‘Abbas, que Dios esté complacido con ambos: el Profeta se abstenía de la talbiya en la umra cuando tocaba la Piedra. Lo transmitió at-Tirmidhi, que dijo: hadiz hasan sahih, y es lo que se hace según la mayoría de la gente de ciencia (3)."
+       },
+       {
+        "heading": "Bendiciones por el Profeta y súplica tras la talbiya",
+        "text": "De al-Qasim ibn Muhammad ibn Abi Bakr, que dijo: es recomendable que el hombre, cuando termina su talbiya, pida bendiciones por el Profeta, que la paz y las bendiciones de Dios sean con él. Y el Profeta, cuando terminaba su talbiya, pedía a Dios Su perdón y Su complacencia y [le pedía amparo, según el texto, «de la gente»: lectura dudosa]. Lo transmitió at-Tabarani y otros.\n[Notas: «Ash-sharaf»: lugar elevado. «Al-wadi»: lugar bajo. Dijo [el autor citado, sin nombre en el texto digital]: si entró en ihram desde el miqat, interrumpe la talbiya al entrar en el Haram; y si entró en ihram desde al-Yi‘rana o at-Tan‘im, la interrumpe al entrar en las casas de La Meca. Lectura a confirmar: «واستعقه من الناس», texto corrupto en la edición digital (probablemente «واستعفاه من النار», «y le pedía amparo del Fuego»).]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-mubahat",
+     "title": {
+      "ar": "ما يباح للمحرم",
+      "es": "Lo que le es lícito al muhrim"
+     },
+     "summary": {
+      "ar": "سبعة عشر أمرا مباحا للمحرم: الاغتسال، لبس التبان، تغطية الوجه، الخفان للمرأة، الحجامة، الحك، المرآة، الهميان، الاكتحال، التظلل، الخضاب، قتل الفواسق.",
+      "es": "Diecisiete cosas permitidas al muhrim: baño, tabban, cubrirse el rostro, jufs para la mujer, ventosa, rascarse, espejo, cinturón-monedero, kohl, sombra, alheña, matar animales dañinos, entre otras."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الاغتسال وتغيير الرداء والإزار",
+        "text": "[ما يباح للمحرم]\n(١) الاغتسال وتغيير الرداء والازار: فعن إبراهيم النخعي قال: كان أصحابنا إذا أتوا بئرا ميمون اغتسلوا، ولبسوا أحسن ثيابهم.\nوعن ابن عباس رضي الله عنهما: أنه دخل حمام الجحفة وهو محرم.\nقيل له: أتدخل الحمام وأنت محرم؟ فقال: إن الله ما يعبأ (١) بأوساخنا شيئا.\nوعن جابر رضي الله عنه قال: يغتسل المحرم، ويغسل ثوبه.\nوعن عبد الله بن حنين: أن ابن عباس، والمسور بن مخرمة اختلفا بالابواء (٢) فقال ابن عباس: يغسل المحرم رأسه.\nوقال المسور: لا يغسل المحرم رأسه، قال: فأرسلني ابن عباس إلى أبي أيوب الانصاري، فوجدته يغتسل بين القرنين (٣) ، وهو يستر بثوب، فسلمت عليه، فقال: من هذا؟ فقلت: أنا عبد الله بن حنين.\nأرسلني اليك ابن عباس يسألك: كيف كان رسول الله صلى الله عليه وسلم يغتسل، وهو محرم؟ قال: فوضع أبو أيوب يده على الثوب فطأطأه (٤) حتى بدا لي رأسه ثم قال: الانسان يصب عليه الماء: أصبب، فصب على رأسه، ثم حرك رأسه بيده، فأقبل بهما، وأدبر فقال: هكذا رأيته صلى الله عليه وسلم يفعل.\nرواه الجماعة، إلا الترمذي.\nوزاد البخاري في رواية: فرجعت اليهما فأخبرتهما، فقال المسور لابن عباس: لا أماريك (٥) أبدا.\nقال الشوكاني: والحديث يدل على جواز الاغتسال للمحرم، وتغطية\nالرأس باليد حاله - أي حال الاغتسال.\nقال ابن المنذر: أجمعوا: على أن للمحرم أن يغتسل من الجنابة، واختلفوا فيما عدا ذلك.\nوروى مالك في الموطأ عن نافع: أن ابن عمر رضي الله عنهما كان لا يغسل رأسه وهو محرم، إلا من الاحتلام.\nوروي عن مالك: أنه كره للمحرم أن يغطي رأسه في الماء.\nويجوز استعمال الصابون وغيره من كل ما يزيل الاوساخ، كالاشنان والسدر (١) والخطمي.\nوعند الشافعية والحنابلة، يجوز أن يغتسل بصابون له رائحة، وكذلك يجوز نقض الشعر وامتشاطه، وقد أمر النبي صلى الله عليه وسلم عائشة فقال: \" انقضي رأسك وامتشطي \".\nرواه مسلم.\nقال النووي: نقض الشعر والامتشاط جائزان عندنا في الاحرام بحيث لا ينتف شعرا، ولكن يكره الامتشاط إلا لعذر، ولا بأس بحمل متاعه على رأسه."
+       },
+       {
+        "heading": "لبس التبان",
+        "text": "(٢) لبس التبان: وروى البخاري، وسعيد بن منصور عن عائشة: أنها كانت لا ترى بالتبان بأسا للمحرم (٢)"
+       },
+       {
+        "heading": "تغطية الوجه",
+        "text": "(٣) تغطية وجهه:\nروى الشافعي، وسعيد بن منصور، عن القاسم، قال: كان عثمان بن عفان، وزيد بن ثابت، ومروان بن الحكم يخمرون (٣) وجوههم وهم محرمون.\nوعن طاوس: يغطي المحرم وجهه من غبار، أو رماد.\nوعن مجاهد قال: كانوا إذا هاجت الريح غطوا وجوههم، وهم محرمون."
+       },
+       {
+        "heading": "لبس الخفين للمرأة",
+        "text": "(٤) لبس الخفين للمرأة: لما رواه أبو داود، والشافعي عن عائشة: أن رسول الله صلى الله عليه وسلم قد كان رخص للنساء في الخفين."
+       },
+       {
+        "heading": "تغطية الرأس ناسيا",
+        "text": "(٥) تغطية رأسه ناسيا: قالت الشافعية: لا شئ على من غطى رأسه ناسيا، أو لبس قميصه ناسيا.\nوقال عطاء: لاشئ عليه، ويستغفر الله تعالى.\nوقالت الاحناف: عليه الفدية.\nوكذلك الخلاف فيما إذا تطيب ناسيا، أو جاهلا.\nوقاعدة الشافعية: أن الجهل والنسيان، عذر يمنع وجوب الفدية في كل محظور، ما لم يكن إتلافا كالصيد، وكذلك الحلق والقلم (١) ، على الاصح عندهم.\nوسيأتي ذلك في موضعه."
+       },
+       {
+        "heading": "الحجامة وفقء الدمل ونزع الضرس وقطع العرق",
+        "text": "(٦) الحجامة، وفقء الدمل، ونزع الضرس، وقطع العرق: قد ثبت أن رسول الله صلى الله عليه وسلم احتجم وهو محرم وسط رأسه (٢) وقال مالك: لا بأس للمحرم أن يفقأ الدمل، ويربط الجرح، ويقطع العرق إذا احتاج.\nوقال ابن عباس رضي الله عنهما: المحرم ينزع ضرسه، ويفقأ القرحة.\nقال النووي: إذا أراد المحرم الحجامة لغير حاجة، فإن تضمنت قطع شعر فهي حرام، لقطع الشعر، وإن لم تتضمنه جازت عند الجمهور، وكرهها مالك.\nوعن الحسن: فيها الفدية، وإن لم يقطع شعرا.\nوإن كان لضرورة جاز قطع الشعر وتجب الفدية.\nوخص أهل الظاهر الفدية بشعر الرأس."
+       },
+       {
+        "heading": "رأس وجسد: الحك",
+        "text": "(٧) حك الرأس والجسد: فعن عائشة رضي الله عنها: أنها سئلت عن المحرم يحك جسده؟ قالت: نعم، فليحككه وليشدد.\nرواه البخاري، ومسلم، ومالك.\nوزاد: ولو ربطت يداي ولم أجد إلا رجلي لحككت.\nوروي مثل ذلك عن ابن عباس، وجابر وسعيد بن جبير، وعطاء، وإبراهيم النخعي."
+       },
+       {
+        "heading": "النظر في المرآة وشم الريحان",
+        "text": "(٨، ٩) النظر في المرآة وشم الريحان: روى البخاري عن ابن عباس رضي الله عنهما قال: المحرم يشم الريحان\nوينظر في المرآة، ويتداوى بأكل الزيت والسمن.\nوعن عمربن عبد العزيز: أنه كان ينظر فيها وهو محرم، ويتسوك وهو محرم.\nوقال ابن المنذر: أجمع العلماء على أن للمحرم أن يأكل الزيت والشحم والسمن، وعلى أن المحرم ممنوع من استعمال الطيب في جميع بدنه.\nوكره الاحناف والمالكية المكث في مكان فيه روائح عطرية، سواء أقصد شمها أم لم يقصد.\nوعند الحنابلة والشافعية: إن قصد حرم عليه، وإلا فلا.\nوقال الشافعية: ويجوز أن يجلس عند العطار في موضع يبخر، لان في المنع من ذلك مشقة، ولان ذلك ليس بطيب مقصود.\nوالمستحب أن يتوقى ذلك إلا أن يكون في موضع قربة، كالجلوس عند الكعبة وهي تجمر، فلا يكره ذلك، لان الجلوس عندها قربة، فلا يستحب تركها لامر مباح.\nوله أن يحمل الطيب في خرقة أو قارورة ولا فدية عليه."
+       },
+       {
+        "heading": "شد الهميان ولبس الخاتم",
+        "text": "(١٠، ١١) شد الهميان في وسط المحرم ليحفظ فيه نقوده ونقود غيره ولبس الخاتم.\nقال ابن عباس: لا بأس بالهميان، والخاتم، للمحرم."
+       },
+       {
+        "heading": "الاكتحال",
+        "text": "(١٢) الاكتحال: قال ابن عباس رضي الله عنهما: يكتحل المحرم بأي كحل إذا رمد، ما لم يكتحل بطيب، ومن غير رمد.\nوأجمع العلماء على جوازه للتداوي لاللزينة."
+       },
+       {
+        "heading": "التظلل",
+        "text": "(١٣) تظلل المحرم بمظلة أو خيمة أو سقف ونحو ذلك:\nقال عبد الله بن عامر: خرجت مع عمر رضي الله عنه فكان يطرح النطع على الشجرة، فيستظل به وهو محرم، أخرجه ابن أبي شيبة.\nوعن أم الحصين رضي الله عنها قالت: حججت مع رسول الله صلى الله عليه وسلم حجة الوداع، فرأيت أسامة بن زيد، وبلالا، وأحدهما آخذ بخطام ناقة النبي صلى الله عليه وسلم، والاخر رافع ثوبه يستره من الحر، حتى رمى جمرة العقبة.\nأخرجه أحمد، ومسلم.\nوقال عطاء: يستظل المحرم من الشمس، ويستكن من الريح والمطر.\nوعن ابراهيم النخعي: أن الاسود بن يزيد، طرح على رأسه كساء يستكن، به من المطر، وهو محرم."
+       },
+       {
+        "heading": "الخضاب بالحناء",
+        "text": "(١٤) الخضاب بالحناء: ذهبت الحنابلة إلى أنه لا يحرم على المحرم، ذكرا كان أو انثى، الاختضاب بالحناء، في أي جزء من البدن ما عدا الرأس.\nوقالت الشافعية: يجوز للرجل الخضاب بالحناء حال الاحرام في جميع أجزاء جسده، ما عدا اليدين والرجلين، فيحرم خضبهما بغير حاجة، وكذا لا يغطي رأسه بحناء ثخينة.\nوكرهوا للمرأة الخضاب بالحناء حال الاحرام إلا إذا كانت معتدة من وفاة، فيحرم عليها ذلك، كما يحرم عليها الخضاب إذا كان نقشا، ولو كانت معتدة.\nوقالت الاحناف والمالكية: لا يجوز للمحرم أن يختضب بالحناء في أي جزء من البدن سواء أكان رجلا أم امرأة، لانه طيب، والمحرم ممنوع من التطيب.\nوعن خولة بنت حكيم عن أمها، أن النبي صلى الله عليه وسلم قال لام سلمة \" لا تطيبي وأنت محرمة، ولا تمسي الحناء فإنه طيب \".\nرواه الطبراني في الكبير، والبيهقي في المعرفة، وابن عبد البر في التمهيد."
+       },
+       {
+        "heading": "ضرب الخادم للتأديب",
+        "text": "(١٥) ضرب الخادم للتأديب: فعن أسماء بنت أبي بكر قالت: \" خرجنا مع رسول الله صلى الله عليه وسلم حجاجا، حتى إذا كنا بالعرج (١) ، فنزل رسول الله صلى الله عليه وسلم، ونزلنا، فجلست عائشة إلى جنب رسول الله صلى الله عليه وسلم وجلست إلى جنب أبي بكر، وكانت زمالة (٢) رسول الله صلى الله عليه وسلم وزمالة أبي بكر واحدة، مع غلام لابي بكر، فجلس أبو بكر ينتظر أن يطلع الغلام، فطلع، وليس مع بعيره، فقال: أين بعيرك؟ قال: أضللته البارحة.\nفقال ابو بكر: بعير واحد تضلله؟ فطفق يضربه، ورسول الله صلى الله عليه وسلم يبتسم، ويقول: \" انظروا لهذا المحرم ما يصنع \"؟ فما يزيد رسول الله صلى الله عليه وسلم على أن يقول: \" انظروا لهذا المحرم ما يصنع \".\nويبتسم.\nرواه أحمد، وأبو داود، وابن ماجه."
+       },
+       {
+        "heading": "قتل الذباب والقراد والنمل",
+        "text": "(١٦) قتل الذباب والقراد والنمل: فعن عطاء: أن رجلا سأله عن القرادة والنملة تدب عليه وهو محرم، فقال: ألق عنك ما ليس منك.\nوقال ابن عباس رضي الله عنهما: لا بأس أن يقتل المحرم القرادة والحلمة (٣) .\nويجوز نزع القراد من البعير للمحرم.\nفعن عكرمة: أن ابن عباس أمره أن يقرد (١) بعيرا وهو محرم، فكره ذلك عكرمة، قال: قم فانحره، فنحره، قال: لا أم لك (٢) ، كم قتلت فيها من قرادة، وحلمة، وحمنانة (٣)"
+       },
+       {
+        "heading": "قتل الفواسق الخمس وكل ما يؤذي",
+        "text": "(١٧) قتل الفواسق الخمس وكل ما يؤذي: فعن عائشة قالت، قال رسول الله صلى الله عليه وسلم: \" خمس من الدواب كلهن فاسق (٤) يقتلن في الحرم (٥) : الغراب، والحدأة، والعقرب.\nوالفأرة، والكلب العقور \".\nرواه مسلم، والبخاري، وزاد \" الحية \".\nوقد اتفق العلماء على إخراج غراب الزرع، وهو الغراب الصغير الذي يأكل الحب.\nومعنى الكلب العقور: كل ما عقر الناس وأخافهم، وعدا عليهم، مثل الاسد، والنمر، والفهد والذئب.\nلقول الله تعالى: ﴿يَسۡـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمۡۖ قُلۡ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ وَمَا عَلَّمۡتُم مِّنَ ٱلۡجَوَارِحِ مُكَلِّبِينَ تُعَلِّمُونَهُنَّ مِمَّا عَلَّمَكُمُ ٱللَّهُ﴾ [المائدة ٥: ٤] (٦) (٧) فاشقها من الكلب.\nوقالت الاحناف: لفظ \" الكلب \" قاصر عليه، لا يلحق به غيره في هلا الحكم سوى الذئب.\nقال ابن تيمية: وللمحرم أن يقتل ما يؤذي - بعادته - الناس، كالحية، والعقرب، والفأرة، والغراب، والكلب العقور.\n[الحواشي: (١) \" ما يعبأ \": أي لا يصنع. (٢) \" الابواء \": اسم مكان. (٣) \" القرنين \" قرني البئر. (٤) \" طأطأ \": أي أزاله عن رأسه. (٥) \" أماريك \" أي أجادلك (١) \" السدر \": ورق النبق. (٢) \" التبان \" سروال قصير، قال الحافظ: هذا رأي رأته عائشة، والاكثرون على أنه لا فرق بين التبان والسراويل، في منعه للمحرم. (٣) \" يخمرون \" أي يسترون (١) \" القلم \": أي قص الاظافر. (٢) قال ابن تيمية: لا يمكن ذلك إلا مع حلق بعض الشعر (١) \" العرج \": اسم موضع بين مكة والمدينة. (٢) \" الزمالة \": أداة المسافر وما يكون معه من السفر. (٣) \" الحلمة \" أكبر القراد (١) \" يقرد \" أي ينزع. (٢) \" لا أم لك: سب وذم، وقد يكثر على الالسنة ولا يقصد به الذم. (٣) \" الحمنانة \": أقل من الحلمة. (٤) سميت بهذا الاسم لخروجها عن حكم غيرها من الحيوانات، في تحريم قتل المحرم لها، فإن الفسق معناه الخروج. وقيل: إنما وصفت بهذا الوصف لخروجها عن غيرها من الحيوانات، في حل أكله، أو لخروجها عن حكم غيرها بالايذاء، والافساد، وعدم الانتفاع. (٥) والحل أيضا. وهو رواية مسلم. (٦) \" الجوارح \": الكواسب التي تصاد، وهي سباع البهائم والطير كالكب، والصقر. (٧) \" مكلبين \": أي معلمين.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "El baño y el cambio de manto e izar",
+        "text": "1) El baño y el cambio del manto y del izar: de Ibrahim an-Naja‘i, que dijo: «Nuestros compañeros, cuando llegaban al pozo de Maymun, se bañaban y vestían sus mejores ropas». De Ibn ‘Abbas: que entró en el baño de al-Yuhfa estando en ihram; se le dijo: «¿Entras en el baño estando en ihram?». Dijo: «Dios no se preocupa (1) en absoluto de nuestra suciedad». De Yabir, que Dios esté complacido con él: «El muhrim se baña y lava su ropa». De ‘Abdullah ibn Hunayn: Ibn ‘Abbas y al-Miswar ibn Majrama discreparon en al-Abwa' (2): dijo Ibn ‘Abbas: «El muhrim se lava la cabeza», y dijo al-Miswar: «El muhrim no se lava la cabeza». Dijo: «Ibn ‘Abbas me envió a Abu Ayyub al-Ansari; lo encontré bañándose entre los dos postes del pozo (3), cubriéndose con un paño. Lo saludé y dijo: “¿Quién es?”. Dije: “Soy ‘Abdullah ibn Hunayn; Ibn ‘Abbas me envió a ti para preguntarte: ¿cómo se bañaba el Mensajero de Dios estando en ihram?”. Puso Abu Ayyub la mano sobre el paño y lo bajó (4) hasta que se me vio su cabeza; luego dijo a quien le echaba el agua: “Vierte”; vertió sobre su cabeza; luego movió la cabeza con las manos, hacia delante y hacia atrás, y dijo: “Así lo vi hacer al Mensajero de Dios”». Lo transmitió el grupo salvo at-Tirmidhi. Y al-Bujari añadió en una versión: «Volví a ellos y les informé; dijo al-Miswar a Ibn ‘Abbas: “Nunca más te discutiré (5)”».\nDijo ash-Shawkani: el hadiz indica la licitud del baño para el muhrim y de cubrir la cabeza con la mano durante él. Dijo Ibn al-Mundhir: coincidieron en que el muhrim puede bañarse por yanaba; y discreparon en lo demás.\nMalik transmitió en al-Muwatta' de Nafi‘: Ibn ‘Umar, que Dios esté complacido con ambos, no se lavaba la cabeza estando en ihram salvo por una polución. Y se transmitió de Malik que desaconsejó que el muhrim cubra su cabeza en el agua.\nEs lícito usar jabón y otros que quitan la suciedad, como el ushnan, el sidr (6) y el jitmi. Según los shafi‘íes y los hanbalíes, es lícito bañarse con jabón perfumado, y también deshacer el cabello y peinarlo: el Profeta ordenó a ‘A’isha: «Deshaz tu cabello y péinate». Lo transmitió Muslim. Dijo an-Nawawi: deshacer el cabello y peinarlo son lícitos en el ihram siempre que no se arranque pelo, pero peinarse es desaconsejable salvo por una excusa; y no hay mal en llevar su equipaje sobre la cabeza."
+       },
+       {
+        "heading": "Vestir el tabban",
+        "text": "2) Vestir el tabban: al-Bujari y Sa‘id ibn Mansur transmitieron de ‘A’isha que no veía mal que el muhrim vistiera el tabban (1)."
+       },
+       {
+        "heading": "Cubrirse el rostro",
+        "text": "3) Cubrirse el rostro: ash-Shafi‘i y Sa‘id ibn Mansur transmitieron de al-Qasim, que dijo: ‘Uthman ibn ‘Affan, Zayd ibn Zabit y Marwan ibn al-Hakam se cubrían (2) el rostro estando en ihram. Y de Tawus: el muhrim se cubre el rostro del polvo o de la ceniza. Y de Mujahid, que dijo: «Cuando soplaba el viento se cubrían el rostro estando en ihram»."
+       },
+       {
+        "heading": "Los jufs para la mujer",
+        "text": "4) Calzar los jufs la mujer: por lo que transmitieron Abu Dawud y ash-Shafi‘i de ‘A’isha: el Mensajero de Dios concedió a las mujeres [llevar] los jufs."
+       },
+       {
+        "heading": "Cubrirse la cabeza por olvido",
+        "text": "5) Cubrirse la cabeza por olvido: dijeron los shafi‘íes: no le corresponde nada a quien se cubre la cabeza por olvido o viste su camisa por olvido. Dijo ‘Ata’: no le corresponde nada, y pide perdón a Dios, Exaltado sea. Dijeron los hanafíes: le corresponde la fidya. Y lo mismo la discrepancia si se perfumó por olvido o por ignorancia. La regla de los shafi‘íes: la ignorancia y el olvido son una excusa que impide que sea obligatoria la fidya en toda prohibición, mientras no sea una destrucción como la caza; y también el afeitado y el corte (1) de uñas, según lo más correcto entre ellos. Se verá en su lugar."
+       },
+       {
+        "heading": "Ventosa, absceso, muela y vena",
+        "text": "6) La ventosa, reventar un absceso, arrancar una muela y cortar una vena: consta que el Mensajero de Dios, que la paz y las bendiciones de Dios sean con él, se hizo la ventosa estando en ihram, en medio de la cabeza (2). Dijo Malik: no hay mal en que el muhrim reviente un absceso, vende una herida y corte una vena si lo necesita. Dijo Ibn ‘Abbas, que Dios esté complacido con ambos: el muhrim se arranca la muela y revienta la úlcera. Dijo an-Nawawi: si el muhrim quiere la ventosa sin necesidad: si implica cortar pelo, es ilícita por el corte de pelo; y si no lo implica, es lícita según la mayoría; Malik la desaconsejó. De al-Hasan: le corresponde la fidya aunque no corte pelo. Y si es por necesidad, es lícito cortar el pelo y debe pagar la fidya. Y los zahiríes limitaron la fidya al pelo de la cabeza."
+       },
+       {
+        "heading": "Rascarse la cabeza y el cuerpo",
+        "text": "7) Rascarse la cabeza y el cuerpo: de ‘A’isha, que Dios esté complacida con ella: se le preguntó sobre el muhrim que se rasca el cuerpo; dijo: «Sí, que se rasque y con fuerza». Lo transmitieron al-Bujari, Muslim y Malik; y añadió: «Y aunque mis manos estuvieran atadas y no tuviera sino mis pies, me rascaría». Y se transmitió lo mismo de Ibn ‘Abbas, Yabir, Sa‘id ibn Yubayr, ‘Ata’ e Ibrahim an-Naja‘i."
+       },
+       {
+        "heading": "Mirarse en el espejo y oler plantas aromáticas",
+        "text": "8-9) Mirarse en el espejo y oler plantas aromáticas (rayhan): al-Bujari transmitió de Ibn ‘Abbas, que Dios esté complacido con ambos, que dijo: «El muhrim huele el rayhan, se mira en el espejo y se cura comiendo aceite y samn». Y de ‘Umar ibn ‘Abd al-‘Aziz: que se miraba en él estando en ihram y usaba el siwak estando en ihram. Dijo Ibn al-Mundhir: los sabios coincidieron en que el muhrim puede comer aceite, sebo y samn, y en que le está prohibido usar perfume en todo el cuerpo. Los hanafíes y los malikíes desaconsejaron permanecer en un lugar con olores aromáticos, tanto si pretendía olerlos como si no. Según los hanbalíes y los shafi‘íes: si lo pretende, le es ilícito; si no, no. Dijeron los shafi‘íes: es lícito que se siente junto al perfumista en un lugar donde se quema incienso, pues impedirlo implica dificultad y porque eso no es un perfume buscado. Y es recomendable evitarlo, salvo que sea en un lugar de acercamiento a Dios, como sentarse junto a la Ka‘ba mientras se la perfuma: no se desaconseja, pues sentarse junto a ella es un acto de acercamiento, y no se recomienda abandonarlo por algo lícito. Y puede llevar perfume en un trapo o en un frasco sin que le corresponda fidya."
+       },
+       {
+        "heading": "Cinturón-monedero y anillo",
+        "text": "10-11) Atar el himyan (cinturón-monedero) a la cintura del muhrim para guardar su dinero y el de otros, y vestir el anillo. Dijo Ibn ‘Abbas: no hay mal en el himyan ni en el anillo para el muhrim."
+       },
+       {
+        "heading": "Aplicarse kohl",
+        "text": "12) Aplicarse kohl: dijo Ibn ‘Abbas, que Dios esté complacido con ambos: el muhrim se aplica cualquier kohl si tiene oftalmía, mientras no se lo aplique con perfume ni sin oftalmía. Y los sabios coincidieron en su licitud como remedio, no como adorno."
+       },
+       {
+        "heading": "Hacer sombra",
+        "text": "13) Hacer sombra el muhrim con un toldo, una tienda, un techo o similar: dijo ‘Abdullah ibn ‘Amir: «Salí con ‘Umar, que Dios esté complacido con él, y echaba el cuero (nat‘) sobre un árbol y se resguardaba a su sombra estando en ihram»; lo extrajo Ibn Abi Shayba. Y de Umm al-Husayn, que Dios esté complacida con ella, que dijo: «Hice el hayy con el Mensajero de Dios en el hayy de la despedida y vi a Usama ibn Zayd y a Bilal: uno de ellos sostenía la rienda de la camella del Profeta y el otro levantaba su prenda para resguardarlo del calor, hasta que lapidó la Yamrat al-‘Aqaba». Lo extrajeron Ahmad y Muslim. Dijo ‘Ata’: el muhrim se resguarda del sol y se cobija del viento y de la lluvia. Y de Ibrahim an-Naja‘i: al-Aswad ibn Yazid echó sobre su cabeza una manta para cobijarse de la lluvia estando en ihram."
+       },
+       {
+        "heading": "Teñirse con alheña",
+        "text": "14) Teñirse con alheña: los hanbalíes sostuvieron que no le está prohibido al muhrim, hombre o mujer, teñirse con alheña en ninguna parte del cuerpo salvo la cabeza. Dijeron los shafi‘íes: al hombre le es lícito teñirse con alheña en estado de ihram en todas las partes de su cuerpo salvo las manos y los pies —pues le está prohibido teñirlos sin necesidad— y tampoco cubre su cabeza con alheña espesa. Y desaconsejaron a la mujer teñirse con alheña en estado de ihram, salvo si está en ‘idda por fallecimiento: entonces le está prohibido, como le está prohibido el teñido si es en forma de dibujo, aunque esté en ‘idda. Dijeron los hanafíes y los malikíes: no es lícito al muhrim teñirse con alheña en ninguna parte del cuerpo, sea hombre o mujer, porque es perfume y al muhrim le está prohibido perfumarse.\nDe Jawla bint Hakim, de su madre: el Profeta dijo a Umm Salama: «No te perfumes estando en ihram ni toques la alheña, pues es perfume». Lo transmitieron at-Tabarani en al-Kabir, al-Bayhaqi en al-Ma‘rifa e Ibn ‘Abd al-Barr en at-Tamhid."
+       },
+       {
+        "heading": "Golpear al sirviente para corregirlo",
+        "text": "15) Golpear al sirviente para corregirlo: de Asma' bint Abi Bakr, que dijo: «Salimos con el Mensajero de Dios como peregrinos; cuando estábamos en al-‘Arŷ (1), descendió el Mensajero de Dios y descendimos; ‘A’isha se sentó junto al Mensajero de Dios y yo me senté junto a Abu Bakr; el equipaje (zamala) (2) del Mensajero de Dios y el de Abu Bakr era uno solo, con un criado de Abu Bakr. Abu Bakr se sentó esperando que el criado llegara; llegó, y sin su camello. Dijo: “¿Dónde está tu camello?”. Dijo: “Se me extravió anoche”. Dijo Abu Bakr: “¿Un solo camello y lo pierdes?”. Y se puso a golpearlo, mientras el Mensajero de Dios sonreía y decía: “Miren a este muhrim lo que hace”. El Mensajero de Dios no añadía más que decir: “Miren a este muhrim lo que hace”, y sonreía». Lo transmitieron Ahmad, Abu Dawud e Ibn Maya."
+       },
+       {
+        "heading": "Matar moscas, garrapatas y hormigas",
+        "text": "16) Matar moscas, garrapatas y hormigas: de ‘Ata’: un hombre le preguntó por la garrapata y la hormiga que se arrastran sobre él estando en ihram; dijo: «Quita de ti lo que no es de ti». Dijo Ibn ‘Abbas, que Dios esté complacido con ambos: no hay mal en que el muhrim mate la garrapata y la halama (3). Y es lícito al muhrim quitar las garrapatas del camello. De ‘Ikrima: Ibn ‘Abbas le ordenó quitar las garrapatas (1) de un camello estando en ihram, y a ‘Ikrima le desagradó; dijo: «Levántate y sacrifícalo»; lo sacrificó; dijo: «¡Que no tengas madre (2)! ¿Cuántas garrapatas, halamas y hamnanas mataste en él?»."
+       },
+       {
+        "heading": "Matar los cinco animales dañinos y todo lo que daña",
+        "text": "17) Matar los cinco fawasiq y todo lo que daña: de ‘A’isha, que dijo: dijo el Mensajero de Dios: «Cinco animales, todos ellos perniciosos (fasiq) (4), se matan en el Haram (5): el cuervo, el milano, el escorpión, la rata y el perro rabioso (al-kalb al-‘aqur)». Lo transmitieron Muslim y al-Bujari, que añadió «la serpiente». Los sabios coincidieron en excluir al cuervo de las cosechas, que es el cuervo pequeño que come grano. Sentido del perro «‘aqur»: todo lo que muerde a la gente, la atemoriza y se lanza sobre ella, como el león, el tigre, el leopardo y el lobo; por la palabra de Dios, Exaltado sea: «Pueden comer lo que hayan atrapado los animales de caza (6) que han entrenado (7), conforme a lo que Dios les ha enseñado» (5:4), pues «mukallibin» se deriva de «kalb». Dijeron los hanafíes: la palabra «kalb» se limita a él, sin que se le asimile otro en este precepto salvo el lobo. Dijo Ibn Taymiyya: el muhrim puede matar lo que daña habitualmente a la gente, como la serpiente, el escorpión, la rata, el cuervo y el perro rabioso.\n[Notas: «Ma ya‘ba'u»: no se ocupa. «Al-Abwa'»: nombre de un lugar. «Los dos cuernos»: los dos postes del pozo. «Tata'ta'a»: lo apartó de su cabeza. «Uma-rika»: te discutiré. «As-sidr»: hoja del azufaifo (nabq). «At-tabban»: calzoncillo corto; dijo al-Hafiz: esta es una opinión de ‘A’isha, y la mayoría opina que no hay diferencia entre el tabban y el pantalón en la prohibición al muhrim. «Yukhammirun»: cubren. «Al-qalm»: cortar las uñas. Dijo Ibn Taymiyya: la ventosa en medio de la cabeza no es posible sin afeitar parte del cabello. «Al-‘Arŷ»: nombre de un lugar entre La Meca y Medina. «Az-zamala»: equipaje del viajero. «Al-halama»: la garrapata más grande; «al-hamnana»: más pequeña que la halama. «Yuqarrid»: quita las garrapatas. «Lâ ummâ laka»: expresión de reproche que se usa a menudo sin intención de insulto. Las cinco se llaman «fawasiq» por salir del precepto de los demás animales en la prohibición de matarlos al muhrim («fisq» significa salir); y se dijo: por salir de los demás en la licitud de comerlos, o en el daño y la corrupción y la falta de provecho. «Y fuera del Haram también», en la versión de Muslim. «Al-yawarih»: los que cazan: fieras y aves como el perro y el halcón. «Mukallibin»: adiestradores.]"
+       }
+      ]
+     }
     }
    ]
   },
