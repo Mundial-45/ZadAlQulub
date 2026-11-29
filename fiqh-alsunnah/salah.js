@@ -4917,6 +4917,249 @@ window.FiqhBooks.salah = {
         }
       }
     ]
-  }
+  },
+{
+  "id": "eid-section",
+  "title": {
+    "ar": "صلاة العيدين",
+    "es": "La oración de las dos fiestas"
+  },
+  "intro": {
+    "ar": "حكم صلاة العيدين وسننها ووقتها وتكبيراتها وخطبتها وآداب العيد.",
+    "es": "Norma de la oración de las dos fiestas, sus sunan, su tiempo, sus takbires, el sermón y las costumbres de la fiesta."
+  },
+  "topics": [
+    {
+      "id": "eid-sunan-ghusl-akl-musalla",
+      "title": {
+        "ar": "الغسل والتطيب والأكل قبل الخروج والخروج إلى المصلى",
+        "es": "El baño, el perfume, comer antes de salir y salir al lugar de oración"
+      },
+      "summary": {
+        "ar": "شرعية صلاة العيدين وسنن ما قبلها: الغسل والتطيب ولبس الأجمل، والأكل في الفطر دون الأضحى، والخروج إلى المصلى.",
+        "es": "Legislación de la oración de las dos fiestas y sus sunan previas: baño, perfume, mejores ropas, comer en el Fitr y no en el Adha, y salir al musalla."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(١) استحباب الغسل والتطيب، ولبس أجمل الثياب",
+            "text": "[صلاة العيدين] شرعت صلاة العيدين في السنة الأولى من الهجرة، وهي سنة مؤكدة واظب النبي صلى الله عليه وسلم عليها وأمر الرجال والنساء أن يخرجوا لها.\nولها أبحاث نوجزها فيما يلي:\n(١) استحباب الغسل والتطيب، ولبس أجمل الثياب: فعن جعفر بن محمد عن أبيه عن جده أن النبي صلى الله عليه وسلم كان يلبس برد حبرة [برد حبرة: نوع من برود اليمن.] في كل عيد. رواه الشافعي والبغوي.\nوعن الحسن السبط قال: أمرنا رسول الله صلى الله عليه وسلم في العيدين أن نلبس أجود ما نجد وأن نتطيب بأجود ما نجد وأن نضحي بأثمن ما نجد. الحديث رواه الحاكم وفيه إسحاق ابن برزخ، ضعفه الازدي ووثقه ابن حبان.\nوقال ابن القيم: وكان صلى الله عليه وسلم يلبس لهما أجمل ثيابه وكان له حلة يلبسها للعيدين والجمعة."
+          },
+          {
+            "heading": "(٢) الاكل قبل الخروج في الفطر دون الاضحى",
+            "text": "(٢) الاكل قبل الخروج في الفطر دون الاضحى: يسن أكل تمرات وترا قبل الخروج إلى الصلاة في عيد الفطر وتأخير ذلك في عيد الاضحى حتى يرجع من المصلى فيأكل من أضحيته إن كان له أضحية.\nقال أنس: كان النبي صلى الله عليه وسلم لا يغدو يوم الفطر حتى يأكل تمرات ويأكلهن وترا [ويأكلهن وترا: أي ثلاثا أو خمسا أو سبعا، وهكذا.] رواه أحمد والبخاري.\nوعن بريدة قال: كان النبي صلى الله عليه وسلم لا يغدو يوم الفطر حتى يأكل، ولا يأكل يوم الاضحى حتى يرجع. رواه الترمذي وابن ماجه وأحمد، وزاد: فيأكل من أضحيته.\nوفي الموطأ عن سعيد بن المسيب: أن الناس كانوا يؤمرون بالاكل قبل الغدو يوم الفطر.\nوقال ابن قدامة: لا نعلم في استحباب تعجيل الاكل يوم الفطر اختلافا."
+          },
+          {
+            "heading": "(٣) الخروج إلى المصلى",
+            "text": "(٣) الخروج إلى المصلى: صلاة العيد يجوز أن تؤدى في المسجد، ولكن أداءها في المصلى خارج البلد أفضل [خارج البلد أفضل ما عدا مكة فإن صلاة العيد في المسجد الحرام أفضل.] ما لم يكن هناك عذر كمطر ونحوه لان رسول الله صلى الله عليه وسلم كان يصلي العيدين في المصلى [المصلى: موضع بباب المدينة الشرقي.] ولم يصل العيد بمسجده إلا مرة لعذر المطر.\nفعن أبي هريرة أنهم أصابهم مطر في يوم عيد فصلى بهم النبي صلى الله عليه وسلم صلاة العيد في المسجد.\nرواه أبو داود وابن ماجه والحاكم، وفي إسناده مجهول.\nقال الحافظ في التلخيص: إسناده ضعيف.\nوقال الذهبي: هذا حديث منكر."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(1) Es recomendable el baño, el perfume y vestir las mejores ropas",
+            "text": "[La oración de las dos fiestas] La oración de las dos fiestas fue legislada en el primer año de la hégira. Es una sunna muy recomendada (sunna mu’akkada) que el Profeta, la paz y las bendiciones de Dios sean con él, mantuvo siempre y por la que ordenó salir tanto a los hombres como a las mujeres. Tiene varios asuntos que resumimos a continuación:\n(1) Es recomendable el baño, el perfume y vestir las mejores ropas: De Ya‘far ibn Muhammad, de su padre, de su abuelo: «El Profeta, la paz y las bendiciones de Dios sean con él, se ponía en cada fiesta un manto yemení (burd hibara) [burd hibara: una clase de mantos del Yemen]». Lo relataron ash-Shafi‘i y al-Bagawi.\nDe al-Hasan, el nieto: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos ordenó en las dos fiestas vestir lo mejor que encontráramos, perfumarnos con lo mejor que encontráramos y sacrificar lo más valioso que encontráramos». El hadiz. Lo relató al-Hakim; en su cadena está Ishaq ibn Barzaj, a quien debilitó al-Azdi y consideró fiable Ibn Hibban.\nDijo Ibn al-Qayyim: «El Profeta, la paz y las bendiciones de Dios sean con él, se ponía para las dos fiestas sus mejores ropas, y tenía un manto que vestía para las dos fiestas y para el viernes»."
+          },
+          {
+            "heading": "(2) Comer antes de salir en la fiesta del Fitr y no en la del Sacrificio",
+            "text": "(2) Comer antes de salir en el Fitr y no en el Adha: Es sunna comer unos dátiles, en número impar, antes de salir a la oración en la fiesta del Fitr, y retrasar el comer en la fiesta del Sacrificio hasta volver del lugar de oración, para comer entonces de su sacrificio si tiene uno.\nDijo Anas: «El Profeta, la paz y las bendiciones de Dios sean con él, no salía el día del Fitr hasta comer unos dátiles, y los comía en número impar [en número impar: es decir, tres, cinco, siete, y así]». Lo relataron Ahmad y al-Bujari.\nDe Buraida: «El Profeta, la paz y las bendiciones de Dios sean con él, no salía el día del Fitr hasta comer, y no comía el día del Sacrificio hasta volver». Lo relataron at-Tirmidhi, Ibn Maya y Ahmad, que añadió: «y entonces comía de su sacrificio».\nEn al-Muwatta’, de Sa‘id ibn al-Musayyab: «A la gente se le ordenaba comer antes de salir el día del Fitr».\nDijo Ibn Qudama: «No conocemos desacuerdo alguno sobre que es recomendable adelantar el comer el día del Fitr»."
+          },
+          {
+            "heading": "(3) Salir al lugar de oración (al-musalla)",
+            "text": "(3) Salir al lugar de oración: La oración de la fiesta se puede realizar en la mezquita, pero hacerla en el lugar de oración fuera de la ciudad es mejor [fuera de la ciudad es mejor, salvo en La Meca, donde la oración de la fiesta en la Mezquita Sagrada es mejor], salvo que haya una excusa como la lluvia y similares, porque el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezaba las dos fiestas en el musalla [el musalla: lugar junto a la puerta oriental de Medina] y sólo rezó la fiesta en su mezquita una vez, por la excusa de la lluvia.\nDe Abu Hurayra: les cayó lluvia un día de fiesta y el Profeta, la paz y las bendiciones de Dios sean con él, rezó con ellos la oración de la fiesta en la mezquita. Lo relataron Abu Dawud, Ibn Maya y al-Hakim; en su cadena hay un desconocido. Dijo al-Hafiz en at-Taljis: «Su cadena es débil». Y dijo adh-Dhahabi: «Este hadiz es munkar»."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eid-nisa-tariq",
+      "title": {
+        "ar": "خروج النساء والصبيان ومخالفة الطريق",
+        "es": "La salida de mujeres y niños y el cambio de camino"
+      },
+      "summary": {
+        "ar": "خروج النساء والصبيان إلى المصلى، والذهاب في طريق والرجوع في آخر.",
+        "es": "La salida de mujeres y niños al musalla, e ir por un camino y volver por otro."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(٤) خروج النساء والصبيان",
+            "text": "(٤) خروج النساء والصبيان: يشرع خروج الصبيان والنساء في العيدين للمصلى من غير فرق بين البكر والثيب والشابة والعجوز والحائض، لحديث أم عطية قالت: أمرنا أن نخرج العواتق [العواتق: البنات الابكار.] والحيض في العيدين يشهدن الخير ودعوة المسلمين ويعتزل الحيض المصلى.\nمتفق عليه.\nوعن ابن عباس أن رسول الله صلى الله عليه وسلم كان يخرج نساءه وبناته في العيدين. رواه ابن ماجه والبيهقي.\nوعن ابن عباس قال: خرجت مع النبي [خرجت مع النبي صلى الله عليه وسلم: وكان يومئذ صغيرا.] صلى الله عليه وسلم يوم فطر أو أضحى فصلى ثم خطب ثم أتى النساء فوعظهن وذكرهن وأمرهن بالصدقة. رواه البخاري."
+          },
+          {
+            "heading": "(٥) مخالفة الطريق",
+            "text": "(٥) مخالفة الطريق: ذهب أكثر أهل العلم إلى استحباب الذهاب إلى صلاة العيد في طريق والرجوع في طريق آخر سواء كان إماما أو مأموما، فعن جابر رضي الله عنه قال: كان النبي صلى الله عليه وسلم إذا كان يوم عيد خالف الطريق. رواه البخاري.\nوعن أبي هريرة قال: كان النبي صلى الله عليه وسلم إذا خرج إلى العيد يرجع في غير الطريق الذي خرج فيه. رواه أحمد ومسلم والترمذي. ويجوز الرجوع في الطريق الذي ذهب فيه، فعند أبي داود والحاكم والبخاري في التاريخ عن بكر بن مبشر.\nقال: كنت أغدو مع أصحاب رسول الله صلى الله عليه وسلم إلى المصلى يوم الفطر ويوم الاضحى فنسلك بطن بطحان [بطحان: واد بالمدينة.] حتى نأتي المصلى فنصلي مع رسول الله صلى الله عليه وسلم ثم نرجع من بطن بطحان إلى بيوتنا.\nقال ابن السكن: إسناده صالح."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(4) La salida de las mujeres y los niños",
+            "text": "(4) La salida de las mujeres y los niños: Está legislado que niños y mujeres salgan al lugar de oración en las dos fiestas, sin distinción entre la virgen y la que ha estado casada, la joven y la anciana, ni la que tiene la menstruación, por el hadiz de Umm ‘Atiyya, que dijo: «Se nos ordenó sacar a las doncellas (al-‘awatiq) [las doncellas: las hijas vírgenes] y a las que tienen la menstruación en las dos fiestas, para que presencien el bien y la súplica de los musulmanes, y las que tienen la menstruación se apartan del lugar de oración». Acordado (muttafaq ‘alayh).\nDe Ibn ‘Abbas: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, sacaba en las dos fiestas a sus mujeres y a sus hijas». Lo relataron Ibn Maya y al-Bayhaqi.\nDe Ibn ‘Abbas, que dijo: «Salí con el Profeta [era entonces pequeño], la paz y las bendiciones de Dios sean con él, el día del Fitr o del Sacrificio; rezó, luego pronunció el sermón, luego fue a las mujeres, las exhortó, les recordó y les ordenó dar limosna». Lo relató al-Bujari."
+          },
+          {
+            "heading": "(5) Cambiar de camino",
+            "text": "(5) Cambiar de camino: La mayoría de la gente de ciencia opina que es recomendable ir a la oración de la fiesta por un camino y volver por otro, tanto el imam como el que reza detrás de él. De Yabir, que Dios esté complacido con él: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando era día de fiesta, cambiaba de camino». Lo relató al-Bujari.\nDe Abu Hurayra: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando salía a la fiesta, volvía por un camino distinto de aquel por el que había salido». Lo relataron Ahmad, Muslim y at-Tirmidhi.\nTambién se permite volver por el mismo camino por el que se fue. En Abu Dawud, al-Hakim y, en at-Tarij, al-Bujari, de Bakr ibn Mubashshir, que dijo: «Yo salía por la mañana con los compañeros del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, al lugar de oración el día del Fitr y el día del Sacrificio; seguíamos el valle de Butthan [Butthan: un valle de Medina] hasta llegar al lugar de oración, rezábamos con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y luego volvíamos por el valle de Butthan a nuestras casas». Dijo Ibn as-Sakan: «Su cadena es buena (salih)»."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eid-waqt-adhan-takbir",
+      "title": {
+        "ar": "وقت صلاة العيد، والأذان والإقامة، والتكبير في الصلاة",
+        "es": "El tiempo de la oración, el adhan y la iqama y los takbires en la oración"
+      },
+      "summary": {
+        "ar": "وقت صلاة العيد، وترك الأذان والإقامة، والتكبير سبعا وخمسا والخلاف فيه.",
+        "es": "El tiempo de la oración de la fiesta, la ausencia de adhan e iqama y los siete y cinco takbires, con las diferencias entre escuelas."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(٦) وقت صلاة العيد",
+            "text": "(٦) وقت صلاة العيد: وقت صلاة العيد من ارتفاع الشمس قدر ثلاثة أمتار إلى الزوال، لما أخرجه أحمد بن الحسن البناء من حديث جندب قال: كان النبي صلى الله عليه وسلم يصلي بنا الفطر والشمس على قيد رمحين [قيد رمحين: أي قدر رمحين. والرمح يقدر بثلاثة أمتار.] والاضحى على قيد رمح.\nقال الشوكاني، في هذا الحديث: إنه أحسن ما ورد من الابحاث في تعيين وقت صلاة العيدين.\nوفي الحديث استحباب تعجيل صلاة عيد الاضحى وتأخير صلاة الفطر.\nقال ابن قدامة: ويسن تقديم الاضحى ليتسع وقت الضحية وتأخير الفطر ليتسع وقت إخراج صدقة الفطر، ولا أعلم فيه خلافا."
+          },
+          {
+            "heading": "(٧) الاذان والاقامة للعيدين",
+            "text": "(٧) الاذان والاقامة للعيدين: قال ابن القيم: كان صلى الله عليه وسلم إذا انتهى إلى المصلى أخذ في الصلاة من غير أذان ولا إقامة ولا قول: الصلاة جامعة. والسنة أن لا يفعل شيء من ذلك. انتهى.\nوعن ابن عباس وجابر قالا: لم يكن يؤذن يوم الفطر ولا يوم الاضحى. متفق عليه.\nولمسلم عن عطاء قال: أخبرني جابر أن لا أذان الصلاة يوم الفطر حين يخرج الامام ولا بعدما يخرج ولا إقامة ولا نداء ولا شيء، لا نداء يومئذ ولا إقامة.\nوعن سعد بن أبي وقاص أن النبي صلى الله عليه وسلم صلى العيد بغير أذان ولا إقامة، وكان يخطب خطبتين قائما يفصل بينهما بجلسة.\nرواه البزار."
+          },
+          {
+            "heading": "(٨) التكبير في صلاة العيدين",
+            "text": "(٨) التكبير في صلاة العيدين: صلاة العيد ركعتان يسن فيهما أن يكبر المصلي قبل القراءة في الركعة الأولى سبع تكبيرات بعد تكبيرة الاحرام، وفي الثانية خمس تكبيرات غير تكبيرة القيام، مع رفع اليدين مع كل تكبيرة [رفع اليدين مع كل تكبيرة: روى ذلك عن عمر وابنه عبد الله.] .\nفعن عمرو بن شعيب عن أبيه عن جده أن النبي صلى الله عليه وسلم كبر في عيد اثنتي عشرة تكبيرة، سبعا في الأولى وخمسا في الاخرة.\nولم يصل قبلها ولا بعدها. رواه أحمد وابن ماجه.\nوقال أحمد: وأنا أذهب إلى هذا. وفي رواية أبي داود والدارقطني قال: قال النبي صلى الله عليه وسلم: (التكبير في الفطر سبع في الأولى وخمس في الاخرة، والقراءة بعدهما كلتيهما) .\nوهذا القول هو أرجح الاقوال وإليه ذهب أكثر أهل العلم من الصحابة والتابعين والائمة.\nقال ابن عبد البر: (روي عن النبي صلى الله عليه وسلم من طرق حسان أنه كبر في العيدين سبعا في الأولى وخمسا في الثانية من حديث عبد الله بن عمرو وابن عمر وجابر وعائشة وأبي واقد وعمرو بن عوف المزني.\nولم يرو عنه من وجه قوي ولا ضعيف خلاف هذا، وهو أول ما عمل به [وعند الحنفية يكبر في الأولى ثلاثا بعد تكبيرة الاحرام قبل القراءة وفي الثانية ثلاثا بعد القراءة.]) انتهى.\nوقد كان صلى الله عليه وسلم يسكت بين كل تكبيرتين سكنة يسيرة ولم يحفظ عنه ذكر معين بين التكبيرات، ولكن روى الطبراني والبيهقي بسند قوي عن ابن مسعود من قوله وفعله أنه كان يحمد الله ويثني عليه ويصلي على النبي صلى الله عليه وسلم [استحب أحمد والشافعي الفصل بين كل تكبيرتين بذكر الله مثل أن يقول سبحان الله والحمد لله ولا إله إلا الله والله أكبر.\nوقال أبو حنيفة ومالك يكبر متواليا من غير فصل بين التكبير بذكر.] .\nوروي كذلك عن حذيفة وأبي موسى.\nوالتكبير سنة لا تبطل الصلاة بتركه عمدا ولا سهوا.\nوقال ابن قدامة: ولا أعلم فيه خلافا، ورجح الشوكاني أنه إذا تركه سهوا لا يسجد للسهو."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(6) El tiempo de la oración de la fiesta",
+            "text": "(6) El tiempo de la oración de la fiesta: El tiempo de la oración de la fiesta va desde que el sol se eleva a la altura de unos tres metros hasta el cenit (az-zawal), según lo que transmitió Ahmad ibn al-Hasan al-Banna’ del hadiz de Yundab, que dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, rezaba con nosotros el Fitr cuando el sol estaba a la altura de dos lanzas [a la altura de dos lanzas: es decir, la medida de dos lanzas; se calcula una lanza en tres metros] y el Sacrificio a la altura de una lanza».\nDijo ash-Shawkani sobre este hadiz: «Es lo mejor que se ha transmitido para fijar el tiempo de la oración de las dos fiestas». En el hadiz hay la recomendación de adelantar la oración de la fiesta del Sacrificio y retrasar la del Fitr.\nDijo Ibn Qudama: «Es sunna adelantar la del Sacrificio para que se amplíe el tiempo del sacrificio, y retrasar la del Fitr para que se amplíe el tiempo de entregar el zakat al-fitr, y no conozco desacuerdo sobre ello»."
+          },
+          {
+            "heading": "(7) El adhan y la iqama en las dos fiestas",
+            "text": "(7) El adhan y la iqama en las dos fiestas: Dijo Ibn al-Qayyim: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando llegaba al lugar de oración, comenzaba la oración sin adhan ni iqama y sin decir: “as-salatu yami‘a”. Y la sunna es no hacer nada de eso». Fin.\nDe Ibn ‘Abbas y Yabir, que dijeron: «No se hacía el adhan el día del Fitr ni el día del Sacrificio». Acordado.\nY en Muslim, de ‘Ata’: «Me informó Yabir de que no hay adhan para la oración el día del Fitr cuando sale el imam, ni después de que sale, ni iqama, ni llamada, ni nada; ese día no hay llamada ni iqama».\nDe Sa‘d ibn Abi Waqqas: «El Profeta, la paz y las bendiciones de Dios sean con él, rezó la fiesta sin adhan ni iqama, y pronunciaba dos sermones de pie, separándolos con un breve momento sentado». Lo relató al-Bazzar."
+          },
+          {
+            "heading": "(8) Los takbires en la oración de las dos fiestas",
+            "text": "(8) Los takbires en la oración de las dos fiestas: La oración de la fiesta consta de dos rak‘as, en las que es sunna que el orante pronuncie el takbir antes de la recitación: en la primera rak‘a siete takbires después del takbir de apertura (takbirat al-ihram) y en la segunda cinco takbires, sin contar el takbir de ponerse en pie, alzando las manos con cada takbir [alzar las manos con cada takbir: se transmitió de ‘Umar y de su hijo ‘Abd Allah].\nDe ‘Amr ibn Shu‘ayb, de su padre, de su abuelo: «El Profeta, la paz y las bendiciones de Dios sean con él, pronunció en una fiesta doce takbires: siete en la primera y cinco en la última, y no rezó ni antes ni después de ella». Lo relataron Ahmad e Ibn Maya. Dijo Ahmad: «Yo sigo esto». En la versión de Abu Dawud y ad-Daraqutni dijo el Profeta, la paz y las bendiciones de Dios sean con él: «El takbir en el Fitr es siete en la primera y cinco en la última, y la recitación viene después de ambos».\nEsta es la opinión más sólida de las opiniones y a ella se inclinó la mayoría de la gente de ciencia entre los compañeros, los tabi‘un y los imames. Dijo Ibn ‘Abd al-Barr: «Se transmitió del Profeta, la paz y las bendiciones de Dios sean con él, por vías buenas (hisan) que pronunció en las dos fiestas siete en la primera y cinco en la segunda, del hadiz de ‘Abd Allah ibn ‘Amr, Ibn ‘Umar, Yabir, ‘A’isha, Abu Waqid y ‘Amr ibn ‘Awf al-Muzani; y no se transmitió de él por ninguna vía, fuerte ni débil, algo contrario a esto, y fue lo primero con lo que se obró» [Los hanafíes pronuncian en la primera rak‘a tres takbires después del takbir de apertura y antes de la recitación, y en la segunda tres después de la recitación]. Fin.\nEl Profeta, la paz y las bendiciones de Dios sean con él, guardaba un breve silencio entre cada dos takbires, y no se ha conservado de él ninguna invocación determinada entre los takbires; pero at-Tabarani y al-Bayhaqi transmitieron con una cadena fuerte, de Ibn Mas‘ud, por su dicho y su acto, que alababa a Dios, lo ensalzaba y pedía bendiciones para el Profeta, la paz y las bendiciones de Dios sean con él [Ahmad y ash-Shafi‘i consideran recomendable separar cada dos takbires con un recuerdo de Dios, por ejemplo decir: “subhana-llah, wa-l-hamdu li-llah, wa la ilaha illa-llah, wa-llahu akbar”. Abu Hanifa y Malik dicen que se pronuncian los takbires seguidos, sin separarlos con ningún recuerdo]. También se transmitió de Hudhayfa y Abu Musa.\nEl takbir es sunna: la oración no se invalida por dejarlo, ni a propósito ni por olvido. Dijo Ibn Qudama: «No conozco desacuerdo sobre ello»; y ash-Shawkani consideró preferible que, si lo omite por olvido, no hace la prosternación del olvido."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eid-nafl-man-tasihh",
+      "title": {
+        "ar": "الصلاة قبل العيد وبعدها، ومن تصح منهم صلاة العيد",
+        "es": "La oración antes y después y quiénes pueden realizarla"
+      },
+      "summary": {
+        "ar": "لا سنة قبل العيد ولا بعده، وصحة الصلاة من الرجال والنساء ومن فاتته الجماعة.",
+        "es": "No hay sunna antes ni después de la oración de la fiesta; validez para hombres y mujeres y para quien pierde la congregación."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(٩) الصلاة قبل صلاة العيد وبعدها",
+            "text": "(٩) الصلاة قبل صلاة العيد وبعدها: لم يثبت أن لصلاة العيد سنة قبلها ولا بعدها، ولم يكن النبي صلى الله عليه وسلم، ولا أصحابه يصلون إذا انتهوا إلى المصلي شيئا قبل الصلاة ولا بعدها.\nقال ابن عباس: خرج رسول الله صلى الله عليه وسلم يوم عيد فصلى ركعتين لم يصل قبلهما ولا بعدهما. رواه الجماعة.\nوعن ابن عمر أنه خرج يوم عيد فلم يصل قبلها ولا بعدها وذكر أن النبي صلى الله عليه وسلم فعله، وذكر البخاري عن ابن عباس أنه كره الصلاة قبل العيد.\nأما مطلق النفل فقد قال الحافظ ابن حجر في الفتح إنه لم يثبت فيه منع بدليل خاص إلا إن كان ذلك في وقت الكراهة في جميع الايام."
+          },
+          {
+            "heading": "(١٠) من تصح منهم صلاة العيد",
+            "text": "(١٠) من تصح منهم صلاة العيد: تصح صلاة العيد من الرجال والنساء مسافرين كانوا أو مقيمين جماعة أو منفردين، في البيت أو في المسجد أو في المصلى.\nومن فاتته الصلاة مع الجماعة صلى ركعتين، قال البخاري: (باب) إذا فاته العيد يصلي ركعتين وكذلك النساء ومن في البيوت والقرى، لقول النبي صلى الله عليه وسلم (هذا عيدنا أهل الاسلام) .\nوأمر أنس بن مالك مولاهم ابن أبي عتبة بالزاوية فجمع أهله وبنيه وصلى كصلاة أهل المصر وتكبيرهم.\nوقال عكرمة: أهل السواد يجتمعون في العيد يصلون ركعتين كما يصنع الامام.\nوقال عطاء: إذا فاته العيد صلى ركعتين."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(9) La oración antes y después de la oración de la fiesta",
+            "text": "(9) La oración antes y después de la oración de la fiesta: No se ha establecido que la oración de la fiesta tenga una sunna antes ni después de ella; ni el Profeta, la paz y las bendiciones de Dios sean con él, ni sus compañeros rezaban nada cuando llegaban al lugar de oración, ni antes ni después de la oración.\nDijo Ibn ‘Abbas: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salió un día de fiesta y rezó dos rak‘as sin rezar ni antes ni después de ellas». Lo relató al-Yama‘a.\nDe Ibn ‘Umar: salió un día de fiesta y no rezó ni antes ni después, y mencionó que el Profeta, la paz y las bendiciones de Dios sean con él, lo hizo así. Al-Bujari mencionó de Ibn ‘Abbas que le desagradaba rezar antes de la fiesta.\nEn cuanto a la oración voluntaria en general, dijo al-Hafiz Ibn Hayar en al-Fath que no se ha establecido una prohibición con una prueba específica, salvo que sea en un momento de aversión que se da en todos los días."
+          },
+          {
+            "heading": "(10) Quiénes pueden realizar la oración de la fiesta",
+            "text": "(10) Quiénes pueden realizar la oración de la fiesta: La oración de la fiesta es válida de hombres y mujeres, sean viajeros o residentes, en congregación o a solas, en casa, en la mezquita o en el lugar de oración.\nA quien se le pasa la oración con la congregación, reza dos rak‘as. Dijo al-Bujari: «Capítulo: si se le pasa la fiesta, reza dos rak‘as; y lo mismo las mujeres y quienes están en las casas y en las aldeas, por el dicho del Profeta, la paz y las bendiciones de Dios sean con él: “Esta es nuestra fiesta, gente del Islam”». Y Anas ibn Malik ordenó a su cliente Ibn Abi ‘Utba, que estaba en az-Zawiya, que reuniera a su familia y a sus hijos, y rezó como la oración de la gente de la ciudad y con sus takbires. Dijo ‘Ikrima: «La gente del Sawad se reúne en la fiesta y reza dos rak‘as como hace el imam». Y dijo ‘Ata’: «Si se le pasa la fiesta, reza dos rak‘as»."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eid-khutba-qada",
+      "title": {
+        "ar": "خطبة العيد وقضاء صلاة العيد",
+        "es": "El sermón de la fiesta y su recuperación"
+      },
+      "summary": {
+        "ar": "الخطبة بعد الصلاة، وافتتاحها بالحمد، وقضاء العيد من الغد إذا فات لعذر.",
+        "es": "El sermón tras la oración, su comienzo con la alabanza y la recuperación de la fiesta al día siguiente si se perdió por una excusa."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(١١) خطبة العيد",
+            "text": "(١١) خطبة العيد: الخطبة بعد صلاة العيد سنة والاستماع إليها كذلك.\nفعن أبي سعيد قال: كان النبي صلى الله عليه وسلم يخرج يوم الفطر والاضحى إلى المصلى. [المصلى: موضع بينه وبين المسجد ألف ذراع.] وأول شيء يبدأ به الصلاة ثم ينصرف فيقوم مقابل الناس، والناس جلوس على صفوفهم فيعظهم ويوصيهم ويأمرهم، وإن كان يريد أن يقطع بعثا [أن يقطع بعثا: أي يخرج طائفة من الجيش إلى جهة.] أن يأمر بشيء أمر به ثم ينصرف.\nقال أبو سعيد: فلم يزل الناس على ذلك حتى خرجت مع مروان وهو أمير المدينة في أضحى أو فطر، فلما أتينا المصلى إذا منبر بناه كثير بن الصلت، فإذا مروان يريد أن يرتقيه قبل أن يصلي فجبذت بثوبه فجبذني فارتفع فخطب قبل الصلاة.\nفقلت له: غيرتم والله.\nفقال: أبا سعيد! ... قد ذهب ما تعلم.\nفقلت: ما أعلم والله خير مما لا أعلم.\nفقال: إن الناس لم يكونوا يجلسون لنا بعد الصلاة فجعلتها قبل الصلاة.\nمتفق عليه.\nوعن عبد الله بن السائب قال: شهدت مع رسول الله صلى الله عليه وسلم العيد فلما قضى الصلاة قال: (إنا نخطب فمن أحب أن يجلس للخطبة فليجلس ومن أحب أن يذهب فليذهب) رواه النسائي وأبو داود وابن ماجه.\nوكل ما ورد في أن للعيد خطبتين يفصل بينهما الامام بجلوس فهو ضعيف.\nقال النووي: لم يثبت في تكرير الخطبة شيء.\nويستحب افتتاح الخطبة بحمد الله تعالى، ولم يحفظ عن رسول الله صلى الله عليه وسلم غير هذا.\nقال ابن القيم: كان صلى الله عليه وسلم يفتتح خطبه كلها بالحمد لله ولم يحفظ عنه في حديث واحد أنه كان يفتتح خطبتي العيد بالتكبير، وإنما روى ابن ماجه في سننه عن سعيد، مؤذن النبي صلى الله عليه وسلم، أنه كان يكبر بين أضعاف الخطبة ويكثر التكبير في خطبة العيدين.\nوهذا لا يدل على أنه يفتتحها به.\nوقد اختلف الناس في افتتاح خطبة العيدين والاستسقاء فقيل: يفتتحان بالتكبير، وقيل تفتتح خطبة الاستسقاء بالاستغفار، وقيل يفتتحان بالحمد.\nقال شيخ الاسلام تقي الدين: هو الصواب، لان النبي صلى الله عليه وسلم قال: (كل أمر ذي بال لا يبدأ فيه بالحمد فهو أجذم) [فهو أجذم: أي ناقص.] وكان صلى الله عليه وسلم يفتتح خطبه كلها بالحمد لله، وأما قول كثير من الفقهاء: أنه يفتتح خطب الاستسقاء بالاستغفار وخطبة العيدين بالتكبير فليس معهم فيها سنة عن النبي صلى الله عليه وسلم البتة، والسنة تقضي خلافه، وهو افتتاح جميع الخطب بالحمد لله."
+          },
+          {
+            "heading": "(١٢) قضاء صلاة العيد",
+            "text": "(١٢) قضاء صلاة العيد: قال أبو عمير بن أنس: حدثني عمومتي من الانصار من أصحاب رسول الله صلى الله عليه وسلم قالوا: أغمي علينا هلال شوال وأصبحنا صياما فجاء ركب من آخر النهار فشهدوا عند رسول الله صلى الله عليه وسلم أنهم رأوا الهلال بالامس فأمرهم رسول الله أن يفطروا وأن يخرجوا إلى عيدهم من الغد.\nرواه أحمد والنسائي وابن ماجه بسند صحيح.\nوفي هذا الحديث حجة للقائلين بأن الجماعة إذا فاتتها صلاة العيد بسبب عذر من الاعذار أنها تخرج من الغد فتصلي العيد."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(11) El sermón de la fiesta",
+            "text": "(11) El sermón de la fiesta: El sermón después de la oración de la fiesta es sunna, y escucharlo también lo es.\nDe Abu Sa‘id, que dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, salía el día del Fitr y del Sacrificio al lugar de oración [el musalla: un lugar a mil codos de la mezquita]; lo primero con lo que comenzaba era la oración; luego se retiraba y se ponía de pie frente a la gente, mientras la gente seguía sentada en sus filas, y los exhortaba, los aconsejaba y les ordenaba; y si quería enviar una expedición [enviar una expedición: es decir, hacer salir un destacamento del ejército hacia algún lugar] o dar una orden, la daba y luego se marchaba». Dijo Abu Sa‘id: «La gente siguió así hasta que salí con Marwan, que era el gobernador de Medina, un día del Sacrificio o del Fitr; cuando llegamos al lugar de oración había un minbar que había construido Kazir ibn as-Salt, y Marwan quería subirse a él antes de rezar; lo tiré de su ropa y él me tiró, y subió y pronunció el sermón antes de la oración. Le dije: “¡Por Dios, lo habéis cambiado!”. Dijo: “¡Abu Sa‘id! Se fue lo que tú sabías”. Dije: “Por Dios, lo que sé es mejor que lo que no sé”. Dijo: “La gente no se sentaba para nosotros después de la oración, así que lo puse antes de la oración”». Acordado.\nDe ‘Abd Allah ibn as-Sa’ib, que dijo: «Asistí con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, a la fiesta, y cuando terminó la oración dijo: “Nosotros vamos a dar el sermón; quien quiera sentarse para el sermón, que se siente, y quien quiera irse, que se vaya”». Lo relataron an-Nasa’i, Abu Dawud e Ibn Maya.\nTodo lo que se ha transmitido sobre que la fiesta tiene dos sermones que el imam separa sentándose es débil. Dijo an-Nawawi: «No se ha establecido nada sobre la repetición del sermón».\nEs recomendable comenzar el sermón alabando a Dios, el Altísimo, y no se ha conservado del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, otra cosa. Dijo Ibn al-Qayyim: «El Profeta, la paz y las bendiciones de Dios sean con él, comenzaba todos sus sermones con la alabanza a Dios, y no se ha conservado de él en un solo hadiz que comenzara los dos sermones de la fiesta con el takbir; lo único es que Ibn Maya transmitió en su Sunan, de Sa‘d, el almuédano del Profeta, la paz y las bendiciones de Dios sean con él, que pronunciaba takbires entre las partes del sermón y multiplicaba el takbir en el sermón de las dos fiestas. Y esto no indica que lo comenzara con él. La gente ha discrepado sobre cómo comenzar el sermón de las dos fiestas y el de la lluvia: se dijo que ambos se comienzan con el takbir; se dijo que el de la lluvia se comienza con la petición de perdón; y se dijo que ambos se comienzan con la alabanza». Dijo Shaykh al-Islam Taqi ad-Din [Ibn Taymiyya]: «Esto último es lo correcto, porque el Profeta, la paz y las bendiciones de Dios sean con él, dijo: “Todo asunto importante que no se comienza con la alabanza está cortado (ajdham) [ayhdham: incompleto]”, y el Profeta, la paz y las bendiciones de Dios sean con él, comenzaba todos sus sermones con la alabanza a Dios. En cuanto a lo que dicen muchos juristas, que el sermón de la lluvia se comienza con la petición de perdón y el de las dos fiestas con el takbir, no tienen en ello ninguna sunna del Profeta, la paz y las bendiciones de Dios sean con él, en absoluto, y la sunna indica lo contrario, que es comenzar todos los sermones con la alabanza a Dios»."
+          },
+          {
+            "heading": "(12) La recuperación de la oración de la fiesta",
+            "text": "(12) La recuperación de la oración de la fiesta: Dijo Abu ‘Umayr ibn Anas: «Me contaron mis tíos de los ansar, compañeros del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que dijeron: “Se nos nubló la luna nueva de Shawwal y amanecimos ayunando; al final del día vino una caravana y testimoniaron ante el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que habían visto la luna nueva el día anterior; entonces el Mensajero de Dios les ordenó que rompieran el ayuno y que salieran al día siguiente a su fiesta”». Lo relataron Ahmad, an-Nasa’i e Ibn Maya con una cadena sahih.\nEn este hadiz hay una prueba para quienes sostienen que si la congregación pierde la oración de la fiesta por alguna excusa, sale al día siguiente y reza la fiesta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "eid-lahw-ashr-tahni-takbir",
+      "title": {
+        "ar": "اللهو في العيد وفضل عشر ذي الحجة والتهنئة والتكبير في أيام العيدين",
+        "es": "El entretenimiento, la virtud de la decena, la felicitación y el takbir en los días de fiesta"
+      },
+      "summary": {
+        "ar": "اللعب المباح والغناء في العيد، وفضل العمل في العشر، والتهنئة، ووقت التكبير وصيغته.",
+        "es": "El juego y el canto permitidos, la virtud de las obras en la decena, la felicitación y el tiempo y la fórmula del takbir."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "(١٣) اللعب واللهو والغناء والاكل في الاعياد",
+            "text": "(١٣) اللعب واللهو والغناء والاكل في الاعياد: اللعب المباح، واللهو البرئ، والغناء الحسن، ذلك من شعائر الدين التي شرعها الله في يوم العيد، رياضة للبدن وترويحا عن النفس، قال أنس: قدم النبي صلى الله عليه وسلم المدينة ولهم يومان يلعبون فيهما قال: (قد أبدلكم الله تعالى بهما خيرا منهما يوم الفطر والاضحى) رواه النسائي وابن حبان بسند صحيح.\nوقالت عائشة: إن الحبشة كانوا يلعبون عند رسول الله صلى الله عليه وسلم في يوم عيد فاطلعت من فوق عاتقه فطأطأ لي منكبيه فجعلت أنظر إليهم من فوق عاتقه حتى شبعت ثم انصرفت رواه أحمد والشيخان.\nورووا أيضا عنها قالت: دخل علينا أبو بكر في يوم عيد وعندنا جاريتان تذكران يوم بعاث [بعاث: اسم حصن للاوس ويوم بعاث يوم مشهور من أيام العرب كانت فيه مقتلة عظيمة للاوس على الخزرج.] يوما قتل فيه صناديد الاوس والخزرج، فقال أبو بكر: عباد الله أمزمور الشيطان (قالها ثلاثا) فقال رسول الله صلى الله عليه وسلم (يا أبا بكر إن لكل قوم عيدا وإن اليوم عيدنا) : ولفظ البخاري قالت عائشة: دخل علي رسول الله صلى الله عليه وسلم وعندي جاريتان تغنيان بغناء بعاث فاضطجع على الفراش وحول وجهه، ودخل أبو بكر فانتهرني وقال: مزمارة الشيطان عند النبي صلى الله عليه وسلم! فأقبل عليه النبي صلى الله عليه وسلم فقال: (دعهما) فلما غفل غمزتهما فخرجتا، وكان يوم عيد يلعب السودان بالدرق [الدرق: التروس.] والحراب فإما سألت النبي صلى الله عليه وسلم وإما قال: (تشتهين تنظرين؟) فقلت: نعم، فأقامني وراءه، خدي على خده وهو يقول: (دونكم يا بني أرفدة) [أرفده: لقب الحبشة.] حتى إذا ملك قال (حسبك؟) قلت: نعم.\nقال: (فاذهبي) قال الحافظ في الفتح وروى ابن السراج من طريق أبي الزناد عن عروة عن عائشة أنه صلى الله عليه وسلم قال يومئذ: (لتعلم يهود المدينة أن في ديننا فسحة، إني بعثت بحنيفية سمحة) .\nوعند أحمد ومسلم عن نبيشة أن النبي صلى الله عليه وسلم قال: (أيام التشريق أيام أكل وشرب، وذكر لله عزوجل) ."
+          },
+          {
+            "heading": "(١٤) فضل العمل الصالح في أيام العشر من ذي الحجة",
+            "text": "(١٤) فضل العمل الصالح في أيام العشر من ذي الحجة: عن ابن عباس أن النبي صلى الله عليه وسلم قال: (ما من أيام العمل الصالح أحب إلى الله عز وجل من هذه الايام) (يعني أيام العشر) : قالوا: يا رسول الله ولا الجهاد في سبيل الله؟ قال: (ولا الجهاد في سبيل الله إلا رجل خرج بنفسه وماله ثم لم يرجع بشيء من ذلك) رواه الجماعة إلا مسلما والنسائي.\nوعند أحمد والطبراني عن ابن عمر قال، قال رسول الله صلى الله عليه وسلم: (ما من أيام أعظم عند الله سبحانه ولا أحب إلى الله العمل فيهن من هذه الايام العشر فأكثروا فيهن من التهليل والتكبير والتحميد) وقال ابن عباس في قوله تعالى ﴿وَيَذۡكُرُواْ ٱسۡمَ ٱللَّهِ فِيٓ أَيَّامٖ مَّعۡلُومَٰتٖ﴾ [الحج: 28] هي أيام العشر.\nوكان ابن عمر وأبو هريرة يخرجان إلى السوق في أيام العشر يكبران ويكبر الناس بتكبيرهما. رواه البخاري.\nوكان سعيد ابن جبير إذا دخل أيام العشر اجتهد اجتهادا شديدا حتى ما يكاد يقدر عليه.\nوقال الاوزاعي: بلغني أن العمل في اليوم من أيام العشر كقدر غزوة في سبيل الله يصام نهارها ويحرس ليلها إلا أن يختص امرؤ بشهادة.\nقال الاوزاعي: حدثني بهذا الحديث رجل من بني مخزوم عن النبي صلى الله عليه وسلم.\nوروى عن أبي هريرة أن النبي صلى الله عليه وسلم قال: (ما من أيام أحب إلى الله أن يتعبد له فيها من عشر ذي الحجة يعدل صيام كل يوم منها بصيام سنة وقيام كل ليلة منها بقيام ليلة القدر.) رواه الترمذي وابن ماجه والبيهقي."
+          },
+          {
+            "heading": "(١٥) استحباب التهنئة بالعيد",
+            "text": "(١٥) استحباب التهنئة بالعيد: عن جبير بن نفير قال: كان أصحاب رسول الله صلى الله عليه وسلم إذا التقوا يوم العيد يقول بعضهم لبعض: (تقبل منا ومنك) . قال الحافظ إسناده حسن."
+          },
+          {
+            "heading": "(١٦) التكبير في أيام العيدين",
+            "text": "(١٦) التكبير في أيام العيدين: التكبير في أيام العيدين سنة.\nففي عيد الفطر قال الله تعالى: ﴿وَلِتُكۡمِلُواْ ٱلۡعِدَّةَ وَلِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ وَلَعَلَّكُمۡ تَشۡكُرُونَ﴾ [البقرة: 185] وفي عيد الاضحى قال: ﴿وَٱذۡكُرُواْ ٱللَّهَ فِيٓ أَيَّامٖ مَّعۡدُودَٰتٖ﴾ [البقرة: 203] [قال ابن عباس: هي أيام التشريق، رواه البخاري.] .\nوقال: ﴿كَذَٰلِكَ سَخَّرَهَا لَكُمۡ لِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡ﴾ [الحج: 37] ، وجمهور العلماء على أن التكبير في عيد الفطر من وقت الخروج إلى الصلاة إلى ابتداء الخطبة.\nوقد روي في ذلك أحاديث ضعيفة وإن كانت الرواية صحت بذلك عن ابن عمر وغيره من الصحابة.\nقال الحاكم: هذه سنة تداولها أهل الحديث.\nوبه قال مالك وأحمد وإسحق وأبو ثور.\nوقال قوم التكبير من ليلة الفطر إذا رأوا الهلال حتى يغدوا إلى المصلى وحتى يخرج الامام.\nووقته في عيد الاضحى من صحيح يوم عرفة إلى عصر أيام التشريق وهي اليوم الحادي عشر، والثاني عشر، والثالث عشر من ذي الحجة.\nقال الحافظ في الفتح: ولم يثبت في شيء من ذلك عن النبي صلى الله عليه وسلم حديث، وأصح ما ورد فيه عن الصحابة قول علي وابن مسعود إنه من صبح يوم عرفة إلى عصر آخر أيام منى.\nأخرجه ابن المنذر وغيره.\nوبهذا أخذ الشافعي وأحمد وأبو يوسف ومحمد وهو مذهب عمر وابن عباس.\nوالتكبير في أيام التشريق لا يختص استحبابه بوقت دون وقت، بل هو مستحب في كل وقت من تلك الايام.\nقال البخاري: وكان عمر رضي الله عنه يكبر في قبته بمنى فيسمعه أهل المسجد فيكبرون ويكبر أهل السوق حتى يرتج منى تكبيرا.\nوكان ابن عمر يكبر بمنى تلك الايام وخلف الصلوات وعلى فراشه وفي فسطاطه ومجلسه وممشاه تلك الايام جميعا، وكانت ميمونة تكبر يوم النحر، وكان النساء يكبرن خلف أبان بن عثمان وعمر بن عبد العزيز ليالي التشريق مع الرجال في المسجد، قال الحافظ: وقد اشتملت هذه الاثار على وجود التكبير في تلك الايام عقب الصلوات وغير ذلك من الاحوال وفيه اختلاف بين العلماء في مواضع، فمنهم من قصر التكبير على أعقاب الصلوات ومنهم من خص ذلك بالمكتوبات دون النوافل ومنهم من خصه بالرجال دون النساء وبالجماعة دون المنفرد وبالمؤداة دون المقتضية وبالمقيم دون المسافر وبساكن المدن دون القرية: وظاهر اختيار البخاري شمول ذلك للجميع والاثار التي ذكرها تساعده.\nوأما صيغة التكبير فالامر فيها واسع.\nوأصح ما ورد فيها ما رواه عبد الرزاق عن سلمان بسند صحيح قال: كبروا: الله أكبر، الله أكبر، الله أكبر كثيرا.\nوجاء عن عمر وابن مسعود: الله أكبر الله أكبر لا إله إلا الله، والله أكبر الله أكبر ولله الحمد."
+          }
+        ],
+        "es": [
+          {
+            "heading": "(13) El juego, el entretenimiento, el canto y la comida en las fiestas",
+            "text": "(13) El juego, el entretenimiento, el canto y la comida en las fiestas: El juego permitido, el entretenimiento inocente y el canto bueno son de los ritos de la religión que Dios legisló para el día de la fiesta, como ejercicio del cuerpo y solaz del alma. Dijo Anas: «El Profeta, la paz y las bendiciones de Dios sean con él, llegó a Medina y ellos tenían dos días en los que jugaban; dijo: “Dios, el Altísimo, os ha dado a cambio otros mejores: el día del Fitr y el día del Sacrificio”». Lo relataron an-Nasa’i e Ibn Hibban con una cadena sahih.\nDijo ‘A’isha: «Los abisinios jugaban ante el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, un día de fiesta; me asomé por encima de su hombro y él inclinó los hombros para mí, y me puse a mirarlos por encima de su hombro hasta saciarme; luego me fui». Lo relataron Ahmad y los dos Shaykhs (al-Bujari y Muslim).\nTambién relataron de ella que dijo: «Entró Abu Bakr en un día de fiesta, y estaban con nosotros dos muchachas que recordaban el día de Bu‘ath [Bu‘ath: nombre de una fortaleza de los Aws; el día de Bu‘ath es un día célebre de los días de los árabes, en el que hubo una gran matanza de los Aws sobre los Jazray], día en que fueron muertos los jefes de los Aws y los Jazray. Dijo Abu Bakr: “¡Siervos de Dios! ¿La flauta del Shaytan?” (lo dijo tres veces). Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: “Abu Bakr, cada pueblo tiene su fiesta, y hoy es nuestra fiesta”». Y en la versión de al-Bujari, dijo ‘A’isha: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, entró estando conmigo dos muchachas que cantaban un canto de Bu‘ath; se acostó en el lecho y volvió el rostro; entró Abu Bakr, me reprendió y dijo: “¡La flauta del Shaytan junto al Profeta, la paz y las bendiciones de Dios sean con él!”. El Profeta, la paz y las bendiciones de Dios sean con él, se volvió hacia él y dijo: “Déjalas”. Cuando se distrajo, les hice una seña y salieron. Era un día de fiesta en que los sudaneses jugaban con escudos [los escudos: ad-daraq, escudos] y lanzas. O se lo pedí yo al Profeta, la paz y las bendiciones de Dios sean con él, o él dijo: “¿Quieres mirar?”. Dije: “Sí”. Me puso detrás de él, mi mejilla sobre su mejilla, y decía: “¡A ello, Banu Arfida! [Arfida: título de los abisinios]”, hasta que me cansé; dijo: “¿Basta?”. Dije: “Sí”. Dijo: “Entonces vete”».\nDijo al-Hafiz en al-Fath: Ibn as-Sarray transmitió por la vía de Abu z-Zinad, de ‘Urwa, de ‘A’isha, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo ese día: «Que sepan los judíos de Medina que en nuestra religión hay holgura; he sido enviado con una religión recta y tolerante (hanifiyya samha)».\nY en Ahmad y Muslim, de Nubaysha, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Los días de at-tashriq son días de comer y beber y de recuerdo de Dios, el Poderoso y Majestuoso»."
+          },
+          {
+            "heading": "(14) La virtud de las buenas obras en los días de la primera decena de Dhu l-Hiyya",
+            "text": "(14) La virtud de las buenas obras en los días de la primera decena de Dhu l-Hiyya: De Ibn ‘Abbas, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No hay días en los que la buena obra sea más amada por Dios, el Poderoso y Majestuoso, que estos días» (es decir, los días de la decena). Dijeron: «¿Ni siquiera el yihad en el camino de Dios, Mensajero de Dios?». Dijo: «Ni siquiera el yihad en el camino de Dios, salvo un hombre que salió con su persona y su riqueza y no volvió con nada de ello». Lo relató al-Yama‘a, excepto Muslim y an-Nasa’i.\nY en Ahmad y at-Tabarani, de Ibn ‘Umar, que dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «No hay días más grandes ante Dios, glorificado sea, ni en los que las obras le sean más amadas, que estos diez días; multiplicad en ellos el tahlil, el takbir y el tahmid».\nDijo Ibn ‘Abbas sobre el dicho de Dios, el Altísimo: «y recuerden el nombre de Dios en los días consabidos» (22:28): son los días de la decena. Ibn ‘Umar y Abu Hurayra salían al mercado en los días de la decena pronunciando takbires, y la gente pronunciaba takbires con sus takbires. Lo relató al-Bujari.\nSa‘id ibn Yubayr, cuando entraban los días de la decena, se esforzaba con tal empeño que apenas se le podía igualar. Dijo al-Awza‘i: «Me llegó que la obra de un día de los días de la decena equivale a una expedición en el camino de Dios, en la que se ayuna de día y se hace guardia de noche, salvo que alguien sea distinguido con el martirio». Dijo al-Awza‘i: «Este hadiz me lo contó un hombre de los Banu Majzum, del Profeta, la paz y las bendiciones de Dios sean con él».\nY se transmitió de Abu Hurayra que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No hay días en los que Dios ame más ser adorado que los diez primeros de Dhu l-Hiyya: el ayuno de cada día de ellos equivale al ayuno de un año, y el rezo de cada noche de ellos al rezo de la noche del Destino (laylat al-qadr)». Lo relataron at-Tirmidhi, Ibn Maya y al-Bayhaqi."
+          },
+          {
+            "heading": "(15) Es recomendable felicitarse por la fiesta",
+            "text": "(15) Es recomendable felicitarse por la fiesta: De Yubayr ibn Nufayr, que dijo: «Los compañeros del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cuando se encontraban el día de la fiesta, se decían unos a otros: “Taqabbala-llahu minna wa minka” (Que Dios acepte de nosotros y de ti)». Dijo al-Hafiz: «Su cadena es buena (hasan)»."
+          },
+          {
+            "heading": "(16) El takbir en los días de las dos fiestas",
+            "text": "(16) El takbir en los días de las dos fiestas: El takbir en los días de las dos fiestas es sunna. En la fiesta del Fitr dijo Dios, el Altísimo: «y así completar el mes [...] alaben y agradezcan a Dios por haberlos guiado» (2:185); y en la fiesta del Sacrificio dijo: «Recuerden a Dios los días determinados» (2:203) [dijo Ibn ‘Abbas: son los días de at-tashriq; lo relató al-Bujari]. Y dijo: «Con este fin se los facilitó. Alaben a Dios por haberlos guiado» (22:37).\nLa mayoría de los sabios opina que el takbir en la fiesta del Fitr va desde el momento de salir a la oración hasta el comienzo del sermón. Se han transmitido sobre ello hadices débiles, aunque la transmisión es válida de Ibn ‘Umar y otros compañeros. Dijo al-Hakim: «Esta es una sunna que la gente del hadiz ha ido transmitiéndose». Lo sostuvieron Malik, Ahmad, Ishaq y Abu Zawr. Otros dijeron que el takbir es desde la noche del Fitr, cuando ven la luna nueva, hasta que salen al lugar de oración y hasta que sale el imam.\nSu tiempo en la fiesta del Sacrificio es desde la mañana del día de ‘Arafa hasta la tarde (‘asr) de los días de at-tashriq, que son el día undécimo, el duodécimo y el decimotercero de Dhu l-Hiyya. Dijo al-Hafiz en al-Fath: «No se ha establecido sobre nada de esto un hadiz del Profeta, la paz y las bendiciones de Dios sean con él; y lo más sólido que se ha transmitido de los compañeros es el dicho de ‘Ali e Ibn Mas‘ud de que es desde la mañana del día de ‘Arafa hasta la tarde del último de los días de Mina. Lo transmitió Ibn al-Mundhir y otros». Lo sostuvieron ash-Shafi‘i, Ahmad, Abu Yusuf y Muhammad, y es la doctrina de ‘Umar e Ibn ‘Abbas.\nEl takbir en los días de at-tashriq no se limita a un momento determinado, sino que es recomendable en todo momento de esos días. Dijo al-Bujari: «‘Umar, que Dios esté complacido con él, pronunciaba el takbir en su tienda en Mina, lo oían los de la mezquita y pronunciaban el takbir, y lo pronunciaban los del mercado, hasta que Mina retumbaba con el takbir. E Ibn ‘Umar pronunciaba el takbir en Mina en esos días, tras las oraciones, en su lecho, en su tienda, en su asamblea y al caminar, en todos esos días. Y Maymuna pronunciaba el takbir el día del Sacrificio, y las mujeres pronunciaban el takbir detrás de Aban ibn ‘Uthman y ‘Umar ibn ‘Abd al-‘Aziz en las noches de at-tashriq junto con los hombres en la mezquita».\nDijo al-Hafiz: «Estos relatos abarcan la existencia del takbir en esos días tras las oraciones y en otras circunstancias, y hay desacuerdo entre los sabios en algunos puntos: unos limitaron el takbir a después de las oraciones; otros lo limitaron a las obligatorias y no a las voluntarias; otros a los hombres y no a las mujeres; a la congregación y no al que reza a solas; a la oración en su tiempo y no a la recuperada; al residente y no al viajero; al habitante de las ciudades y no al de las aldeas. Y lo manifiesto en la elección de al-Bujari es que abarca a todos, y los relatos que menciona lo apoyan». En cuanto a la fórmula del takbir, el asunto es amplio. Lo más sólido que se ha transmitido sobre ella es lo que relató ‘Abd ar-Razzaq de Salman con cadena sahih: «Pronunciad el takbir: Allahu akbar, Allahu akbar, Allahu akbar kabira». Y se transmitió de ‘Umar y de Ibn Mas‘ud: «Allahu akbar, Allahu akbar, la ilaha illa-llah, wa-llahu akbar, Allahu akbar, wa li-llahi l-hamd»."
+          }
+        ]
+      }
+    }
+  ]
+}
   ]
 };
