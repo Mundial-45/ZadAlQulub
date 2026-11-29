@@ -1259,6 +1259,31 @@ window.FiqhBooks.salah = {
       },
       "topics": [
         {
+          "id": "description-abu-malik",
+          "title": {
+            "ar": "كيفية الصلاة: حديث أبي مالك الأشعري وحديث المسيء صلاته",
+            "es": "Descripción de la oración: hadices de Abu Malik al-Ash‘ari y del «que rezaba mal»"
+          },
+          "summary": {
+            "ar": "حديثان جامعان في صفة صلاة النبي صلى الله عليه وسلم.",
+            "es": "Dos hadices que recogen la forma de la oración del Profeta, la paz y las bendiciones de Dios sean con él."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "كيفية الصلاة",
+                "text": "1 - عن عبد الله بن غنم: أن أبا مالك الأشعري جمع قومه فقال: يا معشر الأشعريين اجتمعوا واجمعوا نساءكم وأبناءكم أعلمكم صلاة النبي صلى الله عليه وسلم التي كان يصلي لنا بالمدينة. فاجتمعوا وجمعوا نساءهم وأبناءهم، فتوضأ وأراهم كيف يتوضأ، فأحصى الوضوء إلى (1) أماكنه حتى أفاء الفيء وانكسر الظل، قام فأذن. فصف الرجال في أدنى الصف، وصف الولدان خلفهم، وصف النساء خلف الولدان، ثم أقام الصلاة، فتقدم فرفع يديه فكبر، فقرأ بفاتحة الكتاب وسورة يسرها، ثم كبر فركع فقال: سبحان الله وبحمده ثلاث مرات، ثم قال: سمع الله لمن حمده، واستوى قائما، ثم كبر وخر ساجدا، ثم كبر فرفع رأسه، ثم كبر فسجد، ثم كبر فانتهض قائما. فكان تكبيرة في أول ركعة ست تكبيرات، وكبر حين قام إلى الركعة الثانية. فلما قضى صلاته أقبل إلى قومه بوجهه فقال: احفظوا تكبيري وتعلموا ركوعي وسجودي، فإنها صلاة رسول الله صلى الله عليه وسلم التي كان يصلي لنا كذا الساعة من النهار. ثم إن رسول الله صلى الله عليه وسلم لما قضى صلاته أقبل إلى الناس بوجهه فقال: «يا أيها الناس اسمعوا واعقلوا، واعلموا أن لله عز وجل عبادا ليسوا بأنبياء ولا شهداء، يغبطهم الأنبياء والشهداء على مجالسهم وقربهم من الله». فجاء رجل من الأعراب من قاصية الناس، وألوى بيده إلى نبي الله صلى الله عليه وسلم فقال: يا نبي الله، ناس من الناس ليسوا بأنبياء ولا شهداء يغبطهم الأنبياء والشهداء على مجالسهم وقربهم من الله؟ انعتهم لنا (2). فسر وجه النبي صلى الله عليه وسلم لسؤال الأعرابي، فقال رسول الله صلى الله عليه وسلم: «وهم ناس من أفياء الناس ونوازع القبائل، لم تصل بينهم أرحام متقاربة، تحابوا في الله وتصافوا، يضع الله لهم يوم القيامة منابر من نور فيجلسهم عليها، فيجعل وجوههم نورا وثيابهم نورا، يفزع الناس يوم القيامة ولا يفزعون، وهم أولياء الله الذين لا خوف عليهم ولا هم يحزنون». رواه أحمد وأبو يعلى بإسناد حسن، والحاكم وقال: صحيح الإسناد.\n2 - عن أبي هريرة قال: دخل رجل المسجد فصلى، ثم جاء إلى النبي صلى الله عليه وسلم فسلم، فرد عليه السلام وقال: «ارجع فصل فإنك لم تصل». فرجع ففعل ذلك ثلاث مرات. قال: والذي بعثك بالحق ما أحسن غير هذا فعلمني. قال: «إذا قمت إلى الصلاة فكبر، ثم اقرأ ما تيسر معك من القرآن، ثم اركع حتى تطمئن راكعا، ثم ارفع حتى تعتدل قائما، ثم اسجد حتى تطمئن ساجدا، ثم ارفع حتى تطمئن جالسا، ثم اسجد حتى تطمئن ساجدا، ثم افعل ذلك في صلاتك كلها». رواه أحمد والبخاري ومسلم. وهذا الحديث يسمى (حديث المسيء في صلاته).\nهذا جملة ما ورد في صفة الصلاة من فعل رسول الله صلى الله عليه وسلم وقوله، ونحن نفعل ذلك مع التمييز بين الفرائض والسنن.\n\n(1) (فأحصى الوضوء إلى أماكنه): أي غسل جميع الأعضاء.\n(2) (انعتهم لنا): أي صفهم لنا."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La forma de la oración",
+                "text": "1 - De ‘Abd Allah ibn Ganm: Abu Malik al-Ash‘ari reunió a su gente y dijo: «¡Gente de los ash‘aríes! Reúnanse y reúnan a sus mujeres e hijos, para que les enseñe la oración del Profeta, la paz y las bendiciones de Dios sean con él, tal como la hacía con nosotros en Medina». Se reunieron y reunieron a sus mujeres e hijos; entonces hizo la ablución y les mostró cómo se hace, completando (1) la ablución en todos sus lugares. Cuando la sombra volvió y se acortó, se puso de pie y pronunció el adhan. Los hombres se colocaron en la fila más cercana, los niños detrás de ellos y las mujeres detrás de los niños. Luego pronunció la iqama, se adelantó, levantó las manos y pronunció el takbir; recitó la Fatiha y una sura en voz baja. Luego pronunció el takbir e hizo el ruku‘ diciendo tres veces «Subhan Allahi wa bihamdih»; luego dijo «Sami‘a Allahu liman hamidah» y se enderezó de pie; luego pronunció el takbir y descendió a la prosternación; luego pronunció el takbir y levantó la cabeza; luego pronunció el takbir y se prosternó; luego pronunció el takbir y se incorporó. De modo que los takbires de la primera rak‘a fueron seis. Y pronunció el takbir al levantarse para la segunda rak‘a. Cuando terminó su oración, se volvió hacia su gente y dijo: «Memoricen mi takbir y aprendan mi ruku‘ y mi prosternación, pues esta es la oración del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que hacía con nosotros a esta hora del día». Luego, cuando el Mensajero de Dios terminó su oración, se volvió hacia la gente y dijo: «¡Oh gente! Escuchen y comprendan, y sepan que Dios, Poderoso y Majestuoso, tiene siervos que no son profetas ni mártires, a quienes los profetas y los mártires envidian por sus lugares y su cercanía a Dios». Entonces vino un hombre de los beduinos, de los más apartados de la gente, y señaló con la mano al Profeta de Dios, diciendo: «¡Profeta de Dios! ¿Hay gente que no son profetas ni mártires y a quienes los profetas y los mártires envidian por sus lugares y su cercanía a Dios? Descríbenoslos (2)». El rostro del Profeta se alegró por la pregunta del beduino y dijo el Mensajero de Dios: «Son gente de entre los desarraigados de las gentes y los llegados de tribus diversas, entre quienes no existen lazos de parentesco cercano; se amaron en Dios y se purificaron mutuamente. Dios les pondrá el Día de la Resurrección tribunas de luz y los hará sentarse en ellas; hará de sus rostros luz y de sus vestidos luz. La gente se espantará el Día de la Resurrección y ellos no se espantarán; ellos son los aliados de Dios, “sobre quienes no hay temor ni se entristecerán”». Lo relataron Ahmad y Abu Ya‘la con cadena buena (hasan), y al-Hakim, que dijo: «Cadena auténtica».\n2 - De Abu Hurayra: Entró un hombre en la mezquita y rezó; luego vino al Profeta, la paz y las bendiciones de Dios sean con él, y lo saludó. Le devolvió el saludo y le dijo: «Vuelve y reza, pues tú no has rezado». Volvió y lo hizo así tres veces. Dijo el hombre: «¡Por Quien te envió con la verdad! No sé hacerlo mejor que esto; enséñame». Dijo: «Cuando te dispongas a rezar, pronuncia el takbir; luego recita lo que te resulte fácil del Corán; luego haz el ruku‘ hasta que te quedes tranquilo en el ruku‘; luego levántate hasta que te enderezcas de pie; luego prostérnate hasta que te quedes tranquilo en la prosternación; luego levántate hasta que te quedes tranquilo sentado; luego prostérnate hasta que te quedes tranquilo en la prosternación; luego haz eso en toda tu oración». Lo relataron Ahmad, al-Bujari y Muslim. Este hadiz se llama «el hadiz del que rezaba mal» (hadiz al-musi’ fi salatih).\nEsto es el conjunto de lo transmitido sobre la forma de la oración, en los actos y palabras del Mensajero de Dios, la paz y las bendiciones de Dios sean con él; y nosotros lo hacemos distinguiendo entre los actos obligatorios y las sunnas.\n\n(1) «Fa-ahsa al-wudu’ ila amakinihi»: es decir, lavó todos los miembros.\n(2) «Un‘atuhum lana»: es decir, descríbenoslos."
+              }
+            ]
+          }
+        },
+        {
           "id": "pillars",
           "title": {
             "ar": "أركان الصلاة",
@@ -1278,6 +1303,165 @@ window.FiqhBooks.salah = {
           "summary": {
             "ar": "مدخل إلى الرواتب وصلاة التطوع.",
             "es": "Introducción a las oraciones sunnah regulares y a las voluntarias."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pillars-section",
+      "title": {
+        "ar": "فرائض الصلاة",
+        "es": "Las obligaciones de la oración"
+      },
+      "topics": [
+        {
+          "id": "niyya",
+          "title": {
+            "ar": "النية في الصلاة",
+            "es": "La intención (niyya)"
+          },
+          "summary": {
+            "ar": "النية أول فرائض الصلاة ومحلها القلب، ولا يشرع التلفظ بها.",
+            "es": "La intención es la primera de las obligaciones de la oración; su lugar es el corazón y no está legislado pronunciarla."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "النية",
+                "text": "للصلاة فرائض وأركان تتركب منها حقيقتها، حتى إذا تخلف فرض منها لا تتحقق ولا يعتد بها شرعا. وهذا بيانها:\n1 - النية (1): لقول الله تعالى: ﴿وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ﴾ [البينة: 5]، ولقول رسول الله صلى الله عليه وسلم: «إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى، فمن كانت هجرته إلى الله ورسوله فهجرته إلى الله ورسوله (2)، ومن كانت هجرته لدنيا يصيبها أو امرأة ينكحها فهجرته إلى ما هاجر إليه (3)». رواه البخاري. وقد تقدمت حقيقتها في الوضوء.\nالتلفظ بها: قال ابن القيم في كتابه «إغاثة اللهفان»: «النية هي القصد والعزم على الشيء، ومحلها القلب لا تعلق لها باللسان أصلا، ولذلك لم ينقل عن النبي صلى الله عليه وسلم ولا عن الصحابة في النية لفظ بحال، وهذه العبارات التي أحدثت عند افتتاح الطهارة والصلاة قد جعلها الشيطان معتركا لأهل الوسواس (4)، يحبسهم عندها ويعذبهم فيها ويوقعهم في طلب تصحيحها، فترى أحدهم يكررها ويجهد نفسه في التلفظ، وليست من الصلاة في شيء».\n\n(1) ويرى البعض أنها شرط وليست ركنا.\n(2) فهجرته إلى الله ورسوله: أي هجرته رابحة.\n(3) فهجرته إلى ما هاجر إليه: أي هجرته خسيسة حقيرة.\n(4) (الوسواس): الوسوسة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La intención",
+                "text": "Las obligaciones (faraid) de la oración son los pilares (arkan) a partir de los cuales se constituye su realidad, de modo que si falta alguno de ellos la oración no se realiza ni se da por válida en la ley. Son los siguientes:\n1 - La intención (niyya) (1): por la palabra de Dios: «únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad» (Corán 98:5, Al-Bayyina), y por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Las acciones valen por las intenciones, y cada persona obtiene lo que se propuso. Quien emigró hacia Dios y Su Mensajero, su emigración es hacia Dios y Su Mensajero (2); y quien emigró por un bien mundano que quería alcanzar o por una mujer con la que quería casarse, su emigración es hacia aquello por lo que emigró (3)». Lo relató al-Bujari. Su definición ya se expuso en el capítulo de la ablución.\nPronunciarla: dijo Ibn al-Qayyim en su libro «Igazat al-lahfan» [en el original digital figura «I‘anat al-lahfan»]: «La intención es el propósito y la determinación respecto de algo; su lugar es el corazón y no tiene relación alguna con la lengua. Por eso no se transmitió del Profeta, la paz y las bendiciones de Dios sean con él, ni de los compañeros, ninguna fórmula para la intención en ningún caso. Y estas expresiones que se introdujeron al comenzar la purificación y la oración, el Demonio las ha convertido en campo de batalla de los obsesionados (4): los retiene en ellas, los atormenta con ellas y los lleva a buscar que queden correctas. Verás a alguno repetirlas y esforzarse en pronunciarlas, y no son de la oración en absoluto».\n\n(1) Algunos opinan que es una condición (shart) y no un pilar (rukn).\n(2) «Fa-hiŷratuhu ila Allah wa Rasulihi»: es decir, su emigración es fructífera.\n(3) «Fa-hiŷratuhu ila ma haŷara ilayhi»: es decir, su emigración es vil y despreciable.\n(4) «Al-waswas»: la obsesión (waswasa)."
+              }
+            ]
+          }
+        },
+        {
+          "id": "takbirat-ihram",
+          "title": {
+            "ar": "تكبيرة الإحرام",
+            "es": "El takbir de consagración (takbirat al-ihram)"
+          },
+          "summary": {
+            "ar": "فرض من فرائض الصلاة، ويتعين فيها لفظ «الله أكبر».",
+            "es": "Obligación de la oración; se determina la expresión «Allahu akbar»."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "تكبيرة الإحرام",
+                "text": "2 - تكبيرة الإحرام: لحديث علي أن النبي صلى الله عليه وسلم قال: «مفتاح الصلاة الطهور، وتحريمها التكبير، وتحليلها التسليم». رواه الشافعي وأحمد وأبو داود وابن ماجه والترمذي، وقال: هذا أصح شيء في هذا الباب وأحسن، وصححه الحاكم وابن السكن. ولما ثبت من فعل الرسول صلى الله عليه وسلم وقوله، كما ورد في الحديثين المتقدمين.\nويتعين لفظ «الله أكبر» لحديث أبي حميد: أن النبي صلى الله عليه وسلم كان إذا قام إلى الصلاة اعتدل قائما ورفع يديه ثم قال: «الله أكبر». رواه ابن ماجه، وصححه ابن خزيمة وابن حبان. ومثله ما أخرجه البزار بإسناد صحيح على شرط مسلم، عن علي أنه صلى الله عليه وسلم كان إذا قام إلى الصلاة قال: «الله أكبر». وفي حديث (المسيء في صلاته) عند الطبراني: ثم يقول: «الله أكبر»."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El takbir de consagración",
+                "text": "2 - El takbir de consagración (takbirat al-ihram): por el hadiz de ‘Ali, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «La llave de la oración es la purificación, su consagración es el takbir y su desconsagración es el taslim». Lo relataron ash-Shafi‘i, Ahmad, Abu Dawud, Ibn Maŷa y at-Tirmidhi, que dijo: «Este es lo más auténtico y mejor que hay sobre este asunto»; lo dieron por auténtico al-Hakim e Ibn as-Sakan. Y por lo que consta de los actos y palabras del Mensajero, la paz y las bendiciones de Dios sean con él, como figura en los dos hadices anteriores.\nSe determina la expresión «Allahu akbar», por el hadiz de Abu Humayd: el Profeta, la paz y las bendiciones de Dios sean con él, cuando se ponía a rezar se erguía de pie, levantaba las manos y luego decía: «Allahu akbar». Lo relató Ibn Maŷa y lo dieron por auténtico Ibn Juzayma e Ibn Hibban. Semejante es lo que transmitió al-Bazzar con cadena auténtica según la condición de Muslim, de ‘Ali: que él, la paz y las bendiciones de Dios sean con él, cuando se ponía a rezar decía: «Allahu akbar». Y en el hadiz del «que rezaba mal», en la versión de at-Tabarani: «Luego dice: “Allahu akbar”»."
+              }
+            ]
+          }
+        },
+        {
+          "id": "qiyam",
+          "title": {
+            "ar": "القيام في الصلاة",
+            "es": "La postura de pie (qiyam)"
+          },
+          "summary": {
+            "ar": "القيام فرض في الفريضة لمن قدر عليه، وجائز تركه في النافلة.",
+            "es": "El qiyam es obligatorio en la oración obligatoria para quien pueda, y es lícito omitirlo en la voluntaria."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "القيام",
+                "text": "3 - القيام في الفرض: وهو واجب بالكتاب والسنة والإجماع لمن قدر عليه. قال الله تعالى: ﴿حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ﴾ [البقرة: 238] (1). وعن عمران بن حصين قال: كانت بي بواسير، فسألت النبي صلى الله عليه وسلم عن الصلاة؟ فقال: «صل قائما، فإن لم تستطع فقاعدا، فإن لم تستطع فعلى جنب». رواه البخاري. وعلى هذا اتفقت كلمة العلماء، كما اتفقوا على استحباب تفريق القدمين أثناءه. والمراد بالقيام القيام للصلاة.\nالقيام في النفل: أما النفل فإنه يجوز أن يصلي من قعود مع القدرة على القيام، إلا أن ثواب القائم أتم من ثواب القاعد؛ فعن عبد الله بن عمرو رضي الله عنهما قال: حدثت أن رسول الله صلى الله عليه وسلم قال: «صلاة الرجل قاعدا نصف الصلاة». رواه البخاري ومسلم.\nالعجز عن القيام في الفرض: ومن عجز عن القيام في الفرض صلى على حسب قدرته، ولا يكلف الله نفسا إلا وسعها، وله أجره كاملا غير منقوص؛ فعن أبي موسى أن النبي صلى الله عليه وسلم قال: «إذا مرض العبد أو سافر كتب الله له ما كان يعمله وهو صحيح مقيم». رواه البخاري.\n\n(1) (قانتين): أي خاشعين متذللين."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El qiyam",
+                "text": "3 - El qiyam en la oración obligatoria: es obligatorio por el Libro, la Sunna y el consenso para quien puede. Dijo Dios, el Altísimo: «Cumplan con la oración prescrita, especialmente la oración de la tarde, y preséntense ante Dios con total devoción.» (Corán 2:238, Al-Baqara) (1). De ‘Imran ibn Husayn: «Tenía almorranas y le pregunté al Profeta, la paz y las bendiciones de Dios sean con él, sobre la oración. Dijo: “Reza de pie; si no puedes, sentado; y si no puedes, de costado”». Lo relató al-Bujari. En esto coincidieron los sabios, como coincidieron en que es recomendable separar los pies durante el qiyam. Por qiyam se entiende el estar de pie para la oración.\nEl qiyam en la oración voluntaria: en la oración voluntaria es lícito rezar sentado aun pudiendo estar de pie, pero la recompensa de quien reza de pie es más completa que la de quien reza sentado. De ‘Abd Allah ibn ‘Amr, que Dios esté complacido con ambos: «Me han contado que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: “La oración del hombre sentado vale la mitad de la oración”». Lo relataron al-Bujari y Muslim.\nLa incapacidad de estar de pie en la oración obligatoria: quien no puede estar de pie en la obligatoria reza según su capacidad, pues «Dios no exige a nadie más de lo que puede», y tiene su recompensa completa, sin disminución. De Abu Musa: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando el siervo enferma o viaja, Dios le escribe lo que hacía cuando estaba sano y residente». Lo relató al-Bujari.\n\n(1) «Qanitin»: es decir, humildes y sumisos."
+              }
+            ]
+          }
+        },
+        {
+          "id": "fatiha-recitation",
+          "title": {
+            "ar": "قراءة الفاتحة وحكم البسملة",
+            "es": "La recitación de la Fatiha y la basmala"
+          },
+          "summary": {
+            "ar": "قراءة الفاتحة في كل ركعة، واختلاف العلماء في البسملة.",
+            "es": "La recitación de la Fatiha en cada rak‘a y la discrepancia de los sabios sobre la basmala."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "قراءة الفاتحة",
+                "text": "4 - قراءة الفاتحة في كل ركعة من ركعات الفروض والنفل: قد صحت الأحاديث في افتراض قراءة الفاتحة في كل ركعة، وما دامت الأحاديث في ذلك صحيحة صريحة فلا مجال للخلاف ولا موضع له. ونحن نذكرها فيما يلي:\n1 - عن عبادة بن الصامت رضي الله عنه أن النبي صلى الله عليه وسلم قال: «لا صلاة لمن لم يقرأ بفاتحة الكتاب». رواه الجماعة.\n2 - وعن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم: «من صلى صلاة لم يقرأ فيها بأم القرآن - وفي رواية: بفاتحة الكتاب - فهي خداج (1) - هي خداج غير تمام». رواه أحمد والشيخان.\n3 - وعنه قال: قال رسول الله صلى الله عليه وسلم: «لا تجزئ صلاة لا يقرأ فيها بفاتحة الكتاب». رواه ابن خزيمة بإسناد صحيح، ورواه ابن حبان وأبو حاتم.\n4 - وعند الدارقطني بإسناد صحيح: «لا تجزئ صلاة لمن لم يقرأ بفاتحة الكتاب».\n5 - وعن أبي سعيد: «أمرنا أن نقرأ بفاتحة الكتاب وما تيسر». رواه أبو داود، قال الحافظ وابن سيد الناس: إسناده صحيح.\n6 - وفي بعض طرق حديث المسيء في صلاته: «ثم اقرأ بأم القرآن»، إلى أن قال له: «ثم افعل ذلك في كل ركعة».\n7 - ثم الثابت أن النبي صلى الله عليه وسلم كان يقرأ الفاتحة في كل ركعة من ركعات الفرض والنفل، ولم يثبت عنه خلاف ذلك، ومدار الأمر في العبادة على الاتباع. فقد قال صلى الله عليه وسلم: «صلوا كما رأيتموني أصلي». رواه البخاري.\nالبسملة: اتفق العلماء على أن البسملة بعض آية في سورة النمل [النمل: 30]، واختلفوا في البسملة الواقعة في أول السور إلى ثلاثة مذاهب مشهورة:\nالأول: أنها آية من الفاتحة ومن كل سورة، وعلى هذا فقراءتها واجبة في الفاتحة وحكمها حكم الفاتحة في السر والجهر. وأقوى دليل لهذا المذهب حديث نعيم المجمر قال: صليت وراء أبي هريرة فقرأ: «بسم الله الرحمن الرحيم»، ثم قرأ بأم القرآن - الحديث، وفي آخره قال: والذي نفسي بيده إني لأشبهكم صلاة برسول الله صلى الله عليه وسلم. رواه النسائي وابن خزيمة وابن حبان. قال الحافظ في الفتح: وهو أصح حديث ورد في الجهر بالبسملة.\nالثاني: أنها آية مستقلة أنزلت للتيمن والفصل بين السور، وأن قراءتها في الفاتحة جائزة بل مستحبة، ولا يسن الجهر بها. لحديث أنس قال: «صليت خلف رسول الله صلى الله عليه وسلم وخلف أبي بكر وعمر وعثمان، وكانوا لا يجهرون ببسم الله الرحمن الرحيم». رواه النسائي وابن حبان والطحاوي بإسناد على شرط الصحيحين.\nالثالث: أنها ليست بآية من الفاتحة ولا من غيرها، وأن قراءتها مكروهة سرا وجهرا في الفرض دون النافلة، وهذا المذهب ليس بالقوي.\nوقد جمع ابن القيم بين المذهب الأول والثاني فقال: كان النبي صلى الله عليه وسلم يجهر ببسم الله الرحمن الرحيم تارة، ويخفيها أكثر مما يجهر بها، ولا ريب أنه لم يجهر بها دائما في كل يوم وليلة خمس مرات أبدا حضرا وسفرا، ويخفى ذلك على خلفائه الراشدين وعلى جمهور أصحابه وأهل بلده في الأعصار الفاضلة.\n\n(1) (خداج): قال الخطابي: هي خداج: ناقصة نقص بطلان وفساد."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La recitación de la Fatiha",
+                "text": "4 - La recitación de la Fatiha en cada rak‘a de las oraciones obligatorias y voluntarias: han sido auténticos los hadices sobre la obligatoriedad de recitar la Fatiha en cada rak‘a, y mientras los hadices sobre ello sean auténticos y explícitos no hay lugar a discrepancia. Los citamos a continuación:\n1 - De ‘Ubada ibn as-Samit, que Dios esté complacido con él: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No hay oración para quien no recita la Apertura del Libro». Lo relató «al-ŷama‘a» (el grupo de compiladores).\n2 - De Abu Hurayra: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Quien rece una oración sin recitar en ella la Madre del Corán —y en otra versión: la Apertura del Libro— es deficiente (1); es deficiente, incompleta». Lo relataron Ahmad y los dos Shaijs.\n3 - Y de él también: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «No es suficiente una oración en la que no se recita la Apertura del Libro». Lo relató Ibn Juzayma con cadena auténtica, y lo relataron Ibn Hibban y Abu Hatim.\n4 - Y en ad-Daraqutni, con cadena auténtica: «No es suficiente la oración de quien no ha recitado la Apertura del Libro».\n5 - De Abu Sa‘id: «Se nos ordenó recitar la Apertura del Libro y lo que nos resulte fácil». Lo relató Abu Dawud; dijeron al-Hafiz e Ibn Sayyid an-Nas: su cadena es auténtica.\n6 - Y en algunas vías del hadiz del «que rezaba mal»: «Luego recita la Madre del Corán», hasta que le dijo: «Luego haz eso en cada rak‘a».\n7 - Y lo que consta es que el Profeta, la paz y las bendiciones de Dios sean con él, recitaba la Fatiha en cada rak‘a de las oraciones obligatorias y voluntarias, y no consta de él lo contrario; y en el culto lo que cuenta es el seguimiento. Dijo, la paz y las bendiciones de Dios sean con él: «Recen como me han visto rezar». Lo relató al-Bujari.\nLa basmala: los sabios coincidieron en que la basmala es parte de una aleya de la sura an-Naml (Corán 27:30, An-Naml: «Es de Salomón, y dice: ‘En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.»), y discreparon sobre la basmala que figura al comienzo de las suras, en tres posturas conocidas:\nPrimera: que es una aleya de la Fatiha y de cada sura; según esto, su recitación es obligatoria en la Fatiha y su regla, en voz baja o alta, es la de la Fatiha. La prueba más fuerte de esta postura es el hadiz de Nu‘aym al-Muŷmir, que dijo: «Recé detrás de Abu Hurayra y recitó: “En el nombre de Dios, el Compasivo, el Misericordioso”, luego recitó la Madre del Corán…» —el hadiz—, y al final dijo: «¡Por Aquel en cuya mano está mi alma! Mi oración es la que más se parece a la del Mensajero de Dios, la paz y las bendiciones de Dios sean con él». Lo relataron an-Nasa’i, Ibn Juzayma e Ibn Hibban. Dijo al-Hafiz en el Fath: «Es el hadiz más auténtico que se ha transmitido sobre recitar la basmala en voz alta».\nSegunda: que es una aleya independiente, revelada para pedir bendición y para separar las suras; que recitarla en la Fatiha es lícito e incluso recomendable, y que no es sunna recitarla en voz alta. Por el hadiz de Anas, que dijo: «Recé detrás del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y detrás de Abu Bakr, ‘Umar y ‘Uzman, y no recitaban en voz alta “En el nombre de Dios, el Compasivo, el Misericordioso”». Lo relataron an-Nasa’i, Ibn Hibban y at-Tahawi, con cadena según la condición de los dos Sahih.\nTercera: que no es aleya de la Fatiha ni de ninguna otra sura, y que recitarla es reprobable (makruh), en voz baja o alta, en la oración obligatoria y no en la voluntaria; esta postura no es fuerte.\nIbn al-Qayyim conjugó la primera y la segunda postura diciendo: «El Profeta, la paz y las bendiciones de Dios sean con él, a veces recitaba en voz alta “En el nombre de Dios, el Compasivo, el Misericordioso”, y la ocultaba más de lo que la decía en voz alta. Y no hay duda de que no la recitaba siempre en voz alta, cada día y cada noche cinco veces, en residencia y en viaje, de modo que quedara oculto a sus califas bien guiados, a la mayoría de sus compañeros y a la gente de su ciudad en las épocas virtuosas».\n\n(1) «Jidaŷ»: dijo al-Jattabi: es deficiente, con una deficiencia que la invalida y la corrompe."
+              }
+            ]
+          }
+        },
+        {
+          "id": "non-fluent-reader",
+          "title": {
+            "ar": "من لم يحسن قراءة الفاتحة",
+            "es": "Quien no sabe recitar la Fatiha"
+          },
+          "summary": {
+            "ar": "حكم من لا يحسن الفاتحة: قدر سبع آيات أو الذكر.",
+            "es": "Regla para quien no sabe la Fatiha: siete aleyas o el dhikr."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "من لم يحسن فرض القراءة",
+                "text": "من لم يحسن فرض القراءة: قال الخطابي: الأصل أن الصلاة لا تجزئ إلا بقراءة فاتحة الكتاب، ومعقول أن قراءة فاتحة الكتاب على من أحسنها دون من لا يحسنها. فإذا كان المصلي لا يحسنها ويحسن غيرها من القرآن، كان عليه أن يقرأ منه قدر سبع آيات، لأن أولى الذكر بعد الفاتحة ما كان مثلها من القرآن. وإن كان ليس في وسعه أن يتعلم شيئا من القرآن لعجز في طبعه أو سوء في حفظه أو عجمة في لسانه أو عاهة تعرض له، كان أولى الذكر بعد القرآن ما علمه النبي صلى الله عليه وسلم من التسبيح والتحميد والتهليل. وقد روي عنه صلى الله عليه وسلم أنه قال: «أفضل الذكر بعد كلام الله: سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر». انتهى.\nويؤيد ما ذكره الخطابي حديث رفاعة بن رافع أن النبي صلى الله عليه وسلم علم رجلا الصلاة فقال: «إن كان معك قرآن فاقرأ، وإلا فاحمده وكبره وهلله ثم اركع». رواه أبو داود والترمذي وحسنه، ورواه النسائي والبيهقي."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Quien no sabe cumplir la recitación",
+                "text": "Quien no sabe cumplir la obligación de la recitación: dijo al-Jattabi: «La regla es que la oración no es suficiente sino con la recitación de la Apertura del Libro; y es razonable que la recitación de la Fatiha incumba a quien la sabe y no a quien no la sabe. Si el orante no la sabe pero sabe otra parte del Corán, debe recitar de él lo equivalente a siete aleyas, pues lo más adecuado como dhikr después de la Fatiha es lo que se le parece del Corán. Y si no está en su mano aprender nada del Corán, por incapacidad de natural, mala memoria, impedimento de lengua (‘uyma) o un defecto que le sobreviene, lo más adecuado como dhikr, después del Corán, es lo que el Profeta, la paz y las bendiciones de Dios sean con él, enseñó: el tasbih, el tahmid y el tahlil. Se ha transmitido de él, la paz y las bendiciones de Dios sean con él, que dijo: “Lo mejor del dhikr después de la palabra de Dios es: Subhan Allah, al-hamdu li-Llah, la ilaha illa Allah y Allahu akbar”». Fin de la cita.\nLo respalda lo que dijo al-Jattabi el hadiz de Rifa‘a ibn Rafi‘: el Profeta, la paz y las bendiciones de Dios sean con él, enseñó la oración a un hombre y le dijo: «Si tienes Corán, recita; y si no, alábalo, engrandécelo y declara Su unicidad, y luego haz el ruku‘». Lo relataron Abu Dawud y at-Tirmidhi, que lo calificó de hasan, y lo relataron también an-Nasa’i y al-Bayhaqi."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ruku",
+          "title": {
+            "ar": "الركوع",
+            "es": "El ruku‘ (inclinación)"
+          },
+          "summary": {
+            "ar": "فرض مجمع عليه، يتحقق بالانحناء مع الطمأنينة.",
+            "es": "Obligación unánime; se cumple con la inclinación y la serenidad."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الركوع",
+                "text": "5 - الركوع: وهو مجمع على فرضيته؛ لقول الله تعالى: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱرۡكَعُواْ وَٱسۡجُدُواْۤ ...﴾ [الحج: 77].\nبم يتحقق: يتحقق الركوع بمجرد الانحناء بحيث تصل اليدان إلى الركبتين، ولا بد من الطمأنينة فيه؛ لما تقدم في حديث المسيء في صلاته: «ثم اركع حتى تطمئن راكعا».\nوعن أبي قتادة قال: قال رسول الله صلى الله عليه وسلم: «أسوأ الناس سرقة الذي يسرق من صلاته». فقالوا: يا رسول الله، وكيف يسرق من صلاته؟ قال: «لا يتم ركوعها ولا سجودها» - أو قال: «لا يقيم صلبه في الركوع والسجود». رواه أحمد والطبراني وابن خزيمة والحاكم، وقال: صحيح الإسناد.\nوعن أبي مسعود البدري أن النبي صلى الله عليه وسلم قال: «لا تجزئ صلاة لا يقيم الرجل فيها صلبه في الركوع والسجود». رواه الخمسة وابن خزيمة وابن حبان والطبراني والبيهقي، وقال: إسناده صحيح. وقال الترمذي: حسن صحيح. والعمل على هذا عند أهل العلم من أصحاب النبي صلى الله عليه وسلم ومن بعدهم، يرون أن يقيم الرجل صلبه (1) في الركوع والسجود.\nوعن حذيفة أنه رأى رجلا لا يتم الركوع والسجود فقال له: ما صليت، ولو مت مت على غير الفطرة (2) التي فطر الله عليها محمدا صلى الله عليه وسلم. رواه البخاري.\n\n(1) الصلب: الظهر، والمراد أن يستوي قائما.\n(2) (الفطرة): الدين."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El ruku‘",
+                "text": "5 - El ruku‘ (la inclinación): su obligatoriedad es objeto de consenso; por la palabra de Dios, el Altísimo: «¡Oh, creyentes! Inclínense y prostérnense [durante la oración]…» (Corán 22:77, Al-Hayy).\nEn qué consiste: el ruku‘ se cumple con la mera inclinación, de modo que las manos lleguen a las rodillas, y es indispensable la serenidad (tuma’nina) en él, por lo anterior en el hadiz del «que rezaba mal»: «Luego haz el ruku‘ hasta que te quedes tranquilo en el ruku‘».\nDe Abu Qatada: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «El peor de los ladrones es quien roba de su oración». Dijeron: «¡Mensajero de Dios! ¿Cómo roba de su oración?». Dijo: «No completa su ruku‘ ni su prosternación» —o dijo: «No endereza su espalda en el ruku‘ y en la prosternación». Lo relataron Ahmad, at-Tabarani, Ibn Juzayma y al-Hakim, que dijo: «Cadena auténtica».\nDe Abu Mas‘ud al-Badri: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No es suficiente la oración en la que el hombre no endereza su espalda en el ruku‘ y en la prosternación». Lo relataron los cinco (Ahmad y los autores de las cuatro Sunan), Ibn Juzayma, Ibn Hibban, at-Tabarani y al-Bayhaqi, que dijo: «Su cadena es auténtica». Y dijo at-Tirmidhi: «Hasan sahih». Y la práctica sobre esto entre la gente de conocimiento, de los compañeros del Profeta, la paz y las bendiciones de Dios sean con él, y de quienes vinieron después, es que el hombre enderece su espalda (1) en el ruku‘ y en la prosternación.\nDe Hudhayfa: vio a un hombre que no completaba el ruku‘ ni la prosternación y le dijo: «No has rezado; y si murieras, morirías sin la fitra (2) con la que Dios creó a Muhammad, la paz y las bendiciones de Dios sean con él». Lo relató al-Bujari.\n\n(1) «As-sulb»: la espalda; se entiende que se ponga recto estando de pie.\n(2) «Al-fitra»: la religión."
+              }
+            ]
           }
         }
       ]
