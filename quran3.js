@@ -226,6 +226,7 @@
     });
     setupPinch();
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('scroll', infoSoon, { passive: true });
     applyLabels();
     renderResults();
     return v;
@@ -318,7 +319,7 @@
     var sh = $('q3Sheet'); if (sh) sh.style.right = open ? '4.4rem' : '0';
     var mb = $('q3Menu'); if (mb) mb.classList.toggle('hid', !!open);
     var zb = $('q3Zoom'); if (zb) zb.classList.toggle('hid', !!open);
-    var ib = $('q3Info'); if (ib) ib.classList.toggle('hid', !!open || cur < 1);
+    var ib = $('q3Info'); if (ib) { ib.dataset.off = open ? '1' : '0'; ib.classList.toggle('hid', !!open || cur < 1); }
   }
 
   // Zoom con dos dedos (sin botones): la anchura de las páginas cambia y se mantiene el punto central.
@@ -364,7 +365,7 @@
       programmatic++;
       window.scrollTo(0, Math.max(0, lt + f * pageH() - vh / 2));
       wrap.scrollLeft = (sl + w / 2) * r - w / 2;
-      setTimeout(function () { programmatic = Math.max(0, programmatic - 1); }, 120);
+      setTimeout(function () { programmatic = Math.max(0, programmatic - 1); updateInfo(); }, 140);
     }
   }
 
@@ -451,46 +452,31 @@
     _po.observe(el);
   }
   // (las sajdas se añaden dentro de labelMarks)
-  // Barra flotante superior: sura y hizb de la página que se está leyendo.
-  var HDR_SURA = null, HDR_HIZB = null;
-  function hdrData() {
-    if (HDR_HIZB) return;
-    HDR_HIZB = [];
-    for (var p = 1; p <= TOTAL; p++) {
-      var h = hizbOf(p);
-      if (h > 1) { var st = DOTS[8 * (h - 1) - 1]; if (Math.floor(st / 1000) === p && st % 1000 > 120) h--; }
-      HDR_HIZB[p] = h;
-    }
-  }
-  // Sura que ocupa la parte de arriba de la página (si la primera aya que empieza es la 1.ª de su sura y está arriba, esa; si no, la anterior).
-  function suraOfPage(p) {
-    var i, last = 0;
-    for (i = 0; i < Q3S.length; i++) if (Q3S[i].page <= p) last = i;
-    if (!window.Q3_AYAS) return last;
-    if (!HDR_SURA) {
-      var fl = [], si, ai;
-      for (si = 0; si < window.Q3_AYAS.length; si++) for (ai = 0; ai < window.Q3_AYAS[si].length; ai++) { var v = window.Q3_AYAS[si][ai]; fl.push([Math.floor(v / 1000000), Math.floor(v / 1000) % 1000, v % 1000, si, ai]); }
-      HDR_SURA = []; var j = 0, prev = 0, q;
-      for (q = 1; q <= TOTAL; q++) {
-        while (j < fl.length && fl[j][0] < q) { prev = fl[j][3]; j++; }
-        var e = j < fl.length && fl[j][0] === q ? fl[j] : null;
-        HDR_SURA[q] = !e ? prev : (j === 0 || (e[4] === 0 && e[1] < 300) || (e[1] < 90 && e[2] > 800)) ? e[3] : prev;
-      }
-    }
-    return HDR_SURA[p] != null ? HDR_SURA[p] : last;
+  // Barra flotante superior: sura y hizb según lo que está en el centro de la pantalla.
+  // El hizb cambia cuando su medallón llega al centro; la sura, cuando su cabecera (banner) llega al centro.
+  var SURA_KEYS = null;
+  function centerKey() {
+    var pg = $('q3Pages'); if (!pg || !pg.firstChild) return cur * 1000;
+    var vy = window.innerHeight / 2, y = window.pageYOffset + vy - listTop();
+    var p = clampPage(Math.floor(y / pageH()) + 1), el = pg.childNodes[p - 1], box = el && el.childNodes[3];
+    var r = (box || el).getBoundingClientRect(), yb = r.height ? (vy - r.top) / r.height * 1000 : 0;
+    return p * 1000 + Math.max(0, Math.min(999, yb));
   }
   function arNum(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(d); }); }
   function updateInfo() {
     var ib = $('q3Info'); if (!ib) return;
-    if (cur < 1) { ib.classList.add('hid'); return; }
-    hdrData();
-    var es = isEs(), su = Q3S[suraOfPage(cur)];
-    if (!su) return;
-    $('q3InfoS').textContent = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr;
-    $('q3InfoH').textContent = es ? 'Hizb ' + HDR_HIZB[cur] : 'الحزب ' + arNum(HDR_HIZB[cur]);
-    ib.classList.remove('hid');
-    if (!window.Q3_AYAS) ayasReady();
+    var k = centerKey(), i, h = 1, si = 0;
+    if (!SURA_KEYS) SURA_KEYS = Q3S.map(function (s, n) { var y0 = SURA_START[n]; return s.page * 1000 + (y0 >= 0 ? Math.max(0, y0 - 110) : 940); });
+    for (i = 8; i <= DOTS.length; i += 8) { if (DOTS[i - 1] <= k) h = i / 8 + 1; else break; }
+    for (i = 0; i < SURA_KEYS.length; i++) { if (SURA_KEYS[i] <= k) si = i; else break; }
+    var su = Q3S[si]; if (!su) return;
+    var es = isEs(), t1 = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr, t2 = es ? 'Hizb ' + h : 'الحزب ' + arNum(h);
+    if ($('q3InfoS').textContent !== t1) $('q3InfoS').textContent = t1;
+    if ($('q3InfoH').textContent !== t2) $('q3InfoH').textContent = t2;
+    ib.classList.toggle('hid', cur < 1 || !!(ib.dataset.off === '1'));
   }
+  var infoRaf = 0;
+  function infoSoon() { if (infoRaf) return; infoRaf = requestAnimationFrame(function () { infoRaf = 0; try { updateInfo(); } catch (e) {} }); }
   function labelHeaders() { updateInfo(); }
   function pageH() { var f = $('q3Pages') && $('q3Pages').firstChild; return f ? f.getBoundingClientRect().height || 1 : 1; } // con decimales: offsetHeight redondea y el error se acumula en 638 páginas
   function appHeader(hide) { var hd = document.querySelector('header'); if (hd) hd.style.display = hide ? 'none' : ''; }
@@ -642,7 +628,7 @@
     if (!ayasLoading) {
       ayasLoading = true;
       var sc = document.createElement('script'); sc.src = 'quran3_ayas.js';
-      sc.onload = function () { try { updateInfo(); } catch (e) {} renderResults(); };
+      sc.onload = function () { renderResults(); };
       sc.onerror = function () { ayasLoading = false; };
       document.head.appendChild(sc);
     }
