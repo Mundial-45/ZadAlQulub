@@ -3175,6 +3175,240 @@ window.FiqhBooks.salah = {
       }
     ]
   }
+},
+{
+  "id": "mawqif-imam-mamum",
+  "title": {
+    "ar": "موقف الإمام والمأموم",
+    "es": "El lugar del imam y del seguidor"
+  },
+  "summary": {
+    "ar": "يقف الواحد عن يمين الإمام والاثنان فصاعدا خلفه، ويتوسط الإمام الصف ويليه أولو الأحلام والنهى، والمفرد خلف الصف.",
+    "es": "Uno solo se pone a la derecha del imam, dos o más detrás; el imam se sitúa en el centro y junto a él los doctos y sensatos; el caso del que ora solo detrás de la fila."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "استحباب وقوف الواحد عن يمين الامام والاثنين فصاعدا خلفه",
+        "text": "لحديث جابر، قال: قام رسول الله صلى الله عليه وسلم ليصلي فجئت فقمت على يساره فأخذ بيدي فأدارني حتى أقامني عن يمينه ثم جاء جابر بن صخر فقام عن يسار رسول الله صلى الله عليه وسلم فأخذ بأيدينا جميعا فدفعنا حتى أقامنا خلفه، رواه مسلم وأبو داود.\nوإذا حضرت المرأة الجماعة وقفت وحدها خلف الرجال ولا تصف معهم فإن خالفت صحت صلاتها عند الجمهور.\nقال أنس: صليت أنا ويتيم في بيتنا خلف النبي صلى الله عليه وسلم وأمي أم سليم خلفنا، وفي لفظ: فصففت أنا واليتيم خلفه، والعجوز من ورائنا. رواه البخاري ومسلم."
+      },
+      {
+        "heading": "استحباب وقوف الامام مقابلا لوسط الصف وقرب أولي الاحلام والنهي منه",
+        "text": "لحديث أبي هريرة أن النبي صلى الله عليه وسلم قال: (وسطوا الامام  وسدوا الخلل (1) رواه أبو داود وسكت عنه هو والمنذري.\nوعن ابن مسعود أن النبي صلى الله عليه وسلم قال: (ليليني (2) منكم أولوا الاحلام والنهي، ثم الذين يلونهم، ثم الذين يلونهم، وإياكم وهيشات الاسواق (3)) رواه أحمد ومسلم وأبو داود والترمذي.\nوعن أنس قال: كان رسول الله صلى الله عليه وسلم يحب أن يليه المهاجرون والانصار ليأخذوا عنه.\nرواه أحمد وأبو داود.\nوالحكمة في تقديم هؤلاء ليأخذوا عن الامام ويقوموا بتنبيهه إذا أخطأ ويستخلف منهم إذا احتاج إلى استخلاف."
+      },
+      {
+        "heading": "موقف الصبيان والنساء من الرجال",
+        "text": "كان رسول الله صلى الله عليه وسلم يجعل الرجال قدام الغلمان، والغلمان خلفهم، والنساء خلف الغلمان (4)) رواه أحمد وأبو داود.\nوروى الجماعة إلا البخاري عن أبي هريرة أن رسول الله صلى الله عليه وسلم قال: (خير صفوف الرجال أولها، وشرها آخرها، وخير صفوف النساء آخرها وشرها أولها) .\nوإنما كان خير صفوف النساء آخرها لما في ذلك من البعد عن مخالطة الرجال بخلاف الوقوف في الصف الاول فإنه مظنة المخالطة لهم."
+      },
+      {
+        "heading": "صلاة المفرد خلف الصف",
+        "text": "من كبر للصلاة خلف الصف ثم دخله وأدرك فيه الركوع مع الامام صحت صلاته، فعن أبي بكرة أنه انتهى إلى النبي صلى الله عليه وسلم وهو راكع، فركع قبل أن يصل إلى الصف، فذكر ذلك للنبي صلى الله عليه وسلم فقال: (زادك الله حرصا ولا تعدد) (5) رواه أحمد والبخاري وأبو داود والنسائي.\nوأما من صلى منفردا عن الصف فإن الجمهور يري صحة صلاته  مع الكراهة.\nوقال أحمد وإسحاق وأحمد وابن أبي ليلى ووكيع والحسن بن صالح والنخعي وابن المنذر: من صلى ركعة كاملة خلف الصف بطلت صلاته.\nفعن وابصة: أن رسول الله صلى الله عليه وسلم رأى رجلا يصلي خلف الصف وحده فأمره أن يعيد الصلاة.\nرواه الخمسة إلا النسائي.\nولفظ أحمد قال: سئل رسول الله صلى الله عليه وسلم عن رجل صلى خلف الصف وحده؟ فقال (يعيد الصلاة) وحسن هذا الحديث الترمذي، وإسناد أحمد جيد.\nوعن علي بن شيبان أن رسول الله صلى الله عليه وسلم رأى رجلا يصلي خلف الصف فوقف حتى انصرف الرجل فقال له: (استقبل صلاتك فلا صلاة لمفرد خلف الصف) .\nرواه أحمد وابن ماجه والبيهقي، قال أحمد: حديث حسن، وقال ابن سيد الناس: رواته ثقات معروفون.\nوتمسك الجمهور بحديث أبي بكرة قالوا لانه أتى ببعض الصلاة خلف الصف ولم يأمره النبي صلى الله عليه وسلم بالاعادة فيحمل الامر بالاعادة على جهة الندب مبالغة في المحافظة على ما هو الاولى.\nقال الكمان بن الهمام: وحمل أئمتنا حديث وابصة على الندب وحديث علي بن شيبان على نفي الكمال ليوافقا حديث أبي بكرة، إذ ظاهره عدم لزوم الاعادة لعدم أمره بها.\nومن حضر ولم يجد سعة في الصف ولا فرجة فقيل: يقف منفردا ويكره له جذب أحد، وقيل يجذب واحدا من الصف عالما بالحكم بعد أن يكبر تكبيرة الاحرام. ويستحب للمجذوب موافقته.\n(1) الخلل: مابين الاثنين من الاتباع.\n(2) ليليني: أي ليقرب مني. والنهي جمع نهية وهي العقل. والاحلام والنهي بمعنى واحد.\n(3) هيشات الاسواق: اختلاط الاصوات كما يقع في الاسواق.\n(4) وإذا كان صبي واحد دخل مع الرجال في الصف.\n(5) قيل لا تعد في تأخير المجئ إلى الصلاة، وقيل لا تعد إلى دخولك في الصف وأنت راكع، وقيل لا تعد إلى الاتيان إلى الصلاة مسرعا."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Se recomienda que uno solo se ponga a la derecha del imam y dos o más detrás",
+        "text": "Por el hadiz de Yabir, que dijo: El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se levantó a orar; yo vine y me puse a su izquierda; me tomó de la mano, me hizo girar y me colocó a su derecha; luego vino Yabir ibn Sajr y se puso a la izquierda del Mensajero de Dios, la paz y las bendiciones de Dios sean con él; nos tomó a ambos de las manos y nos empujó hasta colocarnos detrás de él. Lo relataron Muslim y Abu Dawud.\nY si la mujer asiste a la congregación, se pone sola detrás de los hombres y no forma fila con ellos; si lo contraviene, su oración es válida según la mayoría.\nDijo Anas: «Oramos yo y un huérfano en nuestra casa detrás del Profeta, la paz y las bendiciones de Dios sean con él, y mi madre Umm Sulaym detrás de nosotros»; y en otra expresión: «Me puse en fila yo y el huérfano detrás de él, y la anciana detrás de nosotros». Lo relataron al-Bujari y Muslim."
+      },
+      {
+        "heading": "Se recomienda que el imam se sitúe frente al centro de la fila y cerca de los doctos y sensatos",
+        "text": "Por el hadiz de Abu Hurayra de que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Poned al imam en el centro y cerrad los huecos (1)». Lo relató Abu Dawud, y él y al-Mundhiri guardaron silencio sobre ello.\nY de Ibn Mas‘ud, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Que se pongan junto a mí (2) los dotados de juicio y sensatez de entre vosotros, luego los que les siguen, luego los que les siguen; y guardaos del alboroto de los mercados (3)». Lo relataron Ahmad, Muslim, Abu Dawud y at-Tirmidhi.\nY de Anas, que dijo: «Al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le gustaba que estuvieran junto a él los emigrados y los ansar para que aprendieran de él». Lo relataron Ahmad y Abu Dawud.\nY la sabiduría de adelantar a estos es que aprendan del imam, le adviertan si se equivoca y que se nombre sustituto de entre ellos cuando haga falta."
+      },
+      {
+        "heading": "El lugar de los niños y de las mujeres respecto de los hombres",
+        "text": "«El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, ponía a los hombres delante de los muchachos, a los muchachos detrás de ellos y a las mujeres detrás de los muchachos» (4). Lo relataron Ahmad y Abu Dawud.\nY relató la Yama‘a, salvo al-Bujari, de Abu Hurayra que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Lo mejor de las filas de los hombres es la primera y lo peor la última; y lo mejor de las filas de las mujeres es la última y lo peor la primera».\nY lo mejor de las filas de las mujeres es la última por lo que supone de alejamiento de la mezcla con los hombres, a diferencia de estar en la primera fila, que es propensa a mezclarse con ellos."
+      },
+      {
+        "heading": "La oración del que está solo detrás de la fila",
+        "text": "Quien dice el takbir para la oración detrás de la fila, luego entra en ella y alcanza la inclinación con el imam, su oración es válida. De Abu Bakra: que llegó al Profeta, la paz y las bendiciones de Dios sean con él, que estaba inclinado, y se inclinó antes de llegar a la fila; se lo mencionó al Profeta, la paz y las bendiciones de Dios sean con él, y dijo: «Que Dios aumente tu empeño, pero no lo repitas» (5). Lo relataron Ahmad, al-Bujari, Abu Dawud y an-Nasa’i.\nEn cuanto a quien ora solo, apartado de la fila, la mayoría opina que su oración es válida con reprobación. Y dijeron Ahmad, Ishaq, Ibn Abi Layla, Waki‘, al-Hasan ibn Salih, an-Naja‘i e Ibn al-Mundhir: quien ora una rak‘a completa detrás de la fila, su oración queda anulada.\nDe Wabisa: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, vio a un hombre orando solo detrás de la fila y le ordenó repetir la oración. Lo relataron los Cinco salvo an-Nasa’i. Y la expresión de Ahmad: Se preguntó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, por un hombre que oró solo detrás de la fila; dijo: «Que repita la oración». Este hadiz lo declaró hasan at-Tirmidhi, y la cadena de Ahmad es buena.\nY de ‘Ali ibn Shayban: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, vio a un hombre orando detrás de la fila; se detuvo hasta que el hombre terminó y le dijo: «Comienza de nuevo tu oración, pues no hay oración para quien está solo detrás de la fila». Lo relataron Ahmad, Ibn Maya y al-Bayhaqi; dijo Ahmad: hadiz hasan; y dijo Ibn Sayyid an-Nas: sus transmisores son fiables y conocidos.\nLa mayoría se aferró al hadiz de Abu Bakra; dijeron: porque hizo parte de la oración detrás de la fila y el Profeta no le ordenó repetirla; por tanto, la orden de repetir se entiende como recomendación, por exagerar en el cuidado de lo preferible. Dijo Ibn al-Humam: Nuestros imames interpretaron el hadiz de Wabisa como recomendación y el de ‘Ali ibn Shayban como negación de la perfección, para que concuerden con el hadiz de Abu Bakra, pues de su apariencia se deduce que no es necesario repetir, dado que no se lo ordenó.\nY quien llega y no encuentra espacio en la fila ni hueco: se dijo que se queda solo y le es reprobable tirar de alguien; y se dijo que tira de uno de la fila que conozca la regla, después de haber dicho el takbir de ihram; y se recomienda al que es tirado que lo acompañe.\n(1) Al-jalal: lo que hay entre dos de los que se siguen.\n(2) «Liyalini»: que se acerquen a mí. «An-nuha» es plural de «nuhya», que es el juicio; «al-ahlam» y «an-nuha» tienen un mismo sentido.\n(3) «Hayshat al-aswaq»: la mezcla de voces como ocurre en los mercados.\n(4) Y si hay un solo muchacho, entra con los hombres en la fila.\n(5) Se dijo: no repitas el retrasarte en venir a la oración; se dijo: no repitas el entrar en la fila estando inclinado; y se dijo: no repitas el venir a la oración apresuradamente."
+      }
+    ]
+  }
+},
+{
+  "id": "taswiya-saffuf-awwal-tabligh",
+  "title": {
+    "ar": "تسوية الصفوف والصف الأول والتبليغ",
+    "es": "Igualar las filas, la primera fila y el tabligh"
+  },
+  "summary": {
+    "ar": "يستحب تسوية الصفوف وسد الفرج، والترغيب في الصف الأول وميامن الصفوف، والتبليغ خلف الإمام عند الحاجة.",
+    "es": "Se recomienda igualar las filas y cerrar huecos; la virtud de la primera fila y del lado derecho; la transmisión de las palabras del imam solo si hace falta."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "تسوية الصفوف وسد الفرج",
+        "text": "يستحب للامام أن يأمر بتسوية الصفوف وسد الخلل قبل الدخول في الصلاة.\nفعن أنس أن النبي صلى الله عليه وسلم كان يقبل علينا بوجهه قبل أن يكبر فيقول: (تراصوا واعتدلوا) رواه البخاري ومسلم.\nورويا عنه أن النبي صلى الله عليه وسلم قال: (سووا صفوفكم فإن تسوية الصف من تمام الصلاة) .\nوعن النعمان بن بشير قال: كان رسول الله صلى الله عليه وسلم يسوينا في الصفوف كما يقوم القدح (1) حتى إذا ظن أن قد أخذنا ذلك عنه وفقهنا أقبل ذات يوم بوجهه إذا رجل منتبذ بصدره (2) فقال: (لستون  صفوفكم أو ليخالفن الله بين وجوهكم) (3) رواه الخمسة وصححه الترمذي، وروى أحمد والطبراني بسند لا بأس به عن أبي أمامة قال، قال رسول الله صلى الله عليه وسلم: (سووا صفوفكم، وحاذوا بين مناكبكم (4) لينوا في أيدي إخوانكم وسدوا الخلل فإن الشيطان يدخل فيما بينكم بمنزلة الحذف) (5) وروى أبو داود والنسائي والبيهقي عن أنس أن النبي صلى الله عليه وسلم قال: (أتموا الصف المقدم ثم الذي يليه فما كان من نقص فليكن في الصف المؤخر)\nوروى البزار بسند حسن عن ابن عمر قال: (ما من خطوة أعظم أجرا من خطوة مشاها رجل إلى فرجة في الصف فسدها وروى النسائي والحاكم وابن خزيمة عنه قال، قال رسول الله صلى الله عليه وسلم: (من وصل صفا وصله الله، ومن قطع صفا قطعه الله)\nوروى الجماعة إلا البخاري والترمذي عن جابر بن سمرة قال: خرج علينا رسول الله صلى الله عليه وسلم فقال: (ألا تصفون كما تصفت الملائكة عند ربها؟) فقلنا: يا رسول الله كيف تصف الملائكة عند ربها؟ قال: (يتمون الصف الاول ويتراصون في الصف) ."
+      },
+      {
+        "heading": "الترغيب في الصف الاول وميامن الصفوف",
+        "text": "تقدم قول رسول الله صلى الله عليه وسلم: (لو يعلم الناس ما في النداء والصف الاول ثم لم يجدوا إلا أن يستهموا عليهما لاستهموا) الحديث.\nوعن أبي سعيد الخدري أن رسول الله صلى الله عليه وسلم رأى في أصحابه تأخرا عن الصف الاول فقال لهم: (تقدموا فائتموا بي وليأتم بكم من وراءكم، ولا يزال قوم يتأخرون حتى يؤخرهم الله عزوجل) رواه مسلم والنسائي وأبو داود وابن ماجه، وروى أبو داود وابن ماجه عن عائشة قالت، قالت رسول الله صلى الله عليه وسلم: (إن الله وملائكته يصلون على الذين يصلون على ميامن الصفوف) وعند أحمد والطبراني بسند صحيح عن أبي أمامة أن النبي صلى الله عليه وسلم قال: (إن الله وملائكته يصلون على الصف الاول) قالوا: يا رسول الله وعلى  الثاني؟ قال: (إن الله وملائكته يصلون على الصف الاول) قالوا: يا رسول الله وعلى الثاني؟ قال (وعلى الثاني) ."
+      },
+      {
+        "heading": "التبليغ خلف الامام",
+        "text": "يستحب التبليغ خلف الامام عند الحاجة إليه بأن لم يبلغ صوت الامام المأمومين: أما إذا بلغ صوت الامام الجماعة فهو حينئذ بدعة مكروهة باتفاق الائمة.\n(1) الغرض من ذلك المبالغة في تسوية الصفوف.\n(2) منتبذ: بارز.\n(3) والمراد من مخالفة الوجوه: حصول العداوة والتنافر والبغضاء.\n(4) أي اجعلوا بعضها حذاء بعض بحيث يكون منكب كل واحد من المصلين محاذيا وموازيا لمنكب الاخر.\n(5) الحذف: أولاد الضأن الصغار."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Igualar las filas y cerrar los huecos",
+        "text": "Se recomienda que el imam ordene igualar las filas y cerrar los huecos antes de entrar en la oración.\nDe Anas: que el Profeta, la paz y las bendiciones de Dios sean con él, se volvía hacia nosotros con su rostro antes de decir el takbir y decía: «Juntaos bien y alineaos». Lo relataron al-Bujari y Muslim.\nY ambos relataron de él que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Igualad vuestras filas, pues igualar la fila es parte de la perfección de la oración».\nY de an-Nu‘man ibn Bashir, que dijo: El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos igualaba en las filas como se endereza la flecha (1), hasta que pensó que ya lo habíamos aprendido de él y comprendido; un día se volvió con su rostro y había un hombre que sobresalía con el pecho (2); dijo: «Igualaréis vuestras filas o Dios pondrá discordia entre vuestros rostros» (3). Lo relataron los Cinco y lo declaró sahih at-Tirmidhi. Y relataron Ahmad y at-Tabarani, con cadena en la que no hay objeción, de Abu Umama, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Igualad vuestras filas, alinead vuestros hombros (4), sed blandos en las manos de vuestros hermanos y cerrad los huecos, pues el Demonio entra entre vosotros como los corderillos (5)».\nY relataron Abu Dawud, an-Nasa’i y al-Bayhaqi de Anas que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Completad la fila delantera, luego la que le sigue; y lo que haya de falta, que esté en la fila trasera».\nY relató al-Bazzar, con cadena buena, de Ibn ‘Umar, que dijo: «No hay paso de mayor recompensa que el que da un hombre hacia un hueco de la fila para cerrarlo».\nY relataron an-Nasa’i, al-Hakim e Ibn Juzayma de él, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Quien una una fila, Dios lo unirá; y quien corte una fila, Dios lo cortará».\nY relató la Yama‘a, salvo al-Bujari y at-Tirmidhi, de Yabir ibn Samura, que dijo: El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salió hacia nosotros y dijo: «¿No os alineáis como se alinean los ángeles ante su Señor?». Dijimos: ¡Mensajero de Dios! ¿Cómo se alinean los ángeles ante su Señor? Dijo: «Completan la primera fila y se juntan en la fila»."
+      },
+      {
+        "heading": "El estímulo de la primera fila y de los lados derechos de las filas",
+        "text": "Ya se mencionó el dicho del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Si la gente supiera lo que hay en la llamada a la oración y en la primera fila, y no encontrara más que echar suertes sobre ello, echarían suertes» (hadiz).\nY de Abu Sa‘id al-Judri: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, vio en sus compañeros retraso respecto de la primera fila y les dijo: «Adelantaos y seguidme, y que os sigan los que están detrás de vosotros; y no dejará una gente de retrasarse hasta que Dios, Poderoso y Majestuoso, los retrase». Lo relataron Muslim, an-Nasa’i, Abu Dawud e Ibn Maya. Y relataron Abu Dawud e Ibn Maya de ‘A’isha, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dios y Sus ángeles bendicen a quienes oran en los lados derechos de las filas». Y según Ahmad y at-Tabarani, con cadena sahih, de Abu Umama, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios y Sus ángeles bendicen la primera fila». Dijeron: ¡Mensajero de Dios! ¿Y la segunda? Dijo: «Dios y Sus ángeles bendicen la primera fila». Dijeron: ¡Mensajero de Dios! ¿Y la segunda? Dijo: «Y la segunda»."
+      },
+      {
+        "heading": "Transmitir las palabras del imam (tabligh)",
+        "text": "Se recomienda transmitir las palabras detrás del imam cuando haga falta, si la voz del imam no llega a los seguidores; pero si la voz del imam llega a la congregación, entonces es una innovación reprobable por unanimidad de los imames.\n(1) El propósito de ello es exagerar en la igualación de las filas.\n(2) «Muntabidh»: sobresaliente.\n(3) Por «discordar los rostros» se entiende que surjan enemistad, repulsión y odio.\n(4) Es decir, poned [las filas] cada uno a la altura del otro, de modo que el hombro de cada orante esté a la altura y paralelo al hombro del otro.\n(5) Al-hadhaf: los corderos pequeños."
+      }
+    ]
+  }
+}
+      ]
+    },
+    {
+      "id": "masajid-section",
+      "title": {
+        "ar": "المساجد",
+        "es": "Las mezquitas"
+      },
+      "intro": {
+        "ar": "أحكام المساجد وفضلها وآدابها.",
+        "es": "Reglas, virtud y normas de las mezquitas."
+      },
+      "topics": [
+{
+  "id": "masajid-fadl-bina-dua",
+  "title": {
+    "ar": "المساجد: فضل بنائها والدعاء عند التوجه إليها ودخولها",
+    "es": "Las mezquitas: virtud de construirlas y súplicas al ir a ellas y entrar"
+  },
+  "summary": {
+    "ar": "جعلت الأرض لهذه الأمة مسجدا وطهورا، وفضل بناء المساجد، والأدعية عند الخروج إلى المسجد والدخول والخروج منه.",
+    "es": "La tierra fue hecha lugar de postración y pura para esta comunidad; virtud de construir mezquitas; súplicas al salir hacia ella, al entrar y al salir."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "المساجد",
+        "text": "١ - مما اختص الله به هذه الامة أن جعل لها الارض طهورا ومسجدا فأيما رجل من المسلمين أدركته الصلاة فليصل حيث أدركته.\nقال أبو ذر: قلت: يا رسول الله أي مسجد وضع في الارض أولا؟ قال: (المسجد الحرام) .\nقلت: ثم أي؟ قال: (ثم المسجد الاقصى) قلت: كم بينهما؟ قال: (أربعون سنة) ثم قال: (أينما أدركتك الصلاة فصل فهو مسجد) وفي رواية: (فكلها مسجد) رواه الجماعة."
+      },
+      {
+        "heading": "فضل بنائها",
+        "text": "١ - عن عثمان أن النبي صلى الله عليه وسلم قال: (من بنى لله مسجدا يبتغي به وجه الله بنى الله له بيتا في الجنة) متفق عليه.\n٢ - وروى أحمد وابن حبان والبزار بسند صحيح عن ابن عباس أن النبي صلى الله عليه وسلم قال: (من بنى لله مسجدا ولو كمفحص قطاة لبيضها (1) بنى الله له بيتا في الجنة) ."
+      },
+      {
+        "heading": "الدعاء عند التوجه إليها",
+        "text": "يسن الدعاء حين التوجه إلى المسجد بما يأتي:\n١ - قالت أم سلمة: كان رسول الله صلى الله عليه وسلم إذا خرج من  بيته قال: (بسم الله (2) توكلت على الله، اللهم إني أعوذ بك أن أضل أو أضل، أو أزل أو أزل، أو أظلم أو أظلم أو أجهل أو يجهل علي) .\nرواه أصحاب السنن وصححه الترمذي.\n٢ - وروى أصحاب السنن الثلاثة وحسنه الترمذي عن أنس قال، قال رسول الله صلى الله عليه وسلم: (من قال إذا خرج من بيته: بسم الله، توكلت على الله، ولا حول ولا قوة إلا بالله.\nيقال له: حسبك!..هديت، وكفيت، ووفيت، تنحى عنه الشيطان) .\n٣ - روى البخاري ومسلم عن ابن عباس أن النبي صلى الله عليه وسلم خرج إلى الصلاة وهو يقول: (اللهم اجعل في قلبي نورا، وفي بصري نورا، وفي سمعي نورا، وعن يميني نورا، وخلفي نورا وفي عصبي نورا، وفي لحمي نورا، وفي دمي نورا، وفي شعري نورا، وفي بشري نورا) .\nوفي رواية لمسلم: (اللهم اجعل في قلبي نورا، وفي لساني نورا، واجعل في سمعي نورا، وفي بصري نورا، واجعل من خلفي نورا، ومن أمامي نورا، واجعل من فوقي نورا، ومن تحتي نورا: اللهم أعطني نورا) .\n٤ - وروى أحمد وابن خزيمة وابن ماجه حسنه الحافظ عن أبي سعيد أن النبي صلى الله عليه وسلم قال: (إذا خرج الرجل من بيته إلى الصلاة فقال: اللهم إني أسألك بحق السائلين عليك وبحق ممشاي هذا، فإني لم أخرج أشرا ولا بطرا (3) ولا رياء ولا سمعة، خرجت اتقاء سخطك، وابتغاء مرضاتك أسألك أن تنقذني من النار، وأن تغفر لي ذنوبي إنه لا يغفر الذنوب إلا أنت، وكل الله به سبعين ألف ملك يستغفرون له، وأقبل الله عليه بوجهه حتى يقضي صلاته) ."
+      },
+      {
+        "heading": "الدعاء عند دخولها وعند الخروج منها",
+        "text": "يسن لمن أراد دخول المسجد أن يدخل برجله اليمنى ويقول: أعوذ بالله  العظيم وبوجهه الكريم، وسلطانه القديم، من الشيطان الرجيم. بسم الله: اللهم صل على محمد: اللهم اغفر لي ذنوبي وافتح لي أبواب رحمتك.\nوإذا أراد الخروج خرج برجله اليسرى ويقول: بسم الله: اللهم صل على محمد: اللهم اغفر لي ذنوبي وافتح لي أبواب فضلك: اللهم اعصمني من الشيطان الرجيم.\n(1) المفحص: الموضع الذي تبيض فيه القطاة. والقطاة: طائر.\n(2) يصح الدعاء بهذا سواء كان خارجا إلى المسجد أو إلى غير المسجد.\n(3) الاشر والبطر: جحود النعم وعدم شكرها."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Las mezquitas",
+        "text": "1. De lo que Dios particularizó para esta comunidad: hizo para ella la tierra pura y lugar de postración. Así que cualquier hombre de los musulmanes al que le llegue la hora de la oración, que ore donde le llegue.\nDijo Abu Dharr: Dije: ¡Mensajero de Dios! ¿Qué mezquita se estableció primero en la tierra? Dijo: «La Mezquita Sagrada». Dije: ¿Y luego cuál? Dijo: «Luego la Mezquita más Lejana». Dije: ¿Cuánto hay entre ambas? Dijo: «Cuarenta años». Luego dijo: «Donde te llegue la oración, ora, pues ese es un lugar de postración». Y en una versión: «Toda ella es mezquita». Lo relató la Yama‘a."
+      },
+      {
+        "heading": "La virtud de construirlas",
+        "text": "1. De ‘Uzman, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien construya para Dios una mezquita buscando con ello el rostro de Dios, Dios le construirá una casa en el Paraíso». Acordado.\n2. Y relataron Ahmad, Ibn Hibban y al-Bazzar, con cadena sahih, de Ibn ‘Abbas que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien construya para Dios una mezquita, aunque sea como el nido de la perdiz para sus huevos (1), Dios le construirá una casa en el Paraíso»."
+      },
+      {
+        "heading": "La súplica al dirigirse a la mezquita",
+        "text": "Se recomienda suplicar al dirigirse a la mezquita con lo siguiente:\n1. Dijo Umm Salama: Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salía de su casa, decía: «En el nombre de Dios (2); en Dios he puesto mi confianza. ¡Oh Dios! Me refugio en Ti de extraviarme o de que se me extravíe, de resbalar o de que se me haga resbalar, de oprimir o de ser oprimido, de ser ignorante o de que se sea ignorante conmigo». Lo relataron los autores de las Sunan y lo declaró sahih at-Tirmidhi.\n2. Y relataron los tres autores de las Sunan, y lo declaró hasan at-Tirmidhi, de Anas, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Quien diga al salir de su casa: “En el nombre de Dios, en Dios he puesto mi confianza; no hay fuerza ni poder sino en Dios”, se le dice: “¡Te basta!… Has sido guiado, has sido suficientemente provisto y has sido protegido”; y el Demonio se aparta de él».\n3. Relataron al-Bujari y Muslim de Ibn ‘Abbas que el Profeta, la paz y las bendiciones de Dios sean con él, salió a la oración diciendo: «¡Oh Dios! Pon luz en mi corazón, luz en mi vista, luz en mi oído, luz a mi derecha, luz detrás de mí, luz en mis nervios, luz en mi carne, luz en mi sangre, luz en mi cabello y luz en mi piel». Y en una versión de Muslim: «¡Oh Dios! Pon luz en mi corazón, luz en mi lengua; pon luz en mi oído, luz en mi vista; pon luz detrás de mí y luz delante de mí; pon luz sobre mí y luz bajo mí. ¡Oh Dios! Concédeme luz».\n4. Y relataron Ahmad, Ibn Juzayma e Ibn Maya —y lo declaró hasan el Hafiz— de Abu Sa‘id que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando un hombre sale de su casa hacia la oración y dice: “¡Oh Dios! Te pido por el derecho de los que Te piden y por el derecho de este mi caminar, pues no he salido con arrogancia ni petulancia (3), ni por ostentación ni por fama; he salido por temor a Tu enojo y buscando Tu complacencia; Te pido que me salves del Fuego y que me perdones mis pecados, pues nadie perdona los pecados sino Tú”, Dios encarga a setenta mil ángeles que pidan perdón por él, y Dios se vuelve hacia él con Su rostro hasta que termina su oración»."
+      },
+      {
+        "heading": "La súplica al entrar en ella y al salir",
+        "text": "Se recomienda a quien quiera entrar en la mezquita que entre con el pie derecho y diga: «Me refugio en Dios, el Grandioso, y en Su rostro generoso y Su dominio eterno, del Demonio apedreado. En el nombre de Dios; ¡oh Dios! Bendice a Muhammad; ¡oh Dios! Perdóname mis pecados y ábreme las puertas de Tu misericordia».\nY cuando quiera salir, sale con el pie izquierdo y dice: «En el nombre de Dios; ¡oh Dios! Bendice a Muhammad; ¡oh Dios! Perdóname mis pecados y ábreme las puertas de Tu favor; ¡oh Dios! Presérvame del Demonio apedreado».\n(1) Al-mafhis: el lugar donde la perdiz pone sus huevos. Y la perdiz (qata) es un ave.\n(2) Es válida la súplica con esto tanto si sale hacia la mezquita como hacia otro lugar.\n(3) Al-ashar y al-batar: la ingratitud por las gracias y no agradecerlas."
+      }
+    ]
+  }
+},
+{
+  "id": "masajid-fadl-sai-tahiyya-afdal",
+  "title": {
+    "ar": "فضل السعي إلى المسجد وتحية المسجد وأفضل المساجد",
+    "es": "Virtud de ir a la mezquita, saludo a la mezquita y las más excelentes"
+  },
+  "summary": {
+    "ar": "فضل المشي إلى المسجد والجلوس فيه، وتحية المسجد ركعتان، وفضل المساجد الثلاثة.",
+    "es": "Virtud de ir a la mezquita y de permanecer en ella; el saludo de dos postraciones; la excelencia de las tres mezquitas."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "فضل السعي إليها والجلوس فيها",
+        "text": "١ - روى أحمد والشيخان عن أبي هريرة أن النبي صلى الله عليه وسلم قال: (من غدا إلى المسجد وراح أعد الله له الجنة نزلا كلما غدا وراح) (1) .\n٢ - وروى أحمد وابن ماجه وابن خزيمة وابن حبان والترمذي وحسنه والحاكم وصححه، عن أبي سعيد أن النبي صلى الله عليه وسلم قال: (إذا رأيتم الرجل يعتاد المسجد فاشهدوا له بالايمان) قال الله عزوجل: (إنما يعمر مساجد الله من آمن بالله واليوم الاخر) .\n٣ - وروى مسلم عن أبي هريرة أن النبي صلى الله عليه وسلم قال: (من تطهر في بيته ثم مشى إلى بيت من بيوت الله ليقضي فريضة من فرائض الله كانت خطواته إحداها تحط خطيئته والاخرى ترفع درجته) .\n٤ - وروى الطبراني والبزار بسند صحيح عن أبي الدرداء أن النبي صلى الله عليه وسلم قال: (المسجد بيت كل تقي وتكفل الله لمن كان المسجد بيته بالروح والرحمة والجواز على الصراط إلى رضوان الله: إلى الجنة) .\n٥ - وتقدم حديث: (ألا أدلكم على ما يمحو الله به الخطايا، ويرفع به الدرجات) ."
+      },
+      {
+        "heading": "تحية المسجد",
+        "text": "روى الجماعة عن أبي قتادة أن النبي صلى الله عليه وسلم قال: (إذا جاء أحدكم المسجد فليصل سجدتين من قبل أن يجلس) ."
+      },
+      {
+        "heading": "أفضلها",
+        "text": "١ - روى البيهقي (2) عن جابر أن النبي صلى الله عليه وسلم قال: (صلاة في المسجد الحرام مائة ألف صلاة، وصلاة في مسجدي ألف صلاة، وفي بيت المقدس خمسمائة صلاة) .\n٢ - وروى أحمد أن النبي صلى الله عليه وسلم قال: (صلاة في مسجدي هذا أفضل من ألف صلاة في ما سواه من المساجد إلا المسجد الحرام، وصلاة في المسجد الحرام أفضل من صلاة في مسجدي هذا بمائة صلاة) .\n٣ - وروى الجماعة أن النبي صلى الله عليه وسلم قال: (لا تشد الرحال إلا إلى ثلاثة مساجد: المسجد الحرام، ومسجدي هذا، والمسجد الاقصى) .\n(1) من غدا إلى المسجد وراح: أي ذهب ورجع: والنزل: ما يعد للضيف.\n(2) حسنه السيوطي."
+      }
+    ],
+    "es": [
+      {
+        "heading": "La virtud de ir a ella y de permanecer en ella",
+        "text": "1. Relataron Ahmad y los dos Shaij de Abu Hurayra que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «A quien vaya a la mezquita por la mañana o por la tarde, Dios le prepara en el Paraíso una morada de hospedaje cada vez que va por la mañana o por la tarde» (1).\n2. Y relataron Ahmad, Ibn Maya, Ibn Juzayma, Ibn Hibban, at-Tirmidhi —que lo declaró hasan— y al-Hakim —que lo declaró sahih— de Abu Sa‘id que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando veáis a un hombre que frecuenta la mezquita, atestiguad de él la fe». Dijo Dios, Poderoso y Majestuoso: «Solo mantiene las mezquitas de Dios quien cree en Dios y en el Último Día».\n3. Y relató Muslim de Abu Hurayra que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien se purifica en su casa y luego camina hacia una de las casas de Dios para cumplir una de las obligaciones de Dios, sus pasos serán: uno borra un pecado suyo y el otro eleva un grado suyo».\n4. Y relataron at-Tabarani y al-Bazzar, con cadena sahih, de Abu d-Darda’ que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «La mezquita es la casa de todo piadoso; y Dios garantiza a quien tiene la mezquita por casa el sosiego, la misericordia y el paso sobre el puente hacia la complacencia de Dios: el Paraíso».\n5. Y ya se mencionó el hadiz: «¿No os indico aquello con lo que Dios borra los pecados y eleva los grados?»."
+      },
+      {
+        "heading": "El saludo a la mezquita",
+        "text": "Relató la Yama‘a de Abu Qatada que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando alguno de vosotros llegue a la mezquita, que ore dos postraciones antes de sentarse»."
+      },
+      {
+        "heading": "Las más excelentes de ellas",
+        "text": "1. Relató al-Bayhaqi (2) de Yabir que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Una oración en la Mezquita Sagrada vale cien mil oraciones; una oración en mi mezquita vale mil; y en Bayt al-Maqdis, quinientas».\n2. Y relató Ahmad que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Una oración en esta mi mezquita es mejor que mil oraciones en las demás mezquitas, salvo la Mezquita Sagrada; y una oración en la Mezquita Sagrada es mejor que una oración en esta mi mezquita en cien oraciones».\n3. Y relató la Yama‘a que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No se emprende viaje [con intención de visita] sino hacia tres mezquitas: la Mezquita Sagrada, esta mi mezquita y la Mezquita más Lejana».\n(1) «Gadá ila l-masyid wa rah»: es decir, fue y volvió; y «an-nuzul»: lo que se prepara para el huésped.\n(2) Lo declaró hasan as-Suyuti."
+      }
+    ]
+  }
+},
+{
+  "id": "masajid-zakhrafa-tanzif-siyana",
+  "title": {
+    "ar": "زخرفة المساجد وتنظيفها وصيانتها",
+    "es": "Ornamentación, limpieza y preservación de las mezquitas"
+  },
+  "summary": {
+    "ar": "ينهى عن المباهاة بالمساجد وزخرفتها، ويؤمر بتنظيفها وتطييبها وصيانتها من الأقذار والروائح الكريهة.",
+    "es": "Se desaconseja presumir de las mezquitas y ornamentarlas; se ordena limpiarlas, perfumarlas y preservarlas de la suciedad y de los malos olores."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "زخرفة المساجد",
+        "text": "١ - روى أحمد وأبو داود والنسائي وابن ماجه وصححه ابن حبان عن أنس أن النبي صلى الله عليه وسلم قال: (لا تقوم الساعة حتى يتباهى الناس بالمساجد) .\nولفظ ابن خزيمة: (يأتي على الناس زمان يتباهون بالمساجد (1) ثم لا يعمرونها إلا قليلا) .\n٢ - وروى أبو داود وابن حبان وصححه عن ابن عباس أن النبي صلى الله عليه وسلم قال: (ما أمرت بتشييد المساجد (2)) زاد أبو داود: قال ابن عباس لتزخرفنها كما زخرفت اليهود والنصارى.\n٣ - وروى ابن خزيمة وصححه: أن عمر أمر ببناء المساجد فقال: أكن الناس من المطر (3) ، وإياك أن تحمر أو تصرف فتفتن الناس (4) .\nرواه البخاري معلقا."
+      },
+      {
+        "heading": "تنظيفها وتطييبها",
+        "text": "١ - روى أحمد وأبو داود والترمذي وابن ماجه وابن حبان بسند جيد  عن عائشة أن النبي صلى الله عليه وسلم أمر ببناء المساجد في الدور، وأمر بها أن تنظف وتطيب.\nولفظ أبي داود: (كان يأمرنا بالمساجد أن نصنعها في دورنا ونصلح صنعتها ونطهرها، وكان عبد الله يجمر المسجد إذا قعد عمر على المنبر) .\n٢ - وعن أنس قال، قال رسول الله صلى الله عليه وسلم: (عرضت علي أجور أمتي حتى القذاة يخرجها الرجل إلى المسجد) رواه أبو داود والترمذي وصححه ابن خزيمة."
+      },
+      {
+        "heading": "صيانتها",
+        "text": "المساجد بيوت العبادة فيجب صيانتها من الاقذار والروائح الكريهة.\nفعند مسلم أن النبي صلى الله عليه وسلم: (إن هذه المساجد لا تصلح لشئ من هذا البول ولا القذر، إنما هي لذكر الله وقراءة القرآن) .\nوعند أحمد بسند صحيح أن النبي صلى الله عليه وسلم قال: (إذا تنخم أحدكم فليغيب نخامته أن تصيب جلد مؤمن أو ثوبه فتؤذيه) وروى هو والبخاري عن أبي هريرة أن النبي صلى الله عليه وسلم قال: (إذا قام أحدكم في الصلاة فلا يبزقن أمامه فإنه يناجيه الله تبارك وتعالى مادام في مصلاه، ولا عن يمينه فإن عن يمينه ملكا، وليبصق عن يساره أو تحت قدمه فيدفنها) وفي الحديث المتفق على صحته عن جابر أن النبي صلى الله عليه وسلم قال: (من أكل الثوم والبصل والكراث (5) فلا يقربن مسجدنا فإن الملائكة تتأذى مما يتأذى منه بنو آدم) .\nوخطب عمر يوم الجمعة فقال: إنكم أيها الناس تأكلون من شجرتين لا أراهما إلا خبيثتين (البصل والثوم) لقد رأيت رسول الله صلى الله عليه وسلم إذا وجد ريحهما من الرجل أمر به فأخرج إلى البقيع، فمن أكلها فليمتهما طبخا.\nرواه أحمد ومسلم والنسائي.\n(1) يتباهون: يتفاخرون.\n(2) ما أمرت بتشييد المساجد: أي برفع بنائها زيادة على الحاجة.\n(3) أكن الناس من المطر: أي استرهم.\n(4) فتفتن الناس: أي تلهيهم.\n(5) أكل هذه الاشياء مباح إلا أنه يتحتم على من أكلها البعد عن المسجد ومجتمعات الناس حتى تذهب رائحتها. ويلحق بها الروائح الكريهة كالدخان والتجشؤ والبخر."
+      }
+    ],
+    "es": [
+      {
+        "heading": "La ornamentación de las mezquitas",
+        "text": "1. Relataron Ahmad, Abu Dawud, an-Nasa’i e Ibn Maya —y lo declaró sahih Ibn Hibban— de Anas que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No llegará la Hora hasta que la gente presuma de las mezquitas».\nY la expresión de Ibn Juzayma: «Vendrá sobre la gente un tiempo en que presumirán (1) de las mezquitas y luego no las frecuentarán sino poco».\n2. Y relataron Abu Dawud e Ibn Hibban —que lo declaró sahih— de Ibn ‘Abbas que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No se me ordenó levantar mezquitas con edificios altos (2)». Añadió Abu Dawud: Dijo Ibn ‘Abbas: «Las ornamentaréis como las ornamentaron los judíos y los cristianos».\n3. Y relató Ibn Juzayma, que lo declaró sahih: que ‘Umar ordenó construir mezquitas y dijo: «Protege a la gente de la lluvia (3); y guárdate de poner rojo o amarillo, pues tentarías a la gente (4)». Lo relató al-Bujari sin cadena (ta‘liq)."
+      },
+      {
+        "heading": "Limpiarlas y perfumarlas",
+        "text": "1. Relataron Ahmad, Abu Dawud, at-Tirmidhi, Ibn Maya e Ibn Hibban, con cadena buena, de ‘A’isha que el Profeta, la paz y las bendiciones de Dios sean con él, ordenó construir mezquitas en las casas y ordenó que se limpiaran y perfumaran.\nY la expresión de Abu Dawud: «Nos ordenaba hacer mezquitas en nuestras casas, cuidar su construcción y purificarlas»; y ‘Abd Allah solía perfumar con incienso la mezquita cuando ‘Umar se sentaba en el minbar.\n2. Y de Anas, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Se me mostraron las recompensas de mi comunidad, hasta la brizna que un hombre saca de la mezquita». Lo relataron Abu Dawud y at-Tirmidhi, y lo declaró sahih Ibn Juzayma."
+      },
+      {
+        "heading": "Preservarlas",
+        "text": "Las mezquitas son casas de adoración, por lo que debe preservárselas de la suciedad y de los malos olores.\nEn Muslim: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Estas mezquitas no son aptas para nada de esto: ni orina ni suciedad; son solo para el recuerdo de Dios y la recitación del Corán».\nY según Ahmad, con cadena sahih, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando alguno de vosotros expectore, que oculte su flema, no sea que alcance la piel de un creyente o su ropa y lo moleste». Y relató él [Ahmad] y al-Bujari de Abu Hurayra que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando alguno de vosotros esté en la oración, que no escupa delante de sí, pues Dios, Bendito y Altísimo, está en confidencia con él mientras esté en su lugar de oración; ni a su derecha, pues a su derecha hay un ángel; que escupa a su izquierda o bajo su pie y la entierre». Y en el hadiz acordado en su autenticidad, de Yabir, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien coma ajo, cebolla o puerro (5), que no se acerque a nuestra mezquita, pues los ángeles se molestan por lo que se molestan los hijos de Adán».\nY ‘Umar pronunció un sermón el viernes y dijo: «Vosotros, gente, coméis de dos plantas que no veo sino como malas (la cebolla y el ajo); he visto al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que cuando encontraba su olor en un hombre ordenaba sacarlo hacia al-Baqi‘; quien las coma, que las mate cocinándolas». Lo relataron Ahmad, Muslim y an-Nasa’i.\n(1) «Yatabahawn»: se jactan.\n(2) «Tashyid al-masayid»: elevar su construcción más allá de lo necesario.\n(3) «Akinna n-nas»: es decir, resguárdalos.\n(4) «Fa-taftina n-nas»: es decir, los distraerías.\n(5) Comer estas cosas es lícito, pero es forzoso para quien las come mantenerse lejos de la mezquita y de las reuniones de la gente hasta que se vaya su olor. Se les equiparan los malos olores como el humo [del tabaco], el eructo y el mal aliento."
+      }
+    ]
+  }
 }
       ]
     }
