@@ -273,6 +273,162 @@ window.FiqhBooks.zawaj = {
        }
       ]
      }
+    },
+    {
+     "id": "zawaj-iradh-azma",
+     "title": {
+      "ar": "الإعراض عن الزواج وأزمته وسببها",
+      "es": "La renuncia al matrimonio, su crisis y sus causas"
+     },
+     "summary": {
+      "ar": "لا يمنع من الزواج إلا العجز أو الفجور؛ وأسباب أزمة الزواج من التغالي في المهور وتبذل المرأة، والعودة إلى تعاليم الإسلام.",
+      "es": "Solo la incapacidad o la depravación impiden casarse; las causas de la crisis del matrimonio (dotes desorbitadas, gastos, el exhibicionismo de la mujer) y el regreso a las enseñanzas del islam."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الإعراض عن الزواج وسببه",
+        "text": "الاعراض عن الزوجة وسببه تبين مما تقدم أن الزواج ضرورة لا غنى عنها، وأنه لا يمنع منه إلا العجز أو الفجور كما قال أمير المؤمنين عمر رضي الله عنه، وأن الرهبانية ليست من الإسلام في شئ، وأن الإعراض عن الزواج يفوت على الإنسان كثيرا من المنافع والمزايا.\nوكان هذا كافيا في دفع الجماعة المسلمة إلى العمل على تهيئة أسباب وتيسير وسائله حتى ينعم به الرجال والنساء على السواء.\nولكن على العكس من ذلك.\nخرج كثير من الأسر عن سماحة الإسلام وسمو تعاليمه، فعقدوا الزواج ووضعوا العقبات في طريقه، وخلقوا بذلك التعقيد أزمة تعرض بسببها الرجال والنساء لالام العزوبة وتباريحها، والاستجابة إلى العلاقات الطائشة والصلات الخليعة.\nوظاهرة أزمة الزواج لا تبدو في مجتمع القرية كما تبدو في مجتمع المدينة.\nإذ أن القرية لا تزال الحياة فيها بعيدة عن الأسراف وأسباب التعقيد، - إذا استثنينا بعض الأسر الغنية - بينما تبدو الحياة في المدينة معقدة كل التعقيد.\nومعظم أسباب هذه الازمة ترجع إلى التغالي في المهور (١) وكثرة النفقات التي ترهق الزوج ويعيابها. هـ ذا من جهة، ومن جهة أخرى، فان تبذل المرأة وخروجها بهذه الصورة المثيرة، ألقى الريبة والشك في مسلكها، وجعل الرجل حذرا في اختيار شريكة حياته.\nبل ان بعض الناس أضرب عن الزواج، إذ لم يجد المرأة التي تصلح - في نظره - للقيام بأعباء الحياة الزوجية.\nولابد من العودة إلى تعاليم الإسلام فيما يتصل بتربية المرأة وتنشئتها على الفضيلة والعفاف والاحتشام وترك التغالي في المهر وتكاليف الزوج.\n[الحواشي: (١) راجع فصل التغالي في المهور.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La renuncia al matrimonio y su causa",
+        "text": "La renuncia a la esposa y su causa. De lo anterior se aclara que el matrimonio es una necesidad de la que no se puede prescindir, que nada lo impide salvo la incapacidad o la depravación, como dijo el Príncipe de los creyentes ‘Umar, que Dios esté complacido con él; que el monacato no es del islam en nada; y que rechazar el matrimonio hace perder al hombre muchos beneficios y ventajas.\nEsto bastaba para impulsar a la comunidad musulmana a trabajar por preparar sus causas y facilitar sus medios, para que gocen de él hombres y mujeres por igual. Pero ocurre lo contrario: muchas familias se han apartado de la tolerancia del islam y de la elevación de sus enseñanzas, y han complicado el matrimonio y puesto obstáculos en su camino, creando con esa complicación una crisis por la que hombres y mujeres sufren los dolores y tormentos del celibato y se ven arrastrados a relaciones frívolas y a vínculos licenciosos.\nEl fenómeno de la crisis del matrimonio no aparece en la sociedad rural como aparece en la urbana, pues la vida en el campo sigue alejada del derroche y de las causas de complicación —salvo algunas familias ricas—, mientras que la vida en la ciudad se muestra complicada en extremo. La mayor parte de las causas de esta crisis se remonta al exceso en las dotes (1) y a la multitud de gastos que agobian al marido. Esto, por un lado; y por otro, el hecho de que la mujer se exhiba y salga de forma provocativa ha arrojado la duda y la sospecha sobre su conducta y ha vuelto al hombre cauteloso al elegir a la compañera de su vida; incluso algunas personas han renunciado a casarse al no encontrar a la mujer que, a su juicio, sea apta para asumir las cargas de la vida conyugal.\nEs preciso volver a las enseñanzas del islam en lo relativo a educar a la mujer y criarla en la virtud, la castidad y el recato, y abandonar el exceso en la dote y en los gastos del marido.\n[Notas: (1) Véase el capítulo sobre el exceso en las dotes.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-ikhtiyar-zawja",
+     "title": {
+      "ar": "اختيار الزوجة",
+      "es": "La elección de la esposa"
+     },
+     "summary": {
+      "ar": "صفات الزوجة الصالحة: الدين، والخلق، والنسب الكريم، والولود الودود، والجمال، والبكارة، والتقارب بين الزوجين.",
+      "es": "Cualidades de la buena esposa: la religión, el carácter, el linaje noble, ser cariñosa y fecunda, la belleza, la virginidad y la afinidad entre los cónyuges."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الزوجة ركن الأسرة وصفة الصلاح",
+        "text": "الزوجة سكن للزوج، وحرث له، وهي شريكة حياته، وربة بيته، وأم أولاده، ومهوى فؤاده، وموضع سره ونجواه.\nوهي أهم ركن من أركان الأسرة، إذ هي المنجبة للاولاد، وعنها يرثون كثيرا من المزايا والصفات، وفي أحضانها تتكون عواطف الطفل، وتتربى ملكاته ويتلقى لغته، ويكتسب كثيرا من تقاليده وعاداته، ويتعرف دينه، ويتعود السلوك الاجتماعي.\nمن أجل هذا عني الإسلام باختيار الزوجة الصالحة، وجعلها خير متاع ينبغي التطلع إليه والحرص عليه.\nوليس الصلاح إلا المحافظة على الدين، والتمسك بالفضائل، ورعاية حق الزوج، وحماية الابناء، فهذا هو الذي ينبغي مراعاته.\nوأما ما عدا ذلك من مظاهر الدنيا، فهو ما حظره الإسلام ونهى عنه إذا كان مجردا من معاني الخير والفضل والصلاح.\nوكثيرا ما يتطلع الناس إلى المال الكثير، أو الجمال الفاتن، أو الجاه العريض، أو النسب، أو إلى ما بعد من شرف الاباء، غير ملاحظين كمال النفوس وحسن التربية. فتكون ثمرة الزواج مرة، وتنتهي بنتائج ضارة."
+       },
+       {
+        "heading": "التحذير من الزواج لغير الدين",
+        "text": "لهذا يحذر الرسول صلى الله عليه وسلم من التزوج على هذا النحو، فيقول: (إياكم وخضراء الدمن، قيل: يا رسول الله وما خضراء الدمن؟ قال: المرأة الحسناء في المنبت السوء) (١) .\nويقول: (لا تزوجوا النساء لحسنهن، فعسى حسنهن أن يرديهن، ولا تزوجوهن لاموالهن، فعسى أموالهن أن تطغيهن، ولكن تزوجوهن على الدين ولامة خرماء (٢) ذات دين أفضل) (٣)"
+       },
+       {
+        "heading": "من تزوج لغير دين",
+        "text": "ويخبر أن الذي يريد الزواج مبتغيا به غير ما يقصد منه من تكوين الأسرة ورعاية شؤونها، فانه يعامل بنقيض مقصوده، فيقول: (من تزوج امرأة لمالها لم يزده الله إلا فقرا، ومن تزوج امرأة لحسبها لم يزده إلا دناءة، ومن تزوج امرأة ليغض بها بصره، ويحصن فرجه، أو يصل رحمه، بارك الله له فيها وبارك لها فيه) . رواه ابن حبان في الضعفاء.\nوالقصد من هذا الخطر ألا يكون القصد الاول من الزواج هو هذا الاتجاه نحو هذه الغايات الدنيا، فإنها لا ترفع من شأن صاحبها ولا تسمو به، بل الواجب أن يكون الدين متوفرا أولا، فان الدين هداية العقل والضمير.\nثم تأتي بعد ذلك الصفات التي يرغب فيها الإنسان بطبعه، وتميل إليها نفسه.\nيقول الرسول صلى الله عليه وسلم: (تنكح المرأة لاربع: لمالها، ولحسبها، ولجمالها، ولدينها، فاظفر بذات الدين تربت يداك) (١) .\nرواه البخاري ومسلم."
+       },
+       {
+        "heading": "صفات المرأة الصالحة",
+        "text": "ويضع تحديدا للمرأة الصالحة، وأنها الجميلة المطيعة البارة الامينة، فيقول: (خير النساء من إذا نظرت إليها سرتك، وإذا أمرتها أطاعتك، وإذا أقسمت عليها أبرتك، وإذا غبت عنها حفظتك في نفسها ومالك) .\nرواه النسائي وغيره بسند صحيح.\nومن المزايا التي ينبغي توفرها في المرأة المخطوبة أن تكون من بيئة كريمة معروفة باعتدال المزاج، وهدوء الاعصاب، والبعد عن الانحرافات النفسية، فانها أجدر أن تكون حانية على ولدها، راعية لحق زوجها.\nخطب رسول الله صلى الله عليه وسلم (أم هانئ) فاعتذرت إليه بأنها صاحبة أولاد، فقال، (خير نساء ركبن الابل صالح نساء قريش، أحناه (٢) على ولد في صغره. وأرعاه (٣) على زوج في ذات يده) (٤) ."
+       },
+       {
+        "heading": "الأصل الكريم والولود والجمال",
+        "text": "وطبيعة الاصل الكريم أن يتفرع عنه مثله، يقول الرسول صلى الله عليه وسلم: (الناس معدن كمعادن الذهب والفضة، خيارهم في الجاهلية خيارهم في الإسلام إذا فقهوا) .\nوهل ينتج الخطي إلا وشيجة - ويغرس إلا في منابته النخل خطب رجل امرأة لا يدانيها في شرفها فأنشدت: بكى الحسب الزاكي بعين غزيرة - من الحسب المنقوص أن يجمعا معا ومن مقاصد الزواج الاولى إنجاب الأولاد، فينبغي أن تكون الزوجة منجبة، ويعرف ذلك بسلامة بدنها، وبقياسها على مثيلاتها من أخواتها وعماتها وخالاتها.\nخطب رجل امرأة عقيما لا تلد، فقال: يا رسول الله، إني خطبت امرأة ذات حسب، وجمال وانها لا تلد، فنهاه رسول الله صلى الله عليه وسلم، وقال: (تزوجوا الودود الولود، فإني مكاثر بكم الأمم يوم القيامة) .\nوالودود هي المرأة التي تتودد إلى زوجها وتتحبب إليه، وتبذل طاقاتها في مرضاته.\nوالإنسان بطبيعته يعشق الجمال ويهواه، ويشعر دائما في قراره نفسه بأنه فاقد لشئ من ذاته إذا كان الشئ الجميل بعيدا عنه.\nفإذا أحرزه واستولى عليه شعر بسكن نفسي، وارتواء عاطفي وسعادة، ولهذا لم يسقط الإسلام الجمال من حسابه عند اختيار الزوجة، ففي الحديث الصحيح: (إن الله جميل يحب الجمال) .\nوخطب المغيرة بن شعبة امرأة، فأخبر رسول الله صلى الله عليه وسلم، فقال له: (إذهب فانظروا إليها، فانه أحرى أن يؤدم بينكما) .\nأي تدوم بينكما المودة والعشرة.\nونصح الرسول رجلا خطب امرأة من الانصار وقال له: (انظر إليها فان في أعين الانصار شيئا) ."
+       },
+       {
+        "heading": "البكر والتقارب بين الزوجين",
+        "text": "وكان جابر بن عبد الله يختبئ لمن يريد التزوج بها، ليتمكن من رؤيتها، والنظر إلى ما يدعوه إلى الاقتران بها.\nوكان رسول الله صلى الله عليه وسلم يرسل بعض النسوة ليتعرفن بعض ما يخفى من العيوب، فيقول لها: (شمي فمها، شمي إبطيها، انظري إلى عرقوبيها) .\nويستحسن أن تكون الزوجة بكرا، فإن البكر ساذجة لم يسبق لها عهد بالرجال، فيكون التزويج بها أدعى إلى تقوية عقدة النكاح، ويكون حبها لزوجها ألصق بقلبها (فما الحب إلا للحبيب الاول) .\nولما تزوج جابر بن عبد الله ثيبا قال له رسول الله صلى الله عليه وسلم: (هلا بكرا تلاعبها وتلاعبك؟) ، فأخبر رسول الله صلى الله عليه وسلم بأن أباه قد ترك بنات صغارا، وهن في حاجة إلى رعاية امرأة تقوم على شؤونهن، وأن الثيب أقدر على هذه الرعاية من البكر التي لم تدرب على تدبير المنزل.\nومما ينبغي ملاحظته أن يكون ثمة تقارب بين الزوج والزوجة من حيث السن والمركز الاجتماعي، والمستوى الثقافي والاقتصادي، فإن التقارب في هذه النواحي مما يعين على دوام العشرة، وبقاء الالفة.\nوقد خطب أبو بكر وعمر رضي الله عنهما فاطمة بنت رسول الله صلى الله عليه وسلم، فقال: (إنها صغيرة) . فلما خطبها علي زوجها إياه.\nهذه بعض المعاني التي أرشد الإسلام إليها، ليتخذها مريدو الزواج نبراسا يستضيئون به، ويسيرون على هداه.\nلو أننا لاحظنا هذه المعاني عند اختيارنا للزوجة لامكن أن نجعل من بيوتنا جنة ينعم فيها الصغير، ويسعد بها الزوج، وتعد للحياة أبناء صالحين، تحيا بهم أممهم حياة طيبة كريمة.\n[الحواشي: (١) رواه الدارقطني وقال: تفرد به الواقدي وهو ضعيف والدمن ما بقي من آثار الديار ويستعمل سمادا.؛ (٢) الخرماء: المشقوقة الانف والاذن.؛ (٣) هذا الحديث رواه عبد بن حميد. وفيه عبد الرحمن بن زياد الافريقي، وهو ضعيف.؛ (١) تربت يداك: التصقت بالتراب، وهو دعاء بالفقر على من لم يكن الدين من أهدافه.؛ (٢) أحناء: أكثره شفقة، والحانية على ولدها: هي التي تقوم عليهم في حال يتمهم، فإذا تزوجت فليست بحانية.؛ (٣) أرعاه: أحفظه واصون لما له بالامانة فيه والصيانة له وترك التبذير في الإنفاق.؛ (٤) ذات اليد: المال. يقال فلان قليل ذات اليد: أي قليل المال.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La esposa, pilar de la familia, y en qué consiste su virtud",
+        "text": "La esposa es sosiego para el marido y campo de cultivo para él; es la compañera de su vida, la señora de su casa, la madre de sus hijos, el lugar adonde tiende su corazón y la depositaria de su secreto y de su confidencia. Es el pilar más importante de la familia, pues es quien da a luz a los hijos, de quien heredan muchas ventajas y cualidades, en cuyo regazo se forman los sentimientos del niño, se educan sus facultades, recibe su lengua, adquiere muchas de sus tradiciones y costumbres, conoce su religión y se habitúa a la conducta social.\nPor eso el islam se preocupó de la elección de la esposa virtuosa y la hizo el mejor disfrute al que hay que aspirar y por el que hay que esforzarse. Y la virtud no es sino la conservación de la religión, el apego a las virtudes, el cuidado del derecho del marido y la protección de los hijos: esto es lo que hay que tener en cuenta. En cuanto a lo demás de las apariencias del mundo, el islam lo impidió y lo prohibió cuando está desprovisto de significados de bien, de mérito y de virtud.\nCon frecuencia la gente aspira a mucho dinero, a una belleza deslumbrante, a una alta posición o al linaje, o a la nobleza lejana de los antepasados, sin atender a la perfección de las almas ni a la buena educación; y entonces el fruto del matrimonio es amargo y termina con resultados dañinos."
+       },
+       {
+        "heading": "La advertencia contra el matrimonio sin religión",
+        "text": "Por eso el Mensajero, la paz y las bendiciones de Dios sean con él, advierte contra casarse de ese modo y dice: «Guardaos de la verdura de los estercoleros». Se dijo: «¡Mensajero de Dios! ¿Y qué es la verdura de los estercoleros?». Dijo: «La mujer hermosa de mala cuna» (1).\nY dice: «No os caséis con las mujeres por su belleza, pues quizá su belleza las pierda; ni os caséis con ellas por su dinero, pues quizá su dinero las haga rebelarse; sino casaos con ellas por la religión; y una esclava de nariz hendida pero religiosa es mejor» (2) (3)."
+       },
+       {
+        "heading": "Quien se casa por otro motivo recibe lo contrario",
+        "text": "Y informa de que quien quiere casarse buscando otra cosa distinta de lo que se pretende —formar una familia y cuidar de sus asuntos— es tratado de modo opuesto a su intención. Dice: «Quien se case con una mujer por su dinero, Dios no le aumentará sino pobreza; quien se case con una mujer por su linaje, no le aumentará sino bajeza; y quien se case con una mujer para bajar la vista, proteger su pudor o unirse a su parentela, Dios le bendecirá en ella y la bendecirá en él». Lo relató Ibn Hibban en «ad-Du‘afa’».\nLo que se pretende con esta advertencia es que el primer propósito del matrimonio no sea esa orientación hacia estos fines inferiores, que no elevan a su dueño ni le dan nobleza, sino que lo obligado es que la religión esté presente primero, pues la religión es la guía de la razón y de la conciencia; y después vienen las cualidades que el hombre desea por naturaleza y hacia las que su alma se inclina. Dice el Mensajero, la paz y las bendiciones de Dios sean con él: «La mujer se desposa por cuatro cosas: por su dinero, por su linaje, por su belleza y por su religión; así que gana la de religión, ¡que tus manos se llenen de polvo!» (1). Lo relataron al-Bujari y Muslim."
+       },
+       {
+        "heading": "Las cualidades de la mujer virtuosa",
+        "text": "Y define a la mujer virtuosa como la hermosa, obediente, piadosa y leal, y dice: «La mejor de las mujeres es aquella que, cuando la miras, te alegra; cuando le ordenas, te obedece; cuando le juras, te cumple; y cuando te ausentas, te guarda en lo que respecta a ella misma y a tu hacienda». Lo relató an-Nasa’i y otros con una cadena sahih.\nEntre las cualidades que conviene que tenga la mujer a quien se pide en matrimonio está que sea de un entorno noble, conocido por la templanza del temperamento, la serenidad de los nervios y la lejanía de los desvíos psíquicos, pues es más digna de ser tierna con su hijo y de cuidar el derecho de su marido.\nEl Mensajero de Dios, la paz y las bendiciones de Dios sean con él, pidió la mano de Umm Hani’, y ella se excusó diciendo que tenía hijos; él dijo: «Las mejores mujeres que han montado camellos son las virtuosas de las mujeres de Quraysh: las más compasivas (2) con el hijo en su infancia y las más cuidadosas (3) con el marido en lo que tiene en la mano (4)»."
+       },
+       {
+        "heading": "El origen noble, la fecundidad y la belleza",
+        "text": "Es propio del origen noble que de él broten semejantes. Dice el Mensajero, la paz y las bendiciones de Dios sean con él: «La gente son minas como las minas del oro y la plata: los mejores de ellos en la yahiliyya son los mejores de ellos en el islam, si comprenden». Y dice un verso que «la lanza no se produce sino de su raíz, y la palmera no se planta sino en su vivero». Un hombre pidió a una mujer que no se le igualaba en nobleza y ella recitó: «Llora el linaje puro con ojo abundante, de que el linaje mermado se junte con él».\nEntre los primeros fines del matrimonio está tener hijos, por lo que conviene que la esposa sea fecunda, lo cual se conoce por la salud de su cuerpo y por comparación con sus semejantes: sus hermanas, tías paternas y maternas. Un hombre pidió la mano de una mujer estéril, y dijo: «¡Mensajero de Dios! He pedido a una mujer de linaje y belleza, pero no da a luz». El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se lo prohibió y dijo: «Casaos con la mujer cariñosa y fecunda, pues yo me enorgulleceré de vosotros ante las naciones el Día de la Resurrección». La cariñosa (wadúd) es la mujer que se muestra afectuosa y amorosa con su marido y emplea sus fuerzas en complacerle.\nEl hombre ama por naturaleza la belleza y la desea, y siente siempre en lo hondo de su alma que le falta algo de sí mismo si lo hermoso está lejos de él; cuando lo alcanza y lo posee siente sosiego anímico, saciedad afectiva y felicidad. Por eso el islam no omitió la belleza de su cuenta al elegir esposa; en el hadiz sahih: «Dios es bello y ama la belleza».\nAl-Mugira ibn Shu‘ba pidió a una mujer, y se informó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, quien le dijo: «Ve y mírala, pues es más apropiado para que haya concordia entre vosotros» —es decir, que dure entre vosotros el afecto y la convivencia—. Y el Mensajero aconsejó a un hombre que pidió a una mujer de los Ansar y le dijo: «Mírala, pues en los ojos de los Ansar hay algo»."
+       },
+       {
+        "heading": "La virgen y la afinidad entre los cónyuges",
+        "text": "Yabir ibn ‘Abd Allah se escondía para ver a la que quería desposar, para poder verla y observar lo que le animara a unirse a ella. Y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, enviaba a algunas mujeres para informarse de los defectos ocultos, y les decía: «Huele su boca, huele sus axilas, mira sus talones».\nConviene que la esposa sea virgen, pues la virgen es sencilla y no ha tenido trato con hombres; casarse con ella hace más firme el nudo del matrimonio y su amor por su marido se pega más a su corazón («el amor no es sino para el primer amado»). Cuando Yabir ibn ‘Abd Allah se casó con una viuda o divorciada, el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le dijo: «¿Por qué no una virgen con quien juegues y ella contigo?». Y le informó de que su padre había dejado hijas pequeñas, necesitadas de una mujer que cuidara de ellas, y que la no virgen es más capaz de ese cuidado que la virgen, que no se ha ejercitado en la administración de la casa.\nTambién hay que tener en cuenta que haya cercanía entre el marido y la esposa en edad, posición social y nivel cultural y económico, pues la cercanía en estos aspectos ayuda a la duración de la convivencia y a la permanencia de la armonía. Abu Bakr y ‘Umar, que Dios esté complacido con ambos, pidieron a Fátima, hija del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y él dijo: «Es pequeña»; y cuando ‘Ali la pidió, se la dio en matrimonio.\nEstas son algunas de las ideas hacia las que el islam guió, para que las tomen como faro quienes quieran casarse y caminen por su guía. Si las tuviéramos en cuenta al elegir esposa, podríamos hacer de nuestros hogares un jardín en que goce el pequeño, sea feliz el marido y se preparen para la vida hijos virtuosos con los que sus naciones vivan una vida buena y digna.\n[Notas: (1) Lo relató ad-Daraqutni y dijo: «Lo transmitió solo al-Waqidi, que es débil». Ad-dimán: lo que queda de los vestigios de las moradas y se usa como abono. (2) al-jarmá’: la de nariz y oreja hendidas. (3) Este hadiz lo relató ‘Abd ibn Humayd; en su cadena está ‘Abd ar-Rahman ibn Ziyad al-Ifriqi, que es débil. (1) Tarribat yadák: «se te peguen las manos al polvo»; es una súplica de pobreza contra quien no tenga la religión entre sus metas. (2) ahná’: la más compasiva; la que cuida de sus hijos cuando son huérfanos: si se vuelve a casar, ya no es la que cuida. (3) ará‘áhu: la que más guarda y más preserva su hacienda con lealtad, evitando derrochar en el gasto. (4) dhát al-yad: la hacienda. Se dice «fulano es escaso de dhát al-yad», es decir, escaso de bienes.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-ikhtiyar-zawj",
+     "title": {
+      "ar": "اختيار الزوج",
+      "es": "La elección del esposo"
+     },
+     "summary": {
+      "ar": "واجب الولي في اختيار الزوج: الدين والخلق، والتحذير من تزويج الفاسق.",
+      "es": "El deber del tutor al elegir esposo para su protegida: religión y buen carácter, y la advertencia contra casarla con un depravado."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "اختيار الولي للزوج",
+        "text": "وعلى الولي أن يختار لكريمته، فلا يزوجها إلا لمن له دين وخلق وشرف وحسن سمت، فان عاشرها عاشرها بمعروف، وإن سرحها سرحها بإحسان.\nقال الامام الغزالي في الاحياء: والاحتياط في حقها أهم، لانها رقيقة بالنكاح لا مخلص لها، والزوج قادر على الطلاق بكل حال.\nومهما زوج ابنته ظالما أو فاسقا أو مبتدعا أو شارب خمر، فقد جنى على دينه وتعرض لسخط الله لما قطع من الرحم وسوء الاختيار.\nقال رجل للحسن بن علي: إن لي بنتا، فمن ترى أن أزوجها له؟ قال: زوجها لمن يتقي الله، فان أحبها أكرمها، وإن أبغضها لم يظلمها.\nوقالت عائشة: النكاح رق، فلينظر أحدكم أين يضع كريمته.\nوقال صلى الله عليه وسلم: (من زوج كريمته من فاسق فقد قطع رحمها) .\nرواه ابن حبان في الضعفاء من حديث أنس، ورواه في الثقات من قول الشعبي باسناد صحيح.\nقال ابن تيمية: ومن كان مصرا على الفسوق لا ينبغي أن يزوج."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Lo que debe hacer el tutor al elegir esposo",
+        "text": "Corresponde al tutor elegir para su protegida y no casarla sino con quien tenga religión, buen carácter, honor y buen porte: si convive con ella, que lo haga con bondad; y si la despide, que la despida con generosidad.\nDijo el imam al-Gazali en «al-Ihya’»: la precaución respecto a ella es más importante, porque con el matrimonio queda como esclavizada sin escapatoria, y el marido puede repudiar en cualquier caso. Y siempre que alguien case a su hija con un opresor, un depravado, un innovador o un bebedor de vino, habrá perjudicado su religión y se expone a la ira de Dios por haber cortado los lazos de parentesco y haber elegido mal.\nUn hombre dijo a al-Hasan ibn ‘Ali: «Tengo una hija; ¿con quién crees que debo casarla?». Dijo: «Cásala con quien tema a Dios: si la ama, la honrará, y si la aborrece, no la tratará con injusticia».\nDijo ‘A’isha: «El matrimonio es una servidumbre; que cada uno de vosotros mire dónde pone a su protegida». Y dijo, la paz y las bendiciones de Dios sean con él: «Quien case a su protegida con un depravado, ha cortado sus lazos de parentesco». Lo relató Ibn Hibban en «ad-Du‘afa’» de un hadiz de Anas, y lo relató en «ath-Thiqat» como dicho de ash-Sha‘bi con una cadena sahih.\nDijo Ibn Taymiyya: quien persista en la depravación no debe ser casado."
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-khitba-ahkam",
+     "title": {
+      "ar": "الخطبة: معناها ومن تباح خطبتها وخطبة المعتدة",
+      "es": "La petición de mano: su sentido, a quién se puede pedir y la petición de la mujer en período de espera"
+     },
+     "summary": {
+      "ar": "تعريف الخطبة، وشرطا من تباح خطبتها، وحكم خطبة المعتدة (رجعية، بائن، وفاة)، والتصريح والتعريض، وخلاف العلماء في العقد في العدة.",
+      "es": "Definición de la khitba, las dos condiciones de la mujer a la que se puede pedir, el juicio de pedir a la mujer en ‘idda (revocable, definitiva, viudez), la petición explícita y la alusiva, y la discrepancia sobre el contrato celebrado durante la ‘idda."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "معنى الخطبة",
+        "text": "الخطبة: فعلة كقعدة وجلسة، يقال: خطب المرأة يخطبها خطبا وخطبة، أي طلبها للزواج بالوسيلة المعروفة بين الناس، ورجل خطاب: كثير التصرف في الخطبة، والخطيب، والخاطب، والخطب، الذي يخطب المرأة، وهي خطبه وخطبته.\nوخطب يخطب، قال كلاما يعظ به، أو يمدح غيره ونحو ذلك.\nوالخطبة من مقدمات الزواج.\nوقد شرعها الله قبل الارتباط بعقد الزوجية ليعرف كل من الزوجين صاحبه، ويكون الاقدام على الزواج على هدى وبصيرة."
+       },
+       {
+        "heading": "من تباح خطبتها",
+        "text": "من تباح خطبتها:\nلا تباح خطبة امرأة إلا إذا توافر فيها شرطان: (الاول) أن تكون خالية من الموانع الشرعية التي تمنع زواجه منها في الحال.\n(الثاني) ألا يسبقه غيره إليها بخطبة شرعية.\nفإن كانت ثمة موانع شرعية، كأن تكون محرمة عليه بسبب من أسباب التحريم المؤبدة أو المؤقتة، أو كان غيره سبقه بخطبتها، فلا يباح له خطبتها."
+       },
+       {
+        "heading": "خطبة المعتدة",
+        "text": "خطبة معتدة الغير: تحرم خطبة المعتدة.\nسواء أكانت عدتها عدة وفاة أم عدة طلاق، وسواء أكان الطلاق طلاقا رجعيا أم بائنا.\nفإن كانت معتدة من طلاق رجعي حرمت خطبتها، لانها لم تخرج عن عصمة زوجها.\nوله مراجعتها في أي وقت شاء.\nوإن كانت معتدة من طلاق بائن حرمت خطبتها بطريق التصريح، إذ حق الزوج لا يزال متعلقا بها، وله حق إعادتها بعقد جديد.\nففي تقدم رجل آخر لخطبتها اعتداء عليه.\nواختلف العلماء في التعريض بخطبتها، والصحيح جوازه.\nوإن كانت معتدة من وفاة فانه يجوز التعريض لخطبتها أثناء العدة دون التصريح، لان صلة الزوجيد قد انقطعت بالوفاة، فلم يبق للزوج حتى يتعلق بزوجته التي مات عنها.\nوإنما حرمت خطبتها بطريق التصريح، رعاية لحزن الزوجة وإحدادها من جانب، ومحافظة على شعور أهل الميت وورثته من جانب آخر.\nيقول الله تعالى: ﴿وَلَا جُنَاحَ عَلَيۡكُمۡ فِيمَا عَرَّضۡتُم بِهِۦ مِنۡ خِطۡبَةِ ٱلنِّسَآءِ أَوۡ أَكۡنَنتُمۡ فِيٓ أَنفُسِكُمۡۚ عَلِمَ ٱللَّهُ أَنَّكُمۡ سَتَذۡكُرُونَهُنَّ وَلَٰكِن لَّا تُوَاعِدُوهُنَّ سِرًّا إِلَّآ أَن تَقُولُواْ قَوۡلٗا مَّعۡرُوفٗاۚ وَلَا تَعۡزِمُواْ عُقۡدَةَ ٱلنِّكَاحِ حَتَّىٰ يَبۡلُغَ ٱلۡكِتَٰبُ أَجَلَهُۥۚ وَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ يَعۡلَمُ مَا فِيٓ أَنفُسِكُمۡ فَٱحۡذَرُوهُ﴾ [البقرة: 235].\nوالمراد بالنساء، المعتدات لوفاة أزواجهن، لان الكلام في هذا السياق.\nومعنى التعريض أن يذكر المتكلم شيئا يدل به علي شئ لم يذكره.\nمثل أن يقول: (إني أريد التزوج) و (لوددت أن ييسر الله لي امرأة صالحة) ، أو يقول: (إن الله لسائق لك خيرا) .\nوالهدية إلى المعتدة جائزة، وهي من التعريض.\nوجائز أن يمدح نفسه، ويذكر مآثره على وجه التعريض بالزواج وقد فعله أبو جعفر محمد بن علي بن حسين.\nقالت سكينة بنت حنظلة: استأذن علي بن محمد علي ولم تنقض عدتي من مهلك (١) زوجي. فقال: قد عرفت قرابتي من رسول الله صلى الله عليه وسلم، وقرابتي من علي، وموضعي في العرب.\nقلت: غفر الله لك يا أبا جعفر، إنك رجل يؤخذ عنك، تخطبني في عدتي؟ قال: إنما أخبرتك بقرابتي من رسول الله صلى الله عليه وسلم ومن علي.\nوقد دخل رسول الله صلى الله عليه وسلم على أم سلمة وهي متأيمة (٢) من أبي سلمة، فقال: (لقد علمت أني رسول الله وخيرته، وموضعي في قومي) . وكانت تلك خطبة. رواه الدارقطني (٣) .\nوخلاصة الاراء أن التصريح بالخطبة حرام لجميع المعتدات، والتعريض مباح للبائن وللمعتدة من الوفاة، وحرام في المعتدة من طلاق رجعي.\nوإذا صرح بالخطبة في العدة ولكن لم يعقد عليها إلا بعد انقضاء عدتها فقد اختلف العلماء في ذلك.\nقال مالك: يفارقها، دخل بها أم لم يدخل.\nوقال الشافعي: صح العقد وان ارتكب النهي الصريح المذكور لاختلاف الجهة.\nواتفقوا على أنه يفرق بينهما لو وقع العقد في العدة ودخل بها.\nوهل تحل له بعد أم لا؟ قال مالك، والليث، والاوزاعي: لا يحل له زواجها بعد.\nوقال جمهور العلماء: بل يحل له إذا انقضت العدة أن يتزوجها إذا شاء.\n[الحواشي: (١) مهلك: أي هلاك.؛ (٢) متأيمة: أي انها أيم.؛ (٣) الحديث المنقطع، لان محمد بن علي الباقر لم يدرك النبي صلى الله عليه وسلم.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "El sentido de la khitba",
+        "text": "La khitba: es una forma «fi‘la» como «qa‘da» y «jilsa»; se dice «jataba al-mar’a yajtubuha jatban wa-jitba», es decir, la pidió en matrimonio por el medio conocido entre la gente; «rayul jattáb»: el muy dado a pedir en matrimonio; y «al-jatíb», «al-játib» y «al-jatb»: el que pide a una mujer, y ella es su «jitba» o «jitbatuhu». También «jataba yajtubu»: pronunció un discurso con el que exhorta o elogia a otro, y similares.\nLa khitba es de los preliminares del matrimonio. Dios la legisló antes de la vinculación por el contrato matrimonial para que cada cónyuge conozca al otro y se emprenda el matrimonio con guía y clarividencia."
+       },
+       {
+        "heading": "A quién se puede pedir en matrimonio",
+        "text": "A quién se puede pedir: no se puede pedir a una mujer sino cuando se dan en ella dos condiciones: (primera) que esté libre de impedimentos legales que prohíban casarse con ella en el momento; (segunda) que no le haya precedido otro con una petición legítima. Si hay impedimentos legales, como que le esté prohibida por alguna causa de prohibición perpetua o temporal, o que otro se le haya adelantado en pedirla, no le es lícito pedirla."
+       },
+       {
+        "heading": "La petición de la mujer en período de espera",
+        "text": "La petición de la mujer en ‘idda de otro: está prohibido pedir a la mujer en ‘idda, ya sea su ‘idda por viudez o por divorcio, y ya sea el divorcio revocable o definitivo.\nSi está en ‘idda por un divorcio revocable, su petición está prohibida, pues no ha salido de la tutela conyugal de su marido, que puede retomarla cuando quiera. Si está en ‘idda por un divorcio definitivo, su petición explícita está prohibida, pues el derecho del marido sigue vinculado a ella y puede volver a casarse con ella con un nuevo contrato; que se adelante otro hombre a pedirla es una agresión contra él. Los sabios discreparon sobre la alusión en su petición, y lo correcto es que es lícita.\nY si está en ‘idda por viudez, es lícita la alusión a su petición durante la ‘idda, sin la petición explícita, pues el vínculo conyugal se ha cortado con la muerte y ya no queda al marido derecho vinculado a la esposa de la que murió; solo se prohíbe pedirla de forma explícita por respeto al duelo y a la abstención de adornos de la esposa, por un lado, y por cuidar los sentimientos de la familia del difunto y de sus herederos, por otro. Dice Dios, el Altísimo: «No incurren en falta si les insinúan a esas mujeres la intención de casarse con ellas o si callan sus intenciones; Dios sabe lo que piensan de ellas. No concierten con ellas acuerdos secretos de matrimonio, sino que háblenles con respeto. Pero no contraigan matrimonio hasta que se cumpla el plazo de espera. Sepan que Dios conoce lo que hay en sus corazones, así que tengan cuidado.» (2:235)\nSe refiere a las mujeres en ‘idda por la muerte de sus maridos, pues el discurso va en ese contexto. El sentido de la alusión es que el hablante mencione algo que indica otra cosa que no menciona, como decir: «Quiero casarme» y «Me gustaría que Dios me facilitara una mujer virtuosa», o decir: «Dios te trae un bien». El regalo a la mujer en ‘idda es lícito y es una alusión. También es lícito elogiarse y mencionar los propios méritos a modo de alusión al matrimonio, y lo hizo Abu Ya‘far Muhammad ibn ‘Ali ibn al-Husayn. Dijo Sukayna bint Hanzala: Muhammad ibn ‘Ali pidió permiso para visitarme, sin haber terminado mi ‘idda por la muerte de mi marido (1), y dijo: «Has conocido mi parentesco con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, mi parentesco con ‘Ali y mi lugar entre los árabes». Dije: «Que Dios te perdone, Abu Ya‘far, eres un hombre del que se toma ejemplo, ¿me pides en mi ‘idda?». Dijo: «Solo te he informado de mi parentesco con el Mensajero de Dios y con ‘Ali».\nY el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, entró donde Umm Salama, que se había quedado sin esposo (2) por Abu Salama, y dijo: «Has sabido que yo soy el Mensajero de Dios y su elegido, y mi lugar entre mi gente». Y esa fue una petición. Lo relató ad-Daraqutni (3).\nEl resumen de las opiniones es que la petición explícita es ilícita para todas las mujeres en ‘idda; la alusión es lícita para la divorciada definitiva y la viuda, e ilícita para la que está en ‘idda por divorcio revocable.\nSi se hizo la petición explícita durante la ‘idda pero no se celebró el contrato con ella sino tras terminar su ‘idda, los sabios discreparon. Dijo Malik: se les separa, haya consumado o no.\nDijo ash-Shafi‘i: el contrato es válido aunque se haya incurrido en la prohibición explícita mencionada, por diferencia del aspecto. Y coinciden en que se les separa si el contrato se celebró en la ‘idda y hubo consumación. ¿Le es lícita después o no? Dijeron Malik, al-Layz y al-Awza‘i: no le es lícito casarse con ella después. Y dijo la mayoría de los sabios: sí le es lícito, cuando termine la ‘idda, casarse con ella si quiere.\n[Notas: (1) mahlak: es decir, hálak (la muerte). (2) mutayyima: es decir, que es ayyim (viuda o sin marido). (3) Hadiz interrumpido, pues Muhammad al-Baqir no alcanzó al Profeta, la paz y las bendiciones de Dios sean con él.]"
+       }
+      ]
+     }
     }
    ]
   }
