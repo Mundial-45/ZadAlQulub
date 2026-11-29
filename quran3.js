@@ -77,11 +77,12 @@
       '#quran3View .q3-hl{position:absolute;left:0;width:100%;top:0;height:100%;z-index:1;pointer-events:none;animation:q3glow 2.2s ease-in-out forwards}#quran3View .q3-hr{position:absolute;border-radius:.4rem;background:rgba(255,214,90,.40);box-shadow:0 0 .45rem .08rem rgba(255,214,90,.45)}@keyframes q3glow{0%{opacity:0}18%{opacity:1}60%{opacity:1}100%{opacity:0}}' +
       '#quran3View .q3-box{background:var(--q3bg,#faf0d6)}#quran3View .q3-box img,#quran3View .q3-box::before{mix-blend-mode:multiply}#q3BgPop{position:fixed;right:4.6rem;top:50%;transform:translateY(-50%);z-index:70;background:#fff8e6;border:1px solid #d9b977;border-radius:.9rem;padding:.6rem .7rem;box-shadow:0 4px 16px rgba(0,0,0,.3);display:none;flex-direction:column;gap:.45rem;direction:ltr}#q3BgPop.open{display:flex}#q3BgPop button{display:flex;align-items:center;gap:.55rem;background:transparent;border:0;font-size:.85rem;color:#5b3a12;padding:.1rem .2rem;cursor:pointer;text-align:left}#q3BgPop i{display:inline-block;width:1.7rem;height:1.7rem;border-radius:50%;border:2px solid #c9a35a}#q3BgPop button.on i{border-color:#1f7a8c;box-shadow:0 0 0 2px #1f7a8c}#quran3View .q3-cad,#quran3View .q3-hd,#quran3View .q3-num{display:none!important}' +
       '#quran3View .q3-night .q3-box{background:transparent}#quran3View .q3-night .q3-box img,#quran3View .q3-night .q3-box::before{mix-blend-mode:normal}' +
+      '#quran3View .q3-pn{position:absolute;left:50%;bottom:.5%;transform:translateX(-50%);z-index:2;pointer-events:none;background:#fffaf0;border:1px solid #6b4a1f;border-radius:.3em;padding:.05em .7em;font:700 3.6cqw/1.35 Georgia,"Times New Roman",serif;color:#2b1d0e}#quran3View .q3-night .q3-pn{background:#222;color:#e7dcc3;border-color:#8a6d2f}' +
       '#quran3View .q3-box{container-type:inline-size;position:relative}#quran3View .q3-hdr{position:absolute;left:0;right:0;top:0;height:4.5%;z-index:2;pointer-events:none;direction:rtl;font-family:"Amiri Quran","Amiri",serif;color:#2b1d0e;font-size:4.1cqw;line-height:1;white-space:nowrap}#quran3View .q3-hdr span{position:absolute;top:50%;transform:translateY(-62%);-webkit-text-stroke:.3px currentColor}#quran3View .q3-hdr-r{right:1.5%;width:17.5%;text-align:center}#quran3View .q3-hdr-r.long{font-size:3.3cqw}#quran3View .q3-hdr-l{left:0;width:25.5%;text-align:center}#quran3View .q3-night .q3-hdr{color:#e7dcc3}' +
 
       '#quran3View .q3-night img,#quran3View .q3-night .q3-box::before{filter:invert(1) hue-rotate(180deg) brightness(.9)}' +
       '#quran3View .q3-box::before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:var(--fr,none) 0 0/100% 100% no-repeat}' +
-      '#quran3View .q3-box{position:relative;width:100%;padding-bottom:146.83%}' +
+      '#quran3View .q3-box{position:relative;width:100%;padding-bottom:149.4%}' +
       '#quran3View .q3-box img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}' +
       '#quran3View .q3-cad{height:.55rem;background-size:100% 100%;background-repeat:no-repeat}' +
       '#quran3View .q3-cad1{background-image:url(quran_pages/q3_cadre1.jpg)}#quran3View .q3-cad2{background-image:url(quran_pages/q3_cadre2.jpg)}' +
@@ -401,6 +402,7 @@
   var KEEP_BEHIND = 3, KEEP_AHEAD = 6, PREFETCH = 10, programmatic = 0;
   function buildPages() {
     var pg = $('q3Pages'); if (!pg || pg.firstChild) return;
+    remapStatic();
     var frag = document.createDocumentFragment();
     for (var i = 1; i <= TOTAL; i++) {
       var d = mk('div', 'q3-pg');
@@ -408,7 +410,7 @@
       d.appendChild(mk('div', 'q3-cad q3-cad1'));
       d.appendChild(mk('div', 'q3-hd'));
       d.appendChild(mk('div', 'q3-cad q3-cad2'));
-      d.appendChild(mk('div', 'q3-box'));
+      var bxx = mk('div', 'q3-box'); if (isNew(i)) bxx.appendChild(mk('span', 'q3-pn', String(i))); d.appendChild(bxx);
       d.appendChild(mk('div', 'q3-num', String(i)));
       frag.appendChild(d);
     }
@@ -470,7 +472,7 @@
     for (i = 8; i <= DOTS.length; i += 8) { if (DOTS[i - 1] <= k) h = i / 8 + 1; else break; }
     for (i = 0; i < SURA_KEYS.length; i++) { if (SURA_KEYS[i] <= k) si = i; else break; }
     var su = Q3S[si]; if (!su) return;
-    var es = isEs(), t1 = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr, t2 = es ? 'Hizb ' + h : 'الحزب ' + arNum(h);
+    var es = isEs(), t1 = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr, t2 = es ? 'Hizb ' + h : 'الحزب ' + h;
     if ($('q3InfoS').textContent !== t1) $('q3InfoS').textContent = t1;
     if ($('q3InfoH').textContent !== t2) $('q3InfoH').textContent = t2;
     ib.classList.toggle('hid', cur < 1 || !!(ib.dataset.off === '1'));
@@ -498,13 +500,13 @@
       if (d.querySelector('img')) return;
       var img = document.createElement('img'); img.alt = ''; img.decoding = 'async';
       if (k < 2) img.fetchPriority = 'high';
-      img.src = pageSrc(n); d.style.setProperty('--fr', n > 2 ? 'url(quran_pages3/frame' + (n % 2) + '.avif)' : 'none'); d.appendChild(img);
+      img.src = pageSrc(n); d.style.setProperty('--fr', n > 2 && !isNew(n) ? 'url(quran_pages3/frame' + (n % 2) + '.avif)' : 'none'); img.style.objectFit = n <= 2 ? 'contain' : 'fill'; d.appendChild(img);
     });
     prefetch();
   }
   // Precarga en segundo plano de las páginas siguientes (y alguna anterior): quedan en la caché y aparecen al instante.
   var pre = {}, preTimer = 0;
-  function pageSrc(n) { return n <= 2 ? 'quran_pages3/page' + n + '.jpg' : 'quran_pages3/L' + n + '.avif'; }
+  function pageSrc(n) { return n <= 2 ? 'quran_pages3/page' + n + '.jpg' : isNew(n) ? 'quran_pages3/P' + n + '.avif' : 'quran_pages3/L' + n + '.avif'; }
   function prefetch() {
     clearTimeout(preTimer);
     preTimer = setTimeout(function () {
@@ -513,7 +515,7 @@
       list.push(cur - KEEP_BEHIND - 1, cur - KEEP_BEHIND - 2);
       list.forEach(function (n) {
         if (n < 1 || n > TOTAL || pre[n]) return;
-        pre[n] = 1; var im = new Image(); im.decoding = 'async'; im.src = pageSrc(n); if (n > 2) { var fi = new Image(); fi.src = 'quran_pages3/frame' + (n % 2) + '.avif'; }
+        pre[n] = 1; var im = new Image(); im.decoding = 'async'; im.src = pageSrc(n); if (n > 2 && !isNew(n)) { var fi = new Image(); fi.src = 'quran_pages3/frame' + (n % 2) + '.avif'; }
       });
     }, 400);
   }
@@ -628,7 +630,7 @@
     if (!ayasLoading) {
       ayasLoading = true;
       var sc = document.createElement('script'); sc.src = 'quran3_ayas.js';
-      sc.onload = function () { renderResults(); };
+      sc.onload = function () { try { remapAyas(); } catch (e) {} renderResults(); };
       sc.onerror = function () { ayasLoading = false; };
       document.head.appendChild(sc);
     }
@@ -676,7 +678,27 @@
   var SURA_START = [469,470,678,795,561,557,862,614,264,619,919,797,678,617,497,554,561,681,733,566,268,-1,327,329,739,388,562,910,-1,210,268,914,682,-1,-1,445,620,385,680,739,323,860,737,915,746,388,856,-1,443,-1,851,743,331,917,680,789,-1,385,796,-1,675,384,674,-1,-1,-1,851,327,678,739,616,383,328,852,848,267,272,849,442,914,204,-1,795,325,271,209,745,507,393,554,386,-1,736,326,682,203,854,328,204,619,203,673,-1,377,793,204,506,862,208,520,812,205,452,750];
   var posIdx = null;
   // Geometría (‰ de la imagen) de la zona de texto: las 2 primeras páginas llevan marco decorativo y letra más pequeña.
-  function pcfg(pg) { return pg <= 2 ? { L: 324, R: 723, TOP: 434, BOT: 667, LH: 39, MK: 32, W: 82 } : { L: 81, R: 919, TOP: 89, BOT: 913, LH: 59, MK: 39, W: 88 }; }
+  // Páginas nuevas (imágenes recortadas al marco, 583x871): coordenadas antiguas -> nuevas (texto: x 135..615, líneas cada 51,5 px desde y=150,25).
+  var NEWMAX = 102;
+  function isNew(p) { return p >= 3 && p <= NEWMAX; }
+  var NW = { L: 87.5, R: 910.8, TOP: 56.5, BOT: 943.4 };
+  function mapY(y) { return NW.TOP + (y - 89) / 824 * (NW.BOT - NW.TOP); }
+  function mapX(x) { return NW.L + (x - 81) / 838 * (NW.R - NW.L); }
+  function remapKey(v, p) { return isNew(p) ? p * 1000 + Math.max(0, Math.round(mapY(v % 1000))) : v; }
+  var remapped = false;
+  function remapStatic() {
+    if (remapped) return; remapped = true;
+    var i;
+    for (i = 0; i < DOTS.length; i++) DOTS[i] = remapKey(DOTS[i], Math.floor(DOTS[i] / 1000));
+    for (i = 0; i < SAJDA.length; i++) SAJDA[i] = remapKey(SAJDA[i], Math.floor(SAJDA[i] / 1000));
+    for (i = 0; i < SURA_START.length; i++) if (SURA_START[i] >= 0 && isNew(Q3_SP[i])) SURA_START[i] = Math.round(mapY(SURA_START[i]));
+  }
+  var ayasRemapped = false;
+  function remapAyas() {
+    if (ayasRemapped || !window.Q3_AYAS) return; ayasRemapped = true;
+    window.Q3_AYAS.forEach(function (su) { for (var i = 0; i < su.length; i++) { var v = su[i], p = Math.floor(v / 1000000); if (isNew(p)) su[i] = p * 1000000 + Math.round(mapY(Math.floor(v / 1000) % 1000)) * 1000 + Math.round(mapX(v % 1000)); } });
+  }
+  function pcfg(pg) { return isNew(pg) ? { L: NW.L, R: NW.R, TOP: NW.TOP, BOT: NW.BOT, LH: 63.5, MK: 38.3, W: 86.4 } : pg <= 2 ? { L: 324, R: 723, TOP: 434, BOT: 667, LH: 39, MK: 32, W: 82 } : { L: 81, R: 919, TOP: 89, BOT: 913, LH: 59, MK: 39, W: 88 }; }
   function glow(bx, pos) {
     if (!window.Q3_AYAS) return;
     var old = document.querySelectorAll('#q3Pages .q3-hl'), i;
