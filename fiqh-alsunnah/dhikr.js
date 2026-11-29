@@ -332,6 +332,201 @@ window.FiqhBooks.dhikr = {
        }
       ]
      }
+    },
+    {
+     "id": "dhikr-adhkar-nawm-ruya",
+     "title": {
+      "ar": "أذكار النوم والانتباه والفزع والرؤيا",
+      "es": "Adhkar del sueño, del despertar, del sobresalto y de los sueños"
+     },
+     "summary": {
+      "ar": "ما يقال عند النوم، ودعاء الانتباه، والذكر عند الفزع والأرق والوحشة، وما يقوله من رأى في منامه ما يكره.",
+      "es": "Lo que se dice al dormir, la súplica al despertar, el dhikr ante el sobresalto, el insomnio y la desolación, y lo que hace quien ve en sueños algo que le desagrada."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "أذكار النوم",
+        "text": "أذكار النوم ١ - روى البخاري عن حذيفة وأبي ذر رضي الله عنهما، قالا: كان النبي صلى الله عليه وسلم إذا أوى إلى فراشه قال: \" باسمك اللهم أحياء وأموت \" وإذا استيقظ قال: \" الحمدلله الذي أحيانا بعد ما أماتنا وإليه النشور \" . وكان من هديه أن يضع يده اليمنى تحت خده ويقول: \" اللهم قني عذابك يوم تبعث عبادك \" ثلاثا، ويقول: \" اللهم رب السموات ورب الارض ورب العرش العظيم، ربنا ورب كل شئ، فالق الحب والنوى، منزل التوراة والانجيل والقرآن، أعوذ بك من شر كل ذي شر أنت آخذ بناصيته، أنت الاول فليس قبلك شئ، وأنت الاخر فليس بعدك شئ، وأنت الظاهر فليس فوقك شئ، وأنت الباطن فليس دونك شئ، اقض عنا الدين وأغننا من الفقر \" . وكان يقول: \" الحمدلله الذي أطعمنا وسقانا وكفانا، وآوانا، فكم ممن لا كافي ولا مؤوي \". وكان إذا أوى إلى فراشه كل ليلة جمع كفيه ثم نفث [النفث: نفخ لطيف بلا ريق.] فيهما فقرأ فيهما: \" قل هو الله أحد \" و \" قل أعوذ برب الفلق \" و \" قل أعوذ برب الناس \" ثم مسح بهما ما استطاع من جسده، يبدأ بهما على رأسه ووجهه، وما أقبل من جسده، يفعل ذلك ثلاث مرات. وأمر أن يقول المضطجع: باسمك ربي وضعت جنبي، وبك أرفعه، إن أمسكت نفسي فارحمها، وإن أرسلتها فاحفظها بما تحفظ به عبادك الصالحين.\nوقال لفاطمة: \" سبحي الله ثلاثا وثلاثين، واحمديه ثلاثا وثلاثين، وكبريه أربعا وثلاثين. وأوصى بقراءة الدعاء المتقدم ذكره: \" اللهم فاطر السموات والارض ... ألخ، \" كما أوصى بقراءة آية الكرسي، وأخبر بأن من يقرأها لا يزال عليه من الله حافظ.\nوقال للبراء: \" إذا أتيت مضجعك فتوضأ وضوءك للصلاة ثم اضطجع على شقك الايمن، وقل: اللهم أسلمت نفسي إليك ووجهت وجهي إليك، وفوضت أمري إليك، وألجأت ظهري إليك رغبة ورهبة إليك. لا ملجأ ولا منجا منك إلا إليك، آمنت بكتابك الذي أنزلت ونبيك الذي أرسلت ثم قال:\nفإن مت، مت على الفطرة، واجعلهن آخر ما تقول \" [ذكرنا الاحاديث المتقدمة بدون تخريج اختصارا، وكلها صحيحة.]"
+       },
+       {
+        "heading": "دعاء الانتباه من النوم",
+        "text": "دعاء الانتباه من النوم أمر رسول الله صلى الله عليه وسلم المستيقظ من نومه أن يقول: \" الحمد لله الذي رد علي روحي. وعافاني في جسدي، وأذن لي بذكره \" . وكان إذا استيقظ قال: \" لا إله إلا أنت سبحانك، اللهم أستغفرك لذنبي، وأسألك رحمتك، اللهم زدني علما، ولا تزغ قلبي بعد إذ هديتني، وهب لي من لدنك رحمة إنك أنت الوهاب."
+       },
+       {
+        "heading": "الذكر عند التعار من الليل",
+        "text": "وصح أنه قال: \" من تعار [\" التعار \" السهر والتقلب على الفراش ليلا مع كلام. اهـ قاموس والمراد: من استيقظ بالليل ولا يستطيع العود إلى النوم.] من الليل فقال: لا إله إلا الله وحده لا شريك له، له الملك، وله الحمد وهو على كل شئ قدير، الحمد لله، وسبحان الله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله، ثم قال: اللهم اغفر لي، أو دعا. استجيب له، فإن توضأ وصلى قبلت صلاته. \""
+       },
+       {
+        "heading": "الذكر عند الفزع والأرق والوحشة",
+        "text": "الذكر عند الفزع والارق والوحشة عن عمر بن شعيب عن أبيه عن جده، أن رسول الله صلى الله عليه وسلم قال: \" إذا فزع أحدكم في النوم فليقل: أعوذ بكلمات الله التامات من غضبه وعقابه وشر عباده، ومن همزات الشياطين، وأن يحضرون، فإنها لن تضره. \" قال: وكان ابن عمر يعلمها من بلغ من ولده، ومن لم يبلغ منهم كتبها في صك وعلقها في عنقه. وإسناده حسن. عن خالد بن الوليد رضي الله عنه: أنه أصابه أرق فقال رسول الله صلى الله عليه وسلم: \" ألا أعلمك كلمات إذا قلتهن نمت، قل: اللهم رب السموات السبع وما أظلت ورب الارضين وما أقلت. ورب الشياطين وما أضلت، كن لي جارا من شر خلقك كلهم جميعا. أن يفرط علي أحد منهم أو أن يبغي علي عز جارك، وجل ثناؤك، ولا إله غيرك \" . أو \" لا إله إلا أنت. \" رواه الطبراني في الكبير والاوسط، وإسناده جيد. إلا أن عبد الرحمن ابن سابط لم يسمع من خالد، ذكره الحافظ المنذري. روى الطبراني وابن السني عن البراء بن عازب: أن رجلا اشتكى إلى رسول الله صلى الله عليه وسلم الوحشة فقال: \" قل: سبحان الله الملك القدوس رب الملائكة والروح، جللت السموات والارض بالعزة والجبروت \" فقالها الرجل، فأذهب الله عنه الوحشة."
+       },
+       {
+        "heading": "ما يقوله ويفعله من رأى في منامه ما يكره",
+        "text": "ما يقوله ويفعله من رأى في منامه ما يكره ١ - عن جابر رضي الله عنه عن رسول الله أنه قال: \" إذا رأى أحدكم الرؤيا يكرهها فليبصق عن يساره ثلاثا، وليستعذ بالله من الشيطان الرجيم، وليتحول عن جنبه الذي كان عليه. \" رواه مسلم وأبو داود والنسائي وابن ماجه.\n٢ - وعن أبي سعيد الخدري أنه سمع النبي صلى الله عليه وسلم يقول: \" إذا رأى أحدكم الرؤيا يحبها فإنما هي من الله، فليحمد الله عليها، وليحدث بما رأى، وإذا رأى غير ذلك مما يكره فإنما هي من الشيطان، فليستعذ بالله من شرها ولا يذكرها لاحد فإنها لا تضره. \" رواه الترمذي وقال: حديث حسن صحيح."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Adhkar al irse a dormir",
+        "text": "1. Al-Bujari relató de Hudhayfa y Abu Dharr, que Dios esté complacido con ambos, que dijeron: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando se acogía a su lecho decía: “Bismika Llahumma ahya wa amut” (En Tu nombre, ¡oh, Dios!, vivo y muero); y cuando despertaba decía: “Al-hamdu li-Llahi lladhi ahyana ba‘da ma amatana wa ilayhi n-nushur” (Alabado sea Dios, que nos dio la vida tras habernos hecho morir; y a Él es la resurrección)».\nY era su costumbre poner la mano derecha bajo la mejilla y decir tres veces: «¡Oh, Dios! Presérvame de Tu castigo el día que resucites a Tus siervos». Y decía: «¡Oh, Dios! Señor de los cielos, Señor de la tierra y Señor del Trono grandioso, Señor nuestro y de toda cosa, Que hiendes el grano y el hueso del dátil, Que has hecho descender la Torá, el Evangelio y el Corán; me refugio en Ti del mal de todo ser malo que Tú tienes asido por el copete. Tú eres el Primero y nada hay antes de Ti; Tú eres el Último y nada hay después de Ti; Tú eres el Manifiesto y nada hay por encima de Ti; Tú eres el Oculto y nada hay más cercano que Tú. Salda por nosotros la deuda y enriquécenos de la pobreza».\nY decía: «Alabado sea Dios, que nos dio de comer, de beber, nos bastó y nos dio cobijo; ¡cuántos hay que no tienen quien les baste ni les dé cobijo!».\nY cuando se acogía a su lecho cada noche, juntaba las palmas, soplaba en ellas [«an-nafth»: un soplo suave sin saliva] y recitaba en ellas: «Qul huwa Llahu ahad», «Qul a‘udhu bi-Rabbi l-falaq» y «Qul a‘udhu bi-Rabbi n-nas»; luego se pasaba las manos por todo el cuerpo que podía, empezando por la cabeza, el rostro y la parte delantera del cuerpo; lo hacía tres veces.\nY ordenó que quien se acueste diga: «Bismika Rabbi wada‘tu yanbi wa bika arfa‘uh; in amsakta nafsi farhamha wa in arsaltaha fahfazha bi-ma tahfazu bihi ‘ibadaka s-salihin» (En Tu nombre, Señor mío, apoyo mi costado y en Tu nombre lo levanto; si retienes mi alma, ten misericordia de ella, y si la envías, protégela como proteges a Tus siervos justos).\nY dijo a Fátima: «Glorifica a Dios treinta y tres veces, alábalo treinta y tres veces y engrandécelo treinta y cuatro».\nY recomendó recitar la súplica mencionada antes: «¡Oh, Dios! Creador de los cielos y de la tierra…», etcétera, como recomendó recitar Ayat al-Kursi, e informó de que quien la recita no deja de tener sobre él un protector de Dios.\nY dijo a al-Bara’: «Cuando vayas a tu lecho, haz la ablución como la de la oración, luego échate sobre tu costado derecho y di: “¡Oh, Dios! Me he sometido a Ti, he vuelto mi rostro hacia Ti, he confiado mi asunto a Ti y he apoyado mi espalda en Ti, con deseo y con temor hacia Ti; no hay refugio ni salvación de Ti sino en Ti; creo en Tu Libro que has hecho descender y en Tu Profeta que has enviado”. Luego dijo: “Si mueres, mueres conforme a la fitra; y haz que esto sea lo último que digas”» [hemos citado los hadices anteriores sin su tajrij por brevedad, y todos son sahih]."
+       },
+       {
+        "heading": "La súplica al despertar",
+        "text": "La súplica al despertar del sueño: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, ordenó a quien despierta de su sueño que diga: «Alabado sea Dios, que me devolvió mi alma, me dio salud en mi cuerpo y me permitió recordarle».\nY cuando despertaba decía: «No hay más dios que Tú; gloria a Ti. ¡Oh, Dios! Te pido perdón por mi pecado y te pido Tu misericordia. ¡Oh, Dios! Auméntame la ciencia y no desvíes mi corazón después de haberme guiado; y concédeme de Ti una misericordia, pues Tú eres el Dadivoso» [«rabbana la tuzigh qulubana…» (3:8)]."
+       },
+       {
+        "heading": "El dhikr de quien se despierta de noche",
+        "text": "Y consta que dijo: «Quien se despierta de noche [«at-ta‘arr»: el insomnio y dar vueltas en la cama de noche hablando; se refiere a quien despierta de noche y no puede volver a dormirse] y dice: “La ilaha illa Llahu wahdahu la sharika lah, lahu l-mulku wa lahu l-hamdu wa huwa ‘ala kulli shay’in qadir; al-hamdu li-Llah, wa subhan Allah, wa la ilaha illa Llah, wa Allahu akbar, wa la hawla wa la quwwata illa bi-Llah”, y luego dice: “¡Oh, Dios! Perdóname” o suplica, se le responde; y si hace la ablución y reza, se le acepta su oración»."
+       },
+       {
+        "heading": "El dhikr ante el sobresalto, el insomnio y la desolación",
+        "text": "De ‘Amr ibn Shu‘ayb, de su padre, de su abuelo: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros se sobresalte en el sueño, que diga: “A‘udhu bi-kalimati Llahi t-tammati min ghadabihi wa ‘iqabihi wa sharri ‘ibadihi, wa min hamazati sh-shayatin wa an yahdurun” (Me refugio en las palabras perfectas de Dios de Su ira, de Su castigo, del mal de Sus siervos, de las incitaciones de los demonios y de que se presenten); pues no le perjudicarán». Dijo: «Ibn ‘Umar se la enseñaba a los hijos suyos que habían llegado a la edad; y a quien aún no, se la escribía en un papel y se la colgaba del cuello». Su cadena es hasan.\nDe Jalid ibn al-Walid, que Dios esté complacido con él: que le sobrevino el insomnio y le dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «¿No te enseño unas palabras que, si las dices, dormirás? Di: “¡Oh, Dios! Señor de los siete cielos y de lo que cubren, Señor de las tierras y de lo que sostienen, Señor de los demonios y de lo que extravían: sé para mí un protector frente al mal de toda Tu creación, para que ninguno de ellos me atropelle ni se exceda conmigo. Poderoso es quien Tú proteges, grande es Tu alabanza, y no hay más dios que Tú” —o: “…no hay más dios que Tú”». Lo relató at-Tabarani en al-Kabir y al-Awsat, y su cadena es buena; salvo que ‘Abd ar-Rahman ibn Sabit no oyó de Jalid, lo mencionó el hafiz al-Mundhiri.\nAt-Tabarani e Ibn as-Sunni relataron de al-Bara’ ibn ‘Azib: que un hombre se quejó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, de desolación y le dijo: «Di: “Subhana Llahi l-Maliki l-Quddus, Rabbi l-mala’ikati wa r-ruh, yallalta s-samawati wa l-arda bi-l-‘izzati wa l-yabarut” (Gloria a Dios, el Rey, el Santísimo, Señor de los ángeles y del Espíritu; has cubierto los cielos y la tierra con el poder y la majestad)». El hombre lo dijo y Dios le quitó la desolación."
+       },
+       {
+        "heading": "Qué dice y qué hace quien ve en sueños algo que le desagrada",
+        "text": "1. De Yabir, que Dios esté complacido con él, del Mensajero de Dios: que dijo: «Cuando uno de vosotros vea un sueño que le desagrade, que escupa tres veces a su izquierda, que se refugie en Dios del demonio maldito y que cambie de costado sobre el que estaba». Lo relataron Muslim, Abu Dawud, an-Nasa’i e Ibn Maya.\n2. Y de Abu Sa‘id al-Judri, que oyó al Profeta, la paz y las bendiciones de Dios sean con él, decir: «Cuando uno de vosotros vea un sueño que le agrade, es de Dios: que alabe a Dios por él y que cuente lo que vio; y si ve algo distinto que le desagrade, es del demonio: que se refugie en Dios de su mal y no se lo cuente a nadie, pues no le perjudicará». Lo relató at-Tirmidhi y dijo: «Hadiz hasan sahih»."
+       }
+      ]
+     }
+    },
+    {
+     "id": "dhikr-adhkar-libas-manzil",
+     "title": {
+      "ar": "أذكار اللباس والخروج من المنزل ودخوله",
+      "es": "Adhkar de la ropa y de salir y entrar en la casa"
+     },
+     "summary": {
+      "ar": "الذكر عند لبس الثوب وعند لبس الجديد، وما يقال لمن لبس جديدا، وعند طرح الثوب، وعند الخروج من المنزل ودخوله.",
+      "es": "El dhikr al vestirse y al estrenar ropa, lo que se dice a quien estrena, al quitarse la ropa, y al salir y entrar en la casa."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الذكر عند لبس الثوب",
+        "text": "الذكر عند لبس الثوب ١ - وروى ابن السني: أن النبي صلى الله عليه وسلم كان إذا لبس ثوبا، أو قميصا، أو رداء، أو عمامة يقول: \" اللهم إني أسألك من خيره وخير ما هو له، وأعوذ بك من شره وشر ما هو له. \" ٢ - روي عن معاذ بن أنس، أنه صلى الله عليه وسلم قال: \" من لبس ثوبا جديدا فقال: الحمد لله الذي كساني هذا، ورزقنيه من غير حول مني ولا قوة، غفر الله له ما تقدم من ذنبه \" وتستحب التسمية كذلك، فإن كل شئ لا يبدأ فيه ببسم الله فهو ناقص."
+       },
+       {
+        "heading": "الذكر إذا لبس ثوبا جديدا",
+        "text": "الذكر إذا لبس ثوبا جديدا ١ - عن أبي سعيد الخدري قال: كان رسول الله صلى الله عليه وسلم إذا استجد ثوبا سماه باسمه - عمامة أو قميصا أو رداء - ثم يقول: اللهم لك الحمد أنت كسوتنيه، أسألك خيره وخير ما صنع له، وأعوذ بك من شره وشر ما صنع له \" رواه أبو داود والترمذي وحسنه.\n٢ - وروى الترمذي عن عمر قال: سمعت رسول الله صلى الله عليه وسلم يقول: \" من لبس ثوبا جديدا فقال: الحمد لله الذي كساني ما أواري [أواري: أي أستر.] به عورتي، وأتجمل به في حياتي. ثم عمد إلى الثوب الذي أخلق فتصدق به كان في حفظ الله وفي كنف الله عزوجل، وفي سبيل الله حيا وميتا \"."
+       },
+       {
+        "heading": "ما يقول لصاحبه إذا رأى عليه ثوبا جديدا",
+        "text": "ما يقول لصاحبه إذا رأى عليه ثوبا جديدا:\n١ - صح أنه صلى الله عليه وسلم قال لام خالد - بعد أن ألبسها خميصة: \" أبلي وأخلفي \" وكانت الصحابة تقول: تبلي ويخلف الله.\n٢ - ورأى على عمر رضي الله عنه ثوبا فقال: \" البس جديدا وعش حميدا، ومت شهيدا سعيدا \" رواه ابن ماجه وابن السني."
+       },
+       {
+        "heading": "الذكر عند طرح الثوب",
+        "text": "الذكر عند طرح الثوب روى ابن السني عن أنس قال، قال رسول الله صلى الله عليه وسلم: \" ستر ما بين أعين الجن وعورات بني آدم، أن يقول الرجل المسلم إذا أراد أن يطرح ثيابه: بسم الله الذي لا إله إلا هو \"."
+       },
+       {
+        "heading": "أذكار الخروج من المنزل",
+        "text": "أذكار الخروج من المنزل ١ - روى أبو داود عن أنس أن رسول الله صلى الله عليه وسلم قال: \" من قال - يعني إذا خرج من بيته -: بسم الله توكلت على الله، ولا حول ولا قوة إلا بالله. يقال له كفيت ووقيت وهديت، وتنحى عنه الشيطان فيقول لشيطان آخر: كيف لك برجل قد هدي وكفي ووقي. \" ٢ - وفي مسند أحمد عن أنس: \" بسم الله آمنت بالله، اعتصمت بالله، توكلت على الله، لا حول ولا قوة إلا بالله \" حديث حسن.\n٣ - وروى أهل السنن عن أم سلمة قالت: ما خرج رسول الله صلى الله عليه وسلم من بيتي إلا رفع طرفه إلى السماء فقال: \" اللهم إني أعوذ بك أن أضل أو أضل، أو أزل أو أزل، أو أظلم أو أظلم، أو أجهل، أو يجهل علي \" قال الترمذي: حديث حسن صحيح."
+       },
+       {
+        "heading": "أذكار دخول المنزل",
+        "text": "أذكار دخول المنزل ١ - في صحيح مسلم عن جابر قال: سمعت رسول الله صلى الله عليه وسلم يقول: \" إذا دخل الرجل بيته فذكر الله تعالى عند دخوله، وعند طعامه قال الشيطان: لا مبيت لكم ولا عشاء. وإذا دخل فلم يذكر الله تعالى عند دخوله، قال الشيطان: أدركتم المبيت، فإذا لم يذكر الله تعالى عند طعامه قال: أدركتم المبيت والعشاء. \"\n٢ - وفي سنن أبي داود عن أبي مالك الاشعري قال، قال رسول الله صلى الله عليه وسلم: \" إذا ولج الرجل بيته فليقل اللهم إني أسألك خير المولج [المولج: كموعد الدخول.] وخير المخرج، بسم الله ولجنا وبسم الله خرجنا، وعلى الله ربنا توكلنا، ثم ليسلم على أهله.\n٣ - وفي الترمذي عن أنس قال، قال لي رسول الله صلى الله عليه وسلم: \" يا بني إذا دخلت على أهلك فسلم تكن بركة عليك وعلى أهل بيتك \" قال الترمذي: حديث حسن صحيح."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Al vestirse",
+        "text": "1. Ibn as-Sunni relató: que el Profeta, la paz y las bendiciones de Dios sean con él, cuando se ponía una prenda —un vestido, un manto o un turbante— decía: «¡Oh, Dios! Te pido su bien y el bien para lo que fue hecho, y me refugio en Ti de su mal y del mal para lo que fue hecho».\n2. Se relató de Mu‘adh ibn Anas que él, la paz y las bendiciones de Dios sean con él, dijo: «Quien se pone una prenda nueva y dice: “Alabado sea Dios, que me vistió con esto y me lo proveyó sin fuerza ni poder de mi parte”, se le perdona lo que antecedió de su pecado». Y es recomendable también decir «bismi Llah», pues toda cosa en la que no se empieza con «en el nombre de Dios» queda incompleta."
+       },
+       {
+        "heading": "Al estrenar una prenda",
+        "text": "1. De Abu Sa‘id al-Judri, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cuando estrenaba una prenda la nombraba por su nombre —turbante, vestido o manto— y luego decía: “¡Oh, Dios! Para Ti la alabanza, Tú me la has vestido; te pido su bien y el bien para lo que fue hecha, y me refugio en Ti de su mal y del mal para lo que fue hecha”». Lo relataron Abu Dawud y at-Tirmidhi, que lo dio por hasan.\n2. At-Tirmidhi relató de ‘Umar, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «Quien se pone una prenda nueva y dice: “Alabado sea Dios, que me vistió con lo que cubre [«uwari»: oculto] mi desnudez y con lo que me embellezco en mi vida”, y luego toma la prenda que se ha gastado y la da como sadaqa, estará bajo la protección de Dios, bajo Su amparo y en el camino de Dios, vivo y muerto»."
+       },
+       {
+        "heading": "Qué se dice a quien estrena una prenda",
+        "text": "1. Consta que dijo a Umm Jalid —después de vestirla con un manto de lana (jamisa)—: «Gástala y renuévala» [«ablî wa ajliqî»]; y los Compañeros decían: «Que la gastes y Dios te la reponga».\n2. Y vio en ‘Umar, que Dios esté complacido con él, una prenda y dijo: «Estrena ropa, vive alabado y muere mártir, feliz». Lo relataron Ibn Maya e Ibn as-Sunni."
+       },
+       {
+        "heading": "Al quitarse la ropa",
+        "text": "Ibn as-Sunni relató de Anas que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «El velo entre los ojos de los yinn y las partes pudendas de los hijos de Adán es que el hombre musulmán diga, cuando quiera quitarse la ropa: “Bismi Llahi lladhi la ilaha illa Huwa” (En el nombre de Dios, fuera del cual no hay más dios)»."
+       },
+       {
+        "heading": "Adhkar al salir de casa",
+        "text": "1. Abu Dawud relató de Anas que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Quien diga —es decir, al salir de su casa—: “Bismi Llahi, tawakkaltu ‘ala Llah, wa la hawla wa la quwwata illa bi-Llah” (En el nombre de Dios, confío en Dios; no hay fuerza ni poder sino en Dios), se le dice: “Te basta, estás protegido y guiado”; y el demonio se aparta de él y dice a otro demonio: “¿Cómo podrás con un hombre que ha sido guiado, ha tenido suficiente y está protegido?”».\n2. Y en el Musnad de Ahmad, de Anas: «Bismi Llah, amantu bi-Llah, i‘tasamtu bi-Llah, tawakkaltu ‘ala Llah, la hawla wa la quwwata illa bi-Llah» (En el nombre de Dios, creo en Dios, me aferro a Dios, confío en Dios; no hay fuerza ni poder sino en Dios). Hadiz hasan.\n3. Los autores de las Sunan relataron de Umm Salama que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nunca salió de mi casa sin alzar la vista al cielo y decir: “¡Oh, Dios! Me refugio en Ti de extraviarme o de que me extravíen, de resbalar o de que me hagan resbalar, de oprimir o de ser oprimido, de ser ignorante o de que se sea ignorante conmigo”». Dijo at-Tirmidhi: «Hadiz hasan sahih»."
+       },
+       {
+        "heading": "Adhkar al entrar en casa",
+        "text": "1. En Sahih Muslim, de Yabir, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «Cuando el hombre entra en su casa y menciona a Dios, Altísimo, al entrar y al comer, dice el demonio: “No tenéis dónde pasar la noche ni cena”. Y si entra y no menciona a Dios, Altísimo, al entrar, dice el demonio: “Habéis encontrado dónde pasar la noche”; y si no menciona a Dios, Altísimo, al comer, dice: “Habéis encontrado dónde pasar la noche y la cena”».\n2. Y en las Sunan de Abu Dawud, de Abu Malik al-Ash‘ari, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando el hombre entre en su casa, que diga: “¡Oh, Dios! Te pido lo mejor de la entrada [«al-mawlay»: el entrar] y lo mejor de la salida; en el nombre de Dios entramos y en el nombre de Dios salimos, y en Dios, nuestro Señor, confiamos”; luego que salude a su familia».\n3. Y en at-Tirmidhi, de Anas, que dijo: Me dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «¡Hijito! Cuando entres donde tu familia, saluda; será una bendición para ti y para la gente de tu casa». Dijo at-Tirmidhi: «Hadiz hasan sahih»."
+       }
+      ]
+     }
+    },
+    {
+     "id": "dhikr-adhkar-mawaqif",
+     "title": {
+      "ar": "الذكر عند ما يعجب أو يسوء، وعند الريح والرعد والهلال",
+      "es": "El dhikr ante lo que agrada o desagrada, ante el viento, el trueno y la luna nueva"
+     },
+     "summary": {
+      "ar": "الذكر عند رؤية ما يعجب من المال والأهل، والمرآة، ورؤية أهل البلاء، وصياح الديكة ونهيق الحمير، والريح، والرعد، والهلال.",
+      "es": "El dhikr al ver lo que gusta de los bienes y la familia, ante el espejo, al ver a un afligido, al canto de los gallos y el rebuzno de los asnos, ante el viento, el trueno y la luna nueva."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الذكر عند رؤية ما يعجبه",
+        "text": "الذكر عند رؤية ما يعجبه من ماله ينبغي للمرء إذا رأى ما يعجبه من أهله أو ماله أو يقول: \" ما شاء الله لا قوة إلا بالله \" فإنه لا يرى بها سوءا.\nفإن رأى ما يسوءه فليقل: الحمد لله على كل حال قال الله تعالى ﴿وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِ﴾ [الكهف: 39].\nوروى ابن السني عن أنس قال، قال رسول الله صلى الله عليه وسلم: \" ما أنعم الله على عبد نعمة في أهل ومال وولد فقال: ما شاء الله لا قوة إلا بالله فيرى فيها آفة دون الموت. \" وعنه صلى الله عليه وسلم أنه كان إذا رأى ما يسره قال: \" الحمد لله الذي بنعمته تتم الصالحات \" وإذا رأى ما يسوءه قال: \" الحمد لله على كل حال \" رواه ابن ماجه.\nوقال الحاكم: هذا حديث صحيح الاسناد."
+       },
+       {
+        "heading": "الذكر عند النظر في المرآة",
+        "text": "الذكر عند النظر في المرآة ١ - روى ابن السني عن علي رضي الله عنه، أن النبي صلى الله عليه وسلم كان إذا نظر في المرآة قال: \" الحمد لله. اللهم كما حسنت خلقي فحسن خلقي. \" وروى عن أنس قال: كان النبي صلى الله عليه وسلم إذا نظر وجهه في المرآة قال: \" الحمد لله الذي سوى خلقي فعدله، وكرم صورة وجهي فحسنها، وجعلني من المسلمين. \""
+       },
+       {
+        "heading": "ما يقال عند رؤية أهل البلاء",
+        "text": "ما يقال عند رؤية أهل البلاء روى الترمذي وحسنه عن أبي هريرة، أن النبي صلى الله عليه وسلم قال: \" من رأى مبتلى فقال الحمد لله الذي عافاني مما ابتلاك به، وفضلني على كثير ممن خلق تفضيلا، لم يصبه ذلك البلاء \" .\nقال النووي:\nقال العلماء: ينبغي أن يقول هذا الذكر سرا بحيث يسمع نفسه، ولا يسمعه المبتلى، لئلا يتألم قلبه بذلك. إلا أن تكون بليته معصية، فلا بأس أن يسمعه ذلك إن لم يخف من ذلك مفسدة."
+       },
+       {
+        "heading": "الذكر عند صياح الديكة والنهيق والنباح",
+        "text": "الذكر عند صياح الديكة والنهيق والنباح روى البخاري ومسلم عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال: \" إذا سمعتم نهيق الحمير فتعوذوا بالله من الشيطان، فإنها رأت شيطانا، وإذا سمعتم صياح الديكة فسلوا الله من فضله، فإنها رأت ملكا. \" وعند أبي داود \" إذا سمعتم نباح الكلاب ونهيق الحمير بالليل فتعوذوا بالله منهن، فإنهن يرين مالا ترون \" ."
+       },
+       {
+        "heading": "الذكر عند الريح",
+        "text": "الذكر عند الريح إذا هاجت روى أبو داود باسناد حسن عن أبي هريرة قال: سمعت رسول الله صلى الله عليه وسلم يقول: \" الريح من روح [روح: رحمة.] الله تعالى تأتي بالرحمة وتأتي بالعذب، فإذا رأيتموها فلا تسبوها، وسلوا الله خيرها، واستعيذوا بالله من شرها \" . وفي صحيح مسلم عن عائشة قالت: كان النبي صلى الله عليه وسلم إذا عصفت الريح قال: \" اللهم إني أسألك خيرها وخير ما فيها وخير ما أرسلت به وأعوذ بك من شرها وشر ما أرسلت به \" ."
+       },
+       {
+        "heading": "ما يقوله عند سماع الرعد",
+        "text": "ما يقول عند سماع الرعد روى الترمذي عن ابن عمر أن النبي صلى الله عليه وسلم كان إذا سمع صوت الرعد والصواعق قال: \" اللهم لا تقتلنا بغضبك، ولا تهلكنا بعذابك، وعافنا قبل ذلك \" وسنده ضعيف."
+       },
+       {
+        "heading": "الذكر عند رؤية الهلال",
+        "text": "الذكر عند رؤية الهلال ١ - روى الطبراني عن عبد الله بن عمر قال: كان رسول الله صلى الله عليه وسلم إذا رأى الهلال قال: \" الله أكبر، اللهم أهله علينا بالامن والايمان، والسلامة والاسلام، والتوفيق لما تحب وترضى، ربنا وربك الله \" .\n٢ - عند أبي داود مرسلا عن قتادة: أن نبي الله صلى الله عليه وسلم كان إذا رأى الهلال قال: \" هلال خير ورشد، هلال خير ورشد، آمنت بالله الذي خلقك \" ثلاث مرات، ثم يقول: \" الحمد لله الذي ذهب بشهر كذا وجاء بشهر كذا. \""
+       }
+      ],
+      "es": [
+       {
+        "heading": "Ante lo que le agrada o le desagrada",
+        "text": "Conviene a la persona que, cuando vea lo que le agrada de su familia o de sus bienes, diga: «Ma sha’a Llah, la quwwata illa bi-Llah» (Lo que Dios quiere; no hay fuerza sino en Dios), pues no verá en ello nada malo. Y si ve lo que le desagrada, que diga: «Alabado sea Dios en toda situación». Dijo Dios, Altísimo: «Deberías haber dicho cuando ingresaste a tus viñedos: ‘Esto es lo que Dios ha querido, todo el poder proviene de Dios’» (18:39).\nIbn as-Sunni relató de Anas que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dios no otorga a un siervo un favor en familia, bienes o hijos, y este dice: “Ma sha’a Llah, la quwwata illa bi-Llah”, sin que no vea en ello una calamidad que no sea la muerte». Y de él, la paz y las bendiciones de Dios sean con él: que, cuando veía algo que le alegraba, decía: «Alabado sea Dios, por cuyo favor se completan las obras buenas»; y cuando veía lo que le desagradaba, decía: «Alabado sea Dios en toda situación». Lo relató Ibn Maya. Y dijo al-Hakim: «Este hadiz tiene cadena sahih»."
+       },
+       {
+        "heading": "Ante el espejo",
+        "text": "Ibn as-Sunni relató de ‘Ali, que Dios esté complacido con él, que el Profeta, la paz y las bendiciones de Dios sean con él, cuando se miraba al espejo decía: «Alabado sea Dios. ¡Oh, Dios! Como has embellecido mi creación, embellece mi carácter». Y se relató de Anas que dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando se miraba el rostro en el espejo decía: “Alabado sea Dios, que formó mi creación y la equilibró, honró la forma de mi rostro y la embelleció, y me hizo de los musulmanes”»."
+       },
+       {
+        "heading": "Al ver a un afligido",
+        "text": "At-Tirmidhi lo relató y lo dio por hasan, de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien vea a un afligido y diga: “Alabado sea Dios, que me ha preservado de aquello con lo que te ha probado y me ha favorecido sobre muchos de los que creó con preferencia”, no le alcanzará esa aflicción».\nDijo an-Nawawi: «Dijeron los sabios: conviene que diga este dhikr en secreto, de modo que se oiga a sí mismo y no lo oiga el afligido, para que no se apene su corazón; salvo que su aflicción sea una desobediencia, en cuyo caso no hay inconveniente en que se lo haga oír, si no teme por ello un perjuicio»."
+       },
+       {
+        "heading": "Al canto de los gallos, al rebuzno y al ladrido",
+        "text": "Al-Bujari y Muslim relataron de Abu Hurayra, que Dios esté complacido con él, del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «Cuando oigáis el rebuzno de los asnos, refugiaos en Dios del demonio, pues han visto a un demonio; y cuando oigáis el canto de los gallos, pedid a Dios de Su favor, pues han visto a un ángel». Y en Abu Dawud: «Cuando oigáis el ladrido de los perros y el rebuzno de los asnos por la noche, refugiaos en Dios de ellos, pues ven lo que vosotros no veis»."
+       },
+       {
+        "heading": "Ante el viento",
+        "text": "Abu Dawud relató, con una cadena hasan, de Abu Hurayra, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «El viento es del espíritu [«rawh»: misericordia] de Dios, Altísimo: trae misericordia y trae castigo. Cuando lo veáis, no lo insultéis; pedid a Dios su bien y refugiaos en Dios de su mal».\nY en Sahih Muslim, de ‘A’isha, que dijo: «El Profeta, la paz y las bendiciones de Dios sean con él, cuando soplaba un viento fuerte decía: “¡Oh, Dios! Te pido su bien, el bien de lo que hay en él y el bien de aquello para lo que fue enviado, y me refugio en Ti de su mal y del mal de aquello para lo que fue enviado”»."
+       },
+       {
+        "heading": "Al oír el trueno",
+        "text": "At-Tirmidhi relató de Ibn ‘Umar que el Profeta, la paz y las bendiciones de Dios sean con él, cuando oía el sonido del trueno y de los rayos decía: «¡Oh, Dios! No nos mates con Tu ira, no nos destruyas con Tu castigo y concédenos bienestar antes de eso». Y su cadena es débil."
+       },
+       {
+        "heading": "Al ver la luna nueva",
+        "text": "1. At-Tabarani relató de ‘Abd Allah ibn ‘Umar que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cuando veía la luna nueva decía: “Allahu akbar. ¡Oh, Dios! Haz que aparezca sobre nosotros con seguridad y fe, con paz e islam, y con el éxito en lo que amas y te complace. Nuestro Señor y tu Señor es Dios”».\n2. Y en Abu Dawud, como mursal de Qatada: que el Profeta de Dios, la paz y las bendiciones de Dios sean con él, cuando veía la luna nueva decía: «Luna de bien y de guía, luna de bien y de guía, creo en Aquel que te creó» tres veces; luego decía: «Alabado sea Dios, que se llevó el mes tal y trajo el mes tal»."
+       }
+      ]
+     }
     }
    ]
   }
