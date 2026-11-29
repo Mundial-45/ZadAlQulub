@@ -429,6 +429,227 @@ window.FiqhBooks.zawaj = {
        }
       ]
      }
+    },
+    {
+     "id": "zawaj-khitba-ala-khitba",
+     "title": {
+      "ar": "الخطبة على الخطبة",
+      "es": "Pedir en matrimonio a quien ya ha sido pedida por otro"
+     },
+     "summary": {
+      "ar": "تحريم خطبة الرجل على خطبة أخيه ومتى يتحقق التحريم، وحكم العقد إذا وقع.",
+      "es": "La prohibición de pedir en matrimonio sobre la petición de un hermano, cuándo se da esa prohibición y el juicio del contrato si se celebra."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "تحريم الخطبة على الخطبة",
+        "text": "الخطبة على الخطبة: يحرم على الرجل أن يخطب على خطبة أخيه، لما في ذلك من اعتداء على حق الخاطب الاول وإساءة إليه، وقد ينجم عن هذا التصرف الشقاق بين الأسر، والاعتداء الذي يروع الآمنين.\nفعن عقبة بن عامر أن رسول الله صلى الله عليه وسلم قال: (المؤمن أخو المؤمن، فلا يحل له أن يبتاع على بيع أخيه، ولا يخطب على خطبة أخيه (١) حتى يذر (٢)) .\nرواه أحمد ومسلم."
+       },
+       {
+        "heading": "متى يتحقق التحريم",
+        "text": "ومحل التحريم ما إذا صرحت المخطوبة بالاجابة، وصرح وليها الذي أذنت له، حيث يكون إذنه معتبرا.\nوتجوز الخطبة وقع التصريح بالرد، أو وقعت الاجابة بالتعريض، كقولها: لا رغبة عنك.\nأو لم يعلم الثاني بخطبة الاول، أو لم تقبل وترفض، أو أذن الخاطب الاول للثاني.\nوحكى الترمذي عن الشافعي في معنى الحديث: إذا خطب المرأة فرضيت به وركنت إليه؟ فليس لاحد أن يخطب على خطبته.\nفإذا لم يعلم برضاها ولا ركونها، فلا بأس أن يخطبها."
+       },
+       {
+        "heading": "حكم العقد إذا وقعت الخطبة على الخطبة",
+        "text": "وإذا خطبها الثاني بعد إجابة الاول وعقد عليها أثم والعقد صحيح لان النهي عن الخطبة، وليست شرطا في صحة الزواج، فلا يفسخ بوقوعها غير صحيحة.\nوقال داود: إذا تزوجها الخاطب الثاني فسخ العقد قبل الدخول وبعده.\n[الحواشي: (١) مفهوم لفظ الاخ معطل: لانه خرج مخرج الغالب، فتحرم الخطبة على خطبة الكافر والفاسق. وأخذ بالمفهوم بعض الشافعية والاوزاعي، وجوزوا الخطبة على خطبة الكافر، قال الشوكاني: وهو الظاهر.؛ (٢) يذر: يترك.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La prohibición",
+        "text": "Pedir sobre una petición: está prohibido al hombre pedir en matrimonio sobre la petición de su hermano, por lo que ello encierra de agresión al derecho del primer pretendiente y de ofensa contra él; y de esa conducta puede surgir la discordia entre las familias y la agresión que alarma a los que están a salvo.\nDe ‘Uqba ibn ‘Amir: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «El creyente es hermano del creyente; no le es lícito comprar sobre la compra de su hermano ni pedir en matrimonio sobre la petición de su hermano (1) hasta que la deje (2)». Lo relataron Ahmad y Muslim."
+       },
+       {
+        "heading": "Cuándo se da la prohibición",
+        "text": "El lugar de la prohibición es cuando la mujer pedida ha respondido de forma explícita y su tutor, a quien ella ha autorizado, ha respondido también de forma explícita, cuando su autorización es válida. Es lícita la petición si se produjo el rechazo explícito, o la respuesta se dio por alusión, como si ella dice: «No me desagradas»; o si el segundo no supo de la petición del primero, o ella no aceptó sino que rechazó, o el primer pretendiente permitió al segundo.\nAt-Tirmidhi refirió de ash-Shafi‘i sobre el sentido del hadiz: si un hombre pide a una mujer, ella queda satisfecha con él y se inclina hacia él, nadie puede pedir sobre su petición; pero si no se sabe que lo aceptó ni que se inclinó hacia él, no hay inconveniente en que otro la pida."
+       },
+       {
+        "heading": "El juicio del contrato",
+        "text": "Si el segundo la pidió tras la respuesta al primero y celebró el contrato con ella, comete pecado, pero el contrato es válido, porque la prohibición se refiere a la petición, que no es condición de validez del matrimonio; por tanto no se anula porque se haya producido de forma ilícita.\nDijo Dawud: si el segundo pretendiente se casa con ella, se anula el contrato, antes y después de la consumación.\n[Notas: (1) El sentido literal de la palabra «hermano» no se aplica aquí, pues se mencionó según lo habitual: también está prohibido pedir sobre la petición del incrédulo y del depravado. Algunos shafi‘íes y al-Awza‘i se atuvieron al sentido literal y permitieron pedir sobre la petición del incrédulo; dijo ash-Shawkani: «y eso es lo manifiesto». (2) yadhar: deje.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-nazar-makhtuba",
+     "title": {
+      "ar": "النظر إلى المخطوبة",
+      "es": "Mirar a la mujer a quien se pide en matrimonio"
+     },
+     "summary": {
+      "ar": "مشروعية النظر إلى المخطوبة وأدلته، ومواضع النظر، ونظر المرأة إلى الرجل، والتعرف على الصفات، وحظر الخلوة بها، وخطر التهاون فيها.",
+      "es": "La legitimidad de mirar a la pretendida y sus pruebas, qué partes se pueden mirar, la mirada de la mujer al hombre, informarse de las cualidades, la prohibición de la jalwa y el peligro de descuidar este asunto."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "مشروعية النظر وأدلته",
+        "text": "مما يرطب الحياة الزوجية ويجعلها محفوفة بالسعادة محوطة بالهناء، أن ينظر الرجل إلى المرأة قبل الخطبة ليعرف جمالها الذي يدعوه إلى الاقدام على الاقتران بها، أو قبحها الذي يصرف عنها إلى غيرها.\nوالحازم لا يدخل مدخلا حتى يعرف خيره من شره قبل الدخول فيه، قال الاعمش: كل تزويج يقع على غير نظر فآخره هم وغم.\nوهذا النظر ندب إليه الشرع، ورغب فيه:\n١ - فعن جابر بن عبد الله أن رسول الله صلى الله عليه وسلم قال: (إذا خطب أحدكم المرأة، فان استطاع أن ينظر منها إلى ما يدعوه إلى نكاحها، فليفعل) .\nقال جابر: فخطبت امرأة من بني سلمة، فكنت أختبئ لها (١) حتى رأيت منها بعض ما دعاني إليها. رواه أبو داود.\n٢ - وعن المغيرة بن شعبة: أنه خطب امرأة، فقال له رسول الله صلى الله عليه وسلم: (أنظرت إليها؟) قال: لا، قال: (أنظر إليها، فانه أحرى أن يؤدم بينكما) ، أي أجدر أن يدوم الوفاق بينكما. رواه النسائي وابن ماجه والترمذي وحسنه.\n٣ - وعن أبي هريرة رضي الله عنه: أن رجلا خطب امرأة من الانصار، فقال له رسول الله صلى الله عليه وسلم: (أنظرت إليها) ؟ قال: لا، قال: (فاذهب فانظر إليها، فان في أعين الانصار شيئا) (٢) ."
+       },
+       {
+        "heading": "المواضع التي ينظر إليها",
+        "text": "المواضع التي ينظر إليها:\nذهب الجمهور من العلماء إلى أن الرجل ينظر إلى الوجه والكفين لا غير، لانه يستدل بالنظر إلى الوجه على الجمال أو الدمامة، وإلى الكفين على خصوبة البدن أو عدمها.\nوقال داود: ينظر إلى جميع البدن.\nوقال الاوزاعي: ينظر إلى مواضع اللحم.\nوالاحاديث لم تعين مواضع النظر، بل أطلقت لينظر إلى ما يحصل له المقصود بالنظر إليه (١) .\nوالدليل على ذلك ما رواه عبد الرزاق وسعيد بن منصور: أن عمر خطب إلى علي ابنته أم كلثوم، فذكر له صغرها، فقال: أبعث بها إليك، فإن رضيت فهي امرأتك، فأرسل إليها، فكشف عن ساقها، فقالت: لولا أنك أمير المؤمنين لصككت عينيك.\nوإذا نظر إليها ولم تعجبه فليسكت ولا يقل شيئا، حتى لا تتأذى بما يذكر عنها، ولعل الذي لا يعجبه منها قد يعجب غيره."
+       },
+       {
+        "heading": "نظر المرأة إلى الرجل",
+        "text": "نظر المرأة إلى الرجل:\nوليس هذا الحكم مقصورا على الرجل، بل هو ثابت للمرأة أيضا.\nفلها أن تنظر إلى خاطبها فانه يعجبها منه مثل ما يعجبه منها.\nقال عمر: لا تزوجوا بناتكم من الرجل الدميم، فانه يعجبهن منهم ما يعجبهم منهن."
+       },
+       {
+        "heading": "التعرف على الصفات",
+        "text": "التعرف على الصفات: هذا بالنسبة للنظر الذي عرف به الجمال من القبح، وأما بقية الصفات الخلقية فتعرف بالوصف والاستيصاف، والتحري ممن خالطوهما بالمعاشرة أو الجوار، أو بواسطة بعض أفراد ممن هم موضع ثقته من الاقرباء كالام، والاخت.\nوقد بعث النبي صلى الله عليه وسلم أم سليم إلى امرأة فقال: (انظري إلى عرقوبها وشمي معاطفها) (١) وفي رواية (شمي عوارضها) (٢) رواه أحمد والحاكم والطبراني والبيهقي.\nقال الغزالي في الاحياء: ولا يستوصف في أخلاقها وجمالها إلا من هو بصير صادق، خبير بالظاهر والباطن.\nولا يميل إليها فيفرط في الثناء، ولا يحسدها فيقصر، فالطباع مائلة في مبادئ الزواج، ووصف المزوجات إلى الافراط أو التفريط.\nوقل من يصدق فيه ويقتصد، بل الخداع والاغراء أغلب.\nوالاحتياط فيه مهم لمن يخشى على نفسه التشوف إلى غير زوجته."
+       },
+       {
+        "heading": "حظر الخلوة بالمخطوبة",
+        "text": "حظر الخلوة بالمخطوبة:\nيحرم الخلو بالمخطوبة، لانها محرمة على الخاطب حتى يعقد عليها.\nولم يرد الشرع بغير النظر، فبقيت على التحريم، ولانه لا يؤمن مع الخلوة مواقعة ما نهى الله عنه.\nفإذا وجد محرم جازت الخلوة، لامتناع وقوع المعصية مع حضوره.\nفعن جابر رضي الله عنه أن النبي صلى الله عليه وسلم قال: (من كان يؤمن بالله واليوم الآخر فلا يخلون بامرأة ليس معها ذو محرم منها، فان ثالثهما الشيطان) .\nوعن عامر بن ربيعة رضي الله عنه، قال: قال رسول الله صلى الله عليه وسلم: (لا يخلون رجل بامرأة لا تحل له، فان ثالثهما الشيطان إلا محرم) . رواهما أحمد."
+       },
+       {
+        "heading": "خطر التهاون في الخلوة وضرره",
+        "text": "خطر التهاون في الخلوة وضرره:\nدرج كثير من الناس على التهاون في هذا الشأن، فأباح لابنته أو قريبته.\nأن تخالط خطيبها وتخلو معه دون رقابة، وتذهب معه حيث يريد من غير إشراف.\nوقد نتج عن ذلك أن تعرضت المرأة لضياع شرفها وفساد فعافها وإهدار كرامتها.\nوقد لا يتم الزواج فتكون قد أضافت إلى ذلك فوات الزواج منها.\nوعلى النقيض من ذلك طائفة جامدة لا تسمح للخاطب أن يرى بناتها عند الخطبة، وتأبى إلا أن يرضى بها، ويعقد عليها دون أن يراها أو تراه إلا ليلة الزفاف.\nوقد تكون الرؤية مفاجئة لهما غير متوقعة، فيحدث ما لم يكن مقدرا من الشقاق والفراق.\nوبعض الناس يكتفي بعرض الصورة الشمسية، وهي في الواقع لا تدل على شئ يمكن أن يطمئن، ولا تصور الحقيقة تصويرا دقيقا.\nوخير الامور هو ما جاء به الإسلام، فإن فيه الرعاية لحق كلا الزوجين في رؤية كل منهما الآخر، مع تجنب الخلوة، حماية للشرف، وصيانة للعرض.\n[الحواشي: (١) فيه دليل على أنه ينظر إليها على غفلتها وان لم تأذن له.؛ (٢) قيل صغر أو عمش.؛ (١) فتح الام ج ٢ ص ٨٩.؛ (١) معاطفها ناحيتا العنق.؛ (٢) العوارض: الاسنان في عرض الفم، وهي ما بين الاسنان والاضراس وواحدها عارض. والمراد اختبار رائحة الفم.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La legitimidad de mirarla y sus pruebas",
+        "text": "Mirar a la pretendida: de lo que suaviza la vida conyugal y la rodea de felicidad y bienestar es que el hombre mire a la mujer antes de pedirla, para conocer su belleza, que le anime a emprender el vínculo con ella, o su fealdad, que le aparte de ella hacia otra. El prudente no entra por una puerta hasta conocer su bien y su mal antes de entrar en ello. Dijo al-A‘mash: «Todo matrimonio que se hace sin mirar acaba en pesar y angustia».\nEsta mirada la recomendó la ley y animó a ella:\n1. De Yabir ibn ‘Abd Allah: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Si alguno de vosotros pide a una mujer, y puede mirar de ella lo que le anime a casarse con ella, que lo haga». Dijo Yabir: pedí a una mujer de los Banu Salama y me escondía para verla (1) hasta que vi de ella algo que me animó a ella. Lo relató Abu Dawud.\n2. Y de al-Mugira ibn Shu‘ba: que pidió a una mujer, y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le dijo: «¿La has mirado?». Dijo: «No». Dijo: «Mírala, pues es más apropiado para que haya concordia entre vosotros», es decir, más digno de que dure la concordia entre vosotros. Lo relataron an-Nasa’i, Ibn Maya y at-Tirmidhi, que lo declaró hasan.\n3. Y de Abu Hurayra, que Dios esté complacido con él: que un hombre pidió a una mujer de los Ansar, y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le dijo: «¿La has mirado?». Dijo: «No». Dijo: «Ve y mírala, pues en los ojos de los Ansar hay algo» (2)."
+       },
+       {
+        "heading": "Qué partes se miran",
+        "text": "Los lugares que se miran: la mayoría de los sabios opinó que el hombre mira el rostro y las manos, y nada más, porque por la mirada al rostro se deduce la belleza o la fealdad, y por las manos la lozanía del cuerpo o su falta. Dijo Dawud: mira todo el cuerpo. Y dijo al-Awza‘i: mira los lugares de carne.\nLos hadices no determinaron los lugares de la mirada, sino que la dejaron abierta para que mire aquello con lo que se logre el propósito de mirarla (1). Y la prueba de ello es lo que relataron ‘Abd ar-Razzaq y Sa‘id ibn Mansur: que ‘Umar pidió a ‘Ali su hija Umm Kulzum, y este le mencionó que era pequeña; dijo: «Te la enviaré: si te agrada, será tu mujer». La envió, y él le descubrió la pierna, y ella dijo: «Si no fueras el Príncipe de los creyentes, te habría golpeado los ojos».\nY si la miró y no le agradó, que calle y no diga nada, para que no se perjudique por lo que se diga de ella; quizá lo que a él no le agrada de ella agrade a otro."
+       },
+       {
+        "heading": "La mirada de la mujer al hombre",
+        "text": "Esta norma no se limita al hombre, sino que también vale para la mujer: puede mirar a su pretendiente, pues le agradará de él lo que a él le agrada de ella. Dijo ‘Umar: «No caséis a vuestras hijas con el hombre feo, pues les agrada de ellos lo que a ellos les agrada de ellas»."
+       },
+       {
+        "heading": "Informarse de las cualidades",
+        "text": "Conocer las cualidades: esto vale para la mirada con la que se distingue la belleza de la fealdad; en cuanto al resto de las cualidades físicas, se conocen por la descripción y la petición de descripción, y por la indagación entre quienes la han tratado como convivientes o vecinos, o por medio de algunos de sus allegados de confianza, como la madre y la hermana.\nEl Profeta, la paz y las bendiciones de Dios sean con él, envió a Umm Sulaym donde una mujer y le dijo: «Mira su talón y huele sus costados (1)»; y en otra versión: «Huele sus ‘awárid (2)». Lo relataron Ahmad, al-Hakim, at-Tabarani y al-Bayhaqi.\nDijo al-Gazali en «al-Ihya’»: no se pide descripción de su carácter y de su belleza sino a quien sea clarividente, veraz y experto en lo aparente y lo oculto; que no se incline hacia ella exagerando el elogio ni la envidie descuidándolo, pues los temperamentos tienden, al inicio del matrimonio y al describir a las casaderas, a la exageración o a la omisión; y son pocos los que dicen la verdad y son moderados en ello, pues el engaño y la tentación son más frecuentes. La precaución en esto es importante para quien teme para sí la inclinación hacia una mujer distinta de su esposa."
+       },
+       {
+        "heading": "La prohibición de quedarse a solas con la pretendida",
+        "text": "La prohibición de la jalwa con la pretendida: está prohibido estar a solas con la pretendida, pues le está prohibida al pretendiente hasta que celebre el contrato con ella. La ley no estableció nada más que la mirada, por lo que sigue bajo la prohibición, y porque con la soledad no hay seguridad de que no se cometa lo que Dios ha prohibido. Si hay un mahram presente, es lícita la soledad, pues con su presencia es imposible que se cometa la desobediencia.\nDe Yabir, que Dios esté complacido con él: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien crea en Dios y en el Último Día, que no se quede a solas con una mujer que no tenga con ella un mahram, pues el tercero de ellos es el demonio». Y de ‘Amir ibn Rabi‘a, que Dios esté complacido con él, que dijo: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Que ningún hombre se quede a solas con una mujer que no le es lícita, pues el tercero de ellos es el demonio, salvo un mahram». Ambos los relató Ahmad."
+       },
+       {
+        "heading": "El peligro de descuidar la jalwa",
+        "text": "El peligro de la negligencia respecto a la jalwa y su daño: muchas personas se han habituado a ser negligentes en este asunto y permiten a su hija o pariente mezclarse con su prometido y quedarse a solas con él sin vigilancia, y ir con él donde quiera sin supervisión. De ello se ha derivado que la mujer ha estado expuesta a perder su honor, a la corrupción de su castidad y al desprecio de su dignidad; y puede que el matrimonio no se complete y entonces, a todo eso, se le suma haber perdido la posibilidad de casarse.\nPor el contrario, hay un grupo rígido que no permite al pretendiente ver a sus hijas durante la petición y se empeña en que se conforme con ella y celebre el contrato con ella sin que la vea ni ella lo vea, salvo la noche de bodas. La visión puede ser entonces sorprendente e inesperada para ambos, y ocurre lo que no estaba previsto: discordia y separación. Y algunas personas se contentan con mostrar la fotografía, que en realidad no indica nada tranquilizador y no retrata la realidad con exactitud.\nLo mejor de los asuntos es lo que trajo el islam: en él se cuida el derecho de ambos cónyuges a que cada uno vea al otro, evitando la jalwa para proteger el honor y resguardar la reputación.\n[Notas: (1) En ello hay prueba de que puede mirarla estando ella desprevenida, aunque no se lo permita. (2) Se dijo: pequeñez [de los ojos] o lagrimeo. (1) Fath al-Umm, t. 2, p. 89. (1) Ma‘átifuhá: los dos lados del cuello. (2) al-‘awárid: los dientes del ancho de la boca, que están entre los incisivos y los molares; su singular es ‘árid. Se quiere decir que se compruebe el olor de la boca.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-udul-khitba",
+     "title": {
+      "ar": "العدول عن الخطبة وأثره",
+      "es": "Retirarse de la petición y su efecto"
+     },
+     "summary": {
+      "ar": "الخطبة وعد بالزواج لا عقد ملزم، وحكم الوعد وإخلافه، واسترداد المهر والهدايا عند العدول، ومذاهب العلماء.",
+      "es": "La petición es una promesa de matrimonio y no un contrato vinculante; el juicio de la promesa y de incumplirla; la recuperación de la dote y de los regalos al retirarse; y las opiniones de las escuelas."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الخطبة وعد غير ملزم",
+        "text": "الخطبة مقدمة تسبق عقد الزواج، وكثيرا ما يعقبها تقديم المهر كله أو بعضه، وتقديم هدايا وهبات (١) ، تقوية للصلات، وتأكيدا للعلاقة الجديدة.\nوقد يحدث أن يعدل الخاطب، أو المخطوبة، أو هما معا عن إتمام العقد، فهل يجوز ذلك؟ وهل يرد ما أعطي للمخطوبة؟ إن الخطبة مجرد وعد بالزواج، وليست عقدا ملزما، والعدول عن إنجازه حق من الحقوق التي يملكها كل من المتواعدين.\nولم يجعل الشارع لا خلاف الوعد عقوبة مادية يجازي بمقتضاها المخلف، وإن عد ذلك خلقا ذميما، ووصفه بأنه من صفات المنافقين، إلا إذا كانت هناك ضرورة ملزمة تقتضي عدم الوفاء.\nففي الصحيح عن رسول الله صلى الله عليه وسلم أنه قال: (آية المنافق ثلاث: إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان) .\nولما حضرت الوفاة (عبد الله بن عمر) قال: انظروا فلانا (لرجل من قريش) ، فإني قلت له في ابنتي قولا كشبه العدة، وما أحب أن ألقى الله بثلث النفاق، وأشهدكم أني قد زوجته (١) ."
+       },
+       {
+        "heading": "استرداد المهر والهدايا",
+        "text": "وما قدمه الخاطب من المهر فله الحق في استرداده، لا لانه دفع في مقابل الزواج، وعوضا عنه.\nوما دام الزواج لم يوجد، فإن المهر لا يستحق شئ منه، ويجب رده إلى صاحبه، إذ أنه حق خالص له.\nوأما الهدايا فحكمها حكم الهبة، والصحيح أن الهبة لا يجوز الرجوع فيها إذا كانت تبرعا محضا لا لاجل العوض.\nلان الموهوب له حين قبض العين الموهوبة دخلت في ملكه، وجاز له التصرف فيها، فرجوع الواهب فيها انتزاع لملكه منه بغير رضاه.\nوهذا باطل شرعا وعقلا (٢) .\nفإذا وهب ليتعوض من هبته ويثاب عليها فلم يفعل الموهوب له، جاز له الرجوع في هبته، وللواهب هنا حق الرجوع فيما وهب، لان هبته على جهة المعاوضة، فلما لم يتم الزواج كان له حق الرجوع فيما وهب، والاصل في ذلك: ١ - ما رواه أصحاب السنن، عن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال: (لا يحل لرجل أن يعطي عطية، أو يهب هبة فيرجع فيها، إلا الوالد فيما يعطي ولده) .\n٢ - ورووا عنه أيضا، أن رسول الله صلى الله عليه وسلم قال: (العائد في هبته كالعائد في قيئه) .\n٣ - وعن سالم عن أبيه عن رسول الله صلى الله عليه وسلم أنه قال: (من وهب هبة فهو أحق بها ما لم يثب منها) أي يعوض عنها.\nوطريقة الجمع بين هذه الاحاديث هي ما ذكره (اعلام الموقعين) قال: ويكون الواهب الذي لا يحل له الرجوع هو من وهب تبرعا محضا لا لاجل العوض، والواهب الذي له الرجوع هو من وهب ليتعوض من هبته، ويثاب منها، فلم يفعل الموهوب له، وتستعمل سنن رسول الله كلها، ولا يضرب بعضها ببعض."
+       },
+       {
+        "heading": "رأي الفقهاء",
+        "text": "رأي الفقهاء: إلا أن العمل الذي جرى عليه القضاء بالمحاكم: تطبيق المذهب الحنفي الذي يرى أن ما أهداه الخاطب لمخطوبته له الحق في استرداده إن كان قائما على حالته لم يتغير.\nفالاسورة، أو الخاتم، أو العقد، أو الساعة، ونحو ذلك يرد إلى الخاطب إذا كانت موجودة.\nفإن لم يكن قائما على حالته، بأن فقد أو بيع أو تغير بالزيادة، أو كان طعاما فأكل، أو قماشا فخيط ثوبا، فليس للخاطب الحق في استرداد ما أهداه أو استرداد بدل منه.\nوقد حكمت محكمة طنطا الابتدائية الشرعية حكما نهائيا بتاريخ ١٣ يوليو سنة ١٩٣٣.\nوقررت فيه القواعد الاتية:\n١ - ما يقدم من الخاطب لمخطوبته، مما لا يكون محلا لورود العقد عليه، يعتبر هدية.\n٢ - الهدية كالهبة، حكما ومعنى.\n٣ - الهبة عقد تمليك يتم بالقبض.\nوللموهوب له أن يتصرف في العين الموهوبة بالبيع والشراء وغيره، ويكون تصرفه نافذا.\n٤ - هلاك العين أو استهلاكها مانع من الرجوع في الهبة.\n٥ - ليس للواهب إلا طلب رد العين إن كانت قائمة.\nوللمالكية في ذلك تفصيل بين أن يكون العدول من جهته أو جهتها:\nفإن كان العدول من جهته فلا رجوع له فيما أهداه، وإن كان العدول من جهتها فله الرجوع بكل ما أهداه، سواء أكان باقيا على حاله، أو كان قد هلك، فيرجع ببدله إلا إذا كان عرف أو شرط، فيجب العمل به.\nوعند الشافعية ترد الهدية سواء أكانت قائمة أم هالكة، فإن كانت قائمة ردت هي ذاتها، وإلا ردت قيمتها.\nوهذا المذهب قريب مما ارتضيناه.\n[الحواشي: (١) الشبكة.؛ (١) تذكرة الحفاظ.؛ (٢) اعلام الموقعين جزء ٢ ص ٥٠.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La petición es una promesa que no obliga",
+        "text": "La petición es un preámbulo que precede al contrato matrimonial, y con frecuencia le sigue la entrega de toda la dote o de parte de ella y la entrega de regalos y donaciones (1), para fortalecer los lazos y confirmar la nueva relación. Puede ocurrir que el pretendiente, la pretendida o ambos se retiren de completar el contrato: ¿es lícito eso? ¿Se devuelve lo que se dio a la pretendida? La petición es una mera promesa de matrimonio y no un contrato vinculante, y el retirarse de cumplirla es uno de los derechos que posee cada uno de los que se han prometido. El Legislador no puso al incumplimiento de la promesa una sanción material con la que se castigue al que falta, aunque lo contó como un rasgo reprobable y lo describió como una de las cualidades de los hipócritas, salvo que exista una necesidad imperiosa que exija no cumplirla.\nEn el Sahih, del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que dijo: «La señal del hipócrita es triple: cuando habla, miente; cuando promete, incumple; y cuando se le confía algo, traiciona».\nCuando se acercó la muerte de ‘Abd Allah ibn ‘Umar, dijo: «Mirad por fulano (un hombre de Quraysh), pues le dije sobre mi hija unas palabras parecidas a una promesa, y no quiero encontrarme con Dios con un tercio de hipocresía; os pongo por testigos de que lo he casado (con ella)» (1)."
+       },
+       {
+        "heading": "Recuperar la dote y los regalos",
+        "text": "Lo que el pretendiente entregó de dote, tiene derecho a recuperarlo, no porque se haya pagado a cambio del matrimonio y como compensación de él. Mientras no se haya dado el matrimonio, no se tiene derecho a nada de la dote y debe devolverse a su dueño, pues es un derecho exclusivamente suyo.\nEn cuanto a los regalos, su regla es la de la donación; y lo correcto es que no se puede retractar de una donación cuando fue una pura dádiva y no a cambio de una compensación, porque cuando el donatario recibió el bien donado, este entró en su propiedad y pudo disponer de él, de modo que la retractación del donante es arrebatarle su propiedad sin su consentimiento, y eso es ilícito por la ley y por la razón (2). Pero si donó para ser compensado y recompensado por su donación y el donatario no lo hizo, puede retractarse de su donación: el donante tiene aquí derecho a retractarse de lo que donó, pues su donación fue a título de compensación, y como el matrimonio no se completó, tiene derecho a retractarse de lo que donó. Y el fundamento de ello es:\n1. Lo que relataron los autores de las «Sunan», de Ibn ‘Abbas, que Dios esté complacido con ambos, que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «No le es lícito a un hombre dar una dádiva o hacer una donación y luego retractarse de ella, salvo el padre en lo que da a su hijo».\n2. Y relataron de él también que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Quien se retracta de su donación es como quien vuelve a su vómito».\n3. Y de Salim, de su padre, del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que dijo: «Quien hace una donación tiene más derecho sobre ella mientras no sea recompensado por ella», es decir, compensado.\nLa forma de conciliar estos hadices es la que mencionó «I‘lám al-Muwaqqi‘ín»; dijo: el donante al que no le es lícito retractarse es quien donó a título de pura dádiva, no por compensación; y el donante que sí puede retractarse es quien donó para ser compensado y recompensado por ello y el donatario no lo hizo; así se emplean todas las sunnas del Mensajero de Dios sin oponer unas a otras."
+       },
+       {
+        "heading": "La opinión de los juristas",
+        "text": "La opinión de los juristas: sin embargo, la práctica seguida por la judicatura de los tribunales es la aplicación de la escuela hanafí, que opina que lo que el pretendiente regaló a su pretendida, tiene derecho a recuperarlo si sigue en el estado en que estaba y no ha cambiado. Así, las pulseras, el anillo, el collar, el reloj y cosas semejantes se devuelven al pretendiente si existen. Pero si no sigue en su estado —porque se perdió, se vendió o cambió por aumento, o era comida y se comió, o tela que se cosió en una prenda—, el pretendiente no tiene derecho a recuperar lo que regaló ni un sustituto de ello.\nEl Tribunal Religioso de Primera Instancia de Tanta dictó una sentencia firme con fecha 13 de julio de 1933 y estableció en ella las reglas siguientes:\n1. Lo que el pretendiente entrega a su pretendida y no es objeto sobre el que recaiga el contrato se considera regalo.\n2. El regalo es como la donación, en su regla y en su sentido.\n3. La donación es un contrato de transmisión de propiedad que se completa con la toma de posesión. El donatario puede disponer del bien donado por venta, compra y otros actos, y su disposición es efectiva.\n4. La pérdida del bien o su consumo impide la retractación de la donación.\n5. El donante solo puede pedir la devolución del bien si existe.\nLos malikíes tienen una explicación detallada según que la retirada sea por parte de él o de ella: si la retirada es de su parte, no puede retractarse de lo que regaló; y si la retirada es de parte de ella, puede recuperar todo lo que regaló, ya sea que subsista en su estado o se haya perdido, en cuyo caso recupera su equivalente, salvo que haya una costumbre o una condición, que debe aplicarse. Según los shafi‘íes, el regalo se devuelve, esté presente o perdido: si está presente, se devuelve el propio bien; y si no, su valor. Y esta escuela es cercana a lo que hemos aprobado.\n[Notas: (1) ash-shabka (el regalo de petición: la joya). (1) Tadhkirat al-Huffáz. (2) I‘lám al-Muwaqqi‘ín, t. 2, p. 50.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-aqd-arkan",
+     "title": {
+      "ar": "عقد الزواج: أركانه وشروط الإيجاب والقبول",
+      "es": "El contrato matrimonial: sus pilares y las condiciones de la oferta y la aceptación"
+     },
+     "summary": {
+      "ar": "الركن الحقيقي للزواج هو الرضا؛ والإيجاب والقبول؛ وشروطهما: التمييز، واتحاد المجلس، وعدم مخالفة القبول للإيجاب، وسماع كل من العاقدين الآخر.",
+      "es": "El verdadero pilar del matrimonio es el consentimiento; la oferta y la aceptación y sus condiciones: discernimiento, unidad de la sesión, que la aceptación no contradiga la oferta y que cada contratante oiga al otro."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الركن الحقيقي والإيجاب والقبول",
+        "text": "الركن الحقيقي للزواج هو رضا الطرفين، وتوافق ارادتهما في الارتباط.\nولما كان الرضا وتوافق الارادة من الامور النفسية التي لا يطلع عليها، كان لابد من التعبير الدال على التصميم على إنشاء الارتباط وايجاده.\nويتمثل التعبير فيما يجري من عبارات بين المتعاقدين.\nفما صدر أولا من أحد المتعاقدين للتعبير عن ارادته في إنشاء الصلة الزوجية يسمى إيجابا، ويقال: أنه أوجب.\nوما صدر ثانيا من المتعاقد الآخر من العبارات الدالة على الرضا والموافقة يسمى قبولا.\nومن ثم يقول الفقهاء: إن أركان الزواج (الإيجاب، والقبول) ."
+       },
+       {
+        "heading": "شروط الإيجاب والقبول",
+        "text": "شروط الإيجاب والقبول (١) :\nولا يحقق العقد وتترتب عليه الاثار الزوجية، إلا إذا توافرت فيه الشروط الاتية:\n١ - تمييز المتعاقدين: فإن كان أحدهما مجنونا أو صغيرا لا يميز فان الزواج لا ينعقد.\n٢ - اتحاد مجلس الإيجاب والقبول، بمعنى ألا يفصل بين الإيجاب والقبول بكلام أجنبي، أو بما يعد في العرف إعراضا وتشاغلا عنه بغيره.\nولا يشترط أن يكون القبول بعد الإيجاب مباشرة.\nفلو طال المجلس وتراخى القبول عن الايجب، ولم يصدر بينهما ما يدل على الاعراض، فالمجلس متحد.\nوإلى هذا ذهب الاحناف والحنابلة.\nوفي المغني: إذا تراخى القبول عن الإيجاب صح، ماداما في المجلس، ولم يتشاغلا عنه بغيره.\nلان حكم المجلس حكم حالة العقد، بدليل القبض فيما يشترط القبض فيه، وثبوت الخيار في عقود المعاوضات.\nفإن تفرقا قبل القبول بطل الإيجاب، فانه لا يوجد معناه، فان الاعراض قد وجد من جهته بالتفرق، فلا يكون مقبولا.\nوكذلك أن تشاغلا عنه بما يقطعه: لان معرض عن العقد أيضا بالاشتغال عن قبوله.\nروي عن أحمد، في رجل مشى إليه قوم، فقالوا له: زوج فلانا.\nقال: قد زوجته على ألف.\nفرجعوا إلى الزوج فأخبروه، فقال: قد قبلت، هل يكون هذا نكاحا.\nقال: نعم.\nويشترط الشافعية الفور.\nقالوا: فان فصل بين الإيجاب والقبول بخطبة بأن قال الولي: زوجتك، وقال الزوج: بسم الله والحمد لله والصلاة والسلام على رسول الله، قبلت نكاحها، ففيه وجهان: (أحدهما) وهو قول الشيخ أبي حامد الاسفراييني، أنه يصح، لان الخطبة مأمور بها للعقد، فلم تمنع صحته: كالتيمم بين صلاتي الجمع.\n(والثاني) لا يصح، لانه فصل بين الإيجاب والقبول.\nفلم يصح.\nكما لو فصل بينهما بغير الخطبة.\nويخالف التيمم فإنه مأمور به بين الصلاتين، والخطبة مأمور بها قبل العقد.\nوأما مالك، فأجاز التراخي والسير بين الإيجاب والقبول.\nوسبب الخلاف، هل من شرط الانعقاد وجود القبول من المتعاقدين في وقت واحد معا؟ أم ليس ذلك من شرطه؟"
+       },
+       {
+        "heading": "عدم مخالفة القبول للإيجاب وسماع العاقدين",
+        "text": "٣ - ألا يخالف القبول الإيجاب إلا إذا كانت المخالفة إلى ما هو أحسن للموجب، فانها تكون أبلغ في الموافقة.\nفإذا قال الموجب: زوجتك ابنتي فلانة، على مهر قدره مائة جنيه، فقال القابل: قبلت زواجها على مائتين، انعقد الزواج، لاشتمال القبول على ما هو أصلح.\n٤ - سماع كل من المتعاقدين بعضهما من بعض ما يفهم أن المقصود من الكلام هو إنشاء عقد الزواج، وإن لم يفهم منه كل منهما معاني مفردات العبارة، لان العبرة بالمقاصد والنيات.\n[الحواشي: (١) وتسمى شروط الاعتقاد.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "El pilar verdadero, la oferta y la aceptación",
+        "text": "El verdadero pilar del matrimonio es el consentimiento de ambas partes y la concordancia de sus voluntades para unirse. Y como el consentimiento y la concordancia de voluntades son asuntos del alma a los que no se tiene acceso, hizo falta una expresión que indique la determinación de establecer el vínculo y de originarlo, y esa expresión se manifiesta en las palabras que intercambian los contratantes. Lo que sale primero de uno de los contratantes para expresar su voluntad de establecer el vínculo conyugal se llama oferta (ijáb), y se dice: «ha ofrecido (awyaba)». Y lo que sale en segundo lugar del otro contratante, de palabras que indican consentimiento y conformidad, se llama aceptación (qabúl). De ahí que digan los juristas: los pilares del matrimonio son la oferta y la aceptación."
+       },
+       {
+        "heading": "Condiciones de la oferta y la aceptación",
+        "text": "Condiciones de la oferta y la aceptación (1): el contrato no se realiza ni tiene los efectos conyugales sino si se dan en él las condiciones siguientes:\n1. Discernimiento de los contratantes: si uno de ellos es un demente o un niño sin discernimiento, el matrimonio no se forma.\n2. Unidad de la sesión de la oferta y la aceptación, es decir, que no medie entre la oferta y la aceptación palabra ajena ni algo que según la costumbre se considere desentendimiento y ocupación en otra cosa.\nNo se exige que la aceptación sea inmediata a la oferta. Si se prolonga la sesión y se retrasa la aceptación respecto a la oferta, y no ha salido de ellos nada que indique desentendimiento, la sesión es una sola. A esto se inclinaron los hanafíes y los hanbalíes. Y en «al-Mugni»: si la aceptación se retrasa respecto a la oferta, es válida mientras estén en la sesión y no se hayan ocupado en otra cosa, porque la regla de la sesión es la regla del estado del contrato, según la prueba de la toma de posesión en lo que se exige la toma de posesión y la existencia de la opción en los contratos de intercambio. Si se separan antes de la aceptación, la oferta queda anulada, pues su sentido no existe, ya que el desentendimiento se ha dado de su parte por la separación, y entonces no es aceptable; y lo mismo si se ocupan en algo que la corta, porque también se desentiende del contrato al ocuparse de no aceptarlo.\nSe transmitió de Ahmad, sobre un hombre al que fue gente y le dijo: «Casa a fulano». Dijo: «Lo he casado por mil». Volvieron al marido y se lo informaron, y dijo: «He aceptado». ¿Es eso un matrimonio? Dijo: «Sí».\nLos shafi‘íes exigen la inmediatez. Dijeron: si se interpone entre la oferta y la aceptación un sermón —por ejemplo, el tutor dice: «Te he casado», y el marido dice: «En el nombre de Dios, la alabanza es para Dios y la paz y las bendiciones sobre el Mensajero de Dios; acepto su matrimonio»—, hay dos opiniones: (una) la del sheij Abu Hamid al-Isfarayini, que es válido, porque el sermón está ordenado para el contrato y por tanto no impide su validez, como el tayammum entre las dos oraciones combinadas; (y la otra) que no es válido, porque se ha separado entre la oferta y la aceptación, por lo que no es válido, como si se hubiera separado entre ellas con otra cosa que el sermón; y se diferencia del tayammum en que está ordenado entre las dos oraciones, mientras que el sermón está ordenado antes del contrato.\nMalik, en cambio, permitió el retraso y un intervalo breve entre la oferta y la aceptación. Y la causa de la discrepancia es: ¿es condición para la formación del contrato que la aceptación de los contratantes exista en un mismo momento? ¿O eso no es condición?"
+       },
+       {
+        "heading": "Que la aceptación no contradiga y que ambos se oigan",
+        "text": "3. Que la aceptación no contradiga la oferta, salvo que la discrepancia sea hacia algo mejor para el oferente, pues entonces es una conformidad más completa. Si el oferente dice: «Te he casado con mi hija fulana por una dote de cien libras», y el aceptante dice: «Acepto su matrimonio por doscientas», el matrimonio se forma, pues la aceptación incluye algo más ventajoso.\n4. Que cada uno de los contratantes oiga al otro de modo que entienda que lo que se pretende con las palabras es formar el contrato matrimonial, aunque cada uno no entienda los significados de cada palabra de la expresión, pues lo que cuenta son los propósitos y las intenciones.\n[Notas: (1) También se llaman condiciones de la formación del contrato (shurút al-in‘iqád).]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-alfaz-in3iqad",
+     "title": {
+      "ar": "ألفاظ انعقاد الزواج والعقد بغير اللغة العربية",
+      "es": "Las expresiones con que se forma el matrimonio y el contrato en lengua no árabe"
+     },
+     "summary": {
+      "ar": "الألفاظ التي ينعقد بها الزواج (الإيجاب والقبول)، وخلاف الأحناف والجمهور في الانعقاد بلفظ الهبة والتمليك، وحكم العقد بغير العربية.",
+      "es": "Las expresiones con que se forma el matrimonio (oferta y aceptación), la discrepancia entre hanafíes y mayoría sobre formarlo con «donación» o «transmisión de propiedad», y el juicio del contrato en lengua no árabe."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "ألفاظ الانعقاد",
+        "text": "(١) ينعقد الزواج بالالفاظ التي تؤدي إليه باللغة التي يفهمها كل من المتعاقدين، متى كان التعبير الصادر عنهما دالا على إرادة الزواج، دون لبس أو إبهام.\nقال شيخ الإسلام ابن تيمية: وينعقد النكاح بما عده الناس نكاحا بأي لغة ولفظ وفعل كان ومثله كل عقد (٢) .\nوقد وافق الفقهاء على هذا بالنسبة للقبول، فلم يشترطوا اشتقاقه من مادة خاصة، بل يتحقق بأي لفظ يدل على الموافقة أو الرضا، مثل: قبلت، وافقت، أمضيت، نفذت.\nأما الإيجاب فإن العلماء متفقون على أنه يصح بلفظ النكاح والتزويج، وما اشتق منهما مثل: زوجتك، أو أنكحتك: لدلالة هذين اللفظين صراحة على المقصود.\nواختلفوا في انعقاده بغير هذين اللفظين، كلفظ الهبة أو البيع أو التمليك أو الصدقة.\nفأجازه الاحناف (٣) و (الثوري) و (أبو ثور) و (أبو داود) .\nلانه عقد يعتبر فيه النية، ولا يشترط في صحته اعتبار اللفظ المخصوص، بل المعتبر فيه أي لفظ اتفق إذا فهم المعنى الشرعي منه: أي إذا كان بينه وبين المعنى الشرعي مشاركة، لان النبي صلى الله عليه وسلم زوج رجلا امرأة فقال: (قد ملكتكها بما معك من القرآن) .\nرواه البخاري.\nولان لفظ الهبة انعقد به زواج النبي صلى الله عليه وسلم، فكذلك ينعقد به زواج أمته، قال الله تعالى: ﴿يَٰٓأَيُّهَا ٱلنَّبِيُّ إِنَّآ أَحۡلَلۡنَا لَكَ أَزۡوَٰجَكَ ٱلَّٰتِيٓ ءَاتَيۡتَ أُجُورَهُنَّ﴾ [الأحزاب: 50] إلى قوله: ﴿وَٱمۡرَأَةٗ مُّؤۡمِنَةً إِن وَهَبَتۡ نَفۡسَهَا لِلنَّبِيِّ﴾ [الأحزاب: 50] .\nولانه أمكن تصحيحه بمجازه، فوجب تصحيحه، كايقاع الطلاق بالكنايات.\nوذهب الشافعي وأحمد وسعيد بن المسيب وعطاء إلى أنه لا يصح إلا بلفظ التزويج أو الانكاح وما اشتق منهما، لان ما سواهما من الالفاظ كالتمليك والهبة لا يأتي على معنى الزواج، ولان الشهادة عندهم شرط في الزواج، فإذا عقد بلفظ الهبة لم تقع على الزواج."
+       },
+       {
+        "heading": "العقد بغير اللغة العربية",
+        "text": "اتفق الفقهاء على جواز الزواج بغير اللغة العربية إذا كان العاقدان أو أحدهما لا يفهم العربية.\nواختلفوا فيما إذا كانا يفهمان العربية ويستطيعان العقد بها: قال ابن قدامة في المغني: ومن قدر على لفظ النكاح بالعربية لم يصح بغيرها، وهذا أحد قولي الشافعي.\nوعند أبي حنيفة ينعقد، لانه أتى بلفظه الخاص فانعقد به، كما ينعقد بلفظ العربية.\nولنا: انه عدل عن لفظ الانكاح والتزويج مع القدرة فلم يصح كلفظ الاحلال.\nفأما من لا يحسن العربية فيصح منه عقد النكاح بلسانه، لانه عاجز عما سواه فسقط عنه: كالآخرس، ويحتاج أن يأتي بمعناهما الخاص بحيث يشتمل على معنى اللفظ العربي، وليس على من لا يحسن العربية تعلم ألفاظ النكاح بها.\nوقال أبو الخطاب: عليه أن يتعلم، لان ما كانت العربية شرطا فيه لزمه أن يتعلمها مع القدرة، كالتكبير.\nووجه الاول أن النكاح غير واجب، فلم يجب تعلم أركانه بالعربية كالبيع بخلاف التكبير.\nفان كان أحد المتعاقدين يحسن العربية دون الآخر أتى الذي يحسن العربية بها، والآخر يأتي بلسانه.\nفان كان أحدهما لا يحسن لسان الآخر احتاج أن يعلم أن اللفظة التي أتى بها صحبه لفظة الانكاح ان يخبره بذلك ثقة يعرف اللسانين جميعا.\nوالحق الذي يبدو لنا أن هذا تشدد، ودين الله يسر، وسبق أن قلنا: إن الركن الحقيقي هو الرضا.\nوالإيجاب والقبول ما هما إلا مظهران لهذا الرضا ودليلان عليه.\nفإذا وقع الإيجاب والقبول كان ذلك كافيا، مهما كانت اللغة التي أديا بها.\nقال ابن تيمية: انه (أي النكاح) وان كان قربة، فانما هو كالعتق والصدقة، لا يتعين له لفظ عربي ولا عجمي.\nثم ان الاعجمي إذا تعلم العربية في الحال ربما لا يفهم المقصود من ذلك اللفظ، كما يفهم من اللغة التي اعتادها.\nنعم لو قيل: تكره العقود بغير العربية لغير حاجة، كما يكره سائر أنواع الخطاب بغير العربية لغير حاجة، لكان متوجها.\nكما روي عن مالك وأحمد والشافعي ما يدل على كراهية اعتياد المخاطبة بغير العربية لغير حاجة.\n[الحواشي: (١) الإيجاب والقبول.؛ (٢) الاختيارات العلمية ص ١١٩.؛ (٣) قاعدة الاحناف ان عقد الزواج ينعقد بكل لفظ موضوع لتمليك العين في الحال بصفة دائمة فلا ينعقد بلفظ الاحلال أو الاباحة. لانه ليس فيهما ما يدل على التمليك ولا بلفظ الاعارة والاجارة، لان الحاصل بكل منهما تمليك منفعة العين. ولا بلفظ الوصية لانها موضوعة لافادة الملك بعد الموت.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Las expresiones de la formación del contrato",
+        "text": "(1) El matrimonio se forma con las expresiones que conducen a él en la lengua que entiende cada uno de los contratantes, siempre que la expresión emitida por ambos indique la voluntad de casarse, sin confusión ni ambigüedad. Dijo Shayj al-Islam Ibn Taymiyya: el matrimonio se forma con lo que la gente considere matrimonio, en cualquier lengua, expresión o acto, y lo mismo todo contrato (2).\nLos juristas están de acuerdo en esto respecto a la aceptación: no exigieron que derive de una raíz determinada, sino que se realiza con cualquier expresión que indique conformidad o consentimiento, como: «acepté», «estoy de acuerdo», «lo ratifiqué», «lo hice efectivo».\nEn cuanto a la oferta, los sabios están de acuerdo en que es válida con la expresión «nikáh» y «tazwíy» y lo derivado de ellas, como «zawwajtuka» o «ankahtuka», por indicar ambas expresiones de forma explícita lo que se pretende. Discreparon sobre su formación con expresiones distintas de estas dos, como «donación», «venta», «transmisión de propiedad» o «limosna». Lo permitieron los hanafíes (3), ath-Thawri, Abu Zawr y Abu Dawud, porque es un contrato en el que se considera la intención y no se exige para su validez una expresión determinada, sino que cuenta cualquier expresión que haya coincidido si se entiende de ella el sentido legal; es decir, si hay entre ella y el sentido legal alguna participación, porque el Profeta, la paz y las bendiciones de Dios sean con él, casó a un hombre con una mujer y dijo: «Te la he dado en propiedad por lo que sabes del Corán». Lo relató al-Bujari. Y porque con la expresión de donación se formó el matrimonio del Profeta, la paz y las bendiciones de Dios sean con él, y así se forma el de su comunidad. Dice Dios, el Altísimo: «¡Oh, Profeta! Te son lícitas las mujeres a las cuales diste la dote» (33:50) hasta Su palabra: «y la mujer creyente que se ofrece al Profeta [en matrimonio]» (33:50) Y porque era posible validarlo por su sentido figurado, por lo que era obligado validarlo, como pronunciar el repudio con expresiones alusivas.\nEn cambio, ash-Shafi‘i, Ahmad, Sa‘id ibn al-Musayyab y ‘Ata’ opinaron que solo es válido con la expresión «tazwíy» o «inkáh» y lo derivado de ellas, pues las demás expresiones, como la transmisión de propiedad y la donación, no vienen al sentido del matrimonio; y porque la testificación, según ellos, es condición del matrimonio, y si se contrató con la expresión de donación, no se realizó el matrimonio."
+       },
+       {
+        "heading": "El contrato en lengua no árabe",
+        "text": "Los juristas están de acuerdo en que es lícito el matrimonio en lengua no árabe si los contratantes, o uno de ellos, no entienden el árabe. Discreparon cuando entienden el árabe y pueden contratar en ella. Dijo Ibn Qudama en «al-Mugni»: quien pueda pronunciar la expresión del matrimonio en árabe no es válido que lo haga en otra lengua; y esta es una de las dos opiniones de ash-Shafi‘i. Según Abu Hanifa se forma, pues empleó su expresión propia y con ella se forma, como se forma con la expresión árabe.\nY para nosotros: se apartó de la expresión «inkáh» y «tazwíy» pudiendo emplearla, por lo que no es válido, como la expresión «ihlál». En cuanto a quien no sabe árabe, es válido de él el contrato matrimonial en su lengua, porque es incapaz de otra cosa y le queda dispensado, como el mudo; y necesita aportar su sentido propio de modo que comprenda el sentido de la expresión árabe; y quien no sabe árabe no está obligado a aprender las expresiones del matrimonio en ella. Dijo Abu l-Jattab: debe aprender, pues lo que exige el árabe como condición le obliga a aprenderlo si es capaz, como el takbir. Y el fundamento de la primera opinión es que el matrimonio no es obligatorio, por lo que no es obligatorio aprender sus pilares en árabe, como la venta, a diferencia del takbir.\nSi uno de los contratantes sabe árabe y el otro no, el que sabe árabe lo hace en árabe y el otro en su lengua. Y si uno no sabe la lengua del otro, necesita saber que la palabra con que vino equivale a la palabra «inkáh», informándole de ello alguien de confianza que conozca ambas lenguas.\nY lo que nos parece cierto es que esto es rigor, y la religión de Dios es facilidad; ya dijimos que el pilar verdadero es el consentimiento, y que la oferta y la aceptación no son sino dos manifestaciones de ese consentimiento y dos pruebas de él. Si se dieron la oferta y la aceptación, eso es suficiente, sea cual sea la lengua con que se pronunciaron.\nDijo Ibn Taymiyya: el matrimonio (aunque sea un acto de acercamiento a Dios) es como la manumisión y la limosna: no se determina para él una expresión árabe ni no árabe. Además, el no árabe, si aprende el árabe en el momento, quizá no entienda el propósito de esa expresión como lo entiende de la lengua a la que está habituado. Sí, si se dijera: «Se reprueban los contratos en lengua no árabe sin necesidad, como se reprueban todas las formas de dirigirse en lengua no árabe sin necesidad», sería razonable; como se ha transmitido de Malik, Ahmad y ash-Shafi‘i algo que indica la reprobación de habituarse a hablar en lengua no árabe sin necesidad.\n[Notas: (1) La oferta y la aceptación. (2) Al-Ijtiyárát al-‘ilmiyya, p. 119. (3) La regla de los hanafíes es que el contrato matrimonial se forma con toda expresión puesta para transmitir la propiedad de un bien de forma inmediata y perpetua; por eso no se forma con expresiones de «hacer lícito» (ihlál) o «permitir» (ibáha), pues no hay en ellas nada que indique transmisión de propiedad; ni con expresiones de préstamo (i‘ára) o alquiler (ijára), pues lo que se obtiene con cada una es la transmisión del usufructo del bien; ni con la expresión de legado (wasiyya), pues está puesta para dar la propiedad después de la muerte.]"
+       }
+      ]
+     }
     }
    ]
   }
