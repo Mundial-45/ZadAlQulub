@@ -640,6 +640,194 @@ window.FiqhBooks.hajj = {
        }
       ]
      }
+    },
+    {
+     "id": "hajj-ihram",
+     "title": {
+      "ar": "الإحرام: تعريفه وآدابه",
+      "es": "El ihram: definición y adab"
+     },
+     "summary": {
+      "ar": "تعريف الإحرام ونيته وآدابه: النظافة والتجرد والتطيب وركعتا الإحرام.",
+      "es": "Definición y intención del ihram y sus adab: limpieza, despojarse de lo cosido, perfume y las dos rak‘as."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "تعريفه",
+        "text": "تعريفه: هونية أحد النسكين: الحج، أو العمرة، أو نيتهما معا: وهو ركن، لقول الله تعالى: ﴿وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ﴾ [البينة ٩٨: ٥] وقول الرسول صلى الله عليه وسلم: \" إنما الاعمال بالنيات، وإنما لكل امرئ ما نوى \".\nوقد سبق الكلام على حقيقة النية (١) وأن محلها القلب: قال الكمال ابن الهمام: ولم نعلم الرواة لنسكه صلى الله عليه وسلم.\nروى واحد منهم: أنه سمعه صلى الله عليه وسلم يقول: \" نويت العمرة، أو نويت الحج \"."
+       },
+       {
+        "heading": "آدابه",
+        "text": "للاحرام آداب ينبغي مراعاتها، نذكرها فيما يلي: (١) النظافة: وتتحقق بتقليم الاظافر، وقص الشارب ونتف الابط،\nوحلق العانة، والوضوء، أو الاغتسال، وهو أفضل، وتسريح اللحية، وشعر الرأس.\nقال ابن عمر رضي الله عنهما: من السنة أن يغتسل (٢) إذا أراد الاحرام، وإذا أراد دخول مكة.\nرواه البزار، والدارقطني، والحاكم، وصححه.\nوعن ابن عباس رضي الله عنهما: أن النبي صلى الله عليه وسلم قال: \" إن النفساء والحائض تغتسل (٣) وتحرم، وتقضي المناسك كلها، غير أنها لا تطوف بالبيت حتى تطهر \".\nرواه أحمد، وأبو داود، والترمذي. وحسنه.\n(٢) التجرد: من الثياب المخيطة ولبس ثوبي الاحرام، وهما رداء يلف النصف الاعلى من البدن، دون الرأس، وإزار يلف به النصف الاسفل منه.\nوينبغي أن يكونا أبيضين، فإن الابيض أحب الثياب إلى الله تعالى.\nقال ابن عباس رضي الله عنهما: انطلق رسول الله صلى الله عليه وسلم من المدينة بعد ما ترجل، وادهن، ولبس إزاره ورداءه، هو وأصحابه. الحديث رواه البخاري.\n(٣) التطيب: في البدن والثياب، وإن بقي أثره عليه بعد الاحرام (١) .\nفعن عائشة رضي الله عنها قالت: كأني أنظر إلى وبيض (٢) الطيب في مفرق رسول الله صلى الله عليه وسلم وهو محرم.\nرواه البخاري، ومسلم.\nورويا عنها أنها قالت: كنت أطيب رسول الله صلى الله عليه وسلم لاحرامه قبل أن يحرم، ولحله (٣) قبل أن يطوف بالبيت.\nوقالت: \" كنا نخرج مع رسول الله صلى الله عليه وسلم إلى مكة، فننضح جباهنا بالمسك عند الاحرام، فإذا عرقت إحدانا، سال على وجهها فيراه النبي صلى الله عليه وسلم فلا ينهانا، رواه أحمد، وأبو داود.\n(٤) صلاة ركعتين: ينوي بهما سنة الاحرام، يقرأ في الاولى منهما بعد الفاتحة سورة \" الكافرون \" وفي الثانية سورة \" الاخلاص \".\nقال ابن عمر رضي الله عنهما: كان النبي صلى الله عليه وسلم يركع بذي الحليفة (٤) ركعتين.\nرواه مسلم.\nوتجزئ المكتوبة عنهما، كما أن المكتوبة تغني عن تحية المسجد.\n[الحواشي: (١) \" باب الوضوء \" من هذا الكتاب. (٢) أي يغتسل بنية غسل الاحرام. (٣) قال الخطابي: في أمره عليه الصلاة والسلام الحائض والنفساء بالاغتسال: دليل على أن الظاهر أولى بذلك. وفيه دليل على أن المحدث إذا أحرم، أجزأه أحرامه.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Definición",
+        "text": "Definición: es la intención (niyya) de uno de los dos ritos: el hayy o la umra, o la de ambos a la vez; y es un pilar (rukn), por la palabra de Dios, Exaltado sea: «únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad» (98:5), y por la palabra del Mensajero de Dios, que la paz y las bendiciones de Dios sean con él: «Las obras valen por las intenciones, y cada hombre tendrá lo que se haya propuesto».\nYa se trató la realidad de la intención (1) y que su lugar es el corazón. Dijo al-Kamal Ibn al-Humam: no conocemos entre los transmisores del rito del Profeta, que la paz y las bendiciones de Dios sean con él, a ninguno que haya transmitido que lo oyó decir: «He intencionado la umra» o «He intencionado el hayy»."
+       },
+       {
+        "heading": "Adab del ihram",
+        "text": "Adab: el ihram tiene normas de cortesía que conviene observar, que mencionamos a continuación:\n1) La limpieza: se logra cortándose las uñas, recortando el bigote, depilando las axilas y el vello púbico, haciendo el wudu' o —mejor— el ghusl, y peinando la barba y el cabello de la cabeza. Dijo Ibn ‘Umar, que Dios esté complacido con ambos: «Es de la sunna que se bañe (2) cuando quiere entrar en ihram y cuando quiere entrar en La Meca». Lo transmitieron al-Bazzar, ad-Daraqutni y al-Hakim, que lo dio por sahih. Y de Ibn ‘Abbas, que el Profeta dijo: «La mujer en puerperio y la menstruante se bañan (3), entran en ihram y cumplen todos los ritos, salvo que no hacen el tawaf de la Casa hasta que se purifiquen». Lo transmitieron Ahmad, Abu Dawud y at-Tirmidhi, que lo dio por hasan.\n2) Despojarse de las prendas cosidas y vestir las dos prendas del ihram: un manto (rida') que envuelve la mitad superior del cuerpo, sin la cabeza, y un izar con el que se envuelve la mitad inferior. Conviene que sean blancas, pues lo blanco es lo más amado por Dios, Exaltado sea, de las prendas. Dijo Ibn ‘Abbas, que Dios esté complacido con ambos: «El Mensajero de Dios salió de Medina después de peinarse, ungirse con aceite y vestir su izar y su manto, él y sus compañeros». El hadiz lo transmitió al-Bujari.\n3) El perfume: en el cuerpo y en la ropa, aunque su rastro permanezca después de entrar en ihram (1). De ‘A’isha, que Dios esté complacida con ella, que dijo: «Es como si viera el brillo (2) del perfume en la raya del cabello del Mensajero de Dios mientras estaba en ihram». Lo transmitieron al-Bujari y Muslim. Y transmitieron de ella que dijo: «Yo perfumaba al Mensajero de Dios para su ihram antes de que entrara en ihram, y para su desacralización (3) antes de que hiciera el tawaf de la Casa». Y dijo: «Salíamos con el Mensajero de Dios hacia La Meca y nos untábamos la frente con almizcle al entrar en ihram; y si una de nosotras sudaba, le corría por el rostro y el Profeta lo veía y no nos lo prohibía». Lo transmitieron Ahmad y Abu Dawud.\n4) Rezar dos rak‘as: con la intención de la sunna del ihram; recita en la primera, tras la Fatiha, la sura «al-Kafirun», y en la segunda la sura «al-Ijlas». Dijo Ibn ‘Umar, que Dios esté complacido con ambos: «El Profeta rezaba dos rak‘as en Dhu l-Hulayfa (4)». Lo transmitió Muslim. Y la oración obligatoria las sustituye, como la obligatoria sustituye al saludo de la mezquita.\n[Notas: «Ya se trató la realidad de la intención»: en «el capítulo del wudu'» de este libro. «Que se bañe»: con la intención del ghusl del ihram. Dijo al-Jattabi: en la orden del Profeta a la menstruante y a la mujer en puerperio de bañarse hay indicación de que lo evidente es más digno de ello; y hay indicación de que quien está en hadath, si entra en ihram, le vale su ihram. Algunos sabios desaconsejaron el perfume en el ihram, y el hadiz es argumento contra ellos. «Wabis»: brillo. Por «desacralización» se entiende después de la lapidación, tras la cual le es lícito el perfume y lo demás, y ya solo le están prohibidas las mujeres, como se verá. «Dhu l-Hulayfa»: el lugar desde el que entró en ihram el Profeta. Lectura a confirmar en la cita de Ibn al-Humam: el texto digital dice «ولم نعلم الرواة لنسكه… روى واحد منهم»; se tradujo según el sentido probable.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-anwaa",
+     "title": {
+      "ar": "أنواع الإحرام: القران والتمتع والإفراد",
+      "es": "Tipos de ihram: qiran, tamattu‘ e ifrad"
+     },
+     "summary": {
+      "ar": "الأنواع الثلاثة وصفتها وأيها أفضل عند المذاهب وجواز الإحرام المطلق.",
+      "es": "Los tres tipos, su descripción, cuál es mejor según las escuelas y la licitud del ihram indeterminado."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الأنواع الثلاثة والقران والتمتع",
+        "text": "الاحرام أنواع ثلاثة:\n١ - قران.\n٢ - وتمتع.\n٣ - وإفراد.\nوقد أجمع العلماء: على جواز كل واحد من هذه الانواع الثلاثة.\nفعن عائشة رضي الله عنها قالت: خرجنا مع رسول الله صلى الله عليه وسلم عام حجة الوداع.\nفمنا من أهل بعمرة، ومنامن أهل بحج وعمرة، ومنا من أهل بالحج.\nوأهل رسول الله صلى الله عليه وسلم بالحج.\nفأما من أهل بعمرة، فحل عند قدومه، وأما من أهل بحج، أو جمع بين الحج والعمرة، فلم يحل، حتى كان يوم النحر، رواه أحمد، والبخاري، ومسلم، ومالك.\nمعنى القران (١) : أن يحرم من عند الميقات بالحج والعمرة معا.\nويقول عند التلبية: \" لبيك بحج وعمرة \".\nوهذا يقتضي بقاء المحرم على صفة الاحرام إلى أن يفرغ من أعمال العمرة والحج جميعا.\nأو يحرم بالعمرة، ويدخل عليها الحج قبل الطواف (٢) معنى التمتع: والتمتع: هو الاعتمار في أشهر الحج، ثم يحج من عامه الذي اعتمر فيه.\nوسمي تمتعا، للانتفاع بأداء النسكين في أشهر الحج، في عام واحد، من غير أن يرجع إلى بلده.\nولان المتمتع يتمتع بعد التحلل من إحرامه بما يتمتع به غير المحرم من لبس الثياب، والطيب، وغير ذلك.\nوصفة التمتع: أن يحرم من الميقات بالعمرة وحدها، ويقول عند التلبية \" لبيك بعمرة \".\nوهذا يقتضي البقاء على صفة الاحرام حتى يصل الحاج إلى مكة، فيطوف بالبيت، ويسعى بين الصفا والمروة، ويحلق شعره أو يقصره، ويتحلل فيخلع [ثياب الإحرام]\nويلبس ثيابه المعتادة ويأتي كل ما كان قد حرم عليه بالاحرام، إلى أن يجئ يوم التروية، فيحرم من مكة بالحج."
+       },
+       {
+        "heading": "شروط التمتع ومعنى الإفراد",
+        "text": "قال في الفتح: والذي ذهب إليه الجمهور: أن التمتع أن يجمع الشخص الواحد بين الحج والعمرة في سفر واحد في أشهر الحج، في عام واحد، وأن يقدم العمرة وأن يكون مكيا.\nفمتى اختل شرط من هذه الشروط لم يكن متمتعا.\nمعنى الافراد: والافراد أن يحرم من يريد الحج من الميقات بالحج وحده، ويقول في التلبية: \" لبيك بحج \" ويبقى محرما حتى تنتهي أعمال الحج، ثم يعتمر بعد أن شاء."
+       },
+       {
+        "heading": "أي أنواع النسك أفضل",
+        "text": "أي أنواع النسك أفضل؟ اختلف الفقهاء في الافضل من هذه الانواع (١) .\nفذهبت الشافعية إلى أن الافراد والتمتع أفضل من القران، إذ أن المفرد، أو المتمتع يأتي بكل واحد من النسكين بكمال أفعاله.\nوالقارن يقتصر على عمل الحج وحده.\nوقالوا - في التمتع والافراد - قولان: أحدهما أن التمتع أفضل، والثاني أن الافراد أفضل.\nوقالت الحنفية: القران أفضل من التمتع والافراد والتمتع، أفضل من الافراد.\nوذهبت المالكية إلى أن الافراد أفضل من التمتع والقران.\nوذهبت الحنابلة إلى أن التمتع أفضل من القران، ومن الافراد.\nوهذا هو الاقرب إلى اليسر، والاسهل على الناس (٢) .\nوهو الذي تمناه رسول الله صلى الله عليه وسلم لنفسه وأمر به أصحابه."
+       },
+       {
+        "heading": "حديث جابر في فسخ الحج إلى عمرة",
+        "text": "روى مسلم عن عطاء قال: سمعت جابر بن عبد الله رضي الله عنه قال: أهللنا - أصحاب محمد - صلى الله عليه وسلم بالحج خالصا وحده، فقدم النبي صلى الله عليه وسلم صبح رابعة مضت من ذي الحجة فأمرنا أن نحل.\nقال: \" حلوا وأصيبوا النساء \" ولم يعزم عليهم (١) ، ولكن أحلهن لهم.\nفقلنا: لما لم يكن بيننا وبين عرفة إلا خمس أمرنا نفضي إلى نسائنا، فنأتي عرفة، تقطر مذاكيرنا المني؟.\nفقام النبي صلى الله عليه وسلم فينا، فقال: \" قد علمتم أني أتقاكم لله، وأصدقكم، وأبركم ولولا هديي لحللت كما تحلون، ولو استقبلت من أمري ما استدبرت لم أسق الهدي، فحلوا \" فحللنا، وسمعنا، وأطعنا."
+       },
+       {
+        "heading": "جواز الإحرام المطلق",
+        "text": "من أحرم إحراما مطلقا، قاصدا أداء ما فرض الله عليه، من غير أن يعين نوعا من هذه الانواع الثلاثة، لعدم معرفته بهذا التفصيل، جاز وصح إحرامه.\nقال العلماء: ولو أهل ولبى - كما يفعل الناس - قصدا للنسك، ولم يسم شيئا بلفظه، ولا قصد بقلبه، لاتمتعا ولاإفرادا، ولاقرانا، صح حجه أيضا.\nوفعل واحدا من الثلاثة.\n[الحواشي: (١) كرهه بعض العلماء، والحديث حجة عليهم. (٢) \" وبيض \" أي بريق. (٣) \" المراد بالاحلال، بعد المرمى \" الذي يحل به الطيب وغيره ولا يمنع بعده الا من النساء كما سيأتي. (٤) \" ذو الحليفة \" أي المكان الذي أحرم منه النبي صلى الله عليه وسلم. (١) سمي بذلك، لما فيه من القران والجمع بين والعمرة، بإحرام واحد. (٢) يطلق على هذا لفظ \" تمتع \" في الكتاب والسنة. (١) هذا الاختلاف مبني على اختلافهم في حج رسول الله صلى الله عليه وسلم. والصحيح أنه كان قارنا لانه كان قد ساق الهدي. (٢) لا سيما نحن - المصريين - وأمثالنا ممن لا يسوق معه هديا، فإن ساق الهدي كان القران أفضل.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Los tres tipos; qiran y tamattu‘",
+        "text": "Los tipos de ihram son tres: 1 - qiran. 2 - tamattu‘. 3 - ifrad. Los sabios coincidieron en que cada uno de estos tres tipos es lícito.\nDe ‘A’isha, que Dios esté complacido con ella, que dijo: «Salimos con el Mensajero de Dios el año del hayy de la despedida. Entre nosotros hubo quien entró en ihram para la umra, quien lo hizo para el hayy y la umra, y quien lo hizo para el hayy; y el Mensajero de Dios entró en ihram para el hayy. Quien entró para la umra se desacralizó a su llegada, y quien entró para el hayy o juntó el hayy y la umra no se desacralizó hasta el día del sacrificio». Lo transmitieron Ahmad, al-Bujari, Muslim y Malik.\nSentido del qiran (1): entrar en ihram desde el miqat para el hayy y la umra a la vez, diciendo en la talbiya: «Labbayka bi-hayyin wa-‘umra». Esto implica que el muhrim permanece en estado de ihram hasta terminar los actos de la umra y del hayy conjuntamente; o que entra en ihram para la umra y le añade el hayy antes del tawaf (2).\nSentido del tamattu‘: el tamattu‘ es hacer la umra en los meses del hayy y luego hacer el hayy en el mismo año en que hizo la umra. Se llama tamattu‘ por el provecho de cumplir los dos ritos en los meses del hayy, en un mismo año, sin volver a su país; y porque el mutamatti‘, tras desacralizarse de su ihram, disfruta de lo que disfruta quien no está en ihram: vestir ropa, perfume, etc. Su descripción: entrar en ihram desde el miqat solo para la umra, diciendo en la talbiya «Labbayka bi-‘umra». Esto implica permanecer en estado de ihram hasta que el peregrino llega a La Meca, hace el tawaf de la Casa, hace el sa‘i entre as-Safa y al-Marwa, se afeita o se corta el pelo y se desacraliza; entonces se quita [las prendas del ihram] y viste su ropa habitual y hace todo lo que le estaba prohibido por el ihram, hasta que llega el día de at-Tarwiya, en que entra en ihram desde La Meca para el hayy."
+       },
+       {
+        "heading": "Condiciones del tamattu‘ y sentido del ifrad",
+        "text": "Dice en al-Fath: lo que sostuvo la mayoría es que el tamattu‘ consiste en que una misma persona junte el hayy y la umra en un solo viaje, en los meses del hayy, en un mismo año; que anteponga la umra y que no sea residente de La Meca. Cuando falla una de estas condiciones, no es mutamatti‘.\nSentido del ifrad: que quien quiere el hayy entre en ihram desde el miqat solo para el hayy, diga en la talbiya «Labbayka bi-hayy» y permanezca en ihram hasta que terminan los actos del hayy; luego hace la umra después, si quiere."
+       },
+       {
+        "heading": "¿Cuál de los ritos es mejor?",
+        "text": "Los juristas discreparon sobre lo mejor entre estos tipos (1). Los shafi‘íes sostuvieron que el ifrad y el tamattu‘ son mejores que el qiran, pues quien hace ifrad o tamattu‘ cumple cada uno de los dos ritos con la perfección de sus actos, mientras que el qarin se limita al acto del hayy solo; y dijeron —entre el tamattu‘ y el ifrad— dos opiniones: una, que el tamattu‘ es mejor; la otra, que el ifrad es mejor. Dijeron los hanafíes: el qiran es mejor que el tamattu‘ y el ifrad, y el tamattu‘ es mejor que el ifrad. Los malikíes sostuvieron que el ifrad es mejor que el tamattu‘ y el qiran. Los hanbalíes sostuvieron que el tamattu‘ es mejor que el qiran y que el ifrad; y esto es lo más cercano a la facilidad y lo más fácil para la gente (2), y es lo que el Mensajero de Dios deseó para sí y ordenó a sus compañeros."
+       },
+       {
+        "heading": "Hadiz de Yabir: convertir el hayy en umra",
+        "text": "Transmitió Muslim de ‘Ata’, que dijo: oí a Yabir ibn ‘Abdillah, que Dios esté complacido con él, decir: «Entramos en ihram los compañeros de Muhammad, que la paz y las bendiciones de Dios sean con él, solo para el hayy, solo. El Profeta llegó en la mañana del cuarto día pasado de Dhu l-Hiyya y nos ordenó desacralizarnos. Dijo: “Desacralícense y tengan relaciones con las mujeres” —y no lo impuso (1) sobre ellos, sino que se las hizo lícitas—. Dijimos: “Cuando no falta entre nosotros y ‘Arafa sino cinco [días], ¿se nos ordena ir a nuestras mujeres y presentarnos en ‘Arafa con nuestros miembros goteando semen?”. Se levantó el Profeta entre nosotros y dijo: “Saben que soy el más temeroso de Dios entre ustedes, el más veraz y el más bondadoso; y si no fuera por mi ofrenda, me desacralizaría como ustedes se desacralizan; y si hubiera sabido de mi asunto al principio lo que supe después, no habría traído la ofrenda. Desacralícense”». Y nos desacralizamos, oímos y obedecimos."
+       },
+       {
+        "heading": "Licitud del ihram indeterminado",
+        "text": "Quien entra en ihram de forma indeterminada, con intención de cumplir lo que Dios le impuso, sin determinar ninguno de estos tres tipos por no conocer este detalle, es lícito y válido su ihram. Dijeron los sabios: y si pronunció la talbiya —como hace la gente— con intención de rito pero sin nombrar nada con la lengua ni intencionar en el corazón ni tamattu‘ ni ifrad ni qiran, su hayy también es válido, y hace uno de los tres.\n[Notas: «Qiran»: se llama así por la reunión de hayy y umra con un solo ihram. A esto se le llama «tamattu‘» en el Libro y en la Sunna. La discrepancia sobre cuál es mejor se basa en su discrepancia sobre el hayy del Mensajero de Dios; lo correcto es que fue qarin, porque había traído la ofrenda. «Especialmente nosotros, los egipcios y los semejantes que no traemos ofrenda; si se trae, el qiran es mejor» (nota de Sabiq). «No lo impuso»: no lo hizo obligatorio. El encabezamiento «[ثياب الإحرام]» que figura en la edición digital en mitad de la descripción del tamattu‘ es un título mal colocado.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-tamattu-hukm",
+     "title": {
+      "ar": "طواف القارن والمتمتع وسعيهما وحكم الهدي",
+      "es": "Tawaf y sa‘i del qarin y el mutamatti‘; la ofrenda y el ayuno"
+     },
+     "summary": {
+      "ar": "حديث ابن عباس في المتعة، وأهل الحرم، وطواف القارن وسعيه، والهدي وصيام الأيام العشرة.",
+      "es": "Hadiz de Ibn ‘Abbas sobre la mut‘a, la gente del Haram, tawaf y sa‘i del qarin, la ofrenda y el ayuno de los diez días."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حديث ابن عباس في متعة الحج",
+        "text": "عن ابن عباس أنه سئل عن متعة الحج؟ فقال: أهل المهاجرون، والانصار، وأزواج النبي صلى الله عليه وسلم في حجة الوداع، واهل لنا، فلما قدمنا مكة، قال رسول الله صلى الله عليه وسلم: \" اجعلوا إهلالكم عمرة إلا من قلد الهدي \" فطفنا بالبيت وبالصفا والمروة، وأتينا النساء ولبسنا الثياب.\nوقال: \" من قلد الهدي فإنه لا يحل له حتى يبلغ الهدي محله \"، ثم أمرنا عشية التروية أن نهل بالحج، فإذا فرغنا من المناسك جئنا فطفنا بالبيت، وبالصفا والمروة، فقدتم حجنا وعلينا الهدي كما قال الله تعالى: ﴿فَمَن تَمَتَّعَ بِٱلۡعُمۡرَةِ إِلَى ٱلۡحَجِّ فَمَا ٱسۡتَيۡسَرَ مِنَ ٱلۡهَدۡيِۚ فَمَن لَّمۡ يَجِدۡ فَصِيَامُ ثَلَٰثَةِ أَيَّامٖ فِي ٱلۡحَجِّ وَسَبۡعَةٍ إِذَا رَجَعۡتُمۡ﴾ [البقرة ٢: ١٩٦] إلى أمصاركم (١) الشاة تجزي.\nفجمعوا نسكين في عام، بين الحج والعمرة، فإن الله أنزله في كتابه وسنة نبيه صلى الله عليه وسلم، وأباحه للناس غير أهل مكة، قال الله تعالى: ﴿ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ﴾ [البقرة ٢: ١٩٦] .\nوأشهر الحج التي ذكر الله تعالى: شوال، وذو القعدة وذو الحجة.\nفمن تمتع في هذه الاشهر فعليه دم أو صوم. رواه البخاري."
+       },
+       {
+        "heading": "أهل الحرم وطواف المتمتع",
+        "text": "١ - وفي هذا الحديث دليل على أن أهل الحرم لا متعة لهم ولا قران (٢) ، وأنهم يحجون حجا مفردا ويعتمرون عمرة مفردة.\nوهذا مذهب ابن عباس وأبي حنيفة لقول الله تعالى: ﴿ذَٰلِكَ لِمَن لَّمۡ يَكُنۡ أَهۡلُهُۥ حَاضِرِي ٱلۡمَسۡجِدِ ٱلۡحَرَامِ﴾ [البقرة ٢: ١٩٦] .\nواختلفوا في من هم حاضري المسجد الحرام.\nفقال مالك: هم أهل مكة بعينها، وهو قول الاعرج واختاره الطحاوي، ورجحه.\nوقال ابن عباس وطاوس وطائفة: هم أهل الحرم.\nقال الحافظ: وهو الظاهر.\nوقال الشافعي: من كان أهله على أقل مسافة تقصر فيها الصلاة.\nواختاره ابن جرير.\nوقالت الاحناف من كان أهله بالميقات أو دونه.\nوالعبرة بالمقام لا بالمنشأ.\n٢ - وفيه: أن على المتمتع أن يطوف ويسعى للعمرة أولا: ويغني هذا عن طواف القدوم الذي هو طواف التحية ثم يطوف طواف الافاضة بعد الوقوف بعرفة، ويسعى كذلك بعده."
+       },
+       {
+        "heading": "طواف القارن وسعيه والهدي والصيام",
+        "text": "أما القارن فقد ذهب الجمهور من العلماء: إلى أنه يكفيه عمل الحج، فيطوف طوافا واحدا (١) ويسعى سعيا واحدا للحج والعمرة، مثل الفرد (٢) .\n١ - فعن جابر رضي الله عنه، قال: قرن رسول الله صلى الله عليه وسلم الحج والعمرة.\nوطاف لهما طوافا واحدا.\nرواه الترمذي وقال: حديث حسن.\n٢ - وعن ابن عمر أن رسول الله صلى الله عليه وسلم قال: \" من أهل بالحج والعمرة، أجزأه طواف واحد وسعي واحد \".\nرواه الترمذي.\nوقال: حسن صحيح غريب، وخرجه الدارقطني وزاد: \" ولا يحل منهما حتى يحل منهما جميعا \".\n٣ - وروى مسلم: أن رسول الله صلى الله عليه وسلم قال لعائشة \" طوافك بالبيت، وبين الصفا والمروة يكفيك لحجك وعمرتك \".\nوذهب أبو حنيفة: إلى أنه لابد من طوافين وسعيين.\nوالاول أولى لقوة أدلته.\n٤ - وفي الحديث: أن على التمتع والقارن هديا، وأقله شاة، فمن لم يجد هديا فليصم ثلاثة أيام في الحج، وسبعة إذا رجع إلى أهله.\nوالاولى أن يصوم الايام الثلاثة في العشر من ذي الحجة قبل يوم عرفة.\nومن العلماء من جوز صيامها من أول شوال.\nمنهم: طاوس، ومجاهد.\nويرى ابن عمر رضي الله عنهما أن يصوم قبل يوم التروية ويوم التروية، ويوم عرفة.\nفلولم يصمها، أو يصم بعضه قبل العيد، فله أن يصومها في أيام التشريق لقول عائشة وابن عمر رضي الله عنهما: لم يرخص في أيام التشريق أن يصمن، إلا لمن لا يجد الهدي.\nرواه البخاري.\nوإذا فاته صيام الايام الثلاثة في الحج، لزمه قضاؤها."
+       },
+       {
+        "heading": "الأيام السبعة",
+        "text": "وأما السبعة الايام.\nفقيل: يصومها إذا رجع إلى وطنه.\nوقيل إذا رجع إلى رحله.\nوعلى الرأي الاخير يصح صومها في الطريق.\nهو مذهب مجاهد، وعطاء.\nولا يجب التتابع في صيام هذه الايام العشرة.\nوإذا نوى وأحرم شرع له أن يلبي.\n[الحواشي: (١) \" لم يعزم عليهم \": أي لم يوجبه. (١) \" أمصاركم \" أي أوطانكم. (٢) يرى مالك، والشافعي، وأحمد: أن للمكي أن يتمتع ويقرن، بدون كراهة، ولاشئ عليه. (١) أي طواف الافاضة بعد الوقوف بعرفة. (٢) والفرق بينهما أنه في حالة القرن يقرن بينهما في نيته عند الاحرام.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Hadiz de Ibn ‘Abbas sobre la mut‘a del hayy",
+        "text": "De Ibn ‘Abbas, a quien se preguntó sobre la mut‘a del hayy, que dijo: «Los emigrantes, los ayudantes y las esposas del Profeta entraron en ihram en el hayy de la despedida, y nosotros también. Cuando llegamos a La Meca, dijo el Mensajero de Dios: “Conviertan su ihlal en umra, salvo quien haya marcado la ofrenda”. Hicimos el tawaf de la Casa y el sa‘i entre as-Safa y al-Marwa, fuimos a nuestras mujeres y vestimos ropa. Y dijo: “Quien ha marcado la ofrenda no se desacraliza hasta que la ofrenda llegue a su lugar”. Luego nos ordenó en la tarde del día de at-Tarwiya que entráramos en ihram para el hayy; y cuando terminamos los ritos, vinimos e hicimos el tawaf de la Casa y el sa‘i entre as-Safa y al-Marwa; entonces se completó nuestro hayy y nos corresponde la ofrenda, como dijo Dios, Exaltado sea: «quien haga la peregrinación menor [...] y luego la peregrinación mayor, que sacrifique la ofrenda según sus posibilidades, y si no encuentra qué sacrificar o no dispone de medios, deberá ayunar tres días durante la peregrinación y siete a su regreso [a su lugar de origen]» (2:196) —a sus ciudades (1)—; basta una oveja. Así juntaron dos ritos en un año, el hayy y la umra; Dios lo hizo descender en Su Libro y en la sunna de Su Profeta, y se lo hizo lícito a la gente salvo a la gente de La Meca; dijo Dios, Exaltado sea: «Esto es para quienes no viven en las proximidades de la Mezquita Sagrada» (2:196). Y los meses del hayy que mencionó Dios, Exaltado sea, son: Shawwal, Dhu l-Qa‘da y Dhu l-Hiyya; quien hace tamattu‘ en estos meses, le corresponde un sacrificio o un ayuno». Lo transmitió al-Bujari."
+       },
+       {
+        "heading": "La gente del Haram y el tawaf del mutamatti‘",
+        "text": "1 - Este hadiz indica que la gente del Haram no tiene tamattu‘ ni qiran (2), y que hacen un hayy de ifrad y una umra de ifrad. Esta es la opinión de Ibn ‘Abbas y de Abu Hanifa, por la palabra de Dios, Exaltado sea: «Esto es para quienes no viven en las proximidades de la Mezquita Sagrada» (2:196). Discreparon sobre quiénes son los residentes de la Mezquita Sagrada: dijo Malik: son la gente de La Meca misma, y es la opinión de al-A‘raj, que eligió y dio por preferible at-Tahawi. Dijeron Ibn ‘Abbas, Tawus y un grupo: son la gente del Haram; dijo al-Hafiz: y es lo evidente. Dijo ash-Shafi‘i: quien su familia está a una distancia menor que aquella en que se acorta la oración; y lo eligió Ibn Yarir. Dijeron los hanafíes: quien su familia está en el miqat o más acá; y lo que cuenta es la residencia, no el lugar de origen.\n2 - Y en él [se indica] que el mutamatti‘ debe hacer primero el tawaf y el sa‘i de la umra, lo cual lo exime del tawaf al-qudum —que es el tawaf de saludo—; luego hace el tawaf al-ifada tras la estancia en ‘Arafa, y hace también el sa‘i después de él."
+       },
+       {
+        "heading": "Tawaf y sa‘i del qarin; la ofrenda y el ayuno",
+        "text": "En cuanto al qarin, la mayoría de los sabios sostuvo que le basta con el acto del hayy: hace un solo tawaf (1) y un solo sa‘i para el hayy y la umra, como el mufrid (2).\n1 - De Yabir, que Dios esté complacido con él, que dijo: «El Mensajero de Dios combinó (qarana) el hayy y la umra, e hizo para ambos un solo tawaf». Lo transmitió at-Tirmidhi, que dijo: hadiz hasan.\n2 - De Ibn ‘Umar: el Mensajero de Dios dijo: «Quien entra en ihram para el hayy y la umra, le basta un solo tawaf y un solo sa‘i». Lo transmitió at-Tirmidhi y dijo: hasan sahih gharib; lo extrajo ad-Daraqutni y añadió: «y no se desacraliza de ambos hasta que se desacraliza de ambos a la vez».\n3 - Y transmitió Muslim que el Mensajero de Dios dijo a ‘A’isha: «Tu tawaf de la Casa y entre as-Safa y al-Marwa te basta para tu hayy y tu umra».\nSostuvo Abu Hanifa que son necesarios dos tawafs y dos sa‘is; y lo primero es preferible por la fuerza de sus pruebas.\n4 - Y en el hadiz [se indica] que sobre el mutamatti‘ y el qarin hay una ofrenda (hady), la mínima una oveja; quien no halle ofrenda, que ayune tres días en el hayy y siete cuando regrese a su familia. Lo preferible es ayunar los tres días en los diez primeros de Dhu l-Hiyya antes del día de ‘Arafa. Entre los sabios hay quien permitió ayunarlos desde el comienzo de Shawwal; entre ellos Tawus y Mujahid. Ibn ‘Umar opina que ayune antes del día de at-Tarwiya, el día de at-Tarwiya y el día de ‘Arafa. Si no los ayunó, o ayunó parte antes de la fiesta, puede ayunarlos en los días de tashriq, por lo que dijeron ‘A’isha e Ibn ‘Umar, que Dios esté complacido con ambos: «No se concedió que se ayunen los días de tashriq salvo a quien no halla ofrenda». Lo transmitió al-Bujari. Y si se le pasan los tres días de ayuno en el hayy, debe recuperarlos."
+       },
+       {
+        "heading": "Los siete días",
+        "text": "En cuanto a los siete días: se dijo que los ayuna cuando regresa a su país; y se dijo: cuando regresa a su alojamiento (rahl); según esta última opinión es válido ayunarlos en el camino; es la doctrina de Mujahid y ‘Ata’. No es obligatorio que estos diez días sean consecutivos. Y si intencionó y entró en ihram, le está legislado pronunciar la talbiya.\n[Notas: «Amsarikum»: sus tierras. Opinan Malik, ash-Shafi‘i y Ahmad que al residente de La Meca le es lícito hacer tamattu‘ y qiran, sin desaconsejarse ni corresponderle nada. «El tawaf»: es decir, el tawaf al-ifada tras la estancia en ‘Arafa. «La diferencia entre ambos»: que en el caso del qiran junta ambos en su intención al entrar en ihram.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-talbiya",
+     "title": {
+      "ar": "التلبية: حكمها ولفظها وفضلها والجهر بها",
+      "es": "La talbiya: regla, fórmula, virtud y voz alta"
+     },
+     "summary": {
+      "ar": "حكم التلبية عند المذاهب، لفظها، فضلها، استحباب الجهر بها.",
+      "es": "Regla de la talbiya según las escuelas, su fórmula, su virtud y la recomendación de pronunciarla en voz alta."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حكمها",
+        "text": "(١) حكمها: أجمع العلماء على: أن التلبية مشروعة.\nفعن أم سلمة رضي الله عنها قالت: سمعت رسول الله صلى الله عليه وسلم يقول: \" يا آل محمد، من حج منكم فليهل (٢) في حجه \" أو (٣) \" حجته \" رواه أحمد، وابن حبان.\nوقد اختلفوا في حكمها، وفي وقتها، وفي حكم من أخرها.\nفذهب الشافعي، وأحمد: إلى أنها سنة، وأنه يستحب اتصالها بالاحرام.\nفلو نوى النسك ولم يلب، صح نسكه، دون أن يلزمه شئ لان الاحرام عندهما ينعقد بمجرد النية.\nويرى الاحناف: أن التلبية، أو ما يقوم مقامها - مما هو في معناها كالتسبيح، وسوق الهدي - شرط من شروط الاحرام، فلو أحرم، ولم يلب أو لم يسبح، أو لم يسق الهدي فلا إحرام له.\nوهذا مبني: على أن الاحرام عندهم مركب من النية وعمل من أعمال الحج.\nفإذا نوى الاحرام وعمل عملا من أعمال النسك، فسبح، أو هلل، أو ساق الهدي ولم يلب، فإن إحرامه ينعقد، ويلزمه بترك التلبية دم.\nومشهور مذهب مالك: انها واجبة، يلزم يتركها أو ترك اتصالها بالاحرام مع الطول دم."
+       },
+       {
+        "heading": "لفظها",
+        "text": "روى مالك عن نافع عن ابن عمر رضي الله عنهما: أن تلبية رسول الله صلى الله عليه وسلم: \" لبيك (١) اللهم لبيك، لبيك لا شريك لك لبيك، إن الحمد لك والنعمة لك والملك، لا شريك لك \".\nقال نافع: وكان عبد الله بن عمر رضي الله عنهما يزيد فيها \" لبيك، لبيك، لبيك وسعديك (٢) والخير بيديك، لبيك والرغباء (٣) إليك، والعمل \"، وقد استحب العلماء الاقتصار على تلبية رسول الله صلى الله عليه وسلم واختلفوا في الزيادة عليها.\nفذهب الجمهور: إلى أنه لا بأس بالزيادة عليها، كما زاد ابن عمروكما زاد الصحابة والنبي صلى الله عليه وسلم يسمع ولا يقول لهم شيئا، رواه أبو داود، والبيهقي.\nوكره مالك، وأبو يوسف: الزيادة على تلبية رسول الله صلى الله عليه وسلم."
+       },
+       {
+        "heading": "فضلها",
+        "text": "١ - روى ابن ماجه عن جابر رضي الله عنه قال، قال رسول الله صلى الله عليه وسلم: \" مامن محرم يضحي يومه (٤) يلبي حتى تغيب الشمس، إلا غابت ذنوبه فعاد كما ولدته أمه \".\n٢ - وعن أبي هريرة قال، قال رسول الله صلى الله عليه وسلم: \" منا أهل مهل قط، إلا بشر، ولاكبر مكبر قط إلا بشر \".\nقيل: يا نبي الله: بالجنة؟ قال: \" نعم \".\nرواه الطبراني، وسعد بن منصور.\n٣ - وعن سهل بن سعد، أن النبي صلى الله عليه وسلم قال: \" ما من مسلم يلبي إلا لبي من عن يمينه وشماله، من حجر، أو شجر، أو مدر (١) حتى تنقطع الارض من هاهنا وهاهنا \".\nرواه ابن ماجه، والبيهقي، والترمذي والحاكم، وصححه."
+       },
+       {
+        "heading": "استحباب الجهر بها",
+        "text": "١ - عن زيد بن خالد، أن النبي صلى الله عليه وسلم قال: \" جاءني جبريل عليه السلام فقال: مر أصحابك فليرفعوا أصواتهم بالتلبية، فإنها من شعائر الحج \".\nرواه ابن ماجه، وأحمد، وابن خزيمة، والحاكم، وقال: صحيح الاسناد.\n٢ - وعن أبي بكر رضي الله عنه، أن رسول الله صلى الله عليه وسلم سئل: أي الحج أفضل؟ فقال: \" العح (٢) والثج (٣) \".\nرواه الترمذي، وابن ماجه.\n٣ - وعن أبي حازم قال: كان أصحاب رسول الله صلى الله عليه وسلم إذا أحرموا، لم يبلغوا الروحاء حتى تبح (٤) أصواتهم.\nوقد استحب الجمهور رفع الصوت بالتلبية، لهذه الاحاديث: وقال مالك: لا يرفع (الملبي) الصوت في مسجد الجماعات بل يسمع نفسه ومن يليه، إلا في مسجد منى والمسجد الحرام، فإنه يرفع صوته فيهما.\nوهذا بالنسبة للرجال: أما المرأة فتسمع نفسها ومن يليها، ويكره لها أن ترفع صوتها أكثر من ذلك.\n[الحواشي: (١) التلبية: من \" لبيك \" بمنزلة التهليل من \" لا إله إلا الله \" (٢) \" فليهل \" أي ليرفع صوته بالتلبية. (٣) أو (للشك) (١) قال الزمخشري: معنى لبيك: أي دواما على طاعتك، وإقامة عليها مرة بعد أخرى، من \" لب \" بالمكان، و \" ألب \". إذا أقام به. (٢) وسعديك: أي إسعاد بعد إسعاد، من المساعدة والموافقة على الشئ. (٣) \" الرغباء \" أي الطلب والمسألة. والمعنى الرغبة إلى من بيده الخير. وهو المقصود بالعمل. (٤) \" يضحي \" أي يظل يومه (١) \" المدر \" أي الحصى. (٢) \" العج \" رفع الصوت بالتلبية. (٣) \" الثج \" نحر الهدي. (٤) \" تبح \" أي تغلظ وتخش]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Su regla",
+        "text": "1) Su regla: los sabios coincidieron en que la talbiya (1) es legislada. De Umm Salama, que Dios esté complacida con ella, que dijo: oí al Mensajero de Dios decir: «¡Familia de Muhammad! Quien de ustedes haga el hayy, que pronuncie la talbiya en voz alta (2) en su hayy» —o (3) «su peregrinación»—. Lo transmitieron Ahmad e Ibn Hibban.\nDiscreparon sobre su regla, su tiempo y la regla de quien la retrasa. Ash-Shafi‘i y Ahmad sostuvieron que es sunna y que es recomendable que sea inmediata al ihram; si intencionó el rito y no pronunció la talbiya, su rito es válido y no le corresponde nada, porque para ambos el ihram queda formalizado con la mera intención. Los hanafíes opinan que la talbiya, o lo que la sustituye —lo que es de su sentido, como el tasbih o conducir la ofrenda— es condición del ihram: si entró en ihram sin pronunciar la talbiya, sin el tasbih o sin conducir la ofrenda, no tiene ihram. Esto se basa en que el ihram para ellos está compuesto de la intención y un acto de los actos del hayy; por tanto, si intencionó el ihram y realizó un acto del rito, como glorificar, pronunciar el tahlil o conducir la ofrenda, sin la talbiya, su ihram queda formalizado, y por abandonar la talbiya le corresponde un sacrificio. Y lo conocido en la doctrina de Malik: es obligatoria; por abandonarla o por abandonar su continuidad con el ihram durante largo tiempo, le corresponde un sacrificio."
+       },
+       {
+        "heading": "Su fórmula",
+        "text": "Malik transmitió de Nafi‘, de Ibn ‘Umar, que Dios esté complacido con ambos: la talbiya del Mensajero de Dios era: «Labbayka (1) Allahumma labbayk, labbayka la sharika laka labbayk, inna l-hamda wa-n-ni‘mata laka wa-l-mulk, la sharika lak» [Heme aquí, oh Dios, heme aquí; heme aquí, no tienes asociado, heme aquí; la alabanza, la gracia y la soberanía son Tuyas; no tienes asociado]. Dijo Nafi‘: ‘Abdullah ibn ‘Umar añadía: «Labbayk, labbayk, labbayka wa-sa‘dayk (2), wa-l-khayru bi-yadayk, labbayka wa-r-raghba’u (3) ilayk, wa-l-‘amal». Los sabios consideraron recomendable limitarse a la talbiya del Mensajero de Dios y discreparon sobre añadirle. La mayoría sostuvo que no hay mal en añadir, como añadió Ibn ‘Umar y como añadieron los compañeros mientras el Profeta oía y no les decía nada; lo transmitieron Abu Dawud y al-Bayhaqi. Malik y Abu Yusuf desaconsejaron añadir a la talbiya del Mensajero de Dios."
+       },
+       {
+        "heading": "Su virtud",
+        "text": "1 - Ibn Maya transmitió de Yabir, que Dios esté complacido con él, que dijo: dijo el Mensajero de Dios: «Ningún muhrim que pasa el día (4) pronunciando la talbiya hasta que se pone el sol, sino que se van sus pecados y vuelve como lo parió su madre».\n2 - De Abu Hurayra, que dijo: dijo el Mensajero de Dios: «Nadie pronuncia jamás la talbiya sino que recibe la buena noticia, ni pronuncia jamás el takbir sino que recibe la buena noticia». Se dijo: «¡Profeta de Dios! ¿Del Paraíso?». Dijo: «Sí». Lo transmitieron at-Tabarani y Sa‘id ibn Mansur.\n3 - De Sahl ibn Sa‘d, que el Profeta dijo: «Ningún musulmán pronuncia la talbiya sino que pronuncian la talbiya con él lo que está a su derecha y a su izquierda, piedra, árbol o terrón (5), hasta que se acaba la tierra de aquí y de allá». Lo transmitieron Ibn Maya, al-Bayhaqi, at-Tirmidhi y al-Hakim, que lo dio por sahih."
+       },
+       {
+        "heading": "Es recomendable pronunciarla en voz alta",
+        "text": "1 - De Zayd ibn Jalid, que el Profeta dijo: «Vino a mí Yibril, que la paz sea con él, y dijo: ordena a tus compañeros que eleven sus voces con la talbiya, pues es de los ritos distintivos (sha‘a’ir) del hayy». Lo transmitieron Ibn Maya, Ahmad, Ibn Juzayma y al-Hakim, que dijo: cadena sahih.\n2 - De Abu Bakr, que Dios esté complacido con él, que el Mensajero de Dios fue preguntado: «¿Qué hayy es el mejor?». Dijo: «El ‘ayy (6) y el thayy (7)». Lo transmitieron at-Tirmidhi e Ibn Maya.\n3 - De Abu Hazim, que dijo: «Los compañeros del Mensajero de Dios, cuando entraban en ihram, no llegaban a ar-Rawha' sin que se les enronquecieran (8) las voces».\nLa mayoría consideró recomendable elevar la voz con la talbiya, por estos hadices. Dijo Malik: el que pronuncia la talbiya no eleva la voz en las mezquitas de congregación, sino que se oye a sí mismo y a quien está junto a él, salvo en la mezquita de Mina y en la Mezquita Sagrada, donde sí eleva la voz en ambas. Esto es para los hombres; en cuanto a la mujer, se oye a sí misma y a quien está junto a ella, y le es desaconsejable elevar la voz más que eso.\n[Notas: «Talbiya»: de «labbayk», es como el tahlil de «la ilaha illa Llah». «Fa-l-yuhil»: que eleve su voz con la talbiya. «Aw»: expresa duda del transmisor. Dijo az-Zamajshari: «labbayk» significa: perseverando en tu obediencia y permaneciendo en ella una vez tras otra, de «labba bi-l-makan» o «alabba» cuando permanece en él. «Sa‘dayk»: ayuda tras ayuda, de la asistencia y la conformidad con algo. «Ar-raghba'»: la petición y la súplica; el sentido: el deseo hacia Aquel que tiene en Su mano el bien, y es lo que se pretende con la acción. «Yudhhi»: pasa el día. «Al-madar»: los guijarros. «Al-‘ayy»: elevar la voz con la talbiya. «Ath-thayy»: sacrificar la ofrenda. «Tabuhha»: se vuelven roncas y ásperas. Lectura a confirmar: «مامنا أهل مهل قط» (probablemente «ما أهل مهل قط»).]"
+       }
+      ]
+     }
     }
    ]
   },
