@@ -563,6 +563,7 @@
   function hafsOf(si, n) { return audMap && audMap[si] && audMap[si][n - 1] || null; }
   function ayPlay() {
     if (aySi < 0) return;
+    if (ayEl && ayList.length && !ayEl.paused) { ayEl.pause(); return; }
     if (ayEl && ayEl.paused && ayEl.src && ayList.length) { ayEl.play().catch(function () {}); return; }
     loadAudMap(function () {
       var m = hafsOf(aySi, ayN);
@@ -573,6 +574,7 @@
       ayLoad();
     });
   }
+  function ayLbl(on) { var b = $('q3ShPlay'); if (!b) return; b.textContent = on ? (isEs() ? 'Pause' : 'إيقاف مؤقت') : (isEs() ? 'Play' : 'تشغيل'); b.classList.toggle('on', !!on); }
   function ayLoad() {
     if (!ayEl) {
       ayEl = new Audio(); ayEl.preload = 'auto';
@@ -585,11 +587,11 @@
       ayEl.onended = function () {
         if (ayIdx + 1 < ayList.length) { ayIdx++; ayLoad(); return; }
         if (ayRep) { ayIdx = 0; ayLoad(); return; }
-        var b = $('q3ShPlay'); if (b) b.classList.remove('on');
+        ayLbl(false);
         ayList = []; $('q3ShSeek').value = 0;
       };
-      ayEl.onplay = function () { var b = $('q3ShPlay'); if (b) b.classList.add('on'); };
-      ayEl.onpause = function () { var b = $('q3ShPlay'); if (b && ayEl && !ayEl.ended) b.classList.remove('on'); };
+      ayEl.onplay = function () { ayLbl(true); };
+      ayEl.onpause = function () { if (ayEl && !ayEl.ended) ayLbl(false); };
     }
     ayEl.src = AUD_BASE + pad3(aySi + 1) + pad3(ayList[ayIdx]) + '.mp3';
     var p = ayEl.play(); if (p && p.catch) p.catch(function () {});
@@ -598,7 +600,7 @@
     var sk = $('q3ShSeek'); if (sk) sk.value = 0; if ($('q3ShCur')) { $('q3ShCur').textContent = '0:00'; $('q3ShDur').textContent = '0:00'; }
     if (ayEl) { ayEl.onerror = ayEl.ontimeupdate = ayEl.onloadedmetadata = ayEl.onended = null; ayEl.pause(); ayEl.removeAttribute('src'); ayEl = null; }
     ayList = [];
-    var b = $('q3ShPlay'); if (b) b.classList.remove('on');
+    ayLbl(false);
   }
   var infoRaf = 0;
   function infoSoon() { if (infoRaf) return; infoRaf = requestAnimationFrame(function () { infoRaf = 0; try { updateInfo(); } catch (e) {} }); }
