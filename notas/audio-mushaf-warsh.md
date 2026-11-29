@@ -4,6 +4,7 @@ Fuentes guardadas por el usuario (EveryAyah, un archivo MP3 por aleya):
 
 - Ibrahim ad-Dosari, 128 kbps: https://everyayah.com/data/warsh/warsh_ibrahim_aldosary_128kbps/
 - Yassin al-Jazairi, 64 kbps: https://everyayah.com/data/warsh/warsh_yassin_al_jazaery_64kbps/
+- Abdul Basit Abdus-Samad, 128 kbps: https://everyayah.com/data/warsh/warsh_Abdul_Basit_128kbps/
 
 Idea: poner «lectura de Corán» (escuchar mientras se sigue el texto) en el Mushaf de Medina (quran3.js).
 
