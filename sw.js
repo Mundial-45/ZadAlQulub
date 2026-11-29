@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v197';
+const CACHE_VERSION = 'zad-v198';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
