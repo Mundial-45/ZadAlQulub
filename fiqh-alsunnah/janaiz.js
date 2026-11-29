@@ -434,6 +434,360 @@ window.FiqhBooks.janaiz = {
        }
       ]
      }
+    },
+    {
+     "id": "ihdad",
+     "title": {
+      "ar": "الإحداد على الميت",
+      "es": "El duelo (ihdad) por el difunto"
+     },
+     "summary": {
+      "ar": "حكم إحداد المرأة على الميت: ثلاثة أيام على القريب وأربعة أشهر وعشر على الزوج، وما تتركه المحدّة.",
+      "es": "Norma del duelo de la mujer: tres días por un pariente y cuatro meses y diez días por el marido, y lo que debe dejar la mujer en duelo."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حكم الإحداد",
+        "text": "يجوز للمرأة أن تحد [تحد: من باب نصر وضرب.] على قريبها الميت ثلاثة أيام ما لم يمنعها زوجها، ويحرم عليها أن تحد عليه فوق ذلك، إلا إذا كان الميت زوجها، فيجب عليها أن تحد عليه مدة العدة. وهي أربعة أشهر وعشر.\nلما رواه الجماعة إلا الترمذي عن أم عطية، أن النبي صلى الله عليه وسلم قال: \" لاتحد امرأة على ميت فوق ثلاث إلا على زوج فإنها تحد عليه أربعة أشهر وعشرا.\nولا تلبس ثوبا مصبوغا، إلا ثوب عصب [عصب: برود يمانية.] ، ولا تكتحل، ولا تمس طيبا، ولا تختضب، ولا تمتشط\nإلا إذا ظهرت، تمس نبذة من قسط، أو اظفار [القسط والاظفار: نوعان من العود الذي يتطيب به.] \"."
+       },
+       {
+        "heading": "معنى الإحداد وحكمته",
+        "text": "والاحداد ترك ما تتزين به المرأة من الحلي والكحل والحرير والطيب والخضاب.\nوإنما وجب على الزوجة ذلك مدة العدة، من أجل الوفاء للزوج، ومراعاة لحقه."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Norma del duelo",
+        "text": "A la mujer le es lícito guardar duelo (ihdad) [tahidd: de la forma de «nasara» y «daraba»] por un pariente difunto durante tres días, siempre que su marido no se lo impida; y le está prohibido guardarlo más allá de eso, salvo que el difunto sea su marido: entonces le es obligatorio guardar duelo durante el periodo de la ‘idda, que es de cuatro meses y diez [días].\nPorque el grupo [de los seis], salvo at-Tirmidhi, relató de Umm ‘Atiyya que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Ninguna mujer guardará duelo por un difunto más de tres [días], salvo por un marido: por él guardará duelo cuatro meses y diez [días].\nNo vestirá prenda teñida, salvo un manto ‘asb [‘asb: mantos yemeníes], ni se pondrá kohl, ni se perfumará, ni se teñirá con alheña, ni se peinará,\nsalvo cuando se haya purificado: podrá usar un trozo de qust o de azfar [el qust y el azfar: dos clases de incienso con que se perfuma]»."
+       },
+       {
+        "heading": "Qué es el ihdad y su sabiduría",
+        "text": "El ihdad consiste en dejar aquello con lo que la mujer se adorna: joyas, kohl, seda, perfume y alheña.\nY se hizo obligatorio para la esposa durante la ‘idda por lealtad hacia el esposo y por respeto a su derecho."
+       }
+      ]
+     }
+    },
+    {
+     "id": "taam-ahl-mayyit",
+     "title": {
+      "ar": "استحباب صنع الطعام لأهل الميت",
+      "es": "Es recomendable preparar comida para la familia del difunto"
+     },
+     "summary": {
+      "ar": "الأمر بصنع الطعام لأهل الميت، وكراهة صنعهم الطعام للناس واجتماع الناس عندهم.",
+      "es": "Se recomienda preparar comida para la familia del difunto; y es reprobable que ellos la preparen para la gente que se reúne en su casa."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "صنع الطعام لأهل الميت",
+        "text": "عن عبد الله بن جعفر قال: قال رسول الله صلى الله عليه وسلم: \" اصنعوا لآل جعفر طعاما، فإنه قد أتاهم أمر يشغلهم \" رواه أبو داود وابن ماجه والترمذي.\nوقال: حسن صحيح.\nواستحب الشارع هذا العمل، لانه من البر والتقرب إلى الاهل والجيران.\nقال الشافعي: وأحب لقرابة الميت أن يعملوا لاهل الميت في يومهم وليلتهم طعاما يشبعهم، فإنه سنة وفعل أهل الخير.\nواستحب العلماء الالحاح عليهم ليأكلوا، لئلا يضعفوا بتركه استحياء أو لفرط جزع.\nوقالوا: لا يجوز اتخاذ الطعام للنساء إذا كن ينحن لانه إعانة لهن على معصية."
+       },
+       {
+        "heading": "كراهة صنع أهل الميت طعاما للناس",
+        "text": "واتفق الائمة على كراهة صنع أهل الميت طعاما للناس يجتمعون عليه، لما في ذلك من زيادة المصيبة عليهم وشغلا لهم إلى شغلهم وتشبها بصنع أهل الجاهلية لحديث جرير قال: كنا نعد الاجتماع إلى أهل الميت، وصنيعة الطعام بعد دفنه من النياحة.\nوذهب بعض العلماء إلى التحريم.\nقال ابن قدامه: فإن دعت الحاجة إلى ذلك جاز، فإنه ربما جاءهم من يحضر ميتهم من القرى والاماكن البعيدة.\nويبيت عندهم، ولا يمكنهم إلا أن يضيفوه \"."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Preparar comida para la familia del difunto",
+        "text": "De ‘Abd Allah ibn Ya‘far: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Preparad comida para la familia de Ya‘far, pues les ha llegado un asunto que los ocupa». Lo relataron Abu Dawud, Ibn Maya y at-Tirmidhi.\nY [at-Tirmidhi] dijo: Hasan sahih.\nEl Legislador recomendó esta obra porque es piedad y acercamiento a la familia y a los vecinos.\nDijo ash-Shafi‘i: Me gusta que los parientes del difunto preparen para su familia, durante su día y su noche, una comida que los sacie, pues es Sunna y obra de la gente de bien.\nLos sabios recomendaron insistirles para que coman, a fin de que no se debiliten por dejar de comer por pudor o por exceso de aflicción.\nDijeron: No es lícito preparar comida para las mujeres si están haciendo lamentaciones, porque es ayudarlas en una desobediencia."
+       },
+       {
+        "heading": "Es reprobable que la familia del difunto prepare comida para la gente",
+        "text": "Los imames están de acuerdo en que es reprobable que la familia del difunto prepare comida para la gente que se reúne en torno a ella, por lo que supone de aumentar su desgracia, ocuparlos aún más de lo que ya los ocupa y parecerse a lo que hacía la gente de la ignorancia, por el hadiz de Yarir, que dijo: «Considerábamos la reunión en casa de la familia del difunto y la preparación de comida después de enterrarlo como parte de las lamentaciones».\nY algunos sabios opinaron que está prohibido.\nDijo Ibn Qudama: Si la necesidad lo exige, es lícito, pues quizá lleguen a ellos quienes asisten al difunto desde aldeas y lugares lejanos\ny pasen la noche con ellos, y no tengan más remedio que hospedarlos»."
+       }
+      ]
+     }
+    },
+    {
+     "id": "idad-kafan",
+     "title": {
+      "ar": "جواز إعداد الكفن والقبر قبل الموت",
+      "es": "Es lícito preparar el sudario y la tumba antes de la muerte"
+     },
+     "summary": {
+      "ar": "ترجمة البخاري وحديث سهل في البردة، وكلام الحافظ وابن بطال والعيني وأحمد في إعداد الكفن وحفر القبر قبل الموت.",
+      "es": "El capítulo de al-Bujari y el hadiz de Sahl sobre la burda; palabras de al-Hafiz, Ibn Battal, al-‘Ayni y Ahmad sobre preparar el sudario y cavar la tumba antes de morir."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "إعداد الكفن في حياة الإنسان",
+        "text": "قال البخاري: باب من استعد الكفن في زمن النبي صلى الله عليه وسلم فلم ينكر عليه، وروى عن سهل رضي الله عنه أن امرأة جاءت النبي صلى الله عليه وسلم ببردة منسوجة، فيها حاشيتها [حاشيتا الثوب: ناحيتاه اللتان في طرفهما الهدب.] أتدرون ما البردة [مقول سهل.] ؟ قالوا: الشملة.\nقال: نعم.\nقالت: نسجتها بيدي، فجئت لاكسوها، فأخذها النبي صلى الله عليه وسلم محتاجا إليها فخرج إلينا، وإنها إزارة، فحسنها فلان فقال: اكسنيها.\nما أحسنها.\nقال القوم: ما أحسنت، لبسها النبي صلى الله عليه وسلم محتاجا إليها، ثم سألته، وعلمت أنه لايرد، قال: إني والله ما سألته لالبسها، إنما سألته لتكون كفني، قال سهل فكانت كفنه."
+       },
+       {
+        "heading": "كلام العلماء في إعداد الكفن وحفر القبر",
+        "text": "قال الحافظ معلقا على الترجمة: وإنما قيد \" أي البخاري \" الترجمة بذلك.\nأي بقوله: \" فلم ينكر ليشير إلى أن الانكار وقع من الصحابة، كان على الصحابي في طلب البردة، فلما أخبرهم بعذره لم ينكروا ذلك عليه، فيستفاد منه جواز تحصيل ما لابد منه للميت من كفن ونحوه في حال حياته، وهل يلتحق بذلك حفر القبر؟ ثم قال: قال ابن بطال: فيه جواز إعداد الشئ قبل وقت الحاجة إليه.\nقال: وقد حفر جماعة من الصالحين قبورهم قبل الموت، وتعقبه الزين بن المنير: بأن ذلك لم يقع من أحد من الصحابة، قال: ولو كان مستحبا لكثر فيهم.\nوقال العيني: لا يلزم من عدم وقوعه من أحد من الصحابة عدم جوازه.\nلان ما رأه المسلمون حسنا فهو عند الله حسن، ولاسيما إذا فعله قوم من العلماء الاخيار.\nقال أحمد: لا بأس أن يشتري الرجل موضع قبره، ويوصي أن يدفن فيه.\nوروي عن عثمان وعائشة وعمر بن عبد العزيز رضيا لله عنهم أنهم فعلوا ذلك."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Preparar el sudario en vida",
+        "text": "Dijo al-Bujari: «Capítulo: quien se preparó el sudario en tiempo del Profeta, la paz y las bendiciones de Dios sean con él, y no se le reprochó». Y se relató de Sahl, que Dios esté complacido con él, que una mujer vino al Profeta con una burda tejida que tenía su orla [hashiya: los dos bordes del vestido, en cuyos extremos está el fleco]. [Dijo:] «¿Sabéis qué es la burda [palabras de Sahl]?». Dijeron: «La shamla». Dijo: «Sí». Ella dijo: «La tejí con mis manos y vine para vestirte con ella». El Profeta la tomó, pues la necesitaba, y salió hacia nosotros llevándola como ropa de cintura. Un tal [fulano] la encontró hermosa y dijo: «Vístenos con ella; ¡qué hermosa es!». La gente dijo: «No has obrado bien: el Profeta la vistió porque la necesitaba, y después se la pides sabiendo que no rechaza [a nadie]». Dijo: «Por Dios, no se la pedí para vestirla, sino para que fuera mi sudario». Dijo Sahl: «Y fue su sudario»."
+       },
+       {
+        "heading": "Palabras de los sabios sobre preparar el sudario y cavar la tumba",
+        "text": "Dijo al-Hafiz comentando el título: [al-Bujari] lo restringió con la frase «y no se le reprochó» para señalar que el reproche de los Compañeros fue al Compañero por pedir la burda, y cuando les informó de su excusa no se lo reprocharon. De ello se deduce que es lícito procurar para el difunto, en vida, lo que necesariamente necesita, como el sudario y similares; ¿y se añade a ello cavar la tumba? Luego dijo: Dijo Ibn Battal: en ello hay licitud de preparar algo antes del momento en que se necesita.\nDijo: Un grupo de justos cavaron sus tumbas antes de morir; pero az-Zayn ibn al-Munayyir lo objetó: eso no lo hizo ninguno de los Compañeros; y dijo: si fuera recomendable, habría abundado entre ellos.\nY dijo al-‘Ayni: De que ninguno de los Compañeros lo hiciera no se sigue que no sea lícito,\nporque lo que los musulmanes ven bueno es bueno ante Dios, y más aún si lo hace gente de sabios virtuosos.\nDijo Ahmad: No hay inconveniente en que el hombre compre el lugar de su tumba y encargue que lo entierren allí.\nY se relató de ‘Uzman, ‘A’isha y ‘Umar ibn ‘Abd al-‘Aziz, que Dios esté complacido con ellos, que lo hicieron."
+       }
+      ]
+     }
+    },
+    {
+     "id": "mawt-haramayn",
+     "title": {
+      "ar": "طلب الموت في الحرمين وموت الفجأة",
+      "es": "Pedir la muerte en los dos Haram y la muerte súbita"
+     },
+     "summary": {
+      "ar": "استحباب طلب الموت في أحد الحرمين، وحديث موت الفجأة وما قيل في أسانيده.",
+      "es": "Se recomienda pedir la muerte en uno de los dos Haram; el hadiz de la muerte súbita y lo dicho sobre sus cadenas."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "استحباب طلب الموت في أحد الحرمين",
+        "text": "يستحب طلب الموت في أحد الحرمين: الحرم المكي، والحرم المدني، لما رواه البخاري عن حفصة رضي الله عنها أن عمر رضي الله عنه قال: اللهم ارزقني شهادة في سبيلك واجعل موتي في بلد رسولك صلى الله عليه وسلم.\nفقلت: أنى هذا؟ فقال: يأتيني به الله إن شاء الله.\nوروى الطبراني عن جابر أن النبي صلى الله عليه وسلم قال: \" من مات في أحد الحرمين بعث آمنا يوم القيامة \" وفيه موسى بن عبد الرحمن، ذكره ابن حبان في الثقات وعبد الله ابن المؤمل ضعفه أحمد ووثقه ابن حبان."
+       },
+       {
+        "heading": "موت الفجأة",
+        "text": "موت الفجأة [أي الموت بغتة.] روى أبو داود عن عبيد بن خالد السلمي - رجل من أصحاب النبي صلى الله عليه وسلم - قال مرة عن النبي صلى الله عليه وسلم، ثم قال مرة: عن عبيد.\nقال: \" موت الفجأة أخذة آسف [آسف: غضبان وإنما كان موت الفجأة يكرهه الناس لانه يفوت ثواب المرض الذي يكفر الذنوب والاستعداد بالتوبة والعمل الصالح.] \".\nوقد روي هذا الحديث من حديث عبد الله بن مسعود وأنس بن مالك وأبي هريرة وعائشة، وفي كل منها مقال.\nوقال الازدي: ولهذا الحديث طرق، وليس فيها صحيح عن النبي صلى الله عليه وسلم.\nوحديث عبيد هذا الذي أخرجه أبوداود، رجال إسناده ثقات.\nوالوقف فيه لا يؤثر، فإن مثله لا يؤخذ بالرأي، فكيف وقد أسنده الراوي مرة."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Es recomendable pedir la muerte en uno de los dos Haram",
+        "text": "Es recomendable pedir la muerte en uno de los dos Haram: el Haram de La Meca y el Haram de Medina, por lo que relató al-Bujari de Hafsa, que Dios esté complacido con ella, que ‘Umar, que Dios esté complacido con él, dijo: «¡Oh Dios! Concédeme el martirio en Tu camino y haz que mi muerte sea en la ciudad de Tu Mensajero». Dije: «¿Cómo [será] esto?». Dijo: «Dios me lo traerá, si Dios quiere».\nY at-Tabarani relató de Yabir que el Profeta dijo: «Quien muera en uno de los dos Haram será resucitado seguro el Día de la Resurrección». En su cadena está Musa ibn ‘Abd ar-Rahman, a quien Ibn Hibban menciona entre los fiables, y ‘Abd Allah ibn al-Mu’ammal, a quien Ahmad debilitó e Ibn Hibban fiable."
+       },
+       {
+        "heading": "La muerte súbita",
+        "text": "La muerte súbita [es decir, la muerte repentina]. Abu Dawud relató de ‘Ubayd ibn Jalid as-Sulami —un hombre de los Compañeros del Profeta, la paz y las bendiciones de Dios sean con él— que una vez lo atribuyó al Profeta y otra vez dijo: de ‘Ubayd.\nDijo: «La muerte súbita es una captura de ira [asaf: el enfadado; la gente aborrece la muerte súbita porque hace perder la recompensa de la enfermedad que expía los pecados y la preparación mediante el arrepentimiento y la obra buena]».\nEste hadiz se ha relatado también por Ibn Mas‘ud, Anas ibn Malik, Abu Hurayra y ‘A’isha, y en cada uno de ellos hay objeción.\nDijo al-Azdi: Este hadiz tiene varias vías y ninguna de ellas es sahih desde el Profeta.\nPero este hadiz de ‘Ubayd, el que sacó Abu Dawud, los hombres de su cadena son fiables.\nY que se haya relatado como mawquf no afecta, pues algo así no se dice por opinión personal; ¡cuánto más cuando el narrador lo atribuyó [al Profeta] una vez!"
+       }
+      ]
+     }
+    },
+    {
+     "id": "mawt-fadail",
+     "title": {
+      "ar": "ثواب من مات له ولد وأعمار الأمة والموت راحة",
+      "es": "Recompensa de quien pierde un hijo, edades de la comunidad y la muerte como descanso"
+     },
+     "summary": {
+      "ar": "أحاديث ثواب من مات له أولاد، وأعمار الأمة، والمستريح والمستراح منه.",
+      "es": "Hadices sobre la recompensa de quien pierde hijos, las edades de la comunidad y «el que descansa y aquel de quien se descansa»."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "ثواب من مات له ولد",
+        "text": "١ - روى البخاري عن أنس عن النبي صلى الله عليه وسلم قال: \" مامن الناس من مسلم يتوفى له ثلاثة لم يبلغوا الحنث [الحنث: الاثم: أي لم يبلغوا سن التكليف فيكتب عليهم الاثم.] إلا أدخله الله الجنة بفضل رحمته إياهم \".\n٢ - وروى البخاري ومسلم عن أبي سعيد الخدري رضي الله عنه أن النساء قلن للنبي صلى الله عليه وسلم: اجعل لنا يوما.\nفوعظهن وقال: \" أيما امرأة مات لها ثلاثة من الولد كانوا لها حجابا من النار \"، قالت امرأة: واثنان قال: \" واثنان \"."
+       },
+       {
+        "heading": "أعمار هذه الأمة",
+        "text": "روى الترمذي عن أبي هريرة: أن النبي صلى الله عليه وسلم قال: \" أعمار أمتي ما بين الستين إلى السبعين [السبعين: أي السبعين سنة.] وأقلهم من يجوز [يجوز: أي يتجاوز.] ذلك \"."
+       },
+       {
+        "heading": "الموت راحة",
+        "text": "روى البخاري ومسلم عن أبي قتادة رضي الله عنه أن رسول الله صلى الله عليه وسلم مر عليه بجنازة، فقال: \" مستريح ومستراح منه [أي هذا البيت إما مستريح وإما مستراح منه.] \"، فقالوا: يا رسول الله، ما المستريح وما المستراح منه؟ فقال: \" العبد المؤمن يستريح من نصب [نصب الدنيا: تعبها.] الدنيا، والعبد الفاجر يستريح منه العباد [من أذاه.] والبلاد والشجر والدواب \"."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Recompensa de quien pierde un hijo",
+        "text": "1. Al-Bujari relató de Anas, del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «No hay musulmán al que se le mueran tres [hijos] que no hayan alcanzado la edad del pecado [al-hinz: el pecado; es decir, que no hayan llegado a la edad de la responsabilidad, en que se les anota el pecado] sin que Dios lo haga entrar en el Paraíso por la gracia de Su misericordia hacia ellos».\n2. Y al-Bujari y Muslim relataron de Abu Sa‘id al-Judri, que Dios esté complacido con él, que las mujeres dijeron al Profeta: «Señálanos un día». Y las exhortó y dijo: «Toda mujer a la que se le mueran tres hijos, estos serán para ella un velo contra el Fuego». Una mujer dijo: «¿Y dos?». Dijo: «Y dos»."
+       },
+       {
+        "heading": "Las edades de esta comunidad",
+        "text": "At-Tirmidhi relató de Abu Hurayra que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Las edades de mi comunidad están entre los sesenta y los setenta [años], y son pocos los que sobrepasan [yayuz: es decir, sobrepasan] eso»."
+       },
+       {
+        "heading": "La muerte es un descanso",
+        "text": "Al-Bujari y Muslim relataron de Abu Qatada, que Dios esté complacido con él, que pasó ante el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, un cortejo fúnebre, y dijo: «Uno que descansa y uno de quien se descansa [es decir, este difunto es o bien uno que descansa o bien uno de quien se descansa]». Dijeron: «¡Mensajero de Dios! ¿Qué es el que descansa y qué es aquel de quien se descansa?». Dijo: «El siervo creyente descansa de la fatiga [nasab: la penalidad] de este mundo; y del siervo pecador descansan los siervos [de su daño], las tierras, los árboles y los animales»."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tajhiz-sec",
+   "title": {
+    "ar": "تجهيز الميت: الغسل",
+    "es": "Preparación del difunto: el lavado"
+   },
+   "topics": [
+    {
+     "id": "ghusl-hukm",
+     "title": {
+      "ar": "حكم غسل الميت ومن يغسل",
+      "es": "Norma del lavado del difunto y a quién se lava"
+     },
+     "summary": {
+      "ar": "وجوب تجهيز الميت وحكم غسله، من يغسل ومن لا يغسل: بعض الميت، الشهيد، شهداء الدنيا والآخرة، الكافر.",
+      "es": "Obligación de preparar al difunto y norma de su lavado; a quién se lava y a quién no: parte del cuerpo, el mártir, otros «mártires», el incrédulo."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حكم غسل الميت",
+        "text": "يجب تجهيز الميت فيغسل ويكفن ويصلى عليه ويدفن، وتفصيل ذلك فيما يلي: غسل الميت\nيرى جمهور العلماء أن غسل الميت المسلم فرض كفاية إذا قام به البعض سقط عن جميع المكلفين، لامر رسول الله صلى الله عليه وسلم به، ولمحافظة المسلمين عليه."
+       },
+       {
+        "heading": "من يجب غسله",
+        "text": "يجب غسل الميت المسلم الذي لم يقتل في معركة بأيدي الكفار."
+       },
+       {
+        "heading": "غسل بعض الميت",
+        "text": "واختلف الفقهاء في غسل بعض الميت المسلم.\nفذهب الشافعي وأحمد وابن حزم إلى أنه يغسل ويكفن ويصلى عليه، وقال الشافعي: بلغنا أن طائرا ألقى يدا بمكة في وقعة الجمل [كانت عبد الرحمن بن عتاب بن أسيد.] ، فعرفوها بالخاتم، فغسلوها وصلوا عليها، وكان ذلك بمحضر من الصحابة.\nوقال أحمد: صلى أبو أيوب على رجل، وصلى عمر على عظام.\nوقال ابن حزم: ويصلى على ما وجد من الميت المسلم، ويغسل ويكفن إلا أن يكون من شهيد.\nقال: وينوى بالصلاة على ما وجد منه، الصلاة على جميعه: جسده وروحه.\nوقال أبو حنيفة ومالك: إن وجد أكثر من نصفه غسل وصلي عليه، وإلا فلا غسل ولا صلاة."
+       },
+       {
+        "heading": "الشهيد لا يغسل",
+        "text": "الشهيد الذي قتل بأيدي الكفرة في المعركة لا يغسل ولو كان جنبا [الشهيد الجنب: لا يغسل عند المالكية والاصح من مذهب الشافعية. ورأي محمد وأبي يوسف، ويشهد لهذا، أن حنظلة استشهد جنبا فلم يغسله النبي صلى الله عليه وسلم.] ، ويكفن في ثيابه الصالحة للكفن، ويكمل ما نقص منها، وينقص منها ما زاد على كفن السنة، ويدفن في دمائه، ولا يغسل شئ منها.\nروى أحمد: أن رسول الله صلى الله عليه وسلم قال: \" لا تغسلوهم فإن كل جرح، أو كل دم يفوح مسكا يوم القيامة \"، وأمر صلوات الله وسلامه عليه بدفن شهداء أحد في دمائهم ولم يغسلوا ولم يصل عليهم.\nقال الشافعي: لعل ترك الغسل والصلاة لان يلقوا الله بكلومهم [\" كلومهم \" جروحهم.] لما جاء أن ريح دمهم ريح المسك، واستغنوا بإكرام الله لهم عن الصلاة عليهم، مع التخفيف على من بقي من المسلمين، لما يكون فيمن قاتل من جراحات وخوف عبودة العدو، رجاء طلبهم وهمهم بأهلهم، وهم أهلهم بهم.\nوقيل: الحكمة في ترك الصلاة عليهم: أن الصلاة على الميت، والشهيد حي، أو أن الصلاة شفاعة، والشهداء في غنى عنها لانهم يشفعون لغيرهم."
+       },
+       {
+        "heading": "الشهداء الذين يغسلون ويصلى عليهم",
+        "text": "أما القتلى الذين لم يقتلوا في المعركة بأيدي الكفار، فقد أطلق الشارع عليهم لفظ الشهداء، وهؤلاء يغسلون، ويصلى عليهم، فقد غسل رسول الله صلى الله عليه وسلم من مات منهم في حياته.\nوغسل المسلمون بعده عمر وعثمان وعليا، وهم جميعا شهداء، ونحن نذكر هؤلاء الشهداء فيما يلي:\n١ - عن جابر بن عتيك أن النبي صلى الله عليه وسلم قال: \" الشهادة سبع سوى القتل في سبيل الله: المطعون [المطعون: من مات بالطاعون] شهيد، والغرق [الغرق: الغريق.] شهيد، وصاحب ذات الجنب [ذات الجنب: القروح تصيب الانسان داخل جنبه وتنشأ عنها الحمى والسعال.] شهيد، والمبطون [المبطون: من مات بموت البطن.] شهيد، وصاحب الحرق شهيد، والذي يموت تحت الهدم شهيد، والمرأة تموت بجمع [بجمع: أي التي تموت عند الولادة] شهيدة \". رواه أحمد وأبو داود والنسائي بسند صحيح.\n٢ - وعن أبي هريرة، أن النبي صلى الله عليه وسلم قال: \" ما تعدون الشهيد فيكم؟ \" قالوا: يا رسول الله من قتل في سبيل الله فهو شهيد.\nقال: \" إن شهداء أمتي إذا لقليل \"، قالوا: فمن هم يا رسول الله؟ قال: \" من قتل في سبيل الله فهو شهيد، ومن مات في سبيل الله [في سبيل الله: أي في طاعة الله.] فهو شهيد، ومن مات في الطاعون فهو شهيد، ومن مات في البطن فهو شهيد، والغريق شهيد \".\nرواه مسلم.\n٣ - وعن سعيد بن زيد: أن النبي صلى الله عليه وسلم قال: \" من قتل دون ماله فهو شهيد، ومن قتل دون دمه فهو شهيد، ومن قتل دون دينه فهو شهيد، ومن قتل دون أهله فهو شهيد \". رواه أحمد والترمذي وصححه."
+       },
+       {
+        "heading": "الكافر لا يغسل",
+        "text": "ولا يجب على المسلم أن يغسل الكافر، وجوزه بعضهم.\nوعند المالكية والحنابلة: أنه ليس للمسلم أن يغسل قريبه الكافر ولا يكفنه، ولا يدفنه، إلا أن يخاف عليه الضياع فيجب عليه أن يواريه، لما رواه أحمد وأبو داود والنسائي والبيهقي، أن عليا رضي الله عنه قال: قلت للنبي صلى الله عليه وسلم: إن عمك الشيخ الضال قد مات.\nقال: \" اذهب فوار أباك، ولا تحدثن شيئا حتى تأتيني \".\nقال: فذهبت، فواريته، وجئته، فأمرني فاغتسلت فدعا لي.\nقال ابن المنذر: ليس في غسل الميت سنة تتبع."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Norma del lavado del difunto",
+        "text": "Es obligatorio preparar al difunto: se lava, se amortaja, se reza por él y se entierra. El detalle es el siguiente: El lavado del difunto.\nLa mayoría de los sabios opina que lavar al difunto musulmán es una obligación colectiva (fard kifaya): si lo cumplen algunos, se libera a todos los obligados, porque el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, lo ordenó y por la constancia de los musulmanes en ello."
+       },
+       {
+        "heading": "A quién se debe lavar",
+        "text": "Se debe lavar al difunto musulmán que no fue muerto en combate a manos de los incrédulos."
+       },
+       {
+        "heading": "Lavar parte del difunto",
+        "text": "Los juristas discreparon sobre lavar una parte del difunto musulmán.\nAsh-Shafi‘i, Ahmad e Ibn Hazm opinan que se lava, se amortaja y se reza por ella. Dijo ash-Shafi‘i: Nos llegó que un ave dejó caer una mano en La Meca en la batalla del Camello [la mano era de ‘Abd ar-Rahman ibn ‘Attab ibn Asid], y la reconocieron por el anillo, la lavaron y rezaron por ella, y eso fue en presencia de los Compañeros.\nDijo Ahmad: Abu Ayyub rezó por un hombre [del que solo se halló una parte] y ‘Umar rezó por unos huesos.\nDijo Ibn Hazm: Se reza por lo que se encuentre del difunto musulmán, y se lava y se amortaja, salvo que sea de un mártir.\nDijo: Y con la oración por lo hallado se tiene la intención de rezar por la totalidad: su cuerpo y su alma.\nAbu Hanifa y Malik dijeron: Si se encuentra más de la mitad [del cuerpo], se lava y se reza por él; y si no, no hay lavado ni oración."
+       },
+       {
+        "heading": "El mártir no se lava",
+        "text": "El mártir muerto a manos de los incrédulos en el combate no se lava, aunque estuviera en estado de impureza mayor [el mártir en estado de impureza mayor: no se lava según los malikíes y lo más correcto en la escuela shafi‘í; es también la opinión de Muhammad y Abu Yusuf; y lo respalda que Hanzala murió mártir estando en impureza mayor y el Profeta no lo lavó], y se amortaja con sus ropas aptas para sudario, se completa lo que falte de ellas, se quita lo que exceda del sudario de la Sunna, y se entierra con su sangre, sin lavar nada de ella.\nAhmad relató que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «No los lavéis, pues toda herida —o toda sangre— exhalará almizcle el Día de la Resurrección». Y ordenó, que la paz y las bendiciones de Dios sean con él, enterrar a los mártires de Uhud con su sangre; no fueron lavados ni se rezó por ellos.\nDijo ash-Shafi‘i: Quizá se dejó el lavado y la oración para que se encuentren con Dios con sus heridas [kulum: heridas], pues se transmitió que el olor de su sangre es olor a almizcle; y se bastaron con la honra que Dios les dio, sin la oración por ellos, además de aliviar a los musulmanes que quedaban, por lo que hay entre los que combatieron de heridas y temor al enemigo, con la esperanza de que los busquen y se preocupen por sus familias, y sus familias por ellos.\nY se dijo: La sabiduría de omitir la oración por ellos es que la oración es por el difunto y el mártir está vivo; o que la oración es intercesión y los mártires no la necesitan, pues ellos interceden por otros."
+       },
+       {
+        "heading": "Los «mártires» a quienes sí se lava y por quienes se reza",
+        "text": "En cuanto a los muertos que no fueron muertos en combate a manos de los incrédulos, el Legislador les aplicó el término «mártires»; a estos se los lava y se reza por ellos. El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, lavó a quien de ellos murió en su vida; y los musulmanes lavaron después de él a ‘Umar, ‘Uzman y ‘Ali, y todos ellos son mártires. Mencionamos a estos mártires a continuación:\n1. De Yabir ibn ‘Atik: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «El martirio es de siete clases además de la muerte en el camino de Dios: el muerto por la peste [al-mat‘un: quien muere de peste] es mártir; el ahogado [al-gharq: el que se ahoga] es mártir; el que sufre pleuresía [dhat al-yanb: úlceras que aparecen dentro del costado y de las que se originan fiebre y tos] es mártir; el del vientre [al-mabtun: quien muere de mal de vientre] es mártir; el que muere quemado es mártir; el que muere bajo un derrumbe es mártir; y la mujer que muere en yum‘ [bi-yum‘: la que muere en el parto] es mártir». Lo relataron Ahmad, Abu Dawud y an-Nasa’i con cadena sahih.\n2. Y de Abu Hurayra: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «¿A quién contáis como mártir entre vosotros?». Dijeron: «¡Mensajero de Dios! Quien muere en el camino de Dios es mártir». Dijo: «Entonces los mártires de mi comunidad serían pocos». Dijeron: «¿Quiénes son, Mensajero de Dios?». Dijo: «Quien muere en el camino de Dios es mártir; quien muere en el camino de Dios [fi sabil Allah: es decir, en la obediencia a Dios] es mártir; quien muere de peste es mártir; quien muere del vientre es mártir; y el ahogado es mártir». Lo relató Muslim.\n3. Y de Sa‘id ibn Zayd: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien muere defendiendo su propiedad es mártir; quien muere defendiendo su sangre es mártir; quien muere defendiendo su religión es mártir; y quien muere defendiendo a su familia es mártir». Lo relataron Ahmad y at-Tirmidhi, que lo declaró sahih."
+       },
+       {
+        "heading": "El incrédulo no se lava",
+        "text": "No es obligatorio para el musulmán lavar al incrédulo, aunque algunos lo permitieron.\nPara los malikíes y los hanbalíes: el musulmán no debe lavar a su pariente incrédulo ni amortajarlo ni enterrarlo, salvo que tema que quede abandonado, y entonces le es obligatorio sepultarlo, por lo que relataron Ahmad, Abu Dawud, an-Nasa’i y al-Bayhaqi de ‘Ali, que Dios esté complacido con él, que dijo: Dije al Profeta, la paz y las bendiciones de Dios sean con él: «Tu tío, el anciano extraviado, ha muerto». Dijo: «Ve y entierra a tu padre, y no hagas nada hasta que vengas a mí».\nDijo: Fui, lo sepulté y volví a él; me ordenó que me lavara, lo hice y rogó por mí.\nDijo Ibn al-Mundhir: En el lavado del difunto no hay Sunna que se deba seguir."
+       }
+      ]
+     }
+    },
+    {
+     "id": "ghusl-sifa",
+     "title": {
+      "ar": "صفة غسل الميت",
+      "es": "Cómo se lava al difunto"
+     },
+     "summary": {
+      "ar": "الواجب والمستحب في الغسل، حديث أم عطية، الطيب والكافور، وما يفعل إذا خرج من الميت شيء.",
+      "es": "Lo obligatorio y lo recomendable en el lavado; el hadiz de Umm ‘Atiyya, el perfume y el alcanfor; y qué hacer si sale algo del difunto."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الواجب والمستحب في الغسل",
+        "text": "الواجب في غسل الميت أن يعمم بدنه بالماء مرة واحدة ولو كان جنبا أو حائضا، والمستحب في ذلك أن يوضع الميت فوق مكان مرتفع ويجرد من ثيابه [رأى الشافعي أن يغسل في قميصه أفضل إذا كان رقيقا لايمنع وصول الماء إلى البدن لان النبي] ويوضع عليه ساتر يستر عورته ما لم يكن صبيا، ولا يحضر عند غسله إلا من تدعوا الحاجة إلى حضوره.\nوينبغي أن يكون الغاسل ثقة أمينا صالحا، لينشر ما يراه من الخير، ويستر ما يظهر له من الشر.\nفعند ابن ماجه: أن رسول الله صلى الله عليه وسلم قال: \" ليغسل موتاكم المأمونون \".\nوتجب النية عليه، لانه هو المخاطب بالغسل، ثم يبدأ فيعصر بطن الميت عصرا رفيقا، لاخراج ما عسى أن يكون بها، ويزيل ما على بدنه من نجاسة، على أن يلف على يده خرقة يمسح بها عورته فإن لمس العورة حرام، ثم يوضئه وضوء الصلاة لقول رسول الله صلى الله عليه وسلم: \" ابدأن بميامنها ومواضع الوضوء منها \" ولتجديد سمة المؤمنين في ظهور أثر الغرة والتحجيل، ثم يغسله ثلاثا بالماء والصابون، أو الماء القراح، مبتدئا باليمين، فإن رأى الزيادة على الثلاث بعدم حصول الانقاء بها أولشئ آخر غسله خمسا، أو سبعا، ففي الصحيح: أن رسول الله صلى الله عليه وسلم قال: \" اغسلنها وترا: ثلاثا أو خمسا أو سبعا، أو أكثر من ذلك إن رأيتن [قال ابن عبد البر: لا أعلم أحدا قال بمجاوزة السبع، وكره المجاوزة أحمد وابن المنذر.] \"."
+       },
+       {
+        "heading": "شعر المرأة وما بعد الغسل",
+        "text": "قال ابن المنذر: إنما فرض الرأي اليهن بالشرط المذكور وهو الايثار، فإذا كان الميت امرأة ندب نقض شعرها وغسل وأعيد تضفيره وأرسل خلفها، ففي حديث أم عطية: أنهن جعلن رأس ابنة النبي صلى الله عليه وسلم ثلاثة قرون.\nقلت: نقضنه وجعلنه ثلاثة قرون [قرون: أي ضفائر.] قالت: نعم.\nوعند مسلم: فضفرنا شعرها ثلاثة قرون: قرنيها وناصيتها.\nوفي صحيح ابن حبان الامر بتضفيرها من قوله صلى الله عليه وسلم: \" واجعلن لها ثلاثة قرون \".\nفإذا فرغ من غسل الميت جفف بدنه بثوب نظيف، لئلا تبتل أكفانه، ووضع عليه الطيب، قال رسول الله صلى الله عليه وسلم: \" إذا أجمرتم [أجمرتم: بخرتم.] الميت فأوتروا \".\nرواه البيهقي والحاكم وابن حبان وصححاه.\nوقال أبو وائل: كان عند علي رضي الله عنه مسك، فأوصى أن يحنط به، وقال: هو فضل حنوط رسول الله صلى الله عليه وسلم.\nوجمهور العلماء على كراهة تقليم أظفار الميت وأخذ شئ من شعر شاربه، أو إبطه أو عانته، وجوز لك ابن حزم.\nواتفقوا فيما إذا خرج من بطنه حدث بعد الغسل وقبل التكفين، على أنه يجب غسل ما أصابه من نجاسة، واختلفوا في إعادة طهارته فقيل: لا يجب [هذا مذهب الاحناف والشافعية ومالك.] .\nوقيل: يجب الوضوء.\nوقيل: يجب إعادة الغسل."
+       },
+       {
+        "heading": "حديث أم عطية والكافور",
+        "text": "والاصل الذي بنى عليه العلماء أكثر اجتهادهم في كيفية الغسل ما رواه الجماعة عن أم عطية، قالت: \" دخل علينا رسول الله صلى الله عليه وسلم حين توفيت ابنته فقال: اغسلنها ثلاثا، أو خمسا، أو أكثر من ذلك - إن رأيتن - بماء وسدر واجعلن في الاخيرة كافورا، أو شيئا من كافور، فإذا فرغتن فآذنني [آذنني: أي أخبرنني.] \" فلما فرغن آذناه، فأعطانا حقوه فقال: \" أشعرنها [أشعرنها: اجعلنه شعارا \" والشعار \" الثوب الذي يلي الجسد. \" والحقو \" الازار. وهو في الاصل: معقد الازار.] إياه \". يعني إزاره.\nوحكمة وضع الكافور ما ذكره العلماء من كونه طيب الرائحة، وذلك وقت تحضر فيه الملائكة.\nوفيه أيضا تبريد، وقوة نفود، وخاصة في تصلب بدن الميت، وطرد الهوام عنه ومنع إسراع الفساد إليه، وإذا عدم قام غيره مقامه مما فيه هذه الخواص أو بعضها."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Lo obligatorio y lo recomendable en el lavado",
+        "text": "Lo obligatorio en el lavado del difunto es que el agua alcance todo su cuerpo una vez, aunque estuviera en impureza mayor o menstruando. Y lo recomendable es que se coloque al difunto sobre un lugar elevado y se le quiten las ropas [ash-Shafi‘i opinó que es mejor lavarlo con su camisa si es fina y no impide que el agua llegue al cuerpo, pues el Profeta] y se le ponga encima algo que cubra su ‘awra, salvo que sea un niño; y no asiste a su lavado sino quien la necesidad exige que asista.\nConviene que el que lava sea fiable, digno de confianza y piadoso, para que difunda lo bueno que vea y oculte lo malo que se le muestre.\nEn Ibn Maya: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Que laven a vuestros muertos los dignos de confianza».\nY es obligatoria la intención por su parte, pues es él a quien se dirige la orden del lavado. Luego comienza presionando suavemente el vientre del difunto para que salga lo que pudiera haber en él, y quita la impureza que tenga el cuerpo, enrollándose en la mano un paño con el que limpia su ‘awra, pues tocar la ‘awra está prohibido. Luego le hace la ablución de la oración, por lo que dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Comenzad por su derecha y por los lugares de la ablución», y para renovar la señal de los creyentes en la aparición de la huella de la blancura [de la frente y los miembros]. Luego lo lava tres veces con agua y jabón, o con agua pura, comenzando por la derecha; y si ve [necesario] aumentar sobre tres porque no se logró la limpieza con ellas u otro motivo, lo lava cinco o siete veces; pues en el [hadiz] sahih: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Lavadla en número impar: tres, cinco o siete, o más que eso si lo veis [necesario] [dijo Ibn ‘Abd al-Barr: No conozco a nadie que haya dicho de sobrepasar las siete; y Ahmad e Ibn al-Mundhir lo desaprobaron]»."
+       },
+       {
+        "heading": "El cabello de la mujer y lo posterior al lavado",
+        "text": "Dijo Ibn al-Mundhir: Se les dejó a ellas el criterio con la condición mencionada, que es el número impar. Si la difunta es mujer, es recomendable deshacer su cabello, lavarlo, volver a trenzarlo y dejarlo detrás de ella; pues en el hadiz de Umm ‘Atiyya: que le hicieron a la hija del Profeta tres trenzas en la cabeza.\nDije: ¿Lo deshicieron y le hicieron tres trenzas [qurun: es decir, trenzas]? Dijo: Sí.\nY en Muslim: «Le trenzamos el cabello en tres trenzas: dos laterales y el flequillo».\nY en el Sahih de Ibn Hibban está la orden de trenzarlo, por la palabra del Profeta, la paz y las bendiciones de Dios sean con él: «Y hacedle tres trenzas».\nCuando termina el lavado del difunto, se seca su cuerpo con un paño limpio para que no se mojen sus mortajas, y se le pone perfume. Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando perfumáis con incienso [ajmartum: es decir, sahumasteis con incienso] al difunto, hacedlo en número impar».\nLo relataron al-Bayhaqi, al-Hakim e Ibn Hibban, y lo declararon sahih.\nDijo Abu Wa’il: ‘Ali, que Dios esté complacido con él, tenía almizcle y encargó que se le embalsamara con él, y dijo: «Es el resto del embalsamamiento del Mensajero de Dios, la paz y las bendiciones de Dios sean con él».\nLa mayoría de los sabios considera reprobable cortar las uñas del difunto o quitarle algo del bigote, de las axilas o del pubis; Ibn Hazm lo permitió.\nEstán de acuerdo en que si le sale del vientre algo [hadaz] después del lavado y antes de amortajarlo, debe lavarse lo que se haya manchado de impureza; y discreparon sobre repetir su purificación: se dijo que no es obligatorio [esta es la opinión de los hanafíes, los shafi‘íes y Malik].\nY se dijo: es obligatoria la ablución.\nY se dijo: es obligatorio repetir el lavado."
+       },
+       {
+        "heading": "El hadiz de Umm ‘Atiyya y el alcanfor",
+        "text": "El fundamento sobre el que los sabios construyeron la mayor parte de su esfuerzo en cuanto al modo de lavar es lo que relató el grupo de Umm ‘Atiyya, que dijo: «Entró a vernos el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cuando murió su hija, y dijo: Lavadla tres veces, o cinco, o más que eso —si lo veis [necesario]— con agua y azufaifo, y haced en la última [lavada] alcanfor, o un poco de alcanfor; y cuando terminéis, avisadme [adhinni: es decir, informadme]». Cuando terminaron, le avisaron, y nos dio su paño de cintura y dijo: «Hacedla que lo lleve pegado al cuerpo [ash‘irnaha: hacedlo su sha‘ar; el sha‘ar es la prenda que está junto al cuerpo; y el haqw es el izar, y originalmente es el nudo del izar]». Se refería a su izar.\nY la sabiduría de poner alcanfor es la que mencionaron los sabios: que es de buen olor, y ese es el momento en que se hacen presentes los ángeles;\ny también tiene efecto refrescante y gran penetración, especialmente cuando el cuerpo del difunto se pone rígido, ahuyenta los insectos e impide que se acelere en él la descomposición; y si falta, otra cosa ocupa su lugar que tenga estas propiedades o algunas de ellas."
+       }
+      ]
+     }
+    },
+    {
+     "id": "tayammum-mayyit",
+     "title": {
+      "ar": "التيمم للميت عند العجز عن الماء",
+      "es": "El tayammum del difunto cuando no hay agua"
+     },
+     "summary": {
+      "ar": "تيمم الميت عند عدم الماء، وموت المرأة بين الرجال الأجانب والرجل بين النساء، وخلاف الأئمة.",
+      "es": "El tayammum del difunto a falta de agua; la mujer que muere entre hombres ajenos y el hombre entre mujeres ajenas, y el desacuerdo de los imames."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "التيمم للميت",
+        "text": "ان عدم الماء يمم الميت، لقوله تعالى: ﴿فَلَمۡ تَجِدُواْ مَآءٗ فَتَيَمَّمُواْ﴾ [المائدة: 6] ، ولقول رسول الله صلى الله عليه وسلم: \" جعلت لي الارض مسجدا وطهورا \".\nوكذلك لو كان الجسم بحيث لو غسل لتهرى.\nوكذلك المرأة تموت بين الرجال الاجانب عنها، والرجل يموت بين النساء الاجنبيات عنه."
+       },
+       {
+        "heading": "المرأة بين الرجال والرجل بين النساء",
+        "text": "روى أبو داود في مراسيله والبيهقي عن مكحول أن النبي صلى الله عليه وسلم قال: \" إذا ماتت المرأة مع الرجال، ليس معهم امرأة غيرها، والرجل مع النساء، ليس معهن رجل غيره، فإنهما ييممان ويدفنان، وهما بمنزلة من لم يجد الماء \".\nوييمم المرأة ذو رحم محرم منها بيده، فإن لم يوجد يممها أجنبي بخرقة يلفها على يده.\nهذا مذهب أبي حنيفة وأحمد، وعند مالك والشافعي: إن كان بين الرجال ذو رحم محرم منها غسلها، لانها كالرجل بالنسبة إليه في العورة والخلوة.\nقال في المروي عن الامام مالك: إنه سمع أهل العلم يقولون: إذا ماتت المرأة وليس معها نساء يغسلنها ولا من ذوي المحرم أحد يلي ذلك منها، ولا زوج يلي ذلك، يممت، يمسح بوجهها وكفيها من الصعيد.\nقال: وإذا هلك الرجل، وليس معه أحد إلا نساء يممنه أيضا [يرى ابن حزم أنه إذا مات رجل بين نساء لارجل معهن، أو امرأة بين رجال لا نساء معهم غسل النساء الرجل وغسل الرجال المرأة على ثوب كثيف. يصب الاء على جميع الجسد دون مباشرة اليد، ولا يجوز أن يعوض التيمم عن الغسل عند فقد الماء.] ."
+       }
+      ],
+      "es": [
+       {
+        "heading": "El tayammum del difunto",
+        "text": "Si falta el agua, se hace el tayammum al difunto, por la palabra del Altísimo: «no encuentran agua, usen [para la ablución virtual] tierra limpia» (5:6), y por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Se me ha hecho la tierra mezquita y medio de purificación».\nY lo mismo si el cuerpo estuviera tal que, de lavarse, se desharía.\nY lo mismo la mujer que muere entre hombres ajenos a ella, y el hombre que muere entre mujeres ajenas a él."
+       },
+       {
+        "heading": "La mujer entre hombres y el hombre entre mujeres",
+        "text": "Abu Dawud en sus Marasil y al-Bayhaqi relataron de Makhul que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando muere una mujer entre hombres, sin que haya con ellos otra mujer, o un hombre entre mujeres, sin que haya con ellas otro hombre, se les hace tayammum y se los entierra; están en el caso de quien no encuentra agua».\nA la mujer le hace el tayammum un pariente mahram suyo con su mano; y si no lo hay, le hace tayammum un ajeno con un paño enrollado en la mano.\nEsta es la escuela de Abu Hanifa y Ahmad. Para Malik y ash-Shafi‘i: si entre los hombres hay un pariente mahram suyo, la lava, porque con respecto a él ella es como un hombre en cuanto a la ‘awra y la intimidad.\nSe dice en lo relatado del imam Malik: que oyó a la gente de ciencia decir: Si muere la mujer y no hay con ella mujeres que la laven, ni ninguno de sus mahram que se ocupe de ello, ni marido que se ocupe de ello, se le hace tayammum: se le pasa [la mano] por el rostro y las palmas con tierra [sa‘id].\nDijo: Y si muere un hombre y no hay con él nadie sino mujeres, ellas también le hacen tayammum [Ibn Hazm opina que si muere un hombre entre mujeres sin que haya hombres con ellas, o una mujer entre hombres sin que haya mujeres con ellos, las mujeres lavan al hombre y los hombres a la mujer sobre un paño grueso, vertiendo el agua sobre todo el cuerpo sin contacto de la mano; y no es lícito sustituir el lavado por el tayammum cuando falta el agua]."
+       }
+      ]
+     }
+    },
+    {
+     "id": "ghusl-zawjayn",
+     "title": {
+      "ar": "غسل أحد الزوجين الآخر وغسل المرأة الصبي",
+      "es": "Un cónyuge lava al otro y la mujer lava al niño"
+     },
+     "summary": {
+      "ar": "جواز غسل الزوجة زوجها والزوج زوجته، وخلاف الأحناف، وإجماع غسل المرأة الصبي الصغير.",
+      "es": "Licitud de que la esposa lave al marido y el marido a la esposa, el desacuerdo de los hanafíes, y el consenso de que la mujer lava al niño pequeño."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "غسل أحد الزوجين الآخر",
+        "text": "اتفق الفقهاء على جواز غسل المرأة زوجها، قالت عائشة: لو استقبلت من أمري ما استدبرت ما غسل النبي صلى الله عليه وسلم إلا نساؤه. رواه أحمد وأبو داود والحاكم وصححه.\nواختلفوا في جواز غسل الزوج امرأته فأجازه الجمهور.\nلما روي من غسل علي فاطمة رضي الله عنها.\nرواه الدارقطني والبيهقي، ولقول رسول الله صلى الله عليه وسلم لعائشة رضي الله عنها: \" لو مت قبلي لغسلتك وكفنتك \".\nرواه ابن ماجه.\nوقال الاحناف: لا يجوز للزوج غسل زوجته، فإن لم يكن إلا الزوج يممها، والاحاديث حجة عليهم."
+       },
+       {
+        "heading": "غسل المرأة الصبي",
+        "text": "قال ابن المنذر: أجمع كل من يحفظ عنه من أهل العلم على أن المرأة تغسل الصبي الصغير."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Un cónyuge lava al otro",
+        "text": "Los juristas están de acuerdo en que es lícito que la mujer lave a su marido. Dijo ‘A’isha: «Si hubiera sabido de mi asunto al principio lo que supe al final, no habrían lavado al Profeta, la paz y las bendiciones de Dios sean con él, sino sus esposas». Lo relataron Ahmad, Abu Dawud y al-Hakim, que lo declaró sahih.\nDiscreparon sobre que el marido lave a su mujer; la mayoría lo permitió,\npor lo que se relató de que ‘Ali lavó a Fátima, que Dios esté complacido con ella;\nlo relataron ad-Daraqutni y al-Bayhaqi; y por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, a ‘A’isha, que Dios esté complacido con ella: «Si murieras antes que yo, te lavaría y te amortajaría».\nLo relató Ibn Maya.\nY los hanafíes dijeron: No es lícito que el marido lave a su mujer; si no hay sino el marido, le hace tayammum. Y los hadices son prueba contra ellos."
+       },
+       {
+        "heading": "La mujer lava al niño",
+        "text": "Dijo Ibn al-Mundhir: Todos aquellos de quienes se ha memorizado una opinión entre la gente de ciencia han consensuado que la mujer lava al niño pequeño."
+       }
+      ]
+     }
     }
    ]
   }
