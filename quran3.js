@@ -723,7 +723,7 @@
       var cc = pcfg(pg), L = cc.L, R = cc.R; LH = cc.LH; MK = cc.MK;
       if (xs === null) xs = R;
       var n = Math.max(1, Math.round((yEnd - ys) / LH) + 1), k, boxes = [];
-      if (yEnd < ys) { ys = yEnd; xs = R; n = 1; }
+      if (yEnd < ys - LH / 2) { ys = yEnd; xs = R; n = 1; }   // tolerancia: redondeos de 1-2‰ en la misma línea no cuentan
       for (k = 0; k < n; k++) {
         var yc = n === 1 ? yEnd : ys + k * (yEnd - ys) / (n - 1);
         var right = k === 0 ? xs : R, left = (k === n - 1 && xEnd !== null) ? xEnd - MK * 0.65 : L;
