@@ -650,6 +650,194 @@ window.FiqhBooks.zawaj = {
        }
       ]
      }
+    },
+    {
+     "id": "zawaj-akhras-gha2ib-sigha",
+     "title": {
+      "ar": "زواج الأخرس والعقد للغائب وشروط صيغة العقد",
+      "es": "El matrimonio del mudo, el contrato del ausente y las condiciones de la fórmula del contrato"
+     },
+     "summary": {
+      "ar": "صحة زواج الأخرس بإشارته، وعقد الزواج للغائب بالرسول أو الكتاب، وشرط الصيغة بلفظين للماضي أو أحدهما للماضي والآخر للمستقبل.",
+      "es": "La validez del matrimonio del mudo por señas, el contrato del ausente por mensajero o carta, y la condición de que la fórmula use dos verbos en pasado o uno en pasado y otro en futuro."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "زواج الأخرس",
+        "text": "زواج الآخرس: ويصح زواج الآخرس باشارته إن فهمت كما يصح بيعه، لان الاشارة معنى مفهم.\nوإن لم تفهم إشارته لا يصح منه، لان العقد بين شخصين، ولا بد من فهم كل واحد منهام ما يصدر من صاحبه (١)"
+       },
+       {
+        "heading": "عقد الزواج للغائب",
+        "text": "إذا كان أحد طرفي العقد غائبا وأراد أن يعقد الزواج فعليه أن يرسل رسولا أو يكتب كتابا إلى الطرف الآخر يطلب الزواج.\nوعلى الطرف الآخر - إذا كان له رغبة في القبول - أن يحضر الشهود ويسمعهم عبارة الكتاب أو رسالة الرسول، ويشهدهم في المجلس على أنه قبل الزواج.\nويعتبر القبول مقيدا بالمجلس."
+       },
+       {
+        "heading": "شروط صيغة العقد",
+        "text": "اشترط الفقهاء لصيغة الإيجاب والقبول: أن تكون بلفظين وضعا للماضي، أو وضع أحدهما للماضي والآخر للمستقبل.\nفمثال الاول: أن يقول العاقد الاول: زوجتك ابنتي.\nويقول القابل: قبلت.\nومثال الثاني: أن يقول الخاطب أزوجك ابنتي، فيقول له: قبلت.\nوإنما اشترطوا ذلك، لان تحقق الرضا من الطرفين وتوافق ارادتهما هو الركن الحقيقي لعقد الزواج، والإيجاب والقبول مظهر ان لهذا الرضا كما تقدم.\nولابد فيهما من أن يدلا دلالة قطعية على حصول الرضا وتحققه فعلا وقت العقد.\nوالصيغة التي استعملها الشارع لانشاء العقود هي صيغة الماضي، لان دلالتها على حصول الرضا من الطرفين قطعية.\nولا تحتمل أي معنى آخر."
+       },
+       {
+        "heading": "الصيغ الدالة على الحال أو الاستقبال",
+        "text": "بخلاف الصيغ الدالة على الحال أو الاستقبال، فانها لا تدل قطعا على حصول الرضا وقت التكلم.\nفلو قال أحدهما: أزوجك ابنتي.\nوقال الآخر: أقبل، فإن الصيغة منهما لا ينعقد بها الزواج، لاحتمال أن يكون المراد من هذه الالفاظ مجرد الوعد.\nوالوعد بالزواج مستقبلا ليس عقدا له في الحال، ولو قال الخاطب: زوجني ابنتك، فقال الآخر: زوجتها لك، انعقد الزواج، لان صيغة (زوجني) دالة على معنى التوكيل، والعقد يصح أن يتولاه واحد عن الطرفين.\nفإذا قال الخاطب: زوجني، وقال الطرف الآخر: قبلت، كان مؤى ذلك أن الاول وكل الثاني، والثاني أنشأ العقد عن الطرفين بعبارته.\n[الحواشي: (١) جاء في لائحة ترتيب المحاكم الشرعة والاجراءات المتعلقة بها مادة ١٢٨ اقرار الآخرس يكون باشارته المعهودة. ولا يعتبر إقراره بالاشارة إذا كان يمكنه الاقرار بالكتابة.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "El matrimonio del mudo",
+        "text": "El matrimonio del mudo: es válido el matrimonio del mudo por su seña si se entiende, como es válida su venta, pues la seña es un significado comprensible. Y si no se entiende su seña, no es válido de él, porque el contrato es entre dos personas y es necesario que cada una entienda lo que emana de la otra (1)."
+       },
+       {
+        "heading": "El contrato matrimonial del ausente",
+        "text": "Si una de las dos partes del contrato está ausente y quiere contratar el matrimonio, debe enviar un mensajero o escribir una carta a la otra parte pidiendo el matrimonio. Y la otra parte —si tiene deseo de aceptar— debe hacer venir a los testigos y hacerles oír el texto de la carta o el mensaje del enviado, y tomarlos por testigos en la sesión de que aceptó el matrimonio. La aceptación se considera limitada a la sesión."
+       },
+       {
+        "heading": "Las condiciones de la fórmula del contrato",
+        "text": "Los juristas exigieron para la fórmula de la oferta y la aceptación que sea con dos verbos puestos en pasado, o que uno se ponga en pasado y el otro en futuro. Ejemplo del primero: que el primer contratante diga: «Te he casado con mi hija», y el aceptante diga: «Acepté». Ejemplo del segundo: que el pretendiente diga: «Me casaré contigo con mi hija» (en realidad: «Te casaré con mi hija»), y él le diga: «Acepté».\nLo exigieron porque la realización del consentimiento de ambas partes y la concordancia de sus voluntades es el verdadero pilar del contrato matrimonial, y la oferta y la aceptación son dos manifestaciones de ese consentimiento, como se vio. Y es necesario que ambas indiquen de forma concluyente que el consentimiento se produce y se realiza de hecho en el momento del contrato. La fórmula que empleó el Legislador para formar los contratos es la del pasado, porque su indicación de que el consentimiento se ha dado de ambas partes es concluyente y no admite ningún otro sentido."
+       },
+       {
+        "heading": "Las fórmulas en presente o futuro",
+        "text": "A diferencia de las fórmulas que indican el presente o el futuro, que no indican de forma concluyente que el consentimiento se haya dado en el momento de hablar. Si uno dice: «Te casaré con mi hija», y el otro dice: «Acepto», la fórmula de ambos no forma el matrimonio, por la posibilidad de que lo que se pretenda con esas palabras sea una mera promesa; y la promesa de matrimonio para el futuro no es un contrato de él en el momento.\nPero si el pretendiente dice: «Cásame con tu hija», y el otro dice: «Te la he casado», el matrimonio se forma, pues la fórmula «cásame» indica un sentido de mandato, y es válido que un solo hombre se encargue del contrato por ambas partes. Así, si el pretendiente dice: «Cásame», y la otra parte dice: «Acepté», el resultado es que el primero apoderó al segundo y el segundo formó el contrato por ambas partes con su expresión.\n[Notas: (1) En el reglamento de organización de los tribunales religiosos y los procedimientos relativos a ellos, artículo 128: el reconocimiento del mudo se hace con su seña habitual; y no se considera su reconocimiento por señas si puede reconocer por escrito.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-tanjiz-muallaqa-muaqqata",
+     "title": {
+      "ar": "اشتراط التنجيز: الصيغة المعلقة والمضافة والمؤقتة",
+      "es": "La exigencia de inmediatez: la fórmula condicionada, la diferida y la temporal"
+     },
+     "summary": {
+      "ar": "وجوب أن تكون صيغة العقد منجزة مطلقة، وبطلان الصيغة المعلقة على شرط أو المضافة إلى المستقبل أو المقترنة بتوقيت.",
+      "es": "La fórmula del contrato debe ser inmediata e incondicional; invalidez de la fórmula condicionada, la referida al futuro y la que fija un plazo."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "اشتراط التنجيز",
+        "text": "كما اشترطوا أن تكون منجزة: أي أن الصيغة التي يعقد بها الزواج يجب أن تكون مطلقة غير مقيدة بأي قيد من القيود، مثل أن يقول الرجل للخاطب: زوجك ابنتي، فيقول الخاطب: قبلت.\nفهذا العقد منجز.\nومتى استوفى شروطه وصح ترتبت عليه آثاره.\nثم ان صيغة العقد قد تكون معلقة على شرط، أو مضافة إلى زمن مستقبل أو مقرونة بوقت معين، أو مقترنة بشرط، فهي في هذه الاحوال لا ينعقد بها العقد.\nواليك بيان كل على حدة."
+       },
+       {
+        "heading": "الصيغة المعلقة على شرط",
+        "text": "(١) الصيغة المعلقة على شرط: وهي أن يجعل تحقق مضمونها معلقا على تحقق شئ آخر بأداة من أدوات التعليق: مثل أن يقول الخاطب: ان التحقت بالوظيفة تزوجت ابنتك، فيقول الاب: قبلت، فإن الزواج بهذه الصيغة لا ينعقد، لان انشاء العقد معلق على شئ قد يكون، وقد لا يكون في المستقبل.\nوعقد الزواج يفيد ملك المتعة في الحال، ولا يتراخى حكمه عنه، بينما الشرط - وهو الالتحاق بالوظيفة - معدوم حال التكلم، والمعلق على المعدوم معدوم.\nفلم يوجد زواج.\nأما إذا كان التعليق على أمر محقق في الحال فان الزواج ينعقد، مثل أن يقول: إن كانت ابنتك سنها عشرون سنة تزوجتها.\nفيقول الاب: قبلت.\nوسنها فعلا عشرون سنة.\nوكذلك إن قالت: إن رضي أبي تزوجتك، فقال الخاطب، قبلت، وقال أبوها في المجلس: رضيت.\nإذ أن التعليق في هذه الحال صوري، والصيغة في الواقع منجزة."
+       },
+       {
+        "heading": "الصيغة المضافة إلى زمن مستقبل",
+        "text": "(٢) الصيغة المضافة إلى زمن مستقبل: مثل أن يقول الخاطب: تزوجت ابنتك غدا أو بعد شهر: فيقول الاب: قبلت، فهذه الصيغة لا ينعقد بها الزواج، لا في الحال، ولا عند حلول الزمن المضاف إليه، لان الاضافة إلى المستقبل تنافي عقد الزواج الذي يوجب تمليك الاستمتاع في الحال."
+       },
+       {
+        "heading": "الصيغة المقترنة بتوقيت العقد",
+        "text": "(٣) الصيغة المقترنة بتوقيت العقد بوقت معين: كأن يتزوج مدة شهر، أو أكثر، أو أقل فان الزواج لا يحل، لان المقصود من الزواج دوام المعاشرة للتوالد، والمحافظة على النسل، وتربية الأولاد.\nولهذا حكم الفقهاء على زواج المتعة والتحليل بالبطلان، لانه يقصد بالاول مجرد الاستمتاع الوقتي، ويقصد بالثاني تحليل الزوجة الاول.\nوإليك تفصيل القول في كل منهما:"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La exigencia de que la fórmula sea inmediata",
+        "text": "También exigieron que sea munayyaza (inmediata): es decir, que la fórmula con la que se contrata el matrimonio debe ser absoluta, no limitada por ninguna restricción, como que el hombre diga al pretendiente: «Te casé con mi hija», y el pretendiente diga: «Acepté». Este contrato es inmediato; y cuando reúne sus condiciones y es válido, produce sus efectos.\nPero la fórmula del contrato puede estar condicionada a una circunstancia, referida a un tiempo futuro, vinculada a un tiempo determinado o acompañada de una condición; y en esos casos el contrato no se forma con ella. Y a continuación se explica cada una por separado."
+       },
+       {
+        "heading": "La fórmula condicionada",
+        "text": "(1) La fórmula condicionada: es que se haga depender la realización de su contenido de que se realice otra cosa mediante una partícula condicional; por ejemplo, que el pretendiente diga: «Si consigo el empleo, me casaré con tu hija», y el padre diga: «Acepté». El matrimonio con esta fórmula no se forma, porque la formación del contrato está subordinada a algo que puede ser o no ser en el futuro; y el contrato matrimonial implica la propiedad del disfrute en el acto y su efecto no se retrasa respecto a él, mientras que la condición —conseguir el empleo— no existe en el momento de hablar, y lo subordinado a lo inexistente es inexistente; así que no se ha dado matrimonio.\nPero si la condición se refiere a algo que ya es una realidad en el momento, el matrimonio se forma, por ejemplo si dice: «Si tu hija tiene veinte años, me casaré con ella», y el padre dice: «Acepté», y de hecho tiene veinte años. Y del mismo modo si ella dice: «Si mi padre lo aprueba, me casaré contigo», y el pretendiente dice: «Acepté», y su padre dice en la sesión: «Lo apruebo». Pues la condición en este caso es formal y la fórmula es, en realidad, inmediata."
+       },
+       {
+        "heading": "La fórmula referida a un tiempo futuro",
+        "text": "(2) La fórmula referida a un tiempo futuro: como que el pretendiente diga: «Me casaré con tu hija mañana o dentro de un mes», y el padre diga: «Acepté». Con esta fórmula no se forma el matrimonio, ni en el momento ni al llegar el tiempo al que se refirió, porque la referencia al futuro contradice el contrato matrimonial, que obliga a transmitir el disfrute en el acto."
+       },
+       {
+        "heading": "La fórmula que fija un plazo al contrato",
+        "text": "(3) La fórmula acompañada de la fijación de un tiempo determinado al contrato: como casarse por un mes, más o menos; con ello el matrimonio no es lícito, porque lo que se pretende con el matrimonio es la continuidad de la convivencia para la procreación, la preservación de la descendencia y la educación de los hijos. Por eso los juristas sentenciaron la invalidez del matrimonio de mut‘a y del de tahlíl, pues con el primero solo se busca el disfrute temporal y con el segundo se busca hacer lícita a la primera esposa. Y a continuación el detalle de cada uno de ellos:"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-mutca",
+     "title": {
+      "ar": "زواج المتعة",
+      "es": "El matrimonio de mut‘a (temporal)"
+     },
+     "summary": {
+      "ar": "تعريف زواج المتعة، وأدلة تحريمه من القرآن والأحاديث وفعل عمر والإجماع، ورأي ابن عباس ورجوعه، ومذهب الإمامية، وتحقيق الشوكاني.",
+      "es": "Definición del matrimonio de mut‘a, las pruebas de su prohibición (Corán, hadices, ‘Umar, consenso), la postura de Ibn ‘Abbas y su retractación, la doctrina de los imamíes y la investigación de ash-Shawkani."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "تعريف زواج المتعة",
+        "text": "زواج المتعة: ويسمى الزواج المؤقت، والزواج المنقطع، وهو أن يعقد الرجل على المرأة يوما أو اسبوعا أو شهرا وسمي بالمتعة.\nكأن لرجل ينتفع ويتبلغ بالزواج ويتمتع إلى الاجل الذي وقته.\nوهو زواج متفق على تحريمه بين أئمة المذاهب.\nوقالوا: انه إذا انعقد يقع باطلا (١) واستدلوا على هذا: (أولا) : إن هذا الزواج لا تتعلق به الاحكام الواردة في القرآن بصدد الزواج، والطلاق، والعدة، والميراث، فيكون باطلا كغيره من الأنكحة الباطلة."
+       },
+       {
+        "heading": "الأحاديث في تحريمها",
+        "text": "(ثانيا) : أن الاحاديث جاءت مصرحة بتحريمه.\nفعن سبرة الجهني: أنه غزا مع النبي صلى الله عليه وسلم في فتح مكة فأذن لهم رسول الله صلى الله عليه وسلم في متعة النساء.\nقال: فلم يخرج منها حتى حرمها رسول الله صلى الله عليه وسلم.\nوفي لفظ رواه ابن ماجه: أن رسول الله صلى الله عليه وسلم حرم المتعة فقال: (يا أيها الناس إني كنت أذنت لكم في الاستمتاع، ألا وان الله قد حرمها إلى يوم القيامة) .\nوعن علي رضي الله عنه أن رسول الله صلى الله عليه وسلم نهى عن متعة النساء يوم خيبر، وعن لحوم الحمر الاهلية) (٢) ."
+       },
+       {
+        "heading": "تحريم عمر والإجماع والمقصد",
+        "text": "(ثالثا) : أن عمر رضي الله عنه حرمها وهو على المنبر أيام خلافته، وأقره الصحابة رضي الله عنهم وما كانوا ليقروه على خطأ لو كان مخطئا.\n(رابعا) : قال الخطابي: تحريم المتعة كالاجماع إلا عن بعض الشيعة، ولا يصح على قاعدتهم في الرجوع في المخالفات إلى علي، فقد صح عن علي أنها نسخت.\nونقل البيهقي عن جعفر بن محمد أنه سئل عن المتعة، فقال: هي الزنا بعينه.\n(خامسا) : ولانه يقصد به قضاء الشهوة، ولا يقصد به التناسل، ولا المحافظة على الأولاد، وهي المقاصد الاصلية للزواج، فهو يشبه الزنا من حيث قصد الاستمتاع دون غيره.\nثم هو يضر بالمرأة، إذ تصبح كالسلعة التي تنتقل من يد إلى يد، كما يضر بالأولاد، حيث لا يجدون البيت الذي يستقرون فيه، ويتعهدهم بالتربية والتأديب."
+       },
+       {
+        "heading": "رأي ابن عباس",
+        "text": "وقد روي عن بعض الصحابة وبعض التابعين أن زواج المتعة حلال، واشتهر ذلك عن ابن عباس رضي الله عنه، وفي تهذيب السنن: وأما ابن عباس فانه سلك هذا المسلك في إباحتها عند الحاجة والضرورة، ولم يبحها مطلقا، فلما بلغه إكثار الناس منها رجع.\nوكان يحمل التحريم على من لم يحتج إليها.\nقال الخطابي: ان سعيد بن جبير قال: قلت لابن عباس: هل تدري ما صنعت، وبم أفتيت؟ قد سارت بفتياك الركبان، وقالت فيه الشعراء.\nقال: وما قالوا؟ قلت: قالوا: قد قلت للشيخ لما طال محبسه - يا صاح هل لك في فتيا ابن عباس؟ هل لك في رخصة الاطراف آنسة - تكون مثواك حتى رجعة الناس؟ فقال ابن عباس: (إنا لله وإنا إليه راجعون) ! والله ما بهذا أفتيت، ولا هذا أردت، ولا أحللت إلا مثل ما أحل الله الميتة والدم ولحم الخنزير، وما تحل إلا للمضطر، وما هي إلا كالميتة والدم ولحم الخنزير."
+       },
+       {
+        "heading": "مذهب الشيعة الإمامية",
+        "text": "وذهبت الشيعة الامامية إلى جوازه، وأركانه عندهم:\n١ - الصيغة: أي أنه ينعقد بلفظ (زوجتك) و (أنكحتك) و (متعتك)\n٢ - الزوجة: ويشترط كونها مسلمة أو كتابية، ويستحب اختيار المؤمنة العفيفة، ويكره بالزانية.\n٣ - المهر: وذكره شرط ويكفي فيه المشاهدة ويتقدر بالتراضي ولو بكف من بر.\n٤ - الاجل: وهو شرط في العقد.\nويتقرر بتراضيهما، كاليوم والسنة والشهر، ولا بد من تعيينه.\nومن أحكام هذا الزواج عندهم:\n١ - الاخلال بذكر المهر مع ذكر الاجل يبطل العقد، وذكر المهر من دون ذكر الاجل يقلبه دائما.\n٢ - ويلحق به الولد.\n٣ - لا يقع بالمتعة طلاق، ولا لعان.\n٤ - لا يثبت به ميراث بين الزوجين.\n٥ - أما الولد فإنه يرثهما ويرثانه.\n٦ - تنقضي عدتها إذا انقضى أجلها بحيضتين، إن كانت ممن تحيض، فإن كانت ممن تحيض ولم تحض فعدتها خمسة وأربعون يوما."
+       },
+       {
+        "heading": "تحقيق الشوكاني",
+        "text": "تحقيق الشوكاني: قال الشوكاني: وعلى كل حلا فنحن متعبدون بما بلغنا عن الشارع، وقد صح لنا عنه التحريم المؤبد.\nومخالفة طائفة من الصحابة له غير قادحة في حجيته، ولا قائمة لنا بالمعذرة عن العمل به، كيف والجمهور من الصحابة قد حفظوا التحريم وعملوا به، ورووه لنا؟ حتى قال ابن عمر - فيما أخرجه عنه ابن ماجه باسناد صحيح -: ان رسول الله صلى الله عليه وسلم: (أذن لنا في المتعة ثلاثا تم حرمها، والله لا أعلم أحدا تمتع وهو محصن إلا رجمته بالحجارة) .\nوقال أبو هريرة فيما يرويه عن النبي صلى الله عليه وسلم: (هدم المتعة الطلاق والعدة والميراث) .\nأخرجه الدارقطني، وحسنه الحافظ.\nولا يمنع من كونه حسنا كون في إسناده مؤمل بن اسماعيل، لان الاختلاف فيه لا يخرج حديثه عن حد الحسن إذا انضم إليه من الشواهد ما يقويه كما هو شأن الحسن لغيره.\nوأما ما يقال من أن تحليل المتعة مجمع عليه، والمجمع عليه قطعي، وتحريمها مختلف فيه، والمختلف فيه ظني، والظني لا ينسخ القطعي، فيجاب عنه: أولا: بمنع هذه الدعوى (أعني كون القطعي لا ينسخه الظني) فما الدليل عليها؟ ومجرد كونها مذهب الجمهور غير مقنع لمن قام في مقام المنع يسائل خصمه عن دليل العقل والسمع باجماع المسلمين.\nوثانيا: بأن لانسخ بذلك الظني إنما هو لاستمرار الحل، والاستمرار ظني لا قطعي.\nوأما قراءة ابن عباس وابن مسعود وأبي بن كعب وسعيد بن جبير (فما استمتعتم به منهن إلى أجل مسمى) ، فليست بقرآن عند مشترطي التواتر، ولا سنة لاجل روايتها قرآنا، فيكون من قبيل التفسير للاية، وليس ذلك بحجة.\nوأما من لم يشترط التواتر فلا مانع من نسخ ظني القرآن بظني السنة كما تقرر في الاصول. انتهى.\n[الحواشي: (١) ويرى زفر إذا نص على توقيته بمدة. فالنكاح صحيح ويسقط شرط التوقيت. هذا إذا حصل العقد بلفظ التزويج فان حصل بلفظ المتعة فهو موافق للجماعة على البطلان.؛ (٢) الصحيح ان المتعة انما حرمت عام الفتح لانه قد ثبت في صحيح مسلم انهم استمتعوا عام الفتح مع النبي صلى الله عليه وسلم باذنه ولو كان التحريم زمن، خيبر للزم النسخ مرتين. وهذا لا عهد بمثله في الشريعة البتة ولا يقع مثله فيها. ولهذا اختلف أهل العلم في هذا الحديث فقال قوم فيه تقديم وتأخير وتقديره: ان النبي صلى الله عليه وسلم نهى عن لحوم الحمر الاهلية يوم خيبر وعن متعة النساء ولم يذكر الوقت الذي نهى عنها فيه، وقد بينه حديث مسلم، وانه كان عام الفتح. اما الامام الشافعي فقد حمل الامر على ظاهره فقال: لا أعلم شيئا أحله الله ثم حرمه، ثم أحله ثم حرمه، إلا المتعة.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Definición del matrimonio de mut‘a",
+        "text": "El matrimonio de mut‘a: se llama también matrimonio temporal y matrimonio interrumpido; consiste en que el hombre contrate con la mujer por un día, una semana o un mes, y se llamó «mut‘a» porque el hombre se beneficia y se provee con el matrimonio y disfruta hasta el plazo que fijó. Es un matrimonio cuya prohibición es unánime entre los imames de las escuelas. Dijeron que, si se contrata, es nulo (1). Y se basaron para ello en: (primero) que a este matrimonio no se le aplican las normas que vienen en el Corán sobre el matrimonio, el repudio, la ‘idda y la herencia, por lo que es nulo como los demás matrimonios nulos."
+       },
+       {
+        "heading": "Los hadices sobre su prohibición",
+        "text": "(Segundo): que los hadices vinieron explícitos sobre su prohibición. De Sabra al-Yuhani: que combatió con el Profeta, la paz y las bendiciones de Dios sean con él, en la conquista de La Meca, y el Mensajero de Dios les permitió la mut‘a de las mujeres. Dijo: no salió de ella hasta que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la prohibió. Y en una versión que relató Ibn Maya: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió la mut‘a y dijo: «¡Oh, gente! Yo os había permitido disfrutar de las mujeres; pero ya Dios la ha prohibido hasta el Día de la Resurrección». Y de ‘Ali, que Dios esté complacido con él: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió la mut‘a de las mujeres el día de Jaybar, y la carne de los asnos domésticos (2)."
+       },
+       {
+        "heading": "La prohibición de ‘Umar, el consenso y el propósito",
+        "text": "(Tercero): que ‘Umar, que Dios esté complacido con él, la prohibió desde el minbar en los días de su califato, y los compañeros, que Dios esté complacido con ellos, lo aprobaron, y no habrían aprobado un error si lo hubiera sido. (Cuarto): dijo al-Jattabi: la prohibición de la mut‘a es como un consenso, salvo por parte de algunos shiíes, y no es válido según su propia regla de remitir las discrepancias a ‘Ali, pues consta de ‘Ali que fue abrogada. Y al-Bayhaqi transmitió de Ya‘far ibn Muhammad que le preguntaron sobre la mut‘a y dijo: «Es el adulterio mismo».\n(Quinto): porque con ella se pretende satisfacer el deseo y no se pretende la procreación ni la conservación de los hijos, que son los propósitos originales del matrimonio; por eso se parece al adulterio en cuanto que se busca solo el disfrute. Además perjudica a la mujer, que pasa a ser como una mercancía que va de mano en mano, y perjudica a los hijos, que no encuentran el hogar en que establecerse y que se ocupe de su educación y disciplina."
+       },
+       {
+        "heading": "La opinión de Ibn ‘Abbas",
+        "text": "Se ha transmitido de algunos compañeros y de algunos tabi‘ín que el matrimonio de mut‘a es lícito, y se hizo famoso eso de Ibn ‘Abbas, que Dios esté complacido con él. En «Tahdhíb as-Sunan»: en cuanto a Ibn ‘Abbas, siguió este camino al permitirla en caso de necesidad y apuro, sin permitirla de forma absoluta; cuando le llegó que la gente abusaba de ella, se retractó. Y entendía la prohibición para quien no la necesitara.\nDijo al-Jattabi: Sa‘id ibn Yubayr dijo: «Dije a Ibn ‘Abbas: ¿sabes lo que has hecho y con qué has dictaminado? Tu fatwa ha recorrido las caravanas y los poetas han dicho sobre ella». Dijo: «¿Y qué han dicho?». Dije: «Han dicho: dije al anciano cuando se alargó su estancia: ¡Oh, amigo! ¿Te interesa la fatwa de Ibn ‘Abbas? ¿Te interesa la licencia de una joven dócil de las extremidades, que será tu morada hasta el regreso de la gente?». Dijo Ibn ‘Abbas: «¡Somos de Dios y a Él regresamos! ¡Por Dios, no dictaminé así ni quise eso! No he permitido sino como Dios permitió la carroña, la sangre y la carne de cerdo, que solo es lícito para el necesitado, y no es sino como la carroña, la sangre y la carne de cerdo»."
+       },
+       {
+        "heading": "La doctrina de los shiíes imamíes",
+        "text": "Los shiíes imamíes opinaron que es lícito, y sus pilares según ellos son:\n1. La fórmula: es decir, que se forma con la expresión «zawwajtuka», «ankahtuka» y «mattaʿtuka».\n2. La esposa: se exige que sea musulmana o de la gente del Libro; es recomendable elegir a la creyente casta, y es reprobable con la fornicadora.\n3. La dote: su mención es condición; basta con verla y se fija de común acuerdo, aunque sea un puñado de trigo.\n4. El plazo: es condición del contrato, y se fija de común acuerdo, como un día, un año o un mes; es necesario determinarlo.\nY entre las normas de este matrimonio según ellos:\n1. Omitir la mención de la dote con mención del plazo anula el contrato, y mencionar la dote sin mencionar el plazo lo convierte en permanente.\n2. Se le atribuye el hijo.\n3. No se produce con la mut‘a repudio ni li‘án.\n4. No se establece con ella herencia entre los cónyuges.\n5. El hijo hereda de ambos y ambos de él.\n6. Su ‘idda termina, al acabar su plazo, con dos menstruaciones, si es de las que menstrúan; y si es de las que menstrúan pero no ha tenido menstruación, su ‘idda es de cuarenta y cinco días."
+       },
+       {
+        "heading": "La investigación de ash-Shawkani",
+        "text": "La investigación de ash-Shawkani: dijo ash-Shawkani: en todo caso, estamos obligados a adorar según lo que nos ha llegado del Legislador, y nos ha llegado de él con autenticidad la prohibición perpetua. La oposición de un grupo de compañeros no menoscaba su fuerza probatoria ni nos da excusa para no actuar según él. ¿Cómo, si la mayoría de los compañeros conservaron la prohibición, actuaron según ella y nos la transmitieron? Hasta que dijo Ibn ‘Umar —según lo que relató de él Ibn Maya con cadena sahih—: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos permitió la mut‘a tres [días] y luego la prohibió; por Dios, no sé de nadie que haya practicado la mut‘a estando casado [muhsan] sin que lo lapidara con piedras».\nY dijo Abu Hurayra, transmitiéndolo del Profeta, la paz y las bendiciones de Dios sean con él: «El repudio, la ‘idda y la herencia demolieron la mut‘a». Lo relató ad-Daraqutni, y el hafiz lo declaró hasan. Y no impide que sea hasan que en su cadena esté Mu’ammal ibn Isma‘il, pues la discrepancia sobre él no saca su hadiz del grado de hasan cuando se le suman testimonios que lo refuerzan, como es el caso del hasan li-gayrihi.\nEn cuanto a lo que se dice de que la licitud de la mut‘a es objeto de consenso, que lo consensuado es concluyente, que su prohibición es discutida, que lo discutido es probable y que lo probable no abroga lo concluyente, se responde: primero, negando esta pretensión (es decir, que lo concluyente no lo abrogue lo probable): ¿cuál es la prueba de ella? El mero hecho de que sea la doctrina de la mayoría no convence a quien está en posición de negarlo y pregunta a su adversario por la prueba racional y por la transmitida, mediante el consenso de los musulmanes. Y segundo: la abrogación por lo probable es solo por la continuidad de la licitud, y la continuidad es probable y no concluyente. En cuanto a la lectura de Ibn ‘Abbas, Ibn Mas‘ud, Ubayy ibn Ka‘b y Sa‘id ibn Yubayr: «Y por lo que disfruten de ellas hasta un plazo fijado», no es Corán para quienes exigen la transmisión masiva (tawátur), ni es sunna por haberse transmitido como Corán, y por tanto es una explicación de la aleya y no es una prueba. Y quien no exige la transmisión masiva, nada impide que lo probable del Corán sea abrogado por lo probable de la sunna, como se estableció en los fundamentos. Fin.\n[Notas: (1) Zufar opina que, si se estipula un plazo, el matrimonio es válido y se anula la condición del plazo. Esto, cuando el contrato se hace con la expresión «tazwíy»; pero si se hace con la expresión «mut‘a», coincide con el grupo en la invalidez. (2) Lo correcto es que la mut‘a solo se prohibió el año de la conquista [de La Meca], pues consta en el Sahih de Muslim que practicaron la mut‘a el año de la conquista con el Profeta, con su permiso; y si la prohibición hubiera sido en tiempos de Jaybar, habría habido abrogación dos veces, lo cual no tiene precedente en la ley ni se da en ella. Por eso los sabios discreparon sobre este hadiz: unos dijeron que hay en él un adelantamiento y retraso, y su sentido es que el Profeta prohibió la carne de asno doméstico el día de Jaybar y la mut‘a de las mujeres, sin mencionar el momento en que la prohibió, y lo aclaró el hadiz de Muslim: que fue el año de la conquista. En cuanto al imam ash-Shafi‘i, tomó el asunto en su sentido aparente y dijo: «No conozco nada que Dios haya permitido y luego prohibido, luego permitido y luego prohibido, salvo la mut‘a».]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "zawaj-niyyat-talaq",
+     "title": {
+      "ar": "العقد على المرأة وفي نية الزوج طلاقها",
+      "es": "Casarse con la intención de repudiar después"
+     },
+     "summary": {
+      "ar": "اتفاق الفقهاء على صحة الزواج إذا نوى الطلاق دون شرط التوقيت، وخلاف الأوزاعي، وتعليق الشيخ رشيد رضا.",
+      "es": "Los juristas coinciden en la validez del matrimonio si el hombre tiene la intención de repudiar sin estipular un plazo; discrepancia de al-Awza‘i y comentario del sheij Rashid Rida."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "نية الطلاق",
+        "text": "اتفق الفقهاء على أن من تزوج امرأة دون أن يشترط التوقيت وفي نيته أن يطلقها بعد زمن، أو بعد انقضاء حاجته في البلد الذي هو مقيم به، فالزواج صحيح.\nوخالف الاوزاعي فاعتبره زواج متعة.\nقال الشيخ (رشيد رضا) تعلقا على هذا في تفسير المنار: هذا وان تشديد علماء السلف والخلف في منع المتعة يقتضي مع النكاح بنية الطلاق، وإن كان الفقهاء يقولون: إن عقد النكاح يكون صحيحا إذا نوى الزواج التوقيت ولم يشترطه في صيغة العقد.\nولكن كتمانه إياه يعد خداعا وغشا.\nوهو أجدر بالبطلان من العقد الذي يشترط فيه التوقيت الذي يكون بالتراضي بين الزواج والمرأة ووليها، ولا يكون فيه من المفسدة إلا العبث بهذه الرابطة العظيمة التي هي أعظم الروابط البشرية، وإيثار التنقل في مراتع الشهوات بين الذواقين والذواقات، وما يترتب على ذلك من المنكرات.\nوما لا يشترط فيه ذلك يكون على اشتماله على ذلك غشا وخداعا تترتب عليه مفاسد أخرى من العداوة والبغضاء وذهاب الثقة حتى بالصادقين الذين يريدون بالزواج حقيقته، وهو احصان كل من الزوجين للاخر، واخلاصه له، وتعاونهما على تأسيس بيت صالح من بيوت الأمة."
+       }
+      ],
+      "es": [
+       {
+        "heading": "La intención de repudiar",
+        "text": "Los juristas coincidieron en que quien se casa con una mujer sin estipular plazo, teniendo en su intención repudiarla pasado un tiempo o al terminar su necesidad en la ciudad en que reside, su matrimonio es válido. Discrepó al-Awza‘i y lo consideró matrimonio de mut‘a.\nDijo el sheij Rashid Rida, comentando esto en «Tafsír al-Manar»: «El rigor de los sabios antiguos y posteriores en prohibir la mut‘a exige que se incluya el matrimonio con intención de repudio, aunque los juristas digan que el contrato matrimonial es válido si el hombre tuvo intención temporal y no la estipuló en la fórmula del contrato. Pero su ocultación se considera engaño y fraude, y es más digno de invalidez que el contrato en que se estipula el plazo, que se hace de común acuerdo entre el marido, la mujer y su tutor, y en el que no hay más perjuicio que jugar con este gran vínculo, el más grande de los vínculos humanos, y preferir el trasiego por los pastos de los placeres entre catadores y catadoras, con los males que de ello se derivan. Y aquello en lo que no se estipula eso, con todo lo que encierra de eso, es engaño y fraude, del que se derivan otros perjuicios: la enemistad, el odio y la pérdida de confianza incluso en los sinceros que desean del matrimonio su verdadera esencia, que es la protección de cada cónyuge por el otro, su lealtad hacia él y su cooperación para fundar un hogar virtuoso de los hogares de la comunidad»."
+       }
+      ]
+     }
     }
    ]
   }
