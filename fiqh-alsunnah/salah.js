@@ -3409,8 +3409,409 @@ window.FiqhBooks.salah = {
       }
     ]
   }
+},
+{
+  "id": "masajid-nashd-bay-shir-sual",
+  "title": {
+    "ar": "المساجد: كراهة نشد الضالة والبيع والشراء والشعر، والسؤال ورفع الصوت",
+    "es": "Las mezquitas: reprobación de buscar objetos perdidos, comprar y vender, la poesía, pedir limosna y alzar la voz"
+  },
+  "summary": {
+    "ar": "ما ينهى عنه في المسجد من نشدان الضالة والبيع والشراء وإنشاد الشعر المذموم والسؤال ورفع الصوت.",
+    "es": "Lo que se prohíbe en la mezquita: anunciar objetos perdidos, comprar y vender, la poesía censurable, pedir y alzar la voz."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "كراهة نشد الضالة والبيع والشراء والشعر",
+        "text": "(١١) كراهة نشد الضالة (١) والبيع والشراء والشعر: فعن أبي هريرة قال: قال رسول الله صلى الله عليه وسلم: (من سمع رجلا ينشد ضالة في المسجد فليقل: لا ردها الله عليك فإن المساجد لم تبن لهذا) رواه مسلم.\nوعنه أن النبي صلى الله عليه وسلم قال: (إذا رأيتم من يبيع أو يبتاع في المسجد فقولوا له: لا أربح الله تجارتك) رواه النسائي والترمذي وحسنه، وعن عبد الله بن عمر قال: (نهى رسول الله صلى الله عليه وسلم عن الشراء والبيع في المسجد وأن تنشد فيه الأشعار وأن تنشد فيه الضالة، ونهى عن التحلق قبل الصلاة يوم الجمعة) رواه الخمسة وصححه الترمذي.\nوالشعر المنهي عنه ما اشتمل على هجو مسلم أو مدح ظالم أو فحش ونحو ذلك.\nأما ما كان حكمة أو مدحا للإسلام أو حثا على بر فإنه لا بأس به، فعن أبي هريرة أن عمر مر بحسان ينشد في المسجد فلحظ إليه (٢) فقال: قد كنت أنشد فيه وفيه من هو خير منك، ثم التفت إلى أبي هريرة فقال: أنشدك بالله (٣) أسمعت رسول الله صلى الله عليه وسلم يقول: (أجب عني، اللهم أيده بروح القدس (٤))؟ قال نعم. متفق عليه.\n(١) نشد الضالة: طلب الشيء الضائع.\n(٢) فلحظ إليه: أي نظر إليه شزرا.\n(٣) أنشدك بالله: أي أسألك بالله.\n(٤) روح القدس: جبريل."
+      },
+      {
+        "heading": "السؤال فيها",
+        "text": "(١٢) السؤال فيها: قال شيخ الإسلام ابن تيمية: أصل السؤال محرم في المسجد وغيره إلا لضرورة، فإن كان به ضرورة وسأل في المسجد ولم يؤذ أحدا كتخطية الرقاب ولم يكذب فيما يرويه ولم يجهر جهرا يضر الناس كأن يسأل والخطيب يخطب أو وهم يسمعون علما يشغلهم به، جاز."
+      },
+      {
+        "heading": "رفع الصوت فيها",
+        "text": "(١٣) رفع الصوت فيها: يحرم رفع الصوت على وجه يشوش على المصلين ولو بقراءة القرآن. ويستثنى من ذلك درس العلم.\nفعن ابن عمر أن النبي صلى الله عليه وسلم خرج على الناس وهم يصلون وقد علت أصواتهم بالقراءة فقال: (إن المصلي يناجي ربه عز وجل فلينظر بم يناجيه؟ ولا يجهر بعضكم على بعض بالقرآن) رواه أحمد بسند صحيح، وروي عن أبي سعيد الخدري أن النبي صلى الله عليه وسلم اعتكف في المسجد فسمعهم يجهرون بالقراءة فكشف الستر وقال: (ألا إن كلكم مناج ربه فلا يؤذين بعضكم بعضا ولا يرفع بعضكم على بعض في القراءة) رواه أبو داود والنسائي والبيهقي والحاكم وقال: صحيح على شرط الشيخين."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Reprobación de buscar objetos perdidos, comprar y vender y la poesía",
+        "text": "(11) Es reprobable anunciar un objeto perdido (1), comprar, vender y recitar poesía en la mezquita. De Abu Hurayra: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Quien oiga a un hombre anunciar en la mezquita un objeto perdido, que diga: ¡Que Dios no te lo devuelva!, pues las mezquitas no fueron construidas para esto». Lo relató Muslim.\nY de él [Abu Hurayra]: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando veáis a quien vende o compra en la mezquita, decidle: ¡Que Dios no haga rentable tu comercio!». Lo relataron an-Nasa’i y at-Tirmidhi, quien lo declaró hasan. Y de ‘Abd Allah ibn ‘Umar, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió comprar y vender en la mezquita, recitar en ella poesías y anunciar en ella objetos perdidos, y prohibió formar corros antes de la oración del viernes». Lo relataron los cinco [Ahmad y los cuatro de las Sunan] y at-Tirmidhi lo declaró sahih.\nLa poesía prohibida es la que contiene ataque a un musulmán, elogio de un opresor, obscenidad y similares.\nEn cambio, lo que sea sabiduría, elogio del Islam o exhortación al bien no tiene inconveniente. De Abu Hurayra: ‘Umar pasó junto a Hassan, que recitaba poesía en la mezquita, y le lanzó una mirada de reproche (2); dijo [Hassan]: «Yo recitaba aquí cuando estaba en ella quien es mejor que tú». Luego se volvió hacia Abu Hurayra y dijo: «Te pido por Dios (3): ¿oíste al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: “Responde por mí; ¡oh Dios!, apóyalo con el Espíritu Santo (4)”?». Dijo: «Sí». Acordado.\n(1) «Nashd ad-dalla»: buscar lo perdido.\n(2) «Lahaza ilayhi»: lo miró con severidad.\n(3) «Anshuduka bi-llah»: te pregunto por Dios.\n(4) «Ruh al-qudus»: Yibril (Gabriel)."
+      },
+      {
+        "heading": "Pedir limosna en ella",
+        "text": "(12) Pedir en ella: dijo Shaykh al-Islam Ibn Taymiyya: En principio, pedir está prohibido, en la mezquita y fuera de ella, salvo por necesidad. Si tiene necesidad y pide en la mezquita sin molestar a nadie —como pasar por encima de los hombros de la gente—, sin mentir en lo que cuenta y sin alzar la voz de modo que dañe a los presentes —por ejemplo, pedir mientras el predicador predica o mientras escuchan una enseñanza a la que los distrae—, es lícito."
+      },
+      {
+        "heading": "Alzar la voz en ella",
+        "text": "(13) Alzar la voz en ella: está prohibido alzar la voz de modo que perturbe a los que rezan, incluso con la recitación del Corán. Se exceptúa la clase de ciencia.\nDe Ibn ‘Umar: el Profeta, la paz y las bendiciones de Dios sean con él, salió a la gente cuando rezaban y habían alzado sus voces en la recitación, y dijo: «El orante conversa en confidencia con su Señor, Poderoso y Majestuoso; que mire, pues, con qué le conversa, y que no alcéis unos sobre otros la voz con el Corán». Lo relató Ahmad con cadena sahih. Y se relató de Abu Sa‘id al-Judri que el Profeta, la paz y las bendiciones de Dios sean con él, hizo i‘tikaf en la mezquita y los oyó recitar en voz alta; corrió la cortina y dijo: «¡Atención! Todos vosotros estáis en confidencia con vuestro Señor; que nadie moleste a otro ni alce su voz sobre la de otro en la recitación». Lo relataron Abu Dawud, an-Nasa’i, al-Bayhaqi y al-Hakim, quien dijo: sahih según el criterio de los dos Shaykh [al-Bujari y Muslim]."
+      }
+    ]
+  }
+},
+{
+  "id": "masajid-kalam-akl-tashbik-sawari",
+  "title": {
+    "ar": "المساجد: الكلام والأكل والنوم وتشبيك الأصابع والصلاة بين السواري",
+    "es": "Las mezquitas: hablar, comer, dormir, entrelazar los dedos y rezar entre las columnas"
+  },
+  "summary": {
+    "ar": "إباحة الحديث المباح والأكل والنوم في المسجد، وكراهة تشبيك الأصابع، وحكم الصلاة بين السواري.",
+    "es": "Licitud de la conversación permitida, comer y dormir en la mezquita; reprobación de entrelazar los dedos; norma de rezar entre las columnas."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "الكلام في المسجد",
+        "text": "(١٤) الكلام في المسجد: قال النووي: يجوز التحدث بالحديث المباح في المسجد وبأمور الدنيا وغيرها من المباحات وإن حصل فيه ضحك ونحوه ما دام مباحا: لحديث جابر بن سمرة قال: كان رسول الله صلى الله عليه وسلم لا يقوم من مصلاه الذي صلى فيه الصبح حتى تطلع الشمس فإذا طلعت قام. قال: وكانوا يتحدثون فيأخذون في أمر الجاهلية فيضحكون ويبتسم. أخرجه مسلم."
+      },
+      {
+        "heading": "إباحة الأكل والشرب والنوم فيها",
+        "text": "(١٥) إباحة الأكل والشرب والنوم فيها: فعن ابن عمر قال: كنا في زمن رسول الله صلى الله عليه وسلم ننام في المسجد نقيل فيه (١) ونحن شباب.\nوقال النووي: ثبت أن أصحاب الصفة والعرنيين وعليا وصفوان بن أمية وجماعات من الصحابة كانوا ينامون في المسجد.\nوأن ثمامة كان يبيت فيه قبل إسلامه. كل ذلك في زمن رسول الله صلى الله عليه وسلم.\nقال الشافعي في الأم: وإذا بات المشرك في المسجد فكذا المسلم.\nوقال في المختصر: ولا بأس أن يبيت المشرك في كل مسجد إلا المسجد الحرام.\nوقال عبد الله بن الحارث: كنا نأكل على عهد رسول الله صلى الله عليه وسلم في المسجد الخبز واللحم، رواه ابن ماجه بسند حسن.\n(١) نقيل فيه: أي ننام وقت القيلولة."
+      },
+      {
+        "heading": "تشبيك الأصابع",
+        "text": "(١٦) تشبيك الأصابع: يكره تشبيك الأصابع عند الخروج إلى الصلاة وفي المسجد عند انتظارها ولا يكره فيما عدا ذلك ولو كان في المسجد.\nفعن كعب قال: قال رسول الله صلى الله عليه وسلم: (إذا توضأ أحدكم فأحسن وضوءه ثم خرج عامدا إلى المسجد فلا يشبكن بين أصابعه فإنه في صلاة) رواه أحمد وأبو داود والترمذي. وعن أبي سعيد الخدري قال: دخلت المسجد مع رسول الله صلى الله عليه وسلم إذا رجل جالس وسط المسجد محتبيا مشبكا أصابعه بعضها على بعض فأشار إليه رسول الله صلى الله عليه وسلم فلم يفطن لإشارته. فالتفت رسول الله صلى الله عليه وسلم فقال: (إذا كان أحدكم في المسجد فلا يشبكن فإن التشبيك من الشيطان، وإن أحدكم لا يزال في صلاة ما كان في المسجد حتى يخرج منه) رواه أحمد."
+      },
+      {
+        "heading": "الصلاة بين السواري",
+        "text": "(١٧) الصلاة بين السواري: يجوز للإمام والمنفرد الصلاة بين السواري، لما رواه البخاري ومسلم عن ابن عمر (أن النبي صلى الله عليه وسلم لما دخل الكعبة صلى بين الساريتين).\nوكان سعيد بن جبير وإبراهيم التيمي وسويد بن غفلة يؤمون قومهم بين الأساطين.\nوأما المؤتمون فتكره صلاتهم بينها عند السعة بسبب قطع الصفوف ولا تكره عند الضيق.\nفعن أنس قال: كنا ننهى عن الصلاة بين السواري ونطرد عنها. رواه الحاكم وصححه، وعن معاوية بن قرة عن أبيه قال: كنا ننهى أن نصف بين السواري على عهد رسول الله صلى الله عليه وسلم ونطرد عنها طردا. رواه ابن ماجه وفي إسناده رجل مجهول.\nوروى سعيد بن منصور في سننه النهي عن ذلك من ابن مسعود وابن عباس وحذيفة.\nقال ابن سيد الناس: ولا يعرف لهم مخالف في الصحابة."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Hablar en la mezquita",
+        "text": "(14) Hablar en la mezquita: dijo an-Nawawi: Es lícito conversar en la mezquita de lo permitido y de asuntos mundanos y otros asuntos lícitos, aunque haya risa y similares, mientras sea algo permitido, por el hadiz de Yabir ibn Samura, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, no se levantaba del lugar donde había rezado el [rezo del] amanecer hasta que salía el sol; y cuando salía, se levantaba». Dijo: «Y ellos conversaban, y hablaban de asuntos de la época de la ignorancia, y reían, y él sonreía». Lo relató Muslim."
+      },
+      {
+        "heading": "Licitud de comer, beber y dormir en ella",
+        "text": "(15) Es lícito comer, beber y dormir en ella. De Ibn ‘Umar: «En tiempos del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dormíamos en la mezquita, haciendo en ella la siesta (1), siendo jóvenes».\nDijo an-Nawawi: Está probado que la gente de la Suffa, los ‘Uraniyyin, ‘Ali, Safwan ibn Umayya y grupos de compañeros dormían en la mezquita; y que Zumama pasaba la noche en ella antes de su Islam; todo ello en tiempos del Mensajero de Dios, la paz y las bendiciones de Dios sean con él.\nDijo ash-Shafi‘i en al-Umm: Si un asociador pasa la noche en la mezquita, igual puede hacerlo el musulmán. Y dijo en al-Mujtasar: No hay inconveniente en que un asociador pase la noche en cualquier mezquita salvo la Mezquita Sagrada.\nY dijo ‘Abd Allah ibn al-Harit: «Comíamos en la época del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, en la mezquita pan y carne». Lo relató Ibn Maya con cadena hasan.\n(1) «Naqilu fihi»: dormimos la siesta del mediodía."
+      },
+      {
+        "heading": "Entrelazar los dedos",
+        "text": "(16) Entrelazar los dedos: es reprobable al salir hacia la oración y en la mezquita mientras se espera; no lo es fuera de esos casos, aunque se esté en la mezquita.\nDe Ka‘b: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando alguno de vosotros haga la ablución y la haga bien, y luego salga con intención hacia la mezquita, que no entrelace sus dedos, pues está en oración». Lo relataron Ahmad, Abu Dawud y at-Tirmidhi. Y de Abu Sa‘id al-Judri, que dijo: «Entré en la mezquita con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y había un hombre sentado en medio de la mezquita, con las rodillas recogidas con las manos (ihtiba’), con los dedos entrelazados unos con otros. El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le hizo una seña, pero no se dio cuenta. Entonces el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se volvió y dijo: «Cuando alguno de vosotros esté en la mezquita, que no entrelace [los dedos], pues entrelazarlos viene del Demonio; y alguno de vosotros sigue en oración mientras esté en la mezquita hasta que salga de ella». Lo relató Ahmad."
+      },
+      {
+        "heading": "Rezar entre las columnas",
+        "text": "(17) Rezar entre las columnas: al imam y al que reza solo le es lícito rezar entre las columnas, por lo que relataron al-Bujari y Muslim de Ibn ‘Umar: «Que el Profeta, la paz y las bendiciones de Dios sean con él, cuando entró en la Kaaba, rezó entre las dos columnas».\nSa‘id ibn Yubayr, Ibrahim at-Taymi y Suwayd ibn Gafala dirigían la oración de su gente entre las columnas.\nEn cuanto a los seguidores, es reprobable que recen entre ellas cuando hay espacio, por cortar las filas; y no es reprobable cuando hay estrechez.\nDe Anas, que dijo: «Se nos prohibía rezar entre las columnas y se nos apartaba de ellas». Lo relató al-Hakim y lo declaró sahih. Y de Mu‘awiya ibn Qurra, de su padre: «Se nos prohibía formar fila entre las columnas en tiempos del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y se nos apartaba de ellas con insistencia». Lo relató Ibn Maya, y en su cadena hay un hombre desconocido.\nSa‘id ibn Mansur relató en su Sunan la prohibición de ello de Ibn Mas‘ud, Ibn ‘Abbas y Hudhayfa. Dijo Ibn Sayyid an-Nas: No se conoce que tuvieran ningún opositor entre los compañeros."
+      }
+    ]
+  }
 }
       ]
+    },
+{
+  "id": "manhi-section",
+  "title": {
+    "ar": "المواضع المنهي عن الصلاة فيها",
+    "es": "Los lugares donde está prohibido rezar"
+  },
+  "intro": {
+    "ar": "المواضع التي ورد النهي عن الصلاة فيها وأقوال العلماء فيها.",
+    "es": "Lugares donde se ha transmitido la prohibición de rezar y las opiniones de los sabios."
+  },
+  "topics": [
+    {
+      "id": "manhi-maqbara-kanisa",
+      "title": {
+        "ar": "النهي عن الصلاة في المقبرة والكنيسة",
+        "es": "La prohibición de rezar en el cementerio y en la iglesia"
+      },
+      "summary": {
+        "ar": "النهي عن اتخاذ القبور مساجد، وأقوال العلماء في الصلاة في المقبرة والكنيسة.",
+        "es": "Prohibición de tomar las tumbas como lugares de oración y opiniones de los sabios sobre rezar en el cementerio y en la iglesia."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الصلاة في المقبرة والكنيسة",
+            "text": "ورد النهي عن الصلاة في المواضع الآتية:\n(١) الصلاة في المقبرة (١): فعند الشيخين وأحمد والنسائي عن عائشة أن النبي صلى الله عليه وسلم قال: (لعن الله اليهود والنصارى: اتخذوا قبور أنبيائهم مساجد).\nوعند أحمد ومسلم عن أبي مرثد الغنوي أن النبي صلى الله عليه وسلم قال: (لا تصلوا إلى القبور ولا تجلسوا عليها).\nوعندهما أيضا عن جندب بن عبد الله البجلي قال: سمعت رسول الله صلى الله عليه وسلم قبل أن يموت بخمس يقول: (إن من كان قبلكم كانوا يتخذون قبور أنبيائهم وصالحيهم مساجد، ألا فلا تتخذوا القبور مساجد، إني أنهاكم عن ذلك).\nوعن عائشة أن أم سلمة ذكرت لرسول الله صلى الله عليه وسلم كنيسة رأتها بأرض الحبشة يقال لها مارية فذكرت له ما رأته فيها من الصور، فقال صلى الله عليه وسلم: (أولئك قوم إذا مات فيهم العبد الصالح أو الرجل الصالح بنوا على قبره مسجدا وصوروا فيه تلك الصور، أولئك شرار الخلق عند الله) رواه البخاري ومسلم والنسائي.\nوعنه صلى الله عليه وسلم أنه قال: (لعن الله زائرات القبور والمتخذين عليها المساجد والسرج).\nوحمل كثير من العلماء النهي على الكراهة سواء كانت المقبرة أمام المصلي أم خلفه.\nوعند الظاهرية النهي محمول على التحريم، وأن الصلاة في المقبرة باطلة (٢).\nوعند الحنابلة كذلك إذا كانت تحتوي على ثلاثة قبور فأكثر، أما ما فيها قبر أو قبران فالصلاة فيها صحيحة مع الكراهة إذا استقبل القبر وإلا فلا كراهة.\nوقد صلى أبو موسى الأشعري وعمر بن عبد العزيز في الكنيسة.\nولم ير الشعبي وعطاء وابن سيرين بالصلاة فيها بأسا.\nقال البخاري: كان ابن عباس يصلي في بيعة إلا بيعة فيها تماثيل.\nوقد كتب إلى عمر من نجران أنهم لم يجدوا مكانا أنظف ولا أجود من بيعة، فكتب: (انضحوها بماء وسدر وصلوا فيها)، وعند الحنفية والشافعية القول بكراهة الصلاة فيهما مطلقا.\n(١) النهي عن اتخاذ القبر مسجدا من أجل الخوف من المبالغة في تعظيم الميت والافتتان به، فهو من باب سد الذريعة.\n(٢) هذا هو الظاهر الذي لا ينبغي العدول عنه بحال، فالأحاديث صحيحة وصريحة في تحريم الصلاة عند القبر سواء أكان قبرا واحدا أم أكثر."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Rezar en el cementerio y en la iglesia",
+            "text": "Se ha transmitido la prohibición de rezar en los lugares siguientes:\n(1) Rezar en el cementerio (1): según los dos Shaykh [al-Bujari y Muslim], Ahmad y an-Nasa’i, de ‘A’isha: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Que Dios maldiga a los judíos y a los cristianos: tomaron las tumbas de sus profetas como lugares de oración».\nSegún Ahmad y Muslim, de Abu Marzad al-Ganawi: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No recéis hacia las tumbas ni os sentéis sobre ellas».\nY según ambos también, de Yundab ibn ‘Abd Allah al-Bayali, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cinco [días] antes de morir, decir: «Quienes fueron antes de vosotros tomaban las tumbas de sus profetas y de sus justos como lugares de oración. ¡Atención! No toméis las tumbas como lugares de oración; yo os prohíbo eso».\nY de ‘A’isha: Umm Salama mencionó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, una iglesia que había visto en tierra de Abisinia, llamada Maryam, y le habló de las imágenes que había visto en ella. Dijo el Profeta, la paz y las bendiciones de Dios sean con él: «Aquellos son gente que, cuando moría entre ellos el siervo justo o el hombre justo, construían sobre su tumba un lugar de oración y pintaban en él esas imágenes; esos son los peores de la creación ante Dios». Lo relataron al-Bujari, Muslim y an-Nasa’i.\nY de él, la paz y las bendiciones de Dios sean con él, que dijo: «Que Dios maldiga a las mujeres que visitan las tumbas y a quienes construyen mezquitas sobre ellas y ponen lámparas».\nMuchos sabios entendieron la prohibición como reprobación, ya esté el cementerio delante del orante o detrás. Para los zahiríes, la prohibición implica prohibición estricta, y la oración en el cementerio es nula (2).\nLos hanbalíes opinan igual si contiene tres tumbas o más; si hay una sola tumba o dos, la oración en ella es válida, con reprobación si se orienta hacia la tumba, y si no, sin reprobación.\nAbu Musa al-Ash‘ari y ‘Umar ibn ‘Abd al-‘Aziz rezaron en la iglesia. Ash-Sha‘bi, ‘Ata’ e Ibn Sirin no veían inconveniente en rezar en ella. Dijo al-Bujari: Ibn ‘Abbas rezaba en una sinagoga (bi‘a), salvo en la que tuviera estatuas. Y se escribió a ‘Umar desde Naŷran que no habían encontrado un lugar más limpio ni mejor que una bi‘a; él escribió: «Rociadla con agua y loto y rezad en ella». Para los hanafíes y los shafi‘íes, [ambos lugares, cementerio e iglesia,] son reprobables en términos absolutos.\n(1) La prohibición de tomar una tumba como lugar de oración se debe al temor a la exageración en la veneración del difunto y a la tentación que supone; es [una aplicación de] cerrar las vías que conducen al mal.\n(2) Esta es la opinión evidente de la que no conviene apartarse en modo alguno: los hadices son auténticos y explícitos en la prohibición de rezar junto a una tumba, sea una o más."
+          }
+        ]
+      }
+    },
+    {
+      "id": "manhi-mazbala-kaaba",
+      "title": {
+        "ar": "النهي عن الصلاة في المزبلة والمجزرة وقارعة الطريق وأعطان الإبل والحمام وفوق ظهر الكعبة، والصلاة في الكعبة",
+        "es": "Prohibición de rezar en el basurero, el matadero, el camino, el establo de camellos, el baño y sobre la Kaaba; rezar dentro de la Kaaba"
+      },
+      "summary": {
+        "ar": "الأماكن السبعة المنهي عن الصلاة فيها وعلل النهي، وصحة الصلاة داخل الكعبة.",
+        "es": "Los siete lugares donde se prohíbe rezar, sus causas, y la validez de rezar dentro de la Kaaba."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "المواضع السبعة وعلة النهي",
+            "text": "(٣) الصلاة في المزبلة والمجزرة وقارعة الطريق وأعطان الإبل والحمام وفوق ظهر بيت الله: فعن زيد بن جبيرة عن داود بن حصين عن ابن عمر أن النبي صلى الله عليه وسلم نهى أن يصلى في سبعة مواطن: (في المزبلة والمجزرة والمقبرة وقارعة الطريق وفي الحمام وفي أعطان الإبل وفوق ظهر بيت الله). رواه ابن ماجه وعبد بن حميد والترمذي وقال: إسناده ليس بالقوي.\nوعلة النهي في المجزرة والمزبلة كونهما محلا للنجاسة فتحرم الصلاة فيهما من غير حائل ومع الحائل تكره عند جمهور العلماء، وتحرم عند أحمد وأهل الظاهر.\nوعلة النهي عن الصلاة في مبارك الإبل كونها خلقت من الجن، وقيل غير ذلك. وحكم الصلاة في مبارك الإبل كالحكم في سابقه، وعلة النهي عن الصلاة في قارعة الطريق ما يقع فيه عادة من مرور الناس وكثرة اللغط الشاغل للقلب والمؤدي إلى ذهاب الخشوع.\nوأما في ظهر الكعبة فلأن المصلي في هذه الحالة يكون مصليا على البيت لا إليه، وهو خلاف الأمر، ولذلك يرى الكثير عدم صحة الصلاة فوق الكعبة، خلافا للحنفية القائلين بالجواز مع الكراهة لما فيه من ترك التعظيم.\nوأما الكراهة في الحمام فقيل لأنه محل للنجاسة والقول بالكراهة قول الجمهور إذا انتفت النجاسة. وقال أحمد والظاهرية وأبو ثور: لا تصح الصلاة فيه."
+          },
+          {
+            "heading": "الصلاة في الكعبة",
+            "text": "الصلاة في الكعبة: الصلاة في الكعبة صحيحة لا فرق بين الفرض والنفل.\nفعن ابن عمر قال: دخل رسول الله صلى الله عليه وسلم البيت هو وأسامة بن زيد وبلال وعثمان بن طلحة فأغلقوا عليهم الباب فلما فتحوا كنت أول من ولج فلقيت بلالا فسألته: هل صلى رسول الله؟ قال: نعم بين العمودين اليمانيين. رواه أحمد والشيخان."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Los siete lugares y la causa de la prohibición",
+            "text": "(3) Rezar en el basurero, el matadero, el camino, los establos de camellos, el baño y sobre la Casa de Dios: de Zayd ibn Yubayra, de Dawud ibn Husayn, de Ibn ‘Umar: el Profeta, la paz y las bendiciones de Dios sean con él, prohibió rezar en siete lugares: «en el basurero, el matadero, el cementerio, el camino público, el baño, los establos de camellos y sobre la Casa de Dios». Lo relataron Ibn Maya, ‘Abd ibn Humayd y at-Tirmidhi, quien dijo: su cadena no es fuerte.\nLa causa de la prohibición en el matadero y el basurero es que son lugares de impureza: rezar en ellos está prohibido sin una barrera [que aísle]; con barrera, es reprobable para la mayoría de los sabios, y está prohibido para Ahmad y la gente del zahirismo.\nLa causa de la prohibición de rezar en los lugares donde se echan los camellos es que fueron creados de los yinn, y se dijo otra cosa. La norma de rezar en ellos es como la del anterior. La causa de la prohibición en el camino público es lo que suele ocurrir allí: el paso de la gente y el mucho ruido que ocupa el corazón y hace perder el recogimiento.\nEn cuanto a la azotea de la Kaaba, quien reza allí reza sobre la Casa y no hacia ella, lo cual contradice lo ordenado; por eso muchos opinan que la oración encima de la Kaaba no es válida, a diferencia de los hanafíes, que la consideran lícita con reprobación por lo que implica de falta de veneración.\nEn cuanto a la reprobación en el baño, se dijo que es por ser lugar de impureza; la reprobación es la opinión de la mayoría si no hay impureza. Dijeron Ahmad, los zahiríes y Abu Zawr: la oración en él no es válida."
+          },
+          {
+            "heading": "Rezar dentro de la Kaaba",
+            "text": "Rezar dentro de la Kaaba: es válido, sin diferencia entre la oración obligatoria y la voluntaria.\nDe Ibn ‘Umar, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, entró en la Casa con Usama ibn Zayd, Bilal y ‘Uzman ibn Talha, y cerraron la puerta tras ellos. Cuando abrieron, fui el primero en entrar, me encontré con Bilal y le pregunté: ¿Rezó el Mensajero de Dios? Dijo: Sí, entre las dos columnas yemeníes». Lo relataron Ahmad y los dos Shaykh."
+          }
+        ]
+      }
     }
+  ]
+},
+{
+  "id": "sutra-section",
+  "title": {
+    "ar": "السترة أمام المصلي",
+    "es": "La sutra delante del orante"
+  },
+  "intro": {
+    "ar": "حكم اتخاذ السترة وما تتحقق به وأحكام المرور بين يدي المصلي.",
+    "es": "La norma de colocar una sutra, con qué se cumple y las reglas de pasar delante del orante."
+  },
+  "topics": [
+    {
+      "id": "sutra-hukm-bima",
+      "title": {
+        "ar": "السترة: حكمها وبم تتحقق",
+        "es": "La sutra: su norma y con qué se cumple"
+      },
+      "summary": {
+        "ar": "استحباب اتخاذ السترة وخلاف الأئمة، وما يصلح أن يكون سترة.",
+        "es": "Es recomendable colocar una sutra, la discrepancia entre los imames y qué sirve como sutra."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "حكمها",
+            "text": "(١) حكمها: يستحب للمصلي أن يجعل بين يديه سترة تمنع المرور أمامه وتكف بصره عما وراءها، لحديث أبي سعيد أن رسول الله صلى الله عليه وسلم قال: (إذا صلى أحدكم فليصل إلى سترة وليدن منها) رواه أبو داود وابن ماجه.\nوعن ابن عمر أن رسول الله صلى الله عليه وسلم كان إذا خرج يوم العيد أمر بالحربة فتوضع بين يديه فيصلي إليها والناس وراءه. وكان يفعل ذلك في السفر ثم اتخذها الأمراء. رواه البخاري ومسلم وأبو داود.\nويرى الحنفية والمالكية أن اتخاذ السترة إنما يستحب للمصلي عند خوف مرور أحد بين يديه فإذا أمن مرور أحد بين يديه فلا يستحب، لحديث ابن عباس أن النبي صلى الله عليه وسلم صلى في فضاء وليس بين يديه شيء. رواه أحمد وأبو داود ورواه البيهقي وقال: وله شاهد بإسناد أصح من هذا عن الفضل بن عباس."
+          },
+          {
+            "heading": "بم تتحقق",
+            "text": "(٢) بم تتحقق: وهي تتحقق بكل شيء ينصبه المصلي تلقاء وجهه ولو كان نهاية فرشه.\nفعن سبرة بن معبد قال: قال رسول الله صلى الله عليه وسلم: (إذا صلى أحدكم فليستتر لصلاته ولو بسهم) رواه أحمد والحاكم وقال: صحيح على شرط مسلم، وقال الهيثمي: رجال أحمد رجال الصحيح.\nوعن أبي هريرة قال، قال أبو القاسم صلى الله عليه وسلم: (إذا صلى أحدكم فليجعل تلقاء وجهه شيئا، فإن لم يجد شيئا فلينصب عصا، فإن لم يكن معه عصا فليخط خطا ولا يضره ما مر بين يديه) رواه أحمد وأبو داود وابن حبان وصححه، كما صححه أحمد وابن المديني، وقال البيهقي: لا بأس بهذا الحديث في هذا الحكم إن شاء الله. وروي عنه صلى الله عليه وسلم أنه صلى إلى الأسطوانة التي في مسجده وأنه صلى إلى شجرة وأنه صلى إلى السرير وعليه عائشة مضطجعة (١) وأنه صلى إلى راحلته كما صلى إلى آخرة الرحل، وعن طلحة قال: كنا نصلي والدواب تمر بين أيدينا فذكر ذلك للنبي صلى الله عليه وسلم فقال: (مؤخرة الرحل (٢) تكون بين يدي أحدكم ثم لا يضره ما مر عليه) رواه أحمد ومسلم وأبو داود وابن ماجه والترمذي وقال: حسن صحيح.\n(١) يؤخذ منه جواز الصلاة إلى النائم، وقد جاء نهي عن الصلاة إلى النائم والمتحدث، ولم يصح.\n(٢) مؤخرة بضم أوله وكسر الخاء وفتحها: الخشبة التي في آخر الرحل."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Su norma",
+            "text": "(1) Su norma: se recomienda al orante colocar delante de sí una sutra que impida el paso ante él y retenga su mirada de lo que hay más allá, por el hadiz de Abu Sa‘id: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando alguno de vosotros rece, que rece hacia una sutra y se acerque a ella». Lo relataron Abu Dawud e Ibn Maya.\nY de Ibn ‘Umar: cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salía el día de la fiesta, mandaba que se llevase la lanza y se la plantaba delante, y rezaba hacia ella con la gente detrás de él. Hacía eso también en los viajes; después la adoptaron los gobernantes. Lo relataron al-Bujari, Muslim y Abu Dawud.\nLos hanafíes y los malikíes consideran que colocar la sutra solo es recomendable cuando se teme que alguien pase delante; si se está seguro de que nadie pasará, no es recomendable, por el hadiz de Ibn ‘Abbas: que el Profeta, la paz y las bendiciones de Dios sean con él, rezó en un descampado sin nada delante de él. Lo relataron Ahmad y Abu Dawud; y lo relató al-Bayhaqi, que dijo: tiene un testimonio corroborante con una cadena más sólida que esta, de al-Fadl ibn ‘Abbas."
+          },
+          {
+            "heading": "Con qué se cumple",
+            "text": "(2) Con qué se cumple: se cumple con cualquier cosa que el orante coloque frente a su rostro, incluso el extremo de su alfombra.\nDe Sabra ibn Ma‘bad: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando alguno de vosotros rece, que se ponga una sutra para su oración, aunque sea una flecha». Lo relataron Ahmad y al-Hakim, quien dijo: sahih según el criterio de Muslim; y dijo al-Haytami: los hombres de Ahmad son hombres del [Sahih].\nY de Abu Hurayra, que dijo: dijo Abu l-Qasim, la paz y las bendiciones de Dios sean con él: «Cuando alguno de vosotros rece, que ponga algo delante de su rostro; si no encuentra nada, que clave un bastón; y si no tiene bastón, que trace una línea, y no le dañará lo que pase delante de él». Lo relataron Ahmad, Abu Dawud e Ibn Hibban, que lo declaró sahih, como también lo declararon sahih Ahmad e Ibn al-Madini; y dijo al-Bayhaqi: No hay inconveniente en este hadiz para esta norma, si Dios quiere. Se relató de él, la paz y las bendiciones de Dios sean con él, que rezó hacia la columna de su mezquita, que rezó hacia un árbol, que rezó hacia la cama en la que estaba ‘A’isha tumbada (1), y que rezó hacia su montura, como rezó hacia el extremo trasero de la albarda. Y de Talha, que dijo: «Rezábamos mientras las bestias pasaban delante de nosotros; se lo mencionamos al Profeta, la paz y las bendiciones de Dios sean con él, y dijo: “El palo trasero de la albarda (2) que está delante de alguno de vosotros, luego no le dañará lo que pase más allá de él”». Lo relataron Ahmad, Muslim, Abu Dawud, Ibn Maya y at-Tirmidhi, que dijo: hasan sahih.\n(1) De ahí se toma que es lícito rezar hacia una persona dormida; se transmitió una prohibición de rezar hacia el dormido y hacia el que conversa, pero no es auténtica.\n(2) «Mu’ajjira»: el madero que está en la parte trasera de la albarda."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sutra-imam-qurb",
+      "title": {
+        "ar": "السترة: سترة الإمام سترة للمأموم، واستحباب القرب منها",
+        "es": "La sutra: la del imam sirve para los seguidores; conviene acercarse a ella"
+      },
+      "summary": {
+        "ar": "سترة الإمام تكفي من خلفه، وما ورد في القرب من السترة.",
+        "es": "La sutra del imam basta para quienes están detrás, y lo transmitido sobre acercarse a la sutra."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "سترة الإمام سترة للمأموم",
+            "text": "(٣) سترة الإمام سترة للمأموم: وتعتبر سترة الإمام سترة لمن خلفه، فعن عمرو بن شعيب عن أبيه عن جده قال: هبطنا مع رسول الله صلى الله عليه وسلم من ثنية أذاخر (١) فحضرت الصلاة فصلى إلى جدار فاتخذه قبلة ونحن خلفه فجاءت بهمة (٢) تمر بين يديه فما زال يدارئها (٣) حتى لصق بطنه بالجدار ومرت من ورائه. رواه أحمد وأبو داود، وعن ابن عباس قال: أقبلت راكبا على أتان وأنا يومئذ قد ناهزت الاحتلام (٤) والنبي صلى الله عليه وسلم يصلي بالناس بمنى فمررت بين يدي بعض الصف فأرسلت الأتان ترتع (٥) ودخلت في الصف فلم ينكر ذلك علي أحد. رواه الجماعة.\nففي هذه الأحاديث ما يدل على جواز المرور بين يدي المأموم وأن السترة إنما تشرع بالنسبة للإمام والمنفرد.\n(١) الثنية: الطريق المرتفع. وأذاخر: موضع قرب مكة.\n(٢) البهمة: ولد الضأن.\n(٣) يدارئها: يدافعها.\n(٤) ناهزت الاحتلام: أي قاربت البلوغ.\n(٥) الرتع: الرعي."
+          },
+          {
+            "heading": "استحباب القرب من السترة",
+            "text": "(٤) استحباب القرب منها: قال البغوي: استحب أهل العلم الدنو من السترة بحيث يكون بينه وبينها قدر إمكان السجود، وكذلك بين الصفوف، وفي الحديث المتقدم: (وليدن منها).\nوعن بلال أنه صلى الله عليه وسلم صلى وبينه وبين الجدار نحو من ثلاثة أذرع. رواه أحمد والنسائي. ومعناه للبخاري.\nوعن سهل بن سعد قال: كان بين مصلى رسول الله صلى الله عليه وسلم وبين الجدار ممر الشاة. رواه البخاري ومسلم."
+          }
+        ],
+        "es": [
+          {
+            "heading": "La sutra del imam es sutra para el seguidor",
+            "text": "(3) La sutra del imam es sutra para el seguidor: la sutra del imam se considera sutra para quienes están detrás de él. De ‘Amr ibn Shu‘ayb, de su padre, de su abuelo, que dijo: «Descendimos con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, de la cuesta (1) de Adhakhir; llegó la hora de la oración y rezó hacia una pared que tomó como qibla, con nosotros detrás de él. Vino un cordero (2) a pasar delante de él y no dejó de apartarlo (3) hasta que pegó su vientre a la pared, y [el cordero] pasó por detrás de él». Lo relataron Ahmad y Abu Dawud. Y de Ibn ‘Abbas, que dijo: «Llegué montado en una burra, siendo yo entonces próximo a la pubertad (4), mientras el Profeta, la paz y las bendiciones de Dios sean con él, dirigía la oración de la gente en Mina; pasé por delante de parte de la fila, dejé a la burra pastar (5) y entré en la fila, y nadie me lo reprochó». Lo relató al-Yama‘a [los seis y Ahmad].\nEn estos hadices hay indicio de que es lícito pasar delante del seguidor, y de que la sutra solo está legislada para el imam y para el que reza solo.\n(1) «Zaniyya»: camino elevado. Adhakhir: lugar cerca de La Meca.\n(2) «Bahma»: cría de oveja.\n(3) «Yudari’uha»: la empujaba.\n(4) «Nahaztu l-ihtilam»: estaba cerca de la pubertad.\n(5) «Ar-rat‘»: pastar."
+          },
+          {
+            "heading": "Conviene acercarse a ella",
+            "text": "(4) Es recomendable acercarse a ella: dijo al-Bagawi: Los sabios consideraron recomendable acercarse a la sutra de modo que entre él y ella haya la distancia que permita prosternarse, y lo mismo entre las filas; y en el hadiz anterior: «y que se acerque a ella».\nDe Bilal: que él, la paz y las bendiciones de Dios sean con él, rezó y entre él y la pared había unos tres codos. Lo relataron Ahmad y an-Nasa’i, y su sentido está en al-Bujari.\nY de Sahl ibn Sa‘d, que dijo: «Entre el lugar de oración del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y la pared había [espacio para] el paso de una oveja». Lo relataron al-Bujari y Muslim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sutra-murur-daf",
+      "title": {
+        "ar": "السترة: تحريم المرور بين يدي المصلي ودفع المار، وأن الصلاة لا يقطعها شيء",
+        "es": "La sutra: prohibición de pasar delante del orante, rechazar al que pasa, y que nada corta la oración"
+      },
+      "summary": {
+        "ar": "تحريم المرور بين يدي المصلي وسترته، ومشروعية دفع المار، وخلاف العلماء في ما يقطع الصلاة.",
+        "es": "Está prohibido pasar entre el orante y su sutra, es legítimo rechazar al que pasa, y las posturas sobre lo que corta la oración."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "تحريم المرور بين يدي المصلي",
+            "text": "(٥) تحريم المرور بين يدي المصلي وسترته: الأحاديث تدل على حرمة المرور بين يدي المصلي وسترته وأن ذلك يعتبر من الكبائر، فعن بسر بن سعيد قال: إن زيد بن خالد أرسله إلى أبي جهيم يسأله ماذا سمع من رسول الله صلى الله عليه وسلم في المار بين يدي المصلي؟ فقال أبو جهيم: قال رسول الله صلى الله عليه وسلم: (لو يعلم المار بين يدي المصلي ماذا عليه لكان أن يقف أربعين خيرا له من أن يمر بين يديه (١)) رواه الجماعة. وعن زيد بن خالد أن النبي صلى الله عليه وسلم قال: (لو يعلم المار بين يدي المصلي ماذا عليه كان لأن يقوم أربعين خريفا خيرا له من أن يمر بين يديه) رواه البزار بسند صحيح.\nقال ابن القيم: قال ابن حبان وغيره: التحريم المذكور في الحديث إنما هو إذا صلى الرجل إلى سترة، فأما إذا لم يصل إلى سترة فلا يحرم المرور بين يديه. واحتج أبو حاتم (٢) على ذلك بما رواه في صحيحه عن المطلب بن أبي وداعة قال: رأيت النبي صلى الله عليه وسلم حين فرغ من طوافه أتى حاشية المطاف فصلى ركعتين وليس بينه وبين الطائفين أحد.\nقال أبو حاتم: في هذا الخبر دليل على إباحة مرور المرء بين يدي المصلي إذا صلى إلى غير سترة، وفيه دليل واضح على أن التغليظ الذي روي في المار بين يدي المصلي إنما أريد بذلك إذا كان المصلي يصلي إلى سترة دون الذي يصلي إلى غير سترة يستتر بها.\nقال أبو حاتم: ذكر البيان بأن هذه الصلاة لم تكن بين الطائفين وبين النبي صلى الله عليه وسلم سترة. ثم ساق من حديث المطلب قال: رأيت النبي صلى الله عليه وسلم يصلي حذو الركن الأسود والرجال والنساء يمرون بين يديه ما بينهم وبينه سترة.\nوفي الروضة: لو صلى إلى غير سترة أو كانت وتباعد منها، فالأصح أنه ليس له الدفع لتقصيره ولا يحرم المرور حينئذ بين يديه ولكن الأولى تركه.\n(١) قال أبو النضر عن بسر: لا أدري قال أربعين يوما أو شهرا أو سنة. وفي الفتح: وظاهر الحديث يدل على منع المرور مطلقا ولو لم يجد مسلكا بل يقف حتى يفرغ المصلي من صلاته، ويؤيده قصة أبي سعيد الآتية. ومعنى الحديث أن المار لو علم مقدار الإثم الذي يلحقه من مروره بين يدي المصلي لاختار أن يقف المدة المذكورة حتى لا يلحقه ذلك الإثم.\n(٢) أبو حاتم: هو ابن حبان."
+          },
+          {
+            "heading": "مشروعية دفع المار",
+            "text": "(٦) مشروعية دفع المار بين يدي المصلي: إذا اتخذ المصلي سترة يشرع له أن يدفع المار بين يديه إنسانا كان أو حيوانا، أما إذا كان المرور خارج السترة فلا يشرع الدفع ولا يضره المرور.\nفعن حميد بن هلال قال: بينا أنا وصاحب لي نتذاكر حديثا إذ قال أبو صالح السمان: أنا أحدثك ما سمعت عن أبي سعيد ورأيت منه. قال: بينما أنا مع أبي سعيد الخدري نصلي يوم الجمعة إلى شيء يستره من الناس إذ دخل شاب من بني أبي معيط أراد أن يجتاز بين يديه فدفعه في نحره فنظر فلم يجد مساغا (١) إلا بين يدي أبي سعيد فعاد ليجتاز فدفعه في نحره أشد من الدفعة الأولى فمثل قائما ونال من أبي سعيد (٢) ثم تزاحم الناس فدخل على مروان فشكا إليه ما لقي، ودخل أبو سعيد على مروان فقال: مالك ولابن أخيك جاء يشكوك؟ فقال أبو سعيد: سمعت النبي صلى الله عليه وسلم يقول: (إذا صلى أحدكم إلى شيء يستره من الناس فأراد أحد أن يجتاز بين يديه فليدفعه فإن أبى فليقاتله فإنما هو شيطان) رواه البخاري ومسلم.\n(١) فلم يجد مساغا: أي ممرا.\n(٢) أي أصاب من عرضه بالشتم."
+          },
+          {
+            "heading": "لا يقطع الصلاة شيء",
+            "text": "(٧) لا يقطع الصلاة شيء: ذهب علي وعثمان وابن المسيب والشعبي ومالك والشافعي وسفيان الثوري والأحناف إلى أن الصلاة لا يقطعها شيء، لحديث أبي داود عن أبي الوداك قال: مر شاب من قريش بين يدي أبي سعيد وهو يصلي فدفعه ثم عاد فدفعه ثم عاد فدفعه، ثلاث مرات. فلما انصرف قال: إن الصلاة لا يقطعها شيء، ولكن قال رسول الله صلى الله عليه وسلم: (ادرؤوا ما استطعتم فإنه شيطان)."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Prohibición de pasar entre el orante y su sutra",
+            "text": "(5) Está prohibido pasar entre el orante y su sutra: los hadices indican la prohibición de pasar delante del orante y de su sutra, y que eso se cuenta entre los pecados mayores. De Busr ibn Sa‘id: Zayd ibn Jalid lo envió a Abu Yuhaym para preguntarle qué había oído del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, sobre el que pasa delante del orante. Dijo Abu Yuhaym: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Si el que pasa delante del orante supiera lo que pesa sobre él, le sería mejor esperar cuarenta que pasar delante de él (1)». Lo relató al-Yama‘a. Y de Zayd ibn Jalid: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Si el que pasa delante del orante supiera lo que pesa sobre él, le sería mejor permanecer de pie cuarenta otoños que pasar delante de él». Lo relató al-Bazzar con cadena sahih.\nDijo Ibn al-Qayyim: Dijeron Ibn Hibban y otros: La prohibición mencionada en el hadiz es solo cuando el hombre reza hacia una sutra; si no reza hacia una sutra, no está prohibido pasar delante de él. Abu Hatim [Ibn Hibban] (2) argumentó esto con lo que relató en su Sahih de al-Muttalib ibn Abi Wada‘a, que dijo: «Vi al Profeta, la paz y las bendiciones de Dios sean con él, cuando terminó su tawaf, ir al borde del lugar del tawaf y rezar dos rak‘as, sin que hubiera nadie entre él y los que giraban».\nDijo Abu Hatim: En este relato hay prueba de que es lícito que alguien pase delante del orante cuando este reza sin sutra, y hay prueba clara de que la severidad transmitida sobre el que pasa delante del orante se refiere al caso en que el orante reza hacia una sutra, no al que reza sin sutra tras la que resguardarse. Dijo Abu Hatim: Mención de la aclaración de que en esta oración no había sutra entre los que giraban y el Profeta, la paz y las bendiciones de Dios sean con él. Luego transmitió el hadiz de al-Muttalib: «Vi al Profeta, la paz y las bendiciones de Dios sean con él, rezar a la altura de la Piedra Negra, mientras hombres y mujeres pasaban delante de él, sin que hubiera sutra entre ellos y él».\nY en ar-Rawda: si rezó sin sutra, o tenía una pero se alejó de ella, lo más acertado es que no tiene derecho a rechazar [al que pasa] por su negligencia, y entonces no está prohibido pasar delante de él, pero lo mejor es dejarlo.\n(1) Dijo Abu an-Nadr, [transmitiendo] de Busr: No sé si dijo «cuarenta días», «meses» o «años». Y en al-Fath: lo aparente del hadiz indica la prohibición de pasar de modo absoluto, aunque no encuentre otro camino, sino que debe esperar hasta que el orante termine su oración; lo corrobora la historia de Abu Sa‘id que viene a continuación. El sentido del hadiz es que, si el que pasa supiera la magnitud del pecado que le alcanza por pasar delante del orante, preferiría esperar el tiempo mencionado para que no le alcance ese pecado.\n(2) Abu Hatim: es Ibn Hibban."
+          },
+          {
+            "heading": "Es legítimo rechazar al que pasa",
+            "text": "(6) Es legítimo rechazar al que pasa delante del orante: si el orante ha colocado una sutra, le es legítimo rechazar a quien pase entre él y ella, sea persona o animal; pero si el paso ocurre fuera de la sutra, no es legítimo rechazarlo y el paso no le perjudica.\nDe Humayd ibn Hilal, que dijo: «Mientras yo y un compañero mío recordábamos un hadiz, dijo Abu Salih as-Samman: Te contaré lo que oí de Abu Sa‘id y vi de él. Dijo: Estaba yo con Abu Sa‘id al-Judri rezando el viernes hacia algo que lo resguardaba de la gente, cuando entró un joven de los Banu Abi Mu‘ayt que quiso cruzar delante de él; [Abu Sa‘id] lo empujó en el pecho; [el joven] miró y no encontró paso (1) salvo por delante de Abu Sa‘id; volvió a intentar cruzar y lo empujó en el pecho más fuerte que la primera vez; [el joven] se plantó de pie y habló mal de Abu Sa‘id (2). Luego la gente se apretujó y [el joven] fue a ver a Marwan y se quejó de lo que le había ocurrido; entró Abu Sa‘id donde Marwan, que le dijo: ¿Qué tienes con el hijo de tu hermano, que ha venido a quejarse de ti? Dijo Abu Sa‘id: Oí al Profeta, la paz y las bendiciones de Dios sean con él, decir: “Cuando alguno de vosotros rece hacia algo que lo resguarde de la gente y alguien quiera cruzar delante de él, que lo rechace; si se niega, que lo combata, pues es un demonio”». Lo relataron al-Bujari y Muslim.\n(1) «Masagan»: paso.\n(2) Es decir, lo insultó."
+          },
+          {
+            "heading": "Nada corta la oración",
+            "text": "(7) Nada corta la oración: ‘Ali, ‘Uzman, Ibn al-Musayyab, ash-Sha‘bi, Malik, ash-Shafi‘i, Sufyan ath-Thawri y los hanafíes sostuvieron que nada corta la oración, por el hadiz de Abu Dawud de Abu l-Widak, que dijo: «Pasó un joven de Quraysh delante de Abu Sa‘id mientras rezaba; lo rechazó; volvió, y lo rechazó; volvió, y lo rechazó: tres veces. Cuando terminó dijo: La oración no la corta nada, pero dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: “Rechazad cuanto podáis, pues es un demonio”»."
+          }
+        ]
+      }
+    }
+  ]
+},
+{
+  "id": "mubah-section",
+  "title": {
+    "ar": "ما يباح في الصلاة",
+    "es": "Lo que está permitido en la oración"
+  },
+  "intro": {
+    "ar": "الأفعال والأقوال المباحة في الصلاة.",
+    "es": "Actos y palabras permitidos durante la oración."
+  },
+  "topics": [
+    {
+      "id": "mubah-buka-iltifat",
+      "title": {
+        "ar": "ما يباح في الصلاة: البكاء والالتفات عند الحاجة",
+        "es": "Lo permitido en la oración: el llanto y volverse por necesidad"
+      },
+      "summary": {
+        "ar": "إباحة البكاء والأنين في الصلاة وإباحة الالتفات للحاجة وكراهته لغير حاجة.",
+        "es": "Es lícito llorar y gemir en la oración, y volverse la cabeza por necesidad; sin necesidad es reprobable."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "البكاء والتأوه والأنين",
+            "text": "يباح في الصلاة ما يأتي:\n١ - البكاء والتأوه والأنين سواء أكان ذلك من خشية الله أم كان لغير ذلك كالتأوه من المصائب والأوجاع ما دام عن غلبة بحيث لا يمكن دفعه: لقول الله تعالى: ﴿إِذَا تُتۡلَىٰ عَلَيۡهِمۡ ءَايَٰتُ ٱلرَّحۡمَٰنِ خَرُّواْۤ سُجَّدٗاۤ وَبُكِيّٗا﴾ [مريم: 58]. والآية تشمل المصلي وغيره.\nوعن عبد الله بن الشخير قال: رأيت رسول الله صلى الله عليه وسلم يصلي وفي صدره أزيز كأزيز المرجل من البكاء (١) رواه أحمد وأبو داود والنسائي والترمذي وصححه.\nوقال علي: ما كان فينا فارس يوم بدر غير المقداد بن الأسود، ولقد رأيتنا وما فينا قائم إلا رسول الله صلى الله عليه وسلم تحت شجرة يصلي ويبكي حتى أصبح. رواه ابن حبان.\nوعن عائشة رضي الله عنها في حديث مرض رسول الله صلى الله عليه وسلم الذي توفي فيه أن رسول الله صلى الله عليه وسلم قال: (مروا أبا بكر أن يصلي بالناس، قالت عائشة: يا رسول الله إن أبا بكر رجل رقيق لا يملك دمعه وإنه إذا قرأ القرآن بكى. قالت: وما قلت ذلك إلا كراهية أن يتأثم الناس بأبي بكر (٢) أن يكون أول من قام مقام رسول الله صلى الله عليه وسلم، فقال: (مروا أبا بكر فليصل بالناس، إنكن صواحب يوسف) (٣) رواه أحمد وأبو داود وابن حبان والترمذي وصححه.\nوفي تصميم الرسول صلى الله عليه وسلم على صلاة أبي بكر بالناس مع أنه أخبر أنه إذا قرأ غلبه البكاء دليل على الجواز.\nوصلى عمر صلاة الصبح وقرأ سورة يوسف حتى بلغ إلى قوله تعالى: ﴿إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ﴾ [يوسف: 86] فسمع نشيجه (٤) رواه البخاري وسعيد بن منصور وابن المنذر.\nوفي رفع عمر صوته بالبكاء رد على القائلين بأن البكاء في الصلاة مبطل لها إن ظهر منه حرفان سواء أكان من خشية الله أم لا. وقولهم إن البكاء إن ظهر منه حرفان يكون كلاما غير مسلم، فالبكاء شيء والكلام شيء آخر.\n(١) أي أن صدره صلى الله عليه وسلم يغلي من البكاء من خشية الله فيسمع له صوت كصوت القدر حين يغلي فيه الماء.\n(٢) أن يتشاءم الناس به ويتجنبونه كما يتجنبون الإثم.\n(٣) أي أن عائشة مثل صاحبات يوسف في كونها أظهرت خلاف ما في الباطن؛ فكما أن امرأة العزيز دعت النسوة وأظهرت أنها تريد إكرامهن بالضيافة مع أن قصدها الحقيقي هو أن ينظرن إلى جمال يوسف فيعذرنها في محبته، فكذلك عائشة فإنها أظهرت أن صرف الإمامة عن أبيها لأنه لا يسمع المأمومين القراءة لبكائه، مع أن مرادها الحقيقي ألا يتشاءم الناس به.\n(٤) النشيج: رفع الصوت بالبكاء."
+          },
+          {
+            "heading": "الالتفات عند الحاجة",
+            "text": "(٢) الالتفات عند الحاجة: فعن ابن عباس رضي الله عنهما قال: كان النبي صلى الله عليه وسلم يصلي يلتفت يمينا وشمالا ولا يلوي عنقه خلف ظهره. رواه أحمد.\nوروى أبو داود أن النبي صلى الله عليه وسلم جعل يصلي وهو يلتفت إلى الشعب. قال أبو داود: وكان أرسل فارسا إلى الشعب من الليل يحرس.\nوعن أنس بن سيرين قال: رأيت أنس بن مالك يستشرف لشيء (١) وهو في الصلاة، ينظر إليه. رواه أحمد.\nفإن كان الالتفات لغير حاجة كره تنزيها، لمنافاته الخشوع والإقبال على الله، فعن عائشة رضي الله عنها قالت: سألت رسول الله صلى الله عليه وسلم عن التلفت في الصلاة فقال: (اختلاس يختلسه الشيطان من صلاة العبد) (٢) رواه أحمد والبخاري والنسائي وأبو داود.\nوعن أبي الدرداء رضي الله عنه مرفوعا: (يا أيها الناس إياكم والالتفات فإنه لا صلاة للملتفت، فإن غلبتم في التطوع فلا تغلبن في الفرائض) رواه أحمد.\nوعن أنس قال: قال لي رسول الله صلى الله عليه وسلم: (إياك والالتفات في الصلاة فإن الالتفات في الصلاة هلكة، فإن كان ولا بد ففي التطوع لا في الفريضة) رواه الترمذي وصححه.\nوفي حديث الحارث الأشعري أن النبي صلى الله عليه وسلم قال: (إن الله أمر يحيى بن زكريا بخمس كلمات أن يعمل بها ويأمر بني إسرائيل أن يعملوا بها، فيه: (...وإن الله أمركم بالصلاة فإذا صليتم فلا تلتفتوا فإن الله ينصب وجهه لوجه عبده في صلاته ما لم يلتفت) رواه أحمد والنسائي.\nوعن أبي ذر أن النبي صلى الله عليه وسلم قال: (لا يزال الله مقبلا على العبد وهو في صلاته ما لم يلتفت فإذا التفت انصرف عنه) رواه أحمد وأبو داود وقال: صحيح الإسناد.\nهذا كله في الالتفات بالوجه، أما الالتفات بجميع البدن والتحول به عن القبلة فهو مبطل للصلاة اتفاقا، للإخلال بواجب الاستقبال.\n(١) يستشرف لشيء: أي يرفع بصره إليه.\n(٢) الاختلاس: أخذ الشيء بسرعة، أي إن الشيطان يأخذ من الصلاة بسبب الالتفات."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Llanto, gemidos y suspiros",
+            "text": "Lo siguiente está permitido en la oración:\n1 - El llanto, los suspiros y los gemidos, ya sea por temor a Dios o por otra causa, como suspirar por las desgracias y los dolores, siempre que sea por no poder contenerse, de modo que no se pueda evitar; por la palabra de Dios, Altísimo: ﴿Cuando se les recitaban los versículos del Compasivo, se prosternaban llorando conmovidos.﴾ [19:58]. El versículo abarca al orante y a otros.\nY de ‘Abd Allah ibn ash-Shijjir, que dijo: «Vi al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezar, y en su pecho había un zumbido como el zumbido de la olla [al hervir] por el llanto (1)». Lo relataron Ahmad, Abu Dawud, an-Nasa’i y at-Tirmidhi, que lo declaró sahih.\nDijo ‘Ali: «No había entre nosotros jinete el día de Badr salvo al-Miqdad ibn al-Aswad; y nos vi, y no había entre nosotros nadie de pie salvo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, bajo un árbol, rezando y llorando hasta el amanecer». Lo relató Ibn Hibban.\nY de ‘A’isha, que Dios esté complacido con ella, en el hadiz de la enfermedad del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, en la que murió: el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Ordenad a Abu Bakr que dirija la oración de la gente». Dijo ‘A’isha: «¡Mensajero de Dios! Abu Bakr es un hombre de corazón tierno que no domina su llanto, y cuando recita el Corán llora». Dijo: «Y no dije eso sino por no querer que la gente se augurara mal de Abu Bakr (2) por ser el primero en ocupar el puesto del Mensajero de Dios, la paz y las bendiciones de Dios sean con él». Dijo [el Profeta]: «Ordenad a Abu Bakr que dirija la oración de la gente; vosotras sois las compañeras de Yusuf (3)». Lo relataron Ahmad, Abu Dawud, Ibn Hibban y at-Tirmidhi, que lo declaró sahih.\nEn la determinación del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, de que Abu Bakr dirigiera la oración de la gente, pese a haber sido informado de que cuando recita lo vence el llanto, hay prueba de que es lícito.\n‘Umar dirigió la oración del amanecer y recitó la sura de Yusuf hasta llegar a la palabra de Dios, Altísimo: ﴿Solo me quejo a Dios en mi lamento y mi dolor﴾ [12:86], y se oyó su sollozo (4). Lo relataron al-Bujari, Sa‘id ibn Mansur e Ibn al-Mundhir.\nEn que ‘Umar alzara la voz llorando hay una respuesta a quienes dicen que el llanto en la oración la invalida si se perciben de él dos letras, sea por temor a Dios o no. Y su afirmación de que, si se perciben dos letras, el llanto se vuelve habla, no es aceptable: el llanto es una cosa y la habla es otra.\n(1) Es decir, el pecho de él, la paz y las bendiciones de Dios sean con él, hervía de llanto por temor a Dios, y se oía de él un sonido como el de la olla cuando el agua hierve en ella.\n(2) Que la gente se augurara mal de él y lo evitara como se evita el pecado.\n(3) Es decir, ‘A’isha era como las compañeras de Yusuf al mostrar lo contrario de lo que había en su interior: así como la mujer del Aziz invitó a las mujeres y mostró que quería honrarlas con la hospitalidad, cuando su verdadero propósito era que vieran la belleza de Yusuf y la disculparan por amarlo, así ‘A’isha mostró que apartaba la dirección de la oración de su padre porque no haría oír la recitación a los seguidores a causa de su llanto, cuando lo que realmente quería era que la gente no se augurara mal de él.\n(4) «An-nashij»: alzar la voz llorando."
+          },
+          {
+            "heading": "Volverse por necesidad",
+            "text": "(2) Volverse por necesidad: de Ibn ‘Abbas, que Dios esté complacido con ambos: «El Profeta, la paz y las bendiciones de Dios sean con él, rezaba volviéndose a la derecha y a la izquierda, sin torcer el cuello hacia atrás». Lo relató Ahmad.\nAbu Dawud relató que el Profeta, la paz y las bendiciones de Dios sean con él, rezaba mirando hacia el desfiladero. Dijo Abu Dawud: Había enviado de noche un jinete al desfiladero para vigilar.\nY de Anas ibn Sirin, que dijo: «Vi a Anas ibn Malik estirarse para ver algo (1) mientras estaba en la oración, mirándolo». Lo relató Ahmad.\nSi el volverse es sin necesidad, es reprobable (karaha tanzihiyya), pues contradice el recogimiento y volverse hacia Dios. De ‘A’isha, que Dios esté complacido con ella, que dijo: «Pregunté al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, sobre volverse en la oración y dijo: “Es un hurto que el Demonio hace de la oración del siervo (2)”». Lo relataron Ahmad, al-Bujari, an-Nasa’i y Abu Dawud.\nY de Abu d-Darda’, que Dios esté complacido con él, [hadiz] elevado al Profeta: «¡Oh gente! Guardaos de volveros, pues no hay oración para quien se vuelve; y si os vence [el hacerlo] en la voluntaria, que no os venza en las obligatorias». Lo relató Ahmad.\nY de Anas, que dijo: «Me dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: “Guárdate de volverte en la oración, pues volverse en la oración es perdición; y si es inevitable, que sea en la voluntaria, no en la obligatoria”». Lo relató at-Tirmidhi y lo declaró sahih.\nY en el hadiz de al-Harit al-Ash‘ari, el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios ordenó a Yahya ibn Zakariyya cinco palabras para que las cumpliera y ordenara a los Hijos de Israel cumplirlas; en él: “...Y Dios os ordenó la oración; cuando recéis, no os volváis, pues Dios pone Su rostro frente al rostro de Su siervo en su oración mientras no se vuelva”». Lo relataron Ahmad y an-Nasa’i.\nY de Abu Dharr: el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dios sigue vuelto hacia el siervo mientras está en su oración, mientras no se vuelva; cuando se vuelve, Él se aparta de él». Lo relataron Ahmad y Abu Dawud, quien dijo: cadena sahih.\nTodo esto trata de volver el rostro; en cuanto a volver todo el cuerpo y apartarse de la qibla, invalida la oración por unanimidad, por faltar a la obligación de orientarse.\n(1) «Yastasrifu li-shay’»: alza la vista hacia ello.\n(2) «Al-ijtilas»: tomar algo rápidamente; es decir, el Demonio roba de la oración por causa de volverse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mubah-qatl-mashy-sabi",
+      "title": {
+        "ar": "ما يباح في الصلاة: قتل الحية والعقرب، المشي اليسير، حمل الصبي",
+        "es": "Lo permitido en la oración: matar la serpiente y el escorpión, caminar poco, cargar a un niño"
+      },
+      "summary": {
+        "ar": "قتل الأسودين في الصلاة، والمشي اليسير للحاجة، وحمل الصبي وتعلقه بالمصلي مع كلام النووي.",
+        "es": "Matar a los «dos negros» en la oración, caminar poco por necesidad, y cargar al niño, con las palabras de an-Nawawi."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "قتل الحية والعقرب",
+            "text": "(٣) قتل الحية والعقرب والزنابير ونحو ذلك من كل ما يضر وإن أدى قتلها إلى عمل كثير: فعن أبي هريرة أن النبي صلى الله عليه وسلم قال: (اقتلوا الأسودين (١) في الصلاة: الحية والعقرب) رواه أحمد وأصحاب السنن. الحديث حسن صحيح.\n(١) اقتلوا الأسودين: يطلق على الحية والعقرب لفظ الأسودين تغليبا، ولا يسمى بالأسود في الأصل إلا الحية."
+          },
+          {
+            "heading": "المشي اليسير لحاجة",
+            "text": "(٤) المشي اليسير لحاجة: فعن عائشة قالت: كان رسول الله صلى الله عليه وسلم يصلي في البيت والباب عليه مغلق فجئت فاستفتحت فمشى ففتح لي ثم رجع إلى مصلاه. ووصفت أن الباب في القبلة. رواه أحمد وأبو داود والنسائي والترمذي وحسنه.\nومعنى أن الباب في القبلة، أي جهتها. فهو لم يتحول عن القبلة حينما تقدم لفتح الباب وحينما رجع إلى مكانه. ويؤيد هذا ما جاء عنها أنه كان صلى الله عليه وسلم يصلي فإذا استفتح إنسان الباب فتح الباب ما كان في القبلة أو عن يمينه أو عن يساره ولا يستدبر القبلة. رواه الدارقطني.\nوعن الأزرق بن قيس قال: كان أبو برزة الأسلمي بالأهواز (١) على حرف نهر وقد جعل اللجام في يده وجعل يصلي، فجعلت الدابة تنكص (٢) وجعل يتأخر معها. فقال رجل من الخوارج: اللهم اخز هذا الشيخ كيف يصلي؟ قال: فلما صلى قال: قد سمعت مقالكم. غزوت مع رسول الله صلى الله عليه وسلم ستا أو سبعا أو ثمانيا فشهدت أمره وتيسيره فكان رجوعي مع دابتي أهون علي من تركها فتنزع (٣) إلى مألفها فيشق علي. وصلى أبو برزة العصر ركعتين (٤). رواه أحمد والبخاري والبيهقي.\nوأما المشي الكثير فقد قال الحافظ في الفتح: أجمع الفقهاء على أن المشي الكثير في الصلاة المفروضة يبطلها، فيحمل حديث أبي برزة على القليل.\n(١) الأهواز: بلدة بالعراق.\n(٢) تنكص: أي ترجع.\n(٣) فتنزع: أي تعود إلى المكان الذي ألفته.\n(٤) لسفره."
+          },
+          {
+            "heading": "حمل الصبي وتعلقه بالمصلي",
+            "text": "حمل الصبي وتعلقه بالمصلي: فعن أبي قتادة أن النبي صلى الله عليه وسلم صلى وأمامة بنت زينب (١) ابنة النبي صلى الله عليه وسلم على رقبته فإذا ركع وضعها وإذا قام من سجوده أخذها فأعادها على رقبته. فقال عامر ولم أسأله: أي صلاة هي؟ قال ابن جريج: وحدثت عن زيد بن أبي عتاب عن عمرو بن سليم: أنها صلاة الصبح. قال أبو عبد الرحمن (٢): جوده، أي جود ابن جريج إسناد الحديث الذي فيه أنها صلاة الصبح. رواه أحمد والنسائي وغيرهما.\nقال الفاكهاني: وكأن السر في حمله صلى الله عليه وسلم أمامة في الصلاة دفعا لما كانت العرب تألفه من كراهة البنات، فأراد المبالغة في ردعهم عن ذلك لأن الفعل قد يكون أقوى من القول.\nوعن عبد الله بن شداد عن أبيه قال: خرج علينا رسول الله صلى الله عليه وسلم في إحدى صلاتي العشي (الظهر أو العصر) وهو حامل (حسنا أو حسينا) فتقدم النبي صلى الله عليه وسلم فوضعه ثم كبر للصلاة فصلى فسجد بين ظهري صلاته سجدة أطالها. قال: إني رفعت رأسي فإذا الصبي على ظهر رسول الله صلى الله عليه وسلم وهو ساجد فرجعت في سجودي. فلما قضى رسول الله صلى الله عليه وسلم الصلاة قال الناس: يا رسول الله إنك سجدت بين ظهري الصلاة سجدة أطلتها حتى ظننا أنه قد حدث أمر، أو أنه يوحى إليك؟ قال: (كل ذلك لم يكن، ولكن ابني ارتحلني فكرهت أن أعجله حتى يقضي حاجته) رواه أحمد والنسائي والحاكم.\nقال النووي: هذا يدل لمذهب الشافعي رحمه الله تعالى ومن وافقه أنه يجوز حمل الصبي والصبية وغيرهما من الحيوان الطاهر في صلاة الفرض وصلاة النفل، ويجوز ذلك للإمام والمأموم.\nوحمله أصحاب مالك رضي الله عنه على النافلة ومنعوا جواز ذلك في الفريضة. وهذا التأويل فاسد لأن قوله يؤم الناس صريح أو كالصريح في أنه كان في الفريضة، وقد سبق أن ذلك كان في فريضة الصبح.\nقال: وادعى بعض المالكية أنه منسوخ وبعضهم أنه خاص بالنبي صلى الله عليه وسلم وبعضهم أنه كان لضرورة. وكل هذه الدعاوى باطلة ومردودة فإنه لا دليل عليها ولا ضرورة إليها، بل الحديث صحيح صريح في جواز ذلك وليس فيه ما يخالف قواعد الشرع، لأن الآدمي طاهر وما في جوفه معفو عنه لكونه في معدته، وثياب الأطفال تحمل على الطهارة ودلائل الشرع متظاهرة على هذا. والأفعال في الصلاة لا تبطلها إذا قلت أو تفرقت، وفعل النبي صلى الله عليه وسلم هذا بيانا للجواز وتنبيها به على هذه القواعد التي ذكرتها.\nوهذا يرد ما ادعاه الإمام أبو سليمان الخطابي أن هذا الفعل يشبه أن يكون كان بغير تعمد فحملها في الصلاة لكونها كانت تتعلق به صلى الله عليه وسلم فلم يرفعها فإذا قام بقيت معه. قال: (ولا يتوهم أنه حملها مرة أخرى عمدا لأنه عمل كثير ويشغل القلب، وإذا كان علم الخميصة شغله فكيف لا يشغله هذا؟) هذا كلام الخطابي رحمه الله تعالى، وهو باطل ودعوى مجردة. ومما يردها قوله في صحيح مسلم: فإذا قام حملها. وقوله: فإذا رفع من السجود أعادها، وقوله في رواية غير مسلم: خرج علينا حاملا أمامة فصلى، فذكر الحديث.\nوأما قضية الخميصة فلأنها تشغل القلب بلا فائدة، وحمل أمامة لا نسلم أنه يشغل القلب وإن شغله فيترتب عليه فوائد وبيان قواعد مما ذكرناه وغيره، فأصل ذلك الشغل لهذه الفوائد، بخلاف الخميصة، فالصواب الذي لا معدل عنه أن الحديث كان لبيان الجواز والتنبيه على هذه الفوائد فهو جائز لنا وشرع مستمر للمسلمين إلى يوم الدين، والله أعلم.\n(١) هي ابنة أبي العاص بن الربيع.\n(٢) هو عبد الله بن الإمام أحمد."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Matar la serpiente y el escorpión",
+            "text": "(3) Matar la serpiente, el escorpión, las avispas y cualquier otro animal dañino, aunque matarlos requiera mucho movimiento: de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Matad a los dos negros (1) en la oración: la serpiente y el escorpión». Lo relataron Ahmad y los autores de las Sunan. El hadiz es hasan sahih.\n(1) «Aqtulu l-aswadayn»: se da el nombre de «los dos negros» a la serpiente y al escorpión por predominio [de uno de los dos]; en origen solo se llama «negro» a la serpiente."
+          },
+          {
+            "heading": "Caminar poco por necesidad",
+            "text": "(4) Caminar poco por necesidad: de ‘A’isha, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezaba en casa con la puerta cerrada; yo llegué y pedí que abriera; caminó, me abrió y volvió a su lugar de oración». Y describió que la puerta estaba en la qibla. Lo relataron Ahmad, Abu Dawud, an-Nasa’i y at-Tirmidhi, quien lo declaró hasan.\nQue la puerta estuviera «en la qibla» significa que estaba en su dirección; así que no se apartó de la qibla al avanzar para abrir la puerta ni al volver a su sitio. Lo corrobora lo transmitido de ella: que él, la paz y las bendiciones de Dios sean con él, rezaba y, si alguien llamaba a la puerta, abría la puerta mientras estaba en la dirección de la qibla, a su derecha o a su izquierda, sin dar la espalda a la qibla. Lo relató ad-Daraqutni.\nY de al-Azraq ibn Qays, que dijo: «Abu Barza al-Aslami estaba en al-Ahwaz (1), al borde de un río, con las riendas en la mano, y se puso a rezar; la bestia empezó a retroceder (2) y él retrocedía con ella. Dijo un hombre de los jariyíes: ¡Oh Dios, humilla a este anciano! ¿Cómo reza? Cuando terminó de rezar dijo: He oído lo que habéis dicho. Combatí con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, seis, siete u ocho veces, y presencié su ordenanza y su facilidad; volver con mi bestia me resultaba más fácil que dejarla, pues se iría (3) hacia su querencia y me costaría trabajo». Y Abu Barza rezó el ‘asr dos rak‘as (4). Lo relataron Ahmad, al-Bujari y al-Bayhaqi.\nEn cuanto a caminar mucho, dijo al-Hafiz en al-Fath: Los juristas están de acuerdo en que caminar mucho en la oración obligatoria la invalida; así pues, el hadiz de Abu Barza se entiende como poco.\n(1) Al-Ahwaz: ciudad de Irak.\n(2) «Tankus»: es decir, retrocede.\n(3) «Fa-tanzi‘u»: es decir, vuelve al lugar al que está acostumbrada.\n(4) Por estar de viaje."
+          },
+          {
+            "heading": "Cargar a un niño y que se cuelgue del orante",
+            "text": "Cargar a un niño y que se cuelgue del orante: de Abu Qatada: que el Profeta, la paz y las bendiciones de Dios sean con él, rezó con Umama, hija de Zaynab (1) hija del Profeta, la paz y las bendiciones de Dios sean con él, sobre su cuello; cuando se inclinaba la dejaba, y cuando se levantaba de la prosternación la tomaba y la volvía a poner sobre su cuello. Dijo ‘Amir —y no le pregunté—: ¿Qué oración era? Dijo Ibn Yuray: Se me transmitió de Zayd ibn Abi ‘Attab, de ‘Amr ibn Sulaym: que era la oración del amanecer. Dijo Abu ‘Abd ar-Rahman (2): Lo perfeccionó, es decir, Ibn Yuray perfeccionó la cadena del hadiz en la que consta que era la oración del amanecer. Lo relataron Ahmad, an-Nasa’i y otros.\nDijo al-Fakihani: Parece que el secreto de que él, la paz y las bendiciones de Dios sean con él, cargara a Umama en la oración fue contrarrestar lo que los árabes solían sentir de aversión a las hijas, y quiso ser enfático en disuadirlos de ello, porque el acto puede ser más fuerte que la palabra.\nY de ‘Abd Allah ibn Shaddad, de su padre, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, salió a nosotros en una de las dos oraciones de la tarde (el dhuhr o el ‘asr) cargando a [al-Hasan o al-Husayn]; avanzó el Profeta, la paz y las bendiciones de Dios sean con él, lo puso en el suelo, dijo el takbir para la oración y rezó; hizo una prosternación en medio de su oración y la alargó». Dijo [mi padre]: «Levanté la cabeza y vi al niño sobre la espalda del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que estaba prosternado; volví a mi prosternación. Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, terminó la oración, dijo la gente: ¡Mensajero de Dios! En medio de la oración hiciste una prosternación que alargaste tanto que pensamos que había ocurrido algo o que se te estaba revelando. Dijo: “Nada de eso ocurrió, sino que mi hijo me tomó por montura y no quise apresurarlo hasta que cumpliera su deseo”». Lo relataron Ahmad, an-Nasa’i y al-Hakim.\nDijo an-Nawawi: Esto es prueba de la doctrina de ash-Shafi‘i, que Dios tenga misericordia de él, y de quienes concuerdan con él: es lícito cargar a un niño o una niña y a otros animales puros en la oración obligatoria y en la voluntaria, y es lícito tanto al imam como al seguidor.\nLos seguidores de Malik, que Dios esté complacido con él, lo entendieron como referido a la voluntaria y negaron que fuera lícito en la obligatoria. Pero esa interpretación es inválida, porque la frase «dirigía la oración de la gente» es explícita o casi explícita en que era la obligatoria, y ya se dijo que fue en la oración obligatoria del amanecer.\nDijo: Algunos malikíes alegaron que está abrogado; otros, que es específico del Profeta, la paz y las bendiciones de Dios sean con él; y otros, que fue por necesidad. Todas estas alegaciones son inválidas y rechazadas, pues no hay prueba de ellas ni necesidad de ellas; al contrario, el hadiz es sahih y explícito en la licitud de ello, y no contiene nada que contradiga los principios de la ley: el ser humano es puro, lo que lleva dentro está dispensado por estar en su estómago, y las ropas de los niños se consideran puras, y las pruebas de la ley concurren en ello. Y los movimientos en la oración no la invalidan si son pocos o separados; y el Profeta, la paz y las bendiciones de Dios sean con él, hizo esto para explicar su licitud y para avisar con ello de estos principios que he mencionado.\nEsto refuta lo que alegó el imam Abu Sulayman al-Jattabi: que este acto parece haber sido sin intención —que la cargó en la oración porque ella se aferraba a él y no la apartó, y cuando se levantaba quedaba con él—. Dijo [al-Jattabi]: «Y no se imagine que la cargó otra vez deliberadamente, porque es mucho movimiento y ocupa el corazón; y si el dibujo de la jamisa lo distrajo, ¿cómo no lo distraería esto?». Estas son palabras de al-Jattabi, que Dios tenga misericordia de él, pero son inválidas y una mera pretensión. Lo que las refuta es su frase en el Sahih de Muslim: «y cuando se levantaba, la cargaba», y su frase: «y cuando se levantaba de la prosternación, la volvía a poner», y su frase en una versión que no es de Muslim: «Salió a nosotros cargando a Umama y rezó», y mencionó el hadiz.\nEn cuanto al asunto de la jamisa, esta distrae el corazón sin beneficio alguno, mientras que no concedemos que cargar a Umama distraiga el corazón; y si lo distrajera, de ello resultan beneficios y explicaciones de principios, de lo que hemos mencionado y de otras cosas; esa distracción tiene por origen esos beneficios, a diferencia de la jamisa. Lo correcto, de lo cual no cabe apartarse, es que el hadiz fue para explicar la licitud y avisar de estos beneficios, así que es lícito para nosotros y ley continua para los musulmanes hasta el Día del Juicio. Y Dios sabe más.\n(1) Es hija de Abu l-‘As ibn ar-Rabi‘.\n(2) Es ‘Abd Allah, hijo del imam Ahmad."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mubah-salam-tasbih",
+      "title": {
+        "ar": "ما يباح في الصلاة: السلام على المصلي والرد بالإشارة، والتسبيح والتصفيق",
+        "es": "Lo permitido en la oración: saludar al orante y responder con una seña; el tasbih y las palmadas"
+      },
+      "summary": {
+        "ar": "جواز رد المصلي على من سلم عليه بالإشارة، وجواز التسبيح للرجال والتصفيق للنساء عند العارض.",
+        "es": "El orante puede responder con una seña al que lo saluda; el tasbih para los hombres y las palmadas para las mujeres ante una eventualidad."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "إلقاء السلام على المصلي ومخاطبته",
+            "text": "(٦) إلقاء السلام على المصلي ومخاطبته وأنه يجوز له أن يرد بالإشارة على من سلم عليه أو خاطبه: فعن جابر بن عبد الله قال: أرسلني رسول الله صلى الله عليه وسلم وهو منطلق إلى بني المصطلق فأتيته وهو يصلي على بعيره فكلمته فقال بيده هكذا، ثم كلمته فقال بيده هكذا (أشار بها) وأنا أسمعه يقرأ ويومئ برأسه. فلما فرغ قال: (ما فعلت في الذي أرسلتك له؟ فإنه لم يمنعني من أن أرد عليك إلا أني كنت أصلي) رواه أحمد ومسلم.\nوعن عبد الله بن عمر عن صهيب أنه قال: مررت برسول الله صلى الله عليه وسلم وهو يصلي فسلمت فرد علي إشارة. قال [الراوي]: ولا أعلمه إلا قال: إشارة بإصبعه. وعن ابن عمر قال: قلت لبلال: كيف كان النبي صلى الله عليه وسلم يرد عليهم حين كانوا يسلمون عليه في الصلاة؟ قال: كان يشير بيده. رواه أحمد وأصحاب السنن وصححه الترمذي.\nوعن أنس أن النبي صلى الله عليه وسلم كان يشير في الصلاة. رواه أحمد وأبو داود وابن خزيمة وهو صحيح الإسناد.\nويستوي في ذلك الإشارة بالإصبع أو باليد جميعها أو بالإيماء بالرأس فكل ذلك وارد عن رسول الله صلى الله عليه وسلم."
+          },
+          {
+            "heading": "التسبيح والتصفيق",
+            "text": "(٧) التسبيح والتصفيق: يجوز التسبيح للرجال والتصفيق للنساء إذا عرض أمر من الأمور، كتنبيه الإمام إذا أخطأ وكالإذن للداخل أو الإرشاد للأعمى أو نحو ذلك.\nفعن سهل بن سعد الساعدي عن النبي صلى الله عليه وسلم: (من نابه شيء في صلاته فليقل: سبحان الله، إنما التصفيق للنساء، والتسبيح للرجال) رواه أحمد وأبو داود والنسائي."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Saludar al orante y hablarle",
+            "text": "(6) Saludar al orante y dirigirle la palabra; es lícito que responda con una seña a quien lo saluda o le habla: de Yabir ibn ‘Abd Allah, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, me envió [a un asunto] cuando iba hacia los Banu l-Mustaliq; fui a él mientras rezaba sobre su camello, le hablé y dijo con su mano así; le hablé de nuevo y dijo con su mano así —hizo una seña con ella—, y yo lo oía recitar mientras hacía un gesto con la cabeza. Cuando terminó dijo: “¿Qué hiciste de aquello para lo que te envié? Solo me impidió responderte que estaba rezando”». Lo relataron Ahmad y Muslim.\nY de ‘Abd Allah ibn ‘Umar, de Suhayb, que dijo: «Pasé junto al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que rezaba, lo saludé y me respondió con una seña». Dijo [el transmisor]: «Y no sé sino que dijo: una seña con su dedo». Y de Ibn ‘Umar, que dijo: «Pregunté a Bilal: ¿Cómo respondía el Profeta, la paz y las bendiciones de Dios sean con él, a quienes lo saludaban mientras rezaba? Dijo: Hacía una seña con su mano». Lo relataron Ahmad y los autores de las Sunan, y at-Tirmidhi lo declaró sahih.\nY de Anas: que el Profeta, la paz y las bendiciones de Dios sean con él, hacía señas en la oración. Lo relataron Ahmad, Abu Dawud e Ibn Juzayma, y la cadena es sahih.\nEs igual la seña con el dedo, con toda la mano o con un gesto de la cabeza: todo ello está transmitido del Mensajero de Dios, la paz y las bendiciones de Dios sean con él."
+          },
+          {
+            "heading": "El tasbih y las palmadas",
+            "text": "(7) El tasbih y las palmadas: es lícito el tasbih para los hombres y las palmadas para las mujeres cuando surge algo, como avisar al imam si se equivoca, dar permiso al que entra, guiar a un ciego y similares.\nDe Sahl ibn Sa‘d as-Sa‘idi, del Profeta, la paz y las bendiciones de Dios sean con él: «Quien sea sorprendido por algo en su oración, que diga: ¡Gloria a Dios! Las palmadas son para las mujeres y el tasbih para los hombres». Lo relataron Ahmad, Abu Dawud y an-Nasa’i."
+          }
+        ]
+      }
+    }
+  ]
+}
   ]
 };
