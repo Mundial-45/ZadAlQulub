@@ -1,4 +1,4 @@
-// quran.js - datos compartidos del Corán (suras y ahzab). El lector Quran 1 se eliminó: lo sustituye Quran 2 (quran2.js).
+// quran.js - datos compartidos del Corán (suras y ahzab). El lector Quran 1 se eliminó: lo sustituye el Mushaf de Medina (quran3.js).
 
 const quranSurahs = [
   { id: 1, nameAr: 'الفاتحة', nameEs: 'Al-Fātiḥah', type: 'مكية', ayahs: 7, page: 1, hizb: 1 },
@@ -181,5 +181,5 @@ const quranAhzab = [
 ];
 
 // Compatibilidad: antiguos accesos al Corán redirigen a Quran 2.
-function showQuranView() { if (typeof window.showQuran2 === 'function') window.showQuran2(); }
-function openQuranPage(pageNumber) { if (typeof window.showQuran2 === 'function') window.showQuran2(pageNumber); }
+function showQuranView() { if (typeof window.showQuran3 === 'function') window.showQuran3(); }
+function openQuranPage(pageNumber) { if (typeof window.showQuran3 === 'function') window.showQuran3(pageNumber); }

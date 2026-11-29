@@ -1,5 +1,5 @@
 // quran3.js — «مصحف المدينة (ورش) — prueba». Mushaf del Complejo del Rey Fahd (KFGQPC), 559 páginas.
-// Basado en quran2.js: mismos paneles, pulsación larga y modo admin.
+// Mushaf de Medina (Warsh): paneles, pulsación larga y modo admin.
 // (heredado) quran3.js — «القرآن الكريم (جديد)». Sección de prueba, solo visible en modo admin.
 // Mismas páginas de quran_pages/, lectura continua con scroll vertical. Pulsar sobre la página abre un panel lateral con selector de
 // sura / hizb / juz, ir a página, modo noche y marcadores. El zoom es con dos dedos.
@@ -29,7 +29,7 @@
   function trEs() { var v = get(K_TR); return v ? v === 'es' : appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
-  function adminOk() { return typeof isAdminMode === 'function' && isAdminMode(); } // Mushaf de Medina: solo admin mientras se trabaja en él
+  function adminOk() { return true; } // Mushaf de Medina: público
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function toast(m) { if (typeof showToast === 'function') showToast(m); }
@@ -87,7 +87,7 @@
       '#quran3View .q3-box img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain}' +
       '#quran3View .q3-pg{border-bottom:.32rem solid #b8924a;box-shadow:inset 0 -1px 0 rgba(0,0,0,.35)}#quran3View .q3-night .q3-pg{border-bottom-color:#4d3f22}' +
       '#quran3View .q3-cad{height:.55rem;background-size:100% 100%;background-repeat:no-repeat}' +
-      '#quran3View .q3-cad1{background-image:url(quran_pages/q3_cadre1.jpg)}#quran3View .q3-cad2{background-image:url(quran_pages/q3_cadre2.jpg)}' +
+      '' +
       '#quran3View .q3-hd{display:flex;align-items:center;justify-content:space-between;direction:rtl;height:2.7rem;padding:0 1.6rem;gap:.35rem;font-size:calc(min(.78rem,2.75vw) * var(--q3z,1));white-space:nowrap;overflow:hidden;color:#5b3a12;background:#f6e2b8;position:relative}' +
       '#quran3View .q3-hd>span{display:inline-block}#quran3View .q3-hd i{font-style:normal;margin-inline-start:.4rem}' +
       '#quran3View .q3-hz{padding:.12rem .65rem;border-radius:999px;transition:background .2s,color .2s,box-shadow .2s}#quran3View .q3-hz.q3-lit{color:#9f0f1d;font-weight:800;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.55),0 1px 6px rgba(0,0,0,.25)}' +
@@ -843,7 +843,7 @@
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Quran.webp" alt="" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span id="q3HomeTitle" class="block text-lg sm:text-xl font-extrabold"></span><span id="q3HomeSub" class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
     var sp = [$('q3HomeTitle'), $('q3HomeSub')];
-    sp[0].textContent = es ? 'Mushaf de Medina (Warsh) ⚙️' : 'مصحف المدينة (برواية ورش) ⚙️';
+    sp[0].textContent = es ? 'El Sagrado Corán (Lectura Warsh)' : 'القرآن الكريم (برواية ورش)';
     sp[1].textContent = es ? 'Lectura completa del Corán según la recitación Warsh' : 'المصحف الشريف كاملًا برواية ورش عن نافع';
   }
 

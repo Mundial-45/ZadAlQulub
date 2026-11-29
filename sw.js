@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v221';
+const CACHE_VERSION = 'zad-v222';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -25,21 +25,8 @@ const CORE_FILES = [
   'global-search.js',
   'credits.js',
   'quran.js',
-  'quran2.js',
   'quran3.js',
-  'fiqh_admin.js',
-  'fiqh-alsunnah/tahara.js',
-  'fiqh-alsunnah/salah.js',
-  'fiqh-alsunnah/zakat.js',
-  'fiqh-alsunnah/siyam.js',
-  'fiqh-alsunnah/janaiz.js',
-  'fiqh-alsunnah/dhikr.js',
-  'fiqh-alsunnah/hajj.js',
-  'fiqh-alsunnah/zawaj.js',
-  'fiqh-alsunnah/index.js',
-  'fiqh-alsunnah/fiqh-view.js',
   'quran3_ayas.js',
-  'quran_ayas.js',
   'quran_tarjama_es.js',
   'quran_tafsir_ar.js',
   'tasbeeh.js',
