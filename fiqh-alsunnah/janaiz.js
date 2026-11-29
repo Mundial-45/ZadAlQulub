@@ -788,6 +788,88 @@ window.FiqhBooks.janaiz = {
        }
       ]
      }
+    },
+    {
+     "id": "kafan-ahkam",
+     "title": {
+      "ar": "الكفن: حكمه وما يستحب فيه وتكفين المحرم",
+      "es": "El sudario: su norma, lo recomendable y el amortajamiento del muhrim"
+     },
+     "summary": {
+      "ar": "حكم التكفين، والمستحب في الكفن (حسن، أبيض، مجمر، ثلاثة أثواب)، وتكفين المحرم.",
+      "es": "Norma del amortajamiento; lo recomendable (bueno, blanco, sahumado, tres prendas) y el muhrim que muere."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حكم التكفين",
+        "text": "حكمه: تكفين الميت بما يستره ولو كان ثوبا واحدا فرض كفاية.\nروى البخاري عن خباب رضي الله عنه قال: هاجرنا مع رسول الله صلى الله عليه وسلم، نلتمس وجه الله، فوقع أجرنا على الله، فمنا من مات لم يأكل من أجره شيئا، منهم مصعب بن عمير، قتل يوم أحد، فلم نجد ما نكفنه إلابردة، إذا غطينا بها رأسه خرجت رجلاه، وإذا غطينا رجليه خرج رأسه، فأمرنا النبي صلى الله عليه وسلم أن نغطي رأسه وأن نجعل على رجليه من الاذخر [الاذخر: حشيشة طيبة الرائحة، تسقف بها البيوت فوق الخشب.] ."
+       },
+       {
+        "heading": "ما يستحب في الكفن",
+        "text": "(٢) ما يستحب فيه: يستحب في الكفن ما يأتي:\n١ - أن يكون حسنا، نظيفا، ساترا للبدن.\nلما رواه ابن ماجه والترمذي وحسنه عن أبي قتادة أن النبي صلى الله عليه وسلم قال: \" إذا ولي أحدكم أخاه فليحسن كفنه \".\n٢ - وأن يكون أبيض، لما رواه أحمد وأبو داود والترمذي وصححه عن ابن عباس: أن النبي صلى الله عليه وسلم قال: \" البسوا من ثيابكم البيض فإنها من خير ثيابكم، وكفنوا فيها موتاكم \".\n٣ - وأن يجمر، ويبخر، ويطيب، لما رواه أحمد والحاكم وصححه عن جابر، أن النبي صلى الله عليه وسلم قال: \" إذا أجمرتم الميت فأجمروه ثلاثا \".\nوأوصى أبو سعيد وابن عمر وابن عباس رضي الله عنهم: أن تجمر أكفانهم بالعود.\n٤ - أن يكون ثلاث لفائف للرجل، وخمس لفائف للمرأة، لما رواه الجماعة عن عائشة، قالت: كفن رسول الله صلى الله عليه وسلم في ثلاثة أثواب بيض سحولية جدد ليس فيها قميص ولاعمامة.\nقال الترمذي: والعمل على هذا عند أكثر أهل العلم من أصحاب النبي صلى الله عليه وسلم وغيرهم.\nقال: وقال سفيان الثوري: يكفن الرجل في ثلاثة أثواب، إن شئت في قميص ولفافتين، وإن شئت في ثلاث لفائف.\nويجزئ ثوب واحد إن لم يجدوا ثوبين.\nوالثوبان يجزيان، والثلاثة لمن وجد أحب إليهم، وهو قول الشافعي وأحمد وإسحق.\nوقالوا: تكفن المرأة في خمسة أثواب.\nوعن أم عطية أن النبي صلى الله عليه وسلم ناولها إزارا، ودرعا [الدرع: القميص.] ، وخمارا [الخمار: غطاء الرأس.] وثوبين [تلف فيهما.] .\nوقال ابن المنذر: أكثر من نحفظ عنه من أهل العلم يرى أن تكفن المرأة في خمسة أثواب."
+       },
+       {
+        "heading": "تكفين المحرم",
+        "text": "تكفين المحرم: إذا مات المحرم غسل كما يغسل غيره ممن ليس محرما وكفن في ثياب إحرامه، ولا تغطى رأسه ولا يطيب لبقاء حكم الاحرام، لما رواه الجماعة عن ابن عباس قال: بينما رجل واقف مع رسول الله صلى الله عليه وسلم يعرفه إذ وقع عن راحلته فوقصته [وقصته: أي دقت عنقه.] فذكر ذلك للنبي صلى الله عليه وسلم، فقال: \" اغسلوه بماء وسدر، وكفنوه في ثوبيه [- في ثوبيه: إزاره ورداءه.] ، ولا تحنطوه [تحنطوه: تطيبوه بالحنوط: وهو الطيب الذي يوضع الميت.] ولا تخمروا [تخمروه: تستروه.] رأسه فإن الله تعالى يبعثه يوم القيامة ملبيا \".\nوذهبت الحنفية والمالكية إلى أن المحرم إذا مات انقطع إحرامه، وبانقطاع إحرامه يكفن كالحلال، فيخاط كفنه ويغطى رأسه ويطيب.\nوقالوا: إن قصة هذا الرجل واقعة عين لا عموم لها فتختص به، ولكن التعليل بأنه يبعث يوم القيامة ملبيا ظاهر أن هذا عام في كل محرم.\nوالاصل أن ما ثبت لاحد الافراد من الاحكام يثبت لغيره، ما لم يقم دليل على التخصيص."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Norma del amortajamiento",
+        "text": "(1) Su norma: amortajar al difunto con lo que lo cubra, aunque sea una sola prenda, es una obligación colectiva (fard kifaya).\nAl-Bujari relató de Jabbab, que Dios esté complacido con él, que dijo: «Emigramos con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, buscando el rostro de Dios, y nuestra recompensa recae en Dios; algunos de nosotros murieron sin haber comido nada de su recompensa; entre ellos Mus‘ab ibn ‘Umayr, que fue muerto el día de Uhud, y no encontramos con qué amortajarlo salvo una burda: cuando le cubríamos con ella la cabeza, le asomaban los pies, y cuando le cubríamos los pies, le asomaba la cabeza. Entonces el Profeta, la paz y las bendiciones de Dios sean con él, nos ordenó cubrirle la cabeza y poner sobre sus pies [hierba] idhjir [al-idhjir: hierba de buen olor con la que se techan las casas, sobre la madera]»."
+       },
+       {
+        "heading": "Lo recomendable en el sudario",
+        "text": "(2) Lo recomendable en él: En el sudario es recomendable lo siguiente:\n1. Que sea bueno, limpio y que cubra el cuerpo.\nPor lo que relataron Ibn Maya y at-Tirmidhi —que lo declaró hasan— de Abu Qatada, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros se encargue de su hermano, que le haga un buen sudario».\n2. Que sea blanco, por lo que relataron Ahmad, Abu Dawud y at-Tirmidhi —que lo declaró sahih— de Ibn ‘Abbas: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Vestid vuestras ropas blancas, pues son de las mejores de vuestras ropas, y amortajad con ellas a vuestros muertos».\n3. Que se sahúme con incienso, se fumigue y se perfume, por lo que relataron Ahmad y al-Hakim —que lo declaró sahih— de Yabir, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando sahuméis al difunto, sahumadlo tres veces».\nY Abu Sa‘id, Ibn ‘Umar e Ibn ‘Abbas, que Dios esté complacido con ellos, encargaron que sus sudarios se sahumaran con ‘ud.\n4. Que sean tres envolturas para el hombre y cinco para la mujer, por lo que relató el grupo de ‘A’isha, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, fue amortajado en tres prendas blancas sahuliyas, nuevas, entre las que no había camisa ni turbante».\nDijo at-Tirmidhi: Y se obra conforme a esto entre la mayoría de la gente de ciencia, de los Compañeros del Profeta, la paz y las bendiciones de Dios sean con él, y otros.\nDijo: Y dijo Sufyan ath-Thawri: El hombre se amortaja en tres prendas: si quieres, en una camisa y dos envolturas, y si quieres, en tres envolturas.\nY basta una sola prenda si no encuentran dos.\nY bastan dos; y la de tres, para quien la encuentre, es lo que más prefieren; y es la opinión de ash-Shafi‘i, Ahmad e Ishaq.\nY dijeron: La mujer se amortaja en cinco prendas.\nY de Umm ‘Atiyya: que el Profeta, la paz y las bendiciones de Dios sean con él, le alcanzó un izar, una camisa [dir‘: la camisa], un velo [jimar: cubre-cabeza] y dos prendas [en las que se envuelve].\nY dijo Ibn al-Mundhir: La mayoría de aquellos de quienes se ha memorizado una opinión entre la gente de ciencia opina que la mujer se amortaja en cinco prendas."
+       },
+       {
+        "heading": "El sudario del muhrim",
+        "text": "(3) El amortajamiento del muhrim: si muere el muhrim [quien está en estado de ihram], se lava como se lava a otro que no es muhrim y se amortaja en sus prendas de ihram; no se le cubre la cabeza ni se le perfuma, por permanecer la norma del ihram, por lo que relató el grupo de Ibn ‘Abbas, que dijo: «Mientras un hombre estaba en ‘Arafa junto al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, cayó de su montura y se le rompió el cuello [waqasat-hu: es decir, le quebró el cuello]. Se lo mencionaron al Profeta, y dijo: «Lavadlo con agua y azufaifo, amortajadlo en sus dos prendas [su izar y su rida’], no lo embalséis [tuhannituhu: no lo perfumes con el hanut, que es el perfume que se pone al difunto] ni le cubráis [tujammiru: ocultéis] la cabeza, pues Dios, Exaltado sea, lo resucitará el Día de la Resurrección diciendo la talbiya»».\nLos hanafíes y los malikíes opinan que cuando muere el muhrim se interrumpe su ihram, y al interrumpirse su ihram se amortaja como el que está en estado lícito: se cose su sudario, se le cubre la cabeza y se le perfuma.\nY dijeron: El caso de este hombre fue un hecho particular, sin generalidad, y por tanto es propio de él. Pero la causa dada —que será resucitado el Día de la Resurrección diciendo la talbiya— muestra que esto es general para todo muhrim.\nY el principio es que lo que se establece para uno de los individuos como norma se establece para los demás, mientras no haya prueba de que es específico."
+       }
+      ]
+     }
+    },
+    {
+     "id": "kafan-adab",
+     "title": {
+      "ar": "كراهة المغالاة في الكفن والحرير ومؤونة الكفن",
+      "es": "Reprobación del exceso en el sudario, la seda y quién paga el sudario"
+     },
+     "summary": {
+      "ar": "النهي عن المغالاة في الكفن، وحكم التكفين بالحرير للرجل والمرأة، وأن الكفن من رأس مال الميت.",
+      "es": "Se desaconseja el exceso en el sudario; norma de la seda para el hombre y la mujer; y el sudario se paga del capital del difunto."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "كراهة المغالاة في الكفن",
+        "text": "كراهة المغالاة في الكفن: ينبغي أن يكون الكفن حسنا دون مغالاة في ثمنه، أو أن يتكلف الانسان في ذلك ما ليس من عادته.\nقال الشافعي: إن عليا كرم الله وجهه قال: لاتغال لي في كفن، فإني سمعت رسول الله صلى الله عليه وسلم يقول: \" لاتغالوا في الكفن فإنه يسلب\nسلبا سريعا \".\nرواه أبو داود وفي إسناده أبو مالك، وفيه مقال: وعن حذيفة، قال: لاتغالوا في الكفن، اشتروا لي ثوبين نقيين.\nوقال أبو بكر: اغسلوا ثوبي هذا وزيدوا عليه ثوبين فكفنوني فيهم.\nقالت عائشة: إن هذا خلق [الخلق: غير الجديد.] .\nقال: إن الحي أولى بالجديد من الميت. إنما هو للمهلة [\" المهلة \" القيح السائل من الميت.] ."
+       },
+       {
+        "heading": "الكفن من الحرير",
+        "text": "(٥) الكفن من الحرير: لا يحل للرجل أن يكفن في الحرير ويحل للمرأة، لقول رسول الله صلى الله عليه وسلم في الحرير والذهب: \" إنهما حرام على ذكور، أمتي حل لاناثها \".\nوكره كثير من أهل العلم للمرأة أن تكفن في الحرير لما فيه من السرف، وإضاعة المال، والمغالاة المنهي عنها، وفرقوا بين كونه زينة لها في حياتها، وكونه كفنا لها بعد موتها.\nقال أحمد: لا يعجبني أن تكفن المرأة في شئ من الحرير.\nوكره ذلك الحسن وابن المبارك وإسحق.\nقال ابن المنذر: ولا أحفظ عن غيرهم خلافهم."
+       },
+       {
+        "heading": "الكفن من رأس المال",
+        "text": "(٦) الكفن من رأس المال: إذا مات الميت وترك مالا، فتكفينه من ماله، فإن لم يكن له مال فعلى من تلزمه نفقته، فإن لم يكن له من ينفق عليه، فكفنه من بيت مال المسلمين، وإلا فعلى المسلمين أنفسهم.\nوالمرأة مثل الرجل في ذلك.\nوقال ابن حزم: وكفن المرأة وحفر قبرها من رأس مالها، ولا يلزم ذلك زوجها، لان أموال المسلمين محظورة إلا بنص قرآن أو سنة.\nقال رسول الله صلى الله عليه وسلم: \" إن دماءكم وأموالكم عليكم حرام \"، وإنما أوجب الله تعالى على الزوج النفقة والكسوة والاسكان، ولا يسمى في اللغة التي خاطبنا الله تعالى بها الكفن كسوة، ولا القبر إسكانا."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Es reprobable el exceso en el sudario",
+        "text": "(4) La reprobación del exceso en el sudario: conviene que el sudario sea bueno, sin exceso en su precio ni que la persona se imponga en ello lo que no es su costumbre.\nDijo ash-Shafi‘i: ‘Ali, que Dios honre su rostro, dijo: «No gastéis en exceso en mi sudario, pues oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: “No os excedáis en el sudario, pues se pierde rápidamente”».\nLo relató Abu Dawud; en su cadena está Abu Malik, sobre el que hay objeción. Y de Hudhayfa, que dijo: «No os excedáis en el sudario; comprad para mí dos prendas limpias».\nY dijo Abu Bakr: «Lavad esta ropa mía y añadidle dos prendas, y amortajadme con ellas».\nDijo ‘A’isha: «Esta es vieja [jalaq: no nueva]».\nDijo: «El vivo tiene más derecho a lo nuevo que el muerto; esto es solo para la supuración [al-muhla: el pus que fluye del difunto]»."
+       },
+       {
+        "heading": "El sudario de seda",
+        "text": "(5) El sudario de seda: no es lícito que el hombre sea amortajado en seda, y sí es lícito para la mujer, por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, sobre la seda y el oro: «Ambos están prohibidos a los varones de mi comunidad y permitidos a sus mujeres».\nMuchos sabios desaprobaron que la mujer sea amortajada en seda, por lo que tiene de derroche, desperdicio de dinero y exceso prohibido, y distinguieron entre que sea adorno para ella en vida y que sea sudario para ella tras su muerte.\nDijo Ahmad: No me agrada que la mujer sea amortajada en nada de seda.\nTambién lo desaprobaron al-Hasan, Ibn al-Mubarak e Ishaq.\nDijo Ibn al-Mundhir: Y no conozco de otros opinión distinta a la de ellos."
+       },
+       {
+        "heading": "El sudario sale del capital del difunto",
+        "text": "(6) El sudario sale del capital: si muere el difunto y deja bienes, su sudario se paga de sus bienes; y si no tiene bienes, recae en quien está obligado a su manutención; y si no tiene quien lo mantenga, su sudario sale del erario de los musulmanes (bayt al-mal), y si no, recae en los propios musulmanes.\nY la mujer es como el hombre en esto.\nDijo Ibn Hazm: El sudario de la mujer y la excavación de su tumba salen de su propio capital y no recaen en su marido, pues los bienes de los musulmanes están protegidos salvo por texto del Corán o la Sunna.\nDijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Vuestra sangre y vuestros bienes os son sagrados». Y Dios, Exaltado sea, solo obligó al marido la manutención, el vestido y el alojamiento; y en la lengua en que Dios, Exaltado sea, nos habló, el sudario no se llama vestido, ni la tumba alojamiento."
+       }
+      ]
+     }
     }
    ]
   }
