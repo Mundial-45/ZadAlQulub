@@ -1,5 +1,5 @@
 // qalb.js — «رحلة القلب · El viaje del corazón». Sección con las mismas tarjetas que Súplicas y Ruqya.
-// Ayat: texto uzmaní (Quran API) y traducción de Isa García; audio de cada aya: Mishari Alafasy (everyayah.com).
+// Ayat: texto uzmaní (Quran API) y traducción de Isa García.
 // Hadices: texto árabe con fuente y grado. Traducciones de hadices y reflexiones: redacción propia (sentido), pendientes de revisión.
 const qalbData = [
  {
@@ -49,9 +49,6 @@ const qalbData = [
     "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo.\"",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
     "noteEs": "Sura Ibrahim (14:7)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/014007.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 1,
     "subtitleAr": "آيَاتٌ",
@@ -66,9 +63,6 @@ const qalbData = [
     "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos",
     "note": "سُورَةُ الْبَقَرَةِ (2:152)",
     "noteEs": "Sura Al-Baqara (2:152)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/002152.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 2
    },
@@ -81,9 +75,6 @@ const qalbData = [
     "explanationEs": "Agraciamos a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza.\"",
     "note": "سُورَةُ لُقْمَانَ (31:12)",
     "noteEs": "Sura Luqman (31:12)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/031012.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 3
    },
@@ -180,10 +171,6 @@ const qalbData = [
     "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero ¡albricia a los pacientes! Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones].\"",
     "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
     "noteEs": "Sura Al-Baqara (2:155-156)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/002155.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/002156.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 10,
     "subtitleAr": "آيَاتٌ",
@@ -198,9 +185,6 @@ const qalbData = [
     "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite.\"",
     "note": "سُورَةُ الزُّمَرِ (39:10)",
     "noteEs": "Sura Az-Zumar (39:10)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/039010.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 11
    },
@@ -213,9 +197,6 @@ const qalbData = [
     "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes",
     "note": "سُورَةُ الْبَقَرَةِ (2:153)",
     "noteEs": "Sura Al-Baqara (2:153)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/002153.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 12
    },
@@ -312,9 +293,6 @@ const qalbData = [
     "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso.\"",
     "note": "سُورَةُ الزُّمَرِ (39:53)",
     "noteEs": "Sura Az-Zumar (39:53)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/039053.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 19,
     "subtitleAr": "آيَاتٌ",
@@ -329,9 +307,6 @@ const qalbData = [
     "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso.\"",
     "note": "سُورَةُ التَّحْرِيمِ (66:8)",
     "noteEs": "Sura At-Tahrim (66:8)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/066008.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 20
    },
@@ -344,9 +319,6 @@ const qalbData = [
     "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ الْفُرْقَانِ (25:70)",
     "noteEs": "Sura Al-Furqan (25:70)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/025070.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 21
    },
@@ -443,9 +415,6 @@ const qalbData = [
     "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida",
     "note": "سُورَةُ الطَّلَاقِ (65:3)",
     "noteEs": "Sura At-Talaq (65:3)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/065003.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 28,
     "subtitleAr": "آيَاتٌ",
@@ -460,9 +429,6 @@ const qalbData = [
     "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector.\"",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
     "noteEs": "Sura Aal Imran (3:173)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/003173.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 29
    },
@@ -475,9 +441,6 @@ const qalbData = [
     "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:12)",
     "noteEs": "Sura Ibrahim (14:12)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/014012.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 30
    },
@@ -567,9 +530,6 @@ const qalbData = [
     "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión",
     "note": "سُورَةُ الْبَيِّنَةِ (98:5)",
     "noteEs": "Sura Al-Bayyina (98:5)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/098005.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 36,
     "subtitleAr": "آيَاتٌ",
@@ -584,10 +544,6 @@ const qalbData = [
     "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo, Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios.\"",
     "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
     "noteEs": "Sura Al-Anam (6:162-163)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/006162.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/006163.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 37
    },
@@ -600,10 +556,6 @@ const qalbData = [
     "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad",
     "note": "سُورَةُ الزُّمَرِ (39:2-3)",
     "noteEs": "Sura Az-Zumar (39:2-3)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/039002.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/039003.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 38
    },
@@ -682,9 +634,6 @@ const qalbData = [
     "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe",
     "note": "سُورَةُ الْمَائِدَةِ (5:54)",
     "noteEs": "Sura Al-Maida (5:54)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/005054.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 43,
     "subtitleAr": "آيَاتٌ",
@@ -699,9 +648,6 @@ const qalbData = [
     "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:31)",
     "noteEs": "Sura Aal Imran (3:31)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/003031.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 44
    },
@@ -714,9 +660,6 @@ const qalbData = [
     "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo",
     "note": "سُورَةُ الْبَقَرَةِ (2:165)",
     "noteEs": "Sura Al-Baqara (2:165)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/002165.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 45
    },
@@ -813,9 +756,6 @@ const qalbData = [
     "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes",
     "note": "سُورَةُ التَّوْبَةِ (9:128)",
     "noteEs": "Sura At-Tawba (9:128)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/009128.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 52,
     "subtitleAr": "آيَاتٌ",
@@ -830,9 +770,6 @@ const qalbData = [
     "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él",
     "note": "سُورَةُ الْأَحْزَابِ (33:56)",
     "noteEs": "Sura Al-Ahzab (33:56)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/033056.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 53
    },
@@ -845,9 +782,6 @@ const qalbData = [
     "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres",
     "note": "سُورَةُ الْأَنْبِيَاءِ (21:107)",
     "noteEs": "Sura Al-Anbiya (21:107)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/021107.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 54
    },
@@ -948,9 +882,6 @@ const qalbData = [
     "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído",
     "note": "سُورَةُ السَّجْدَةِ (32:16)",
     "noteEs": "Sura As-Sajda (32:16)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/032016.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 61,
     "subtitleAr": "آيَاتٌ",
@@ -965,9 +896,6 @@ const qalbData = [
     "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna y se pone de pie [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento",
     "note": "سُورَةُ الزُّمَرِ (39:9)",
     "noteEs": "Sura Az-Zumar (39:9)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/039009.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 62
    },
@@ -980,10 +908,6 @@ const qalbData = [
     "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso",
     "note": "سُورَةُ الْحِجْرِ (15:49-50)",
     "noteEs": "Sura Al-Hijr (15:49-50)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/015049.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/015050.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 63
    },
@@ -1073,9 +997,6 @@ const qalbData = [
     "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios",
     "note": "سُورَةُ الْبَيِّنَةِ (98:8)",
     "noteEs": "Sura Al-Bayyina (98:8)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/098008.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 69,
     "subtitleAr": "آيَاتٌ",
@@ -1090,10 +1011,6 @@ const qalbData = [
     "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor! Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo.\"",
     "note": "سُورَةُ الْفَجْرِ (89:27-28)",
     "noteEs": "Sura Al-Fajr (89:27-28)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/089027.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/089028.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 70
    },
@@ -1106,9 +1023,6 @@ const qalbData = [
     "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza",
     "note": "سُورَةُ الْمَائِدَةِ (5:119)",
     "noteEs": "Sura Al-Maida (5:119)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/005119.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 71
    },
@@ -1187,10 +1101,6 @@ const qalbData = [
     "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior. También en ustedes mismos. ¿Es que no ven?",
     "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
     "noteEs": "Sura Adh-Dhariyat (51:20-21)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/051020.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/051021.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 76,
     "subtitleAr": "آيَاتٌ",
@@ -1205,9 +1115,6 @@ const qalbData = [
     "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos",
     "note": "سُورَةُ السَّجْدَةِ (32:24)",
     "noteEs": "Sura As-Sajda (32:24)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/032024.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 77
    },
@@ -1220,9 +1127,6 @@ const qalbData = [
     "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza",
     "note": "سُورَةُ الْأَنْعَامِ (6:75)",
     "noteEs": "Sura Al-Anam (6:75)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/006075.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 78
    },
@@ -1312,9 +1216,6 @@ const qalbData = [
     "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?",
     "note": "سُورَةُ الرَّعْدِ (13:28)",
     "noteEs": "Sura Ar-Raad (13:28)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/013028.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 84,
     "subtitleAr": "آيَاتٌ",
@@ -1329,10 +1230,6 @@ const qalbData = [
     "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde",
     "note": "سُورَةُ الْأَحْزَابِ (33:41-42)",
     "noteEs": "Sura Al-Ahzab (33:41-42)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/033041.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/033042.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 85
    },
@@ -1345,9 +1242,6 @@ const qalbData = [
     "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:191)",
     "noteEs": "Sura Aal Imran (3:191)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/003191.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 86
    },
@@ -1437,9 +1331,6 @@ const qalbData = [
     "explanationEs": "Creé al ser humano y sé lo que le susurra su propia alma. Estoy más cerca de él que su propia vena yugular",
     "note": "سُورَةُ ق (50:16)",
     "noteEs": "Sura Qaf (50:16)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/050016.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 92,
     "subtitleAr": "آيَاتٌ",
@@ -1454,9 +1345,6 @@ const qalbData = [
     "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen",
     "note": "سُورَةُ الْحَدِيدِ (57:4)",
     "noteEs": "Sura Al-Hadid (57:4)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/057004.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 93
    },
@@ -1469,10 +1357,6 @@ const qalbData = [
     "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria]",
     "note": "سُورَةُ الشُّعَرَاءِ (26:218-219)",
     "noteEs": "Sura Ash-Shuara (26:218-219)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/026218.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/026219.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 94
    },
@@ -1562,9 +1446,6 @@ const qalbData = [
     "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio",
     "note": "سُورَةُ الْحَدِيدِ (57:20)",
     "noteEs": "Sura Al-Hadid (57:20)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/057020.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 100,
     "subtitleAr": "آيَاتٌ",
@@ -1579,9 +1460,6 @@ const qalbData = [
     "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides de que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas]",
     "note": "سُورَةُ الْقَصَصِ (28:77)",
     "noteEs": "Sura Al-Qasas (28:77)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/028077.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 101
    },
@@ -1594,10 +1472,6 @@ const qalbData = [
     "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna",
     "note": "سُورَةُ الْأَعْلَى (87:16-17)",
     "noteEs": "Sura Al-Ala (87:16-17)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/087016.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/087017.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 102
    },
@@ -1687,9 +1561,6 @@ const qalbData = [
     "explanationEs": "¿Acaso no sabe que Dios lo ve?",
     "note": "سُورَةُ الْعَلَقِ (96:14)",
     "noteEs": "Sura Al-Alaq (96:14)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/096014.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 108,
     "subtitleAr": "آيَاتٌ",
@@ -1704,9 +1575,6 @@ const qalbData = [
     "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores",
     "note": "سُورَةُ الْقَصَصِ (28:25)",
     "noteEs": "Sura Al-Qasas (28:25)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/028025.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 109
    },
@@ -1719,9 +1587,6 @@ const qalbData = [
     "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar",
     "note": "سُورَةُ الْأَعْرَافِ (7:26)",
     "noteEs": "Sura Al-Araf (7:26)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/007026.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 110
    },
@@ -1811,9 +1676,6 @@ const qalbData = [
     "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos",
     "note": "سُورَةُ يُوسُفَ (12:87)",
     "noteEs": "Sura Yusuf (12:87)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/012087.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 116,
     "subtitleAr": "آيَاتٌ",
@@ -1828,9 +1690,6 @@ const qalbData = [
     "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Muhammad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que Me obedezcan y crean en Mí, que así se encaminarán",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
     "noteEs": "Sura Al-Baqara (2:186)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/002186.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 117
    },
@@ -1843,11 +1702,6 @@ const qalbData = [
     "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Muhammad]. La vida del más allá será mejor para ti que esta. Tu Señor te agraciará y te complacerás",
     "note": "سُورَةُ الضُّحَى (93:3-5)",
     "noteEs": "Sura Ad-Duha (93:3-5)",
-    "audioUrls": [
-     "https://everyayah.com/data/Alafasy_128kbps/093003.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/093004.mp3",
-     "https://everyayah.com/data/Alafasy_128kbps/093005.mp3"
-    ],
     "isAyah": true,
     "itemNumber": 118
    },
