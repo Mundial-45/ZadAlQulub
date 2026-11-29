@@ -130,6 +130,7 @@
       '#q3Sheet .sh-c{font-size:.68rem;opacity:.65;padding-top:.3rem;text-align:center}' +
       '#q3Rail{position:fixed;top:0;bottom:0;right:0;width:4.2rem;max-width:24vw;z-index:61;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:transparent;pointer-events:none;transform:translateX(110%);transition:transform .2s;direction:ltr}' +
       '#q3Rail.open{transform:none}' +
+      '#q3Rail #q3RPlay .ic{color:#047857}#q3Aud{position:fixed;left:50%;bottom:.7rem;transform:translateX(-50%);z-index:56;display:none;align-items:center;gap:.15rem;direction:ltr;max-width:calc(100% - 1rem);box-sizing:border-box;height:2.9rem;padding:0 .4rem 0 .9rem;background:rgba(255,248,230,.96);border:1px solid #c9a35a;border-radius:1.5rem;box-shadow:0 2px 10px rgba(0,0,0,.35);color:#5b3a12;font-family:"Amiri Quran","Amiri",serif;font-size:.95rem;white-space:nowrap}#q3Aud.on{display:flex}#q3Aud.nt{background:rgba(25,25,25,.94);border-color:#8a6d2f;color:#ffd54f}#q3Aud.nt button{color:#ffd54f}#q3Aud button{background:transparent;border:0;color:#5b3a12;font-size:1.15rem;width:2.3rem;height:2.3rem;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}#q3Aud span{overflow:hidden;text-overflow:ellipsis;margin-right:.3rem;max-width:11rem}' +
       '#q3Rail button{pointer-events:auto;width:3.1rem;height:3.1rem;max-width:18vw;max-height:18vw;border-radius:50%;border:2px solid rgba(255,255,255,.9);background:radial-gradient(circle at 35% 30%,#fff,#dfeaf5 70%,#b9cbe0);box-shadow:0 2px 8px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.72rem;line-height:1;color:#7a1d1d;cursor:pointer;padding:0;font-family:inherit}' +
       '#q3Rail button.on{border-color:#f59e0b;box-shadow:0 0 0 2px #f59e0b,0 2px 8px rgba(0,0,0,.4)}' +
       '#q3Rail .ic{font-size:1.35rem}#q3Rail [data-rt=l]{font-size:.7rem;line-height:1.25;flex-direction:column}#q3Rail #q3RInfo{font-size:1.7rem;font-family:Georgia,serif;font-style:italic;color:#1d4e89}' +
@@ -156,12 +157,14 @@
         '<button type="button" data-rt="a"></button>' +
         '<button type="button" data-rt="h"></button>' +
         '<button type="button" data-rt="j"></button>' +
+        '<button type="button" id="q3RPlay" aria-label="play"><span class="ic">▶</span></button>' +
         '<button type="button" data-rt="m"><span class="ic">🔖</span></button>' +
         '<button type="button" data-rt="l"></button>' +
         '<button type="button" id="q3RInfo" aria-label="info">i</button>' +
         '<button type="button" id="q3RBg" aria-label="background"><span class="ic">🎨</span></button>' +
         '<button type="button" id="q3RHome"><span class="ic">🏠</span></button>' +
       '</div>' +
+      '<div id="q3Aud"><span id="q3AudT"></span><button type="button" id="q3AudPrev" aria-label="prev">⏮</button><button type="button" id="q3AudPP" aria-label="play-pause">⏸</button><button type="button" id="q3AudNext" aria-label="next">⏭</button><button type="button" id="q3AudX" aria-label="close">✕</button></div>' +
       '<div id="q3BgPop"></div>' +
       '<div id="q3Drawer" aria-hidden="true">' +
         '<div style="display:flex;align-items:center;justify-content:space-between;gap:.4rem">' +
@@ -190,7 +193,7 @@
     for (var ti = 0; ti < tabs.length; ti++) {
       tabs[ti].onclick = function () { tab = this.getAttribute('data-t'); renderResults(); };
     }
-    $('q3Home').onclick = function () { goHome(); };
+    $('q3Home').onclick = function () { audStop(); goHome(); };
     var rbs = v.querySelectorAll('#q3Rail [data-rt]');
     for (var ri = 0; ri < rbs.length; ri++) {
       rbs[ri].onclick = function () {
@@ -200,10 +203,15 @@
       };
     }
     $('q3RInfo').onclick = function () { showInfo(); };
+    $('q3RPlay').onclick = function () { drawer(false); audPlaySura(lastSi); };
+    $('q3AudPP').onclick = audToggle;
+    $('q3AudPrev').onclick = function () { audGo(-1); };
+    $('q3AudNext').onclick = function () { audGo(1); };
+    $('q3AudX').onclick = audStop;
     $('q3RClose').onclick = function () { drawer(false); };
     $('q3RBg').onclick = function (e) { e.stopPropagation(); bgPop(); };
     $('q3ZNight').onclick = function () { set(K_NIGHT, get(K_NIGHT) === '1' ? '0' : '1'); applyView(); };
-    $('q3RHome').onclick = function () { drawer(false); goHome(); };
+    $('q3RHome').onclick = function () { audStop(); drawer(false); goHome(); };
     $('q3Close').onclick = function () { drawer(false); };
     $('q3GoPage').onclick = function () {
       var n = parseInt($('q3PageIn').value, 10);
@@ -396,6 +404,7 @@
     $('q3Wrap').classList.toggle('q3-night', get(K_NIGHT) === '1');
     $('q3Zoom').classList.toggle('nt', get(K_NIGHT) === '1');
     $('q3Info').classList.toggle('nt', get(K_NIGHT) === '1');
+    $('q3Aud').classList.toggle('nt', get(K_NIGHT) === '1');
     $('q3ZNight').textContent = get(K_NIGHT) === '1' ? '☀️' : '🌙';
     $('q3Wrap').style.setProperty('--q3bg', bgColor());
   }
@@ -473,11 +482,53 @@
     if (!SURA_KEYS) SURA_KEYS = Q3S.map(function (s, n) { var y0 = SURA_START[n]; return s.page * 1000 + (y0 >= 0 ? Math.max(0, y0 - 110) : 940); });
     for (i = 8; i <= DOTS.length; i += 8) { if (DOTS[i - 1] <= k) h = i / 8 + 1; else break; }
     for (i = 0; i < SURA_KEYS.length; i++) { if (SURA_KEYS[i] <= k) si = i; else break; }
+    lastSi = si;
     var su = Q3S[si]; if (!su) return;
     var es = isEs(), t1 = es ? 'Sura ' + su.nameEs : 'سورة ' + su.nameAr, t2 = es ? 'Hizb ' + h : 'الحزب ' + h;
     if ($('q3InfoS').textContent !== t1) $('q3InfoS').textContent = t1;
     if ($('q3InfoH').textContent !== t2) $('q3InfoH').textContent = t2;
     ib.classList.toggle('hid', cur < 1 || !!(ib.dataset.off === '1'));
+  }
+
+  // Escuchar sura completa (aleya a aleya). Recitador por defecto: Yassin al-Jazairi (Warsh).
+  var AUD_BASE = 'https://everyayah.com/data/warsh/warsh_yassin_al_jazaery_64kbps/';
+  var lastSi = 0, audEl = null, audSi = -1, audAy = 0, audTry = 0;
+  function pad3(n) { return ('00' + n).slice(-3); }
+  function audUrl(si, ay) { return AUD_BASE + pad3(si + 1) + pad3(ay) + '.mp3'; }
+  function audLabel() {
+    var su = Q3S[audSi]; if (!su) return;
+    $('q3AudT').textContent = (isEs() ? su.nameEs : su.nameAr) + ' ' + audAy + '/' + su.ayahs;
+  }
+  function audPlaySura(si) {
+    if (!Q3S[si]) return;
+    audSi = si; audAy = 1; audTry = 0;
+    if (!audEl) {
+      audEl = new Audio(); audEl.preload = 'auto';
+      audEl.onended = function () { audGo(1); };
+      audEl.onerror = function () {
+        if (audTry < 1) { audTry++; setTimeout(function () { if (audEl) { audEl.load(); audEl.play().catch(function () {}); } }, 600); return; }
+        toast(isEs() ? 'No se pudo cargar el audio (¿sin conexión?)' : 'تعذّر تحميل الصوت'); audStop();
+      };
+      audEl.onplay = function () { var b = $('q3AudPP'); if (b) b.textContent = '⏸'; };
+      audEl.onpause = function () { var b = $('q3AudPP'); if (b) b.textContent = '▶'; };
+    }
+    $('q3Aud').classList.add('on'); audLoad();
+  }
+  function audLoad() {
+    audTry = 0; audEl.src = audUrl(audSi, audAy); audLabel();
+    var p = audEl.play(); if (p && p.catch) p.catch(function () {});
+  }
+  function audGo(d) {
+    if (audSi < 0 || !audEl) return;
+    var n = audAy + d, su = Q3S[audSi];
+    if (n > su.ayahs) { audStop(); return; }
+    if (n < 1) n = 1;
+    audAy = n; audLoad();
+  }
+  function audToggle() { if (!audEl) return; if (audEl.paused) audEl.play().catch(function () {}); else audEl.pause(); }
+  function audStop() {
+    if (audEl) { audEl.onended = null; audEl.onerror = null; audEl.pause(); audEl.removeAttribute('src'); audEl = null; }
+    audSi = -1; var a = $('q3Aud'); if (a) a.classList.remove('on');
   }
   var infoRaf = 0;
   function infoSoon() { if (infoRaf) return; infoRaf = requestAnimationFrame(function () { infoRaf = 0; try { updateInfo(); } catch (e) {} }); }
