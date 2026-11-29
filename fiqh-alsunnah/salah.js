@@ -2828,6 +2828,355 @@ window.FiqhBooks.salah = {
   }
 }
       ]
+    },
+    {
+      "id": "jamaa-section",
+      "title": {
+        "ar": "صلاة الجماعة",
+        "es": "La oración en congregación"
+      },
+      "intro": {
+        "ar": "أحكام صلاة الجماعة وآداب الإمامة والاقتداء.",
+        "es": "Reglas de la oración en congregación y normas de la dirección y el seguimiento."
+      },
+      "topics": [
+{
+  "id": "jamaa-fadl-hukm",
+  "title": {
+    "ar": "فضل صلاة الجماعة وحكمها",
+    "es": "Virtud y regla de la oración en congregación"
+  },
+  "summary": {
+    "ar": "صلاة الجماعة أفضل من صلاة الفذ بسبع وعشرين درجة، ومن سمع النداء وجب عليه إجابته، وهمّ النبي صلى الله عليه وسلم بتحريق بيوت المتخلفين.",
+    "es": "La oración en congregación supera a la solitaria en veintisiete grados; quien oye la llamada debe responderla, y el Profeta estuvo a punto de quemar las casas de los rezagados."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "فضل صلاة الجماعة وحكمها",
+        "text": "١ - عن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال: (صلاة الجماعة أفضل من صلاة الفذ بسبع وعشرين درجة) متفق عليه.\n٢ - وعن أبي هريرة رضي الله عنه قال، قال رسول الله صلى الله عليه وسلم: (صلاة الرجل في جماعة تضعف على صلاته في بيته وسوقه خمسا وعشرين ضعفا، وذلك أنه إذا توضأ فأحسن الوضوء ثم خرج إلى المسجد لا يخرجه إلا الصلاة لم يخط خطوة إلا رفعت لها درجة وحط عنه بها خطيئة، فإذا صلى لم تزل الملائكة تصلي عليه ما دام في مصلاه ما لم يحدث: اللهم صل عليه اللهم ارحمه. ولا يزال في صلاة ما انتظر الصلاة) متفق عليه وهذا لفظ البخاري.\n٣ - وعنه قال: أتى النبي صلى الله عليه وسلم رجل أعمى فقال: يا رسول الله ليس لي قائد يقودني إلى المسجد، فسأل رسول الله صلى الله عليه وسلم أن يرخص له فيصلي في بيته، فرخص له، فلما ولى دعاه فقال له: (هل تسمع النداء في الصلاة؟) قال: نعم. قال: (فأجب) رواه مسلم.\n٤ - وعنه رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: (والذي نفسي بيده لقد هممت أن آمر بحطب فيحتطب، ثم آمر رجلا فيؤم الناس ثم أخالفه إلى رجال فأحرق عليهم بيوتهم) متفق عليه.\n٥ - وعن ابن مسعود رضي الله عنه قال: (من سره أن يلقى الله تعالى غدا مسلما فليحافظ على هؤلاء الصلوات حيث ينادى بهن فإن الله شرع لنبيكم صلى الله عليه وسلم سنن الهدى، وإنهن من سنن الهدى، ولو أنكم صليتم في بيوتكم كما يصلي هذا المتخلف في بيته لتركتم سنة نبيكم، ولو تركتم سنة نبيكم لضللتم، ولقد رأيتنا وما يتخلف عنها إلا منافق معلوم النفاق، ولقد كان الرجل يؤتى به يهادى بين الرجلين حتى يقام في الصف) . رواه مسلم.\nوفي رواية له قال: إن رسول الله صلى الله عليه وسلم علمنا سنن الهدى: الصلاة في المسجد الذي يؤذن فيه.\n٦ - وعن أبي الدرداء رضي الله عنه قال: سمعت رسول الله صلى الله عليه وسلم يقول: (ما من ثلاثة في قرية ولا بدو لا تقام فيهم الصلاة إلا قد استحوذ عليهم الشيطان فعليكم بالجماعة فإنما يأكل الذئب من الغنم القاصية رواه أبو داود بإسناد حسن."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Virtud y regla de la oración en congregación",
+        "text": "1. De Ibn ‘Umar, que Dios esté complacido con ambos, que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «La oración en congregación es superior a la oración en solitario en veintisiete grados». Acordado.\n2. Y de Abu Hurayra, que Dios esté complacido con él, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «La oración del hombre en congregación se multiplica sobre su oración en su casa y en su mercado veinticinco veces; y eso es porque, cuando hace la ablución y la hace bien, y luego sale hacia la mezquita sin que lo saque sino la oración, no da un paso sin que se le eleve por él un grado y se le borre por él un pecado; y cuando ora, los ángeles no dejan de rogar por él mientras permanezca en su lugar de oración y no pierda la ablución: “¡Oh Dios, bendícelo! ¡Oh Dios, apiádate de él!”. Y sigue en oración mientras espera la oración». Acordado; y esta es la expresión de al-Bujari.\n3. Y de él (Abu Hurayra), que dijo: Vino al Profeta, la paz y las bendiciones de Dios sean con él, un hombre ciego y dijo: «¡Mensajero de Dios! No tengo quien me guíe hasta la mezquita». Pidió al Mensajero de Dios que le permitiera orar en su casa, y se lo permitió; pero cuando se volvió, lo llamó y le dijo: «¿Oyes la llamada a la oración?». Dijo: Sí. Dijo: «Entonces responde». Lo relató Muslim.\n4. Y de él, que Dios esté complacido con él, que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Por Aquel en cuya mano está mi alma, he estado a punto de ordenar que se junte leña y se recoja, luego ordenar a un hombre que dirija a la gente en la oración, y después ir a buscar a unos hombres [que no acuden] y quemarles las casas». Acordado.\n5. Y de Ibn Mas‘ud, que Dios esté complacido con él, que dijo: «A quien le complazca encontrarse mañana con Dios, el Altísimo, como musulmán, que guarde estas oraciones allí donde se llama a ellas, pues Dios ha legislado para vuestro Profeta, la paz y las bendiciones de Dios sean con él, las normas de la guía, y estas oraciones son de las normas de la guía. Y si orarais en vuestras casas como ora este rezagado en la suya, habríais abandonado la sunna de vuestro Profeta, y si abandonarais la sunna de vuestro Profeta os habríais extraviado. Y nos hemos visto [en tiempos del Profeta] sin que se rezagara de ellas sino un hipócrita de hipocresía conocida; y hubo hombre al que traían sostenido entre dos hombres hasta ponerlo en la fila». Lo relató Muslim.\nY en una versión suya: dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos enseñó las normas de la guía: la oración en la mezquita en la que se hace la llamada».\n6. Y de Abu d-Darda’, que Dios esté complacido con él, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «No hay tres en una aldea ni en el desierto entre quienes no se establezca la oración sin que el Demonio se haya adueñado de ellos. Quedaos, pues, con la congregación, porque el lobo solo devora a la oveja apartada». Lo relató Abu Dawud con cadena buena (hasan)."
+      }
+    ]
+  }
+},
+{
+  "id": "jamaa-nisa-masjid-sakina",
+  "title": {
+    "ar": "حضور النساء الجماعة، والمسجد الأبعد، والسعي بسكينة",
+    "es": "Las mujeres y la congregación, la mezquita más lejana y caminar con serenidad"
+  },
+  "summary": {
+    "ar": "يجوز للنساء شهود الجماعة بلا زينة وبيوتهن خير لهن، ويستحب المسجد الأبعد الكثير الجمع، والمشي إليه بالسكينة والوقار.",
+    "es": "Las mujeres pueden asistir a la congregación sin adorno, aunque sus casas son mejores para ellas; se recomienda la mezquita más lejana y concurrida y caminar hacia ella con serenidad."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "حضور النساء الجماعة في المساجد وفضل صلاتهن في بيوتهن",
+        "text": "يجوز للنساء الخروج إلى المساجد وشهود الجماعة بشرط أن يتجنبن ما يثير الشهوة ويدعو إلى الفتنة من الزينة والطيب، فعن ابن عمر أن النبي صلى الله عليه وسلم قال: (لا تمنعوا النساء أن يخرجن إلى المساجد، وبيوتهن خير لهن) .\nوعن أبي هريرة أن النبي صلى الله عليه وسلم قال: (لا تمنعوا إماء الله (1) مساجد الله، وليخرجن تفلات (2)) رواهما أحمد وأبو داود.\nوعنه قال رسول الله صلى الله عليه وسلم: (أيما امرأة أصابت بخورا فلا تشهد معنا العشاء الاخرة.) رواه مسلم وأبو داود والنسائي بإسناد حسن.\nوالافضل لهن الصلاة في بيوتهن، لما رواه أحمد والطبراني عن أم حميد الساعدية أنها جاءت إلى رسول الله صلى الله عليه وسلم فقالت: يا رسول الله إني أحب الصلاة معك. فقال صلى الله عليه وسلم: (قد علمت، وصلاتك في حجرتك خير لك من صلاتك في مسجد قومك، وصلاتك في مسجد قومك خير لك من صلاتك في مسجد الجماعة.)"
+      },
+      {
+        "heading": "استحباب الصلاة في المسجد الأبعد والكثير الجمع",
+        "text": "يستحب الصلاة في المسجد الابعد الذي يجتمع فيه العدد الكثير، لما رواه مسلم عن أبي موسى قال، قال رسول الله صلى الله عليه وسلم: (إن أعظم الناس في الصلاة أجرا أبعدهم إليها ممشى) .\nولما رواه عن جابر قال: خلت البقاع حول المسجد فأراد بنو سلمة أن ينتقلوا إلى قرب المسجد فبلغ ذلك رسول الله صلى الله عليه وسلم فقال: (إنه بلغني أنكم تريدون أن تنتقلوا  قرب المسجد) ؟! قالوا: نعم يا رسول الله قد أردنا ذلك.\nفقال: (يا بني سلمة دياركم تكتب آثاركم) .\nولما رواه الشيخان وغيرهما من حديث أبي هريرة المتقدم.\nوعن أبي بن كعب قال، قال رسول الله صلى الله عليه وسلم: (صلاة الرجل مع الرجل أزكى من صلاته وحده (3) .\nوصلاته مع الرجلين أزكى من صلاته مع الرجل، وما كان أكثر فهو أحب إلى الله تعالى) رواه أحمد وأبو داود والنسائي وابن ماجه وابن حبان وصححه ابن السكن والعقيلي والحاكم."
+      },
+      {
+        "heading": "استحباب السعي الى المسجد بالسكينة",
+        "text": "يندب المشي إلى المسجد مع السكينة والوقار.\nويكره الاسراع والسعي، لان الانسان في حكم المصلي من حين خروجه إلى الصلاة، فعن أبي قتادة قال: بينما نحن نصلي مع النبي صلى الله عليه وسلم إذ سمع جلبة رجال، فلما صلى قال (ما شأنكم) ؟ قالوا استعجلنا إلى الصلاة قال: (فلا تفعلوا..إذا أتيتم الصلاة فعليكم السكينة، فما أدركتم فصلوا وما فاتكم فأتموا) (4) رواه الشيخان.\nوعن أبي هريرة عن النبي صلى الله عليه وسلم قال (إذا سمعتم الاقامة فامشوا إلى الصلاة وعليكم السكينة والوقار، ولا تسرعوا، فما أدركتم فصلوا وما فاتكم فأتموا (5)) رواه الجماعة إلا الترمذي.\n(1) إماء الله: جمع أمة.\n(2) تفلات: أي غير متطيبات.\n(3) أزكى من صلاته وحده: أي أكثر أجرا وأبلغ في تطهير المصلي من ذنوبه.\n(4) السكينة والوقار بمعنى واحد. وفرق بينهما النووي: فقال إن السكينة التأني في الحركات واجتناب العبث، والوقار في الهيئة بغض البصر وخفض الصوت وعدم الالتفات.\n(5) يؤخذ منه أن ما أدركه المؤتم مع الامام يعتبر أول صلاته فيبني عليه في الاقوال والافعال."
+      }
+    ],
+    "es": [
+      {
+        "heading": "La asistencia de las mujeres a la congregación y la virtud de su oración en sus casas",
+        "text": "Es lícito que las mujeres salgan a las mezquitas y asistan a la congregación, con la condición de que eviten lo que despierta el deseo y llama a la tentación, como el adorno y el perfume. De Ibn ‘Umar, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No impidáis a las mujeres salir a las mezquitas, aunque sus casas son mejores para ellas».\nY de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No impidáis a las siervas de Dios (1) las mezquitas de Dios, pero que salgan sin perfumarse (2)». Ambos los relataron Ahmad y Abu Dawud.\nY de él: dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Toda mujer que se haya puesto incienso, que no asista con nosotros a la oración de la noche (‘isha’)». Lo relataron Muslim, Abu Dawud y an-Nasa’i, con cadena buena.\nY lo mejor para ellas es orar en sus casas, por lo que relataron Ahmad y at-Tabarani de Umm Humayd as-Sa‘idiyya: que vino al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y dijo: «¡Mensajero de Dios! Me gusta orar contigo». Dijo, la paz y las bendiciones de Dios sean con él: «Lo sé; pero tu oración en tu aposento es mejor para ti que tu oración en la mezquita de tu gente, y tu oración en la mezquita de tu gente es mejor para ti que tu oración en la mezquita de la congregación»."
+      },
+      {
+        "heading": "Se recomienda orar en la mezquita más lejana y más concurrida",
+        "text": "Se recomienda orar en la mezquita más lejana en la que se reúne mayor número de gente, por lo que relató Muslim de Abu Musa, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Los que más recompensa obtienen en la oración son los que más lejos tienen que caminar hasta ella».\nY por lo que relató [Muslim] de Yabir, que dijo: Quedaron libres solares alrededor de la mezquita y los Banu Salima quisieron mudarse cerca de ella; llegó eso al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y dijo: «Me ha llegado que queréis mudaros cerca de la mezquita». Dijeron: Sí, Mensajero de Dios, lo hemos querido. Dijo: «¡Banu Salima! Vuestras casas [quedad en ellas]: se os escriben vuestras huellas».\nY por lo que relataron ambos Shaij y otros del hadiz de Abu Hurayra mencionado antes.\nY de Ubayy ibn Ka‘b, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «La oración de un hombre con otro hombre es más pura (3) que su oración solo; y su oración con dos hombres es más pura que su oración con un hombre; y cuanto más numerosos sean, más amado es a Dios, el Altísimo». Lo relataron Ahmad, Abu Dawud, an-Nasa’i, Ibn Maya e Ibn Hibban, y lo declararon sahih Ibn as-Sakan, al-‘Uqayli y al-Hakim."
+      },
+      {
+        "heading": "Se recomienda ir a la mezquita con serenidad",
+        "text": "Se recomienda caminar hacia la mezquita con serenidad y gravedad (sakina y waqar). Y se desaconseja apresurarse y correr, porque la persona está en condición de orante desde que sale hacia la oración. De Abu Qatada, que dijo: Mientras orábamos con el Profeta, la paz y las bendiciones de Dios sean con él, oyó un alboroto de hombres; cuando terminó la oración dijo: «¿Qué os pasa?». Dijeron: Nos hemos apresurado hacia la oración. Dijo: «No lo hagáis. Cuando vengáis a la oración, [id] con serenidad (4): lo que alcancéis, orad; y lo que se os escape, completadlo (5)». Lo relataron los dos Shaij.\nY de Abu Hurayra, de parte del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «Cuando oigáis la iqama, id hacia la oración con serenidad y gravedad, y no os apresuréis: lo que alcancéis, orad; y lo que se os escape, completadlo». Lo relató la Yama‘a salvo at-Tirmidhi.\n(1) Plural de «ama»: sierva.\n(2) «Tafilat»: sin perfumarse.\n(3) «Más pura que su oración solo»: es decir, de mayor recompensa y más eficaz para purificar al orante de sus pecados.\n(4) Sakina y waqar tienen un mismo sentido. an-Nawawi los distinguió: dijo que la sakina es la calma en los movimientos y evitar el juego, y el waqar es [la calma] en el porte: bajar la vista, bajar la voz y no volverse.\n(5) De ello se toma que lo que el seguidor alcanza con el imam se considera el comienzo de su oración, y sobre ello construye en las palabras y los actos."
+      }
+    ]
+  }
+},
+{
+  "id": "imam-takhfif-mutabaa",
+  "title": {
+    "ar": "تخفيف الإمام، وإطالة الأولى، ومتابعة الإمام",
+    "es": "Aligerar la oración, alargar la primera rak‘a y seguir al imam"
+  },
+  "summary": {
+    "ar": "يندب للإمام التخفيف دون إخلال، ويطيل الأولى انتظارا للداخل، وتجب متابعته وتحرم مسابقته.",
+    "es": "Se recomienda que el imam aligere sin menoscabo y alargue la primera rak‘a esperando al que llega; es obligatorio seguirlo y está prohibido adelantársele."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "استحباب تخفيف الامام",
+        "text": "يندب للامام أن يخفف الصلاة بالمأمومين، لحديث أبي هريرة أن النبي صلى الله عليه وسلم قال: (إذا صلى أحدكم بالناس فليخفف، فإن فيهم الضعيف والسقيم والكبير فإذا صلى لنفسه فليطول ما شاء) رواه الجماعة.\nورووا عن أنس عن النبي صلى الله عليه وسلم قال: (إني لادخل في الصلاة وأنا أريد إطالتها فأسمع بكاء الصبي فأتجوز في صلاتي مما أعلم من شدة وجد  أمه من بكائه) .\nوروى الشيخان عنه قال ما صليت خلف إمام قط أخف صلاة ولا أتم صلاة من النبي صلى الله عليه وسلم.\nقال أبو عمر بن عبد البر، التخفيف لكل إمام أمر مجمع عليه مندوب عند العلماء إليه إلا أن ذلك إنما هو أقل الكمال (1) وأما الحذف والنقصان فلا، فإن رسول الله صلى الله عليه وسلم قد نهى عن نقر الغراب.\nورأى رجلا يصلي فلم يتم ركوعه فقال له: (ارجع فصل فإنك لم تصل) وقال: (لا ينظر الله إلى من لا يقيم صلبه في ركوعه وسجوده) ثم قال: لا أعلم خلافا بين أهل العلم في استحباب التخفيف لكن من أم قوما على ما شرطنا من الاتمام.\nفقد روى عمر أنه قال: لا تبغضوا الله إلى عباده. يطول أحدكم في صلاته حتى يشق على من خلفه."
+      },
+      {
+        "heading": "إطالة الامام الركعة الاولى وانتظار من أحس به داخلا ليدرك الجماعة",
+        "text": "يشرع للامام أن يطول الركعة الاولى انتظارا للداخل ليدرك فضيلة الجماعة كما يستحب له انتظار من أحس به داخلا وهو راكع، أو أثناء القعود الاخير.\nففي حديث أبي قتادة أن رسول الله صلى الله عليه وسلم كان يطول في الاولى. قال فظننا أنه يريد بذلك أن يدرك الناس الركعة الاولى.\nوعن أبي سعيد قال: لقد كانت الصلاة تقام فيذهب الذاهب إلى البقيع فيقضي حاجته، ثم يتوضأ ثم يأتي ورسول الله صلى الله عليه وسلم في الركعة الاولى مما يطولها. رواه أحمد ومسلم وابن ماجه والنسائي."
+      },
+      {
+        "heading": "وجوب متابعة الامام وحرمة مسابقته",
+        "text": "تجب متابعة الامام وتحرم مسابقته (2) : لحديث أبي هريرة أن رسول الله صلى الله عليه وسلم قال: (إنما جعل الامام ليؤتم به، فلا تختلفوا عليه، فإذا كبر فكبروا، وإذا ركع فاركعوا، وإذا قال سمع الله لمن حمده فقولوا: اللهم ربنا لك الحمد، وإذا سجد فاسجدوا، وإذا صلى قاعدا فصلوا قعودا أجمعون) رواه الشيخان.\nوفي رواية أحمد وأبي داود (إنما الامام ليؤتم به:\nفإذا كبر فكبروا، ولا تكبروا حتى يكبر، وإذا ركع فاركعوا، ولا تركعوا حتى يركع، وإذا سجد فاسجدوا، ولا تسجدوا حتى يسجد) .\nوعن أبي هريرة رضي الله عنه قال، قال رسول الله صلى الله عليه وسلم: (أما يخشى أحدكم إذا رفع رأسه قبل الامام أن يحول الله رأسه رأس حمار أو يحول الله صورته صورة حمار) رواه الجماعة، وعن أنس قال، قال رسول الله صلى الله عليه وسلم: (أيها الناس، إني إمامكم فلا تسبقوني بالركوع ولا بالسجود ولا بالقيام ولا بالقعود ولا بالانصراف) (3) رواه أحمد ومسلم.\nوعن البراء ابن عازب قال: كنا نصلي مع النبي صلى الله عليه وسلم فإذا قال سمع الله لمن حمده لم يحن أحد منا ظهره حتى يضع النبي صلى الله عليه وسلم جبهته على الارض. رواه الجماعة.\n(1) أقل الكمال: ثلاث تسبيحات.\n(2) اتفق العلماء على أن السبق في تكبيرة الاحرام أو السلام يبطل الصلاة. واختلفوا في السبق في غيرهما فعند أحمد يبطلها.قال: ليس لمن يسبق الامام صلاة.أما المساواة فمكروهة.\n(3) ولا بالانصراف: أي الانصراف من السلام."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Se recomienda que el imam aligere la oración",
+        "text": "Se recomienda que el imam aligere la oración con los fieles, por el hadiz de Abu Hurayra de que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando alguno de vosotros dirija a la gente en la oración, que aligere, pues entre ellos hay débil, enfermo y anciano; y cuando ore por sí mismo, que alargue cuanto quiera». Lo relató la Yama‘a.\nY relataron de Anas, de parte del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «Entro en la oración con la intención de alargarla, pero oigo el llanto de un niño y la abrevio por lo que sé de la intensidad con que su madre sufre por su llanto». Y relataron los dos Shaij de él, que dijo: «Nunca oré detrás de un imam cuya oración fuera más ligera ni más completa que la del Profeta, la paz y las bendiciones de Dios sean con él».\nDijo Abu ‘Umar ibn ‘Abd al-Barr: Aligerar es, para todo imam, asunto en el que hay consenso y que los sabios recomiendan; pero eso es solo lo mínimo de la perfección (1); en cuanto a recortar y mermar, no. Pues el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió el picoteo del cuervo. Y vio a un hombre orar sin completar su inclinación y le dijo: «Vuelve y ora, pues tú no has orado»; y dijo: «Dios no mira a quien no endereza su espalda en su inclinación y su postración». Luego dijo [Ibn ‘Abd al-Barr]: No conozco discrepancia entre la gente del conocimiento en que se recomienda aligerar, pero [se entiende] para quien dirige a un pueblo conforme a la condición que establecimos de completar la oración.\nY relató ‘Umar que dijo: «No hagáis que Dios sea odiado por Sus siervos: alguno de vosotros alarga su oración hasta que resulta penoso para quien está detrás»."
+      },
+      {
+        "heading": "Que el imam alargue la primera rak‘a y espere al que entra",
+        "text": "Es legislado que el imam alargue la primera rak‘a esperando al que llega, para que alcance la virtud de la congregación; y se le recomienda esperar a quien siente que entra mientras él está inclinado o durante la última sentada.\nEn el hadiz de Abu Qatada: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, alargaba la primera. Dijo: Pensábamos que con ello quería que la gente alcanzara la primera rak‘a.\nY de Abu Sa‘id, que dijo: «Se llegaba a establecer la oración y se iba el que iba a al-Baqi‘ a hacer su necesidad, luego hacía la ablución, y venía y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, estaba aún en la primera rak‘a, de lo que la alargaba». Lo relataron Ahmad, Muslim, Ibn Maya y an-Nasa’i."
+      },
+      {
+        "heading": "Es obligatorio seguir al imam y está prohibido adelantársele",
+        "text": "Es obligatorio seguir al imam y está prohibido adelantársele (2), por el hadiz de Abu Hurayra de que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «El imam ha sido puesto solo para que se le siga; no discrepéis, pues, de él: cuando diga el takbir, decid el takbir; cuando se incline, inclinaos; cuando diga “Dios oye a quien Lo alaba”, decid: “¡Oh Dios, Señor nuestro, Tuya es la alabanza!”; cuando se postre, postraos; y si ora sentado, orad todos sentados». Lo relataron los dos Shaij.\nY en la versión de Ahmad y Abu Dawud: «El imam ha sido puesto solo para que se le siga: cuando diga el takbir, decid el takbir, y no lo digáis hasta que él lo diga; cuando se incline, inclinaos, y no os inclinéis hasta que él se incline; cuando se postre, postraos, y no os postréis hasta que él se postre».\nY de Abu Hurayra, que Dios esté complacido con él, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «¿No teme alguno de vosotros, cuando levanta la cabeza antes que el imam, que Dios convierta su cabeza en cabeza de asno, o convierta su figura en figura de asno?». Lo relató la Yama‘a. Y de Anas, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «¡Gente! Yo soy vuestro imam: no me adelantéis en la inclinación ni en la postración ni en el estar de pie ni en la sentada ni en la salida (3)». Lo relataron Ahmad y Muslim.\nY de al-Bara’ ibn ‘Azib, que dijo: Orábamos con el Profeta, la paz y las bendiciones de Dios sean con él, y cuando decía «Dios oye a quien Lo alaba», ninguno de nosotros doblaba la espalda hasta que el Profeta, la paz y las bendiciones de Dios sean con él, ponía la frente en el suelo. Lo relató la Yama‘a.\n(1) Lo mínimo de la perfección: tres tasbihat.\n(2) Los sabios coinciden en que adelantarse en el takbir de ihram o en el taslim invalida la oración. Y discreparon en adelantarse en otro momento: según Ahmad la invalida; dijo: «No tiene oración quien se adelanta al imam». En cuanto a ir a la par, es reprobable.\n(3) «Ni en la salida»: es decir, la salida tras el taslim."
+      }
+    ]
+  }
+},
+{
+  "id": "jamaa-inqad-istikhlaf-idrak",
+  "title": {
+    "ar": "انعقاد الجماعة، وانتقال الإمام مأموما، وإدراك الإمام",
+    "es": "Formación de la congregación, el imam que pasa a seguidor y alcanzar al imam"
+  },
+  "summary": {
+    "ar": "تنعقد الجماعة بواحد مع الإمام، ويجوز انتقال الإمام مأموما، ومن أدرك ركوع الإمام أدرك الركعة.",
+    "es": "La congregación se forma con uno junto al imam; el imam puede pasar a seguidor; quien alcanza la inclinación del imam alcanza la rak‘a."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "انعقاد الجماعة بواحد مع الامام",
+        "text": "تنعقد الجماعة بواحد مع الامام ولو كان أحدهما صبيا أو امرأة.\nوقد جاء عن ابن عباس قال: بت عند خالتي ميمونة فقام النبي صلى الله عليه وسلم يصلي من الليل فقمت أصلي معه، فقمت عن يساره، فأخذ برأسي فأقامني عن يمينه (1) رواه الجماعة.\nوعن أبي سعيد وأبي هريرة قالا، قال رسول الله صلى الله عليه وسلم: (من استيقظ من الليل فأيقظ أهله فصليا ركعتين جميعا كتبا من الذاكرين الله كثيرا والذاكرات) رواه أبو داود.\nوعن أبي سعيد أن رجلا دخل المسجد وقد صلى رسول الله صلى الله عليه وسلم بأصحابه فقال رسول الله صلى الله عليه وسلم: (من يتصدق على ذا فيصلي معه؟) فقام رجل من القوم فصلى معه. رواه أحمد وأبو داود والترمذي وحسنه.\nوروى ابن أبي شيبة: أن أبا بكر الصديق هو الذي يصلي معه وقد استدل  الترمذي بهذا الحديث على جواز أن يصلي القوم جماعة في مسجد قد صلي فيه.\nقال: وبه يقول أحمد وإسحاق.\nوقال آخرون من أه ل العلم يصلون فرادى وبه يقول سفيان ومالك وابن المبارك والشافعي (2) ."
+      },
+      {
+        "heading": "جواز انتقال الامام مأموما",
+        "text": "يجوز للامام أن ينتقل مأموما إذا استخلف فحضر الامام الراتب، لحديث الشيخين عن سهل بن سعد: (أن رسول الله صلى الله عليه وسلم ذهب إلى بني عمرو بن عوف ليصلح بينهم، فحانت الصلاة فجاء المؤذن إلى أبي بكر فقال: أتصلي بالناس فأقيم؟ قال: نعم. قال فصلى أبو بكر فجاء رسول الله صلى الله عليه وسلم والناس في الصلاة فتخلص حتى وقف في الصف، فصفق الناس، وكان أبو بكر لا يلتفت في الصلاة، فلما أكثر الناس التصفيق التفت فرأى رسول الله صلى الله عليه وسلم فأشار إليه رسول الله: أن امكث مكانك، فرفع أبو بكر يديه فحمد الله على ما أمره به رسول الله صلى الله عليه وسلم من ذلك، ثم استأخر أبو بكر حتى استوى في الصف وتقدم النبي صلى الله عليه وسلم فصلى ثم انصرف، فقال: (يا أبا بكر ما منعك أن تثبت إذ أمرتك؟) فقال أبو بكر: ما كان لابن أبي قحافة أن يصلي بين يدي رسول الله صلى الله عليه وسلم، فقال رسول الله صلى الله عليه وسلم: (مالي رأيتكم أكثرتم التصفيق؟ من نابه شئ في صلاته فليسبح فإنه إذا سبح التفت إليه وإنما التصفيق للنساء (3)) ."
+      },
+      {
+        "heading": "إدراك الامام",
+        "text": "من أدرك الامام كبر تكبيرة الاحرام (4) قائما ودخل معه على الحالة التي هو عليها (5) ، ولا يعتمد بركعة حتى يدرك ركوعها سواء أدرك الركوع بتمامه مع الامام أو انحنى فوصلت يداه إلى ركبتيه قبل رفع الامام، فعن أبي هريرة قال، قال رسول الله صلى الله عليه وسلم: (إذا جئتم إلى الصلاة ونحن سجود فاسجدوا ولا تعدوها شيئا (6) ومن أدرك الركعة فقد أدرك الصلاة) رواه أبو داود وابن خزيمة في صحيحه والحاكم في المستدرك، وقال صحيح.\nوالمسبوق يصنع مثل ما يصنع الامام فيقعد معه العقود الاخير، ويدعو ولا يقوم حتى يسلم، ويكبر إذا قام لاتمام ما عليه..\n(1) في الحديث دليل على جواز الائتمام بمن لم ينو الامامة وانتقاله إماما بعد دخوله منفردا لا فرق في ذلك بين الفريضة والنافلة.وفي البخاري عن عائشة أن رسول الله صلى الله عليه وسلم كان يصلي في حجرته وجدار الحجرة قصير فرأى الناس شخص رسول الله صلى الله عليه وسلم فقام ناس يصلون بصلاته فأصبحوا فتحدثوا، فقام رسول الله صلى الله عليه وسلم يصلي الليلة الثانية فقام ناس يصلون بصلاته.\n(2) وأما تعدد الجماعة في وقت واحد ومكان واحد فإنه من المجمع على حرمته لمنافاته لغرض الشارع من مشروعية الجماعة ولوقوعه على خلاف المشروع.\n(3) في الحديث دليل على أن المشي من صف إلى صف يليه لا يبطل الصلاة. وأن حمد الله تعالى لامر يحدث والتنبيه بالتسبيح جائزان، وأن الاستخلاف في الصلاة لعذر جائز من طريق الاولى لان قصاراه وقوعها بإمامين، وفيه جواز كون المرء في بعض صلاته إماما وفي بعضها مأموما، وجواز رفع اليدين في الصلاة عند الدعاء والثناء. وجواز الالتفات للحاجة، وجواز مخاطبة المصلي بالاشارة، وجواز الحمد والشكر على الوجاهة في الدين، وجواز إمامة المفضول الفاضل، وجواز العمل القليل في الصلاة ... أفاده الشوكاني.\n(4) وأما تكبيرة الانتقال فإن أتى بها فحسن وإلا كفته تكبيرة الاحرام.\n(5) وتحقق له فضيلة الجماعة وتوابها بإدراك تكبيرة الاحرام قبل سلام الامام.\n(6) ولا تعدوها شيئا: أي أن من أدرك الامام ساجدا وافقه في السجود ولا يعد ذلك ركعة، ومن أدرك الركعة: أي الركوع مع الامام، فقد أدرك الصلاة: أي الركعة وحسبت له."
+      }
+    ],
+    "es": [
+      {
+        "heading": "La congregación queda formada con uno solo junto al imam",
+        "text": "La congregación queda formada con una sola persona junto al imam, aunque una de las dos sea un niño o una mujer.\nVino de Ibn ‘Abbas que dijo: Pasé la noche en casa de mi tía Maymuna; el Profeta, la paz y las bendiciones de Dios sean con él, se levantó a orar de noche y me levanté a orar con él; me puse a su izquierda, me tomó de la cabeza y me colocó a su derecha (1). Lo relató la Yama‘a.\nY de Abu Sa‘id y Abu Hurayra, que dijeron: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Quien se despierte de noche y despierte a su familia, y oren los dos dos rak‘as juntos, serán inscritos entre los que recuerdan mucho a Dios y las que recuerdan». Lo relató Abu Dawud.\nY de Abu Sa‘id: que un hombre entró en la mezquita cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, ya había orado con sus compañeros, y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «¿Quién dará una limosna a este, orando con él?». Se levantó un hombre de entre la gente y oró con él. Lo relataron Ahmad, Abu Dawud y at-Tirmidhi, que lo declaró hasan.\nY relató Ibn Abi Shayba que era Abu Bakr as-Siddiq quien oró con él. Y at-Tirmidhi se basó en este hadiz para [sostener] la licitud de que la gente ore en congregación en una mezquita en la que ya se ha orado. Dijo: Y así lo dicen Ahmad e Ishaq. Y dijeron otros de la gente del conocimiento: oran de uno en uno; y así lo dicen Sufyan, Malik, Ibn al-Mubarak y ash-Shafi‘i (2)."
+      },
+      {
+        "heading": "Es lícito que el imam pase a ser seguidor",
+        "text": "Es lícito que el imam pase a ser seguidor cuando ha sido sustituido y llega el imam titular, por el hadiz de los dos Shaij de Sahl ibn Sa‘d: «Que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, fue donde los Banu ‘Amr ibn ‘Awf para reconciliarlos; llegó la hora de la oración, vino el muecín a Abu Bakr y le dijo: ¿Diriges tú a la gente en la oración y yo hago la iqama? Dijo: Sí. Oró Abu Bakr; entonces llegó el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, con la gente en plena oración, se abrió paso hasta ponerse en la fila, y la gente aplaudió; y Abu Bakr no se volvía en la oración, pero cuando la gente redobló los aplausos se volvió y vio al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que le hizo señal de que permaneciera en su sitio. Abu Bakr levantó las manos y alabó a Dios por lo que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le había ordenado; luego retrocedió Abu Bakr hasta igualarse en la fila, y avanzó el Profeta, la paz y las bendiciones de Dios sean con él, y oró; luego terminó y dijo: “¡Abu Bakr! ¿Qué te impidió mantenerte cuando te lo ordené?”. Dijo Abu Bakr: No convenía al hijo de Abu Quhafa orar delante del Mensajero de Dios, la paz y las bendiciones de Dios sean con él. Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: “¿Por qué os he visto aplaudir tanto? Quien tenga algo en su oración, que diga ‘subhan Allah’, pues cuando lo diga se le prestará atención; el aplauso es solo para las mujeres (3)”»."
+      },
+      {
+        "heading": "Alcanzar al imam",
+        "text": "Quien alcance al imam pronuncia el takbir de ihram (4) de pie y entra con él en la situación en que esté (5); y no cuenta una rak‘a hasta que alcance su inclinación, ya sea que alcance la inclinación completa con el imam o se incline de modo que sus manos lleguen a sus rodillas antes de que el imam se levante. De Abu Hurayra, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando vengáis a la oración y nosotros estemos postrados, postraos, pero no lo contéis como nada (6); y quien alcance la rak‘a ha alcanzado la oración». Lo relataron Abu Dawud e Ibn Juzayma en su Sahih, y al-Hakim en al-Mustadrak, que dijo: sahih.\nY el que llega tarde (masbuq) hace lo que hace el imam: se sienta con él en la última sentada y suplica, y no se levanta hasta que [el imam] dé el taslim; y pronuncia el takbir cuando se levanta para completar lo que le falta.\n(1) En el hadiz hay prueba de que es lícito seguir a quien no tuvo intención de dirigir, y de que [el orante] pase a ser imam tras haber entrado solo, sin diferencia entre la obligatoria y la voluntaria. Y en al-Bujari, de ‘A’isha: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, oraba en su aposento, cuya pared era baja; la gente vio la figura del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y se levantaron unos a orar con su oración; por la mañana lo comentaron; y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, se levantó a orar la segunda noche y se levantaron unos a orar con su oración.\n(2) En cuanto a formar varias congregaciones al mismo tiempo y en el mismo lugar, es de lo que hay consenso en que está prohibido, por oponerse al propósito del Legislador al legislar la congregación y por hacerse contra lo legislado.\n(3) En el hadiz hay prueba de que caminar de una fila a la inmediata no invalida la oración; que alabar a Dios, el Altísimo, por un asunto que sucede y avisar con el tasbih son lícitos; que el nombramiento de un sustituto en la oración por excusa es lícito con mayor razón, pues a lo sumo resulta que la oración la dirigen dos imames; que es lícito que alguien sea imam durante parte de su oración y seguidor durante otra; que es lícito levantar las manos en la oración al suplicar y al alabar; que es lícito volverse por necesidad; que es lícito dirigirse al orante con una señal; que es lícito alabar y agradecer por la estima en la religión; que es lícito que el menos virtuoso dirija al más virtuoso; que es lícito un acto breve en la oración… Lo expuso ash-Shawkani.\n(4) En cuanto al takbir de transición, si lo hace está bien, y si no, le basta el takbir de ihram.\n(5) Y se le cumple la virtud de la congregación y su recompensa con alcanzar el takbir de ihram antes del taslim del imam.\n(6) «No lo contéis como nada»: es decir, que quien alcanza al imam postrado lo acompaña en la postración y eso no cuenta como rak‘a; y «quien alcance la rak‘a», es decir, la inclinación con el imam, «ha alcanzado la oración», es decir, la rak‘a, y se le computa."
+      }
+    ]
+  }
+},
+{
+  "id": "udhr-takhalluf-jamaa",
+  "title": {
+    "ar": "أعذار التخلف عن الجماعة",
+    "es": "Excusas para faltar a la congregación"
+  },
+  "summary": {
+    "ar": "يرخص التخلف عن الجماعة للبرد والمطر والحر الشديد والظلمة والخوف، وحضور الطعام، ومدافعة الأخبثين.",
+    "es": "Se permite faltar a la congregación por frío, lluvia, calor intenso, oscuridad, temor, presencia de comida y por contener los dos inmundos."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "أعذار التخلف عن الجماعة",
+        "text": "يرخص التخلف عن الجماعة عند حدوث حالة من الحالات الاتية:\n١ و ٢ - البرد أو المطر، فعن ابن عمر عن النبي صلى الله عليه وسلم أنه كان يأمر المنادي فينادي بالصلاة.\nينادي: (صلوا في رحالكم، في الليلة الباردة المطيرة في السفر) رواه الشيخان.\nوعن جابر قال: خرجنا مع رسول الله صلى الله عليه وسلم في سفر فمطرنا فقال (ليصل من شاء منكم في رحله) (1) رواه أحمد ومسلم وأبو داود والترمذي، وعن ابن عباس أنه قال لمؤذنه في يوم مطير إذا قلت: أشهد أن محمدا رسول الله فلا تقل حي على الصلاة قل: صلوا في بيوتكم قال: فكأن الناس استنكروا ذلك.\nفقال: أتعجبون من ذا؟ فقد فعل ذا من هو خير مني: النبي صلى الله عليه وسلم.\nإن الجماعة عزمة، وإني كرهت أن أخرجكم فتمشوا في الطين والدحض.\nرواه الشيخان، ولمسلم: أن ابن عباس أمر مؤذنه في يوم جمعة في يوم مطير.\nومثل البرد الحر الشديد والظلمة والخوف من ظالم.\nقال ابن بطال: أجمع العلماء على أن التخلف عن الجماعة في شدة المطر والظلمة والريح وما أشبه ذلك، مباح.\n٣ - حضور الطعام، لحديث ابن عمر قال، قال النبي صلى الله عليه وسلم (إذا كان أحدكم على الطعام فلا يعجل حتى يقضي حاجته منه وإن أقيمت الصلاة) رواه البخاري.\n٤ - مدافعة الاخبثين.\nفعن عائشة قالت: سمعت النبي صلى الله عليه وسلم يقول: (لا صلاة بحضرة طعام، ولا وهو يدافع الاخبثين) (2) رواه أحمد ومسلم وأبو داود.\n٥ - وعن أبي الدرداء قال: (من فقه الرجل إقباله على حاجته، حتى يقبل على صلاته وقلبه فارغ) . رواه البخاري.\n(1) في رحله: أي في منزله.\n(2) وهو يدافع الاخبثين: أي البول والغائط."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Excusas para no asistir a la congregación",
+        "text": "Se permite faltar a la congregación en cualquiera de los siguientes casos:\n1 y 2. El frío o la lluvia. De Ibn ‘Umar, de parte del Profeta, la paz y las bendiciones de Dios sean con él: que ordenaba al muecín que llamara a la oración y que dijera: «Orad en vuestras moradas», en la noche fría y lluviosa durante el viaje. Lo relataron los dos Shaij.\nY de Yabir, que dijo: Salimos con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, de viaje y nos llovió; dijo: «Que ore en su morada (1) quien de vosotros quiera». Lo relataron Ahmad, Muslim, Abu Dawud y at-Tirmidhi. Y de Ibn ‘Abbas: que dijo a su muecín en un día lluvioso: «Cuando digas “Atestiguo que Muhammad es el Mensajero de Dios”, no digas “Venid a la oración”; di: “Orad en vuestras casas”». Dijo: La gente pareció reprobarlo. Dijo: «¿Os extraña esto? Lo hizo quien es mejor que yo: el Profeta, la paz y las bendiciones de Dios sean con él. La congregación es una obligación firme, pero no quise haceros salir y caminar por el barro y el suelo resbaladizo». Lo relataron los dos Shaij; y en la versión de Muslim: que Ibn ‘Abbas ordenó a su muecín en un viernes lluvioso [decir lo mismo].\nIgual que el frío es el calor intenso, la oscuridad y el temor a un opresor. Dijo Ibn Battal: Los sabios han consensuado que faltar a la congregación por lluvia fuerte, oscuridad, viento y similares es lícito.\n3. La presencia de comida, por el hadiz de Ibn ‘Umar, que dijo: Dijo el Profeta, la paz y las bendiciones de Dios sean con él: «Cuando alguno de vosotros esté comiendo, que no se apresure hasta que satisfaga su necesidad, aunque se haya establecido la oración». Lo relató al-Bujari.\n4. Contener los dos inmundos. De ‘A’isha, que dijo: Oí al Profeta, la paz y las bendiciones de Dios sean con él, decir: «No hay oración en presencia de comida, ni estando uno reteniendo los dos inmundos (2)». Lo relataron Ahmad, Muslim y Abu Dawud.\n5. Y de Abu d-Darda’, que dijo: «De la comprensión del hombre es atender su necesidad hasta que se vuelva a su oración con el corazón libre». Lo relató al-Bujari.\n(1) «En su morada»: es decir, en su casa.\n(2) «Reteniendo los dos inmundos»: es decir, la orina y las heces."
+      }
+    ]
+  }
+},
+{
+  "id": "ahaqq-imama-sihha",
+  "title": {
+    "ar": "الأحق بالإمامة ومن تصح إمامتهم ومن لا تصح",
+    "es": "Quién tiene más derecho a dirigir y cuya dirección es o no válida"
+  },
+  "summary": {
+    "ar": "الأحق بالإمامة الأقرأ ثم الأعلم بالسنة ثم الأقدم هجرة ثم الأكبر سنا، وتصح إمامة الصبي المميز والأعمى والمتنفل بالمفترض وغيرهم.",
+    "es": "Dirige el que mejor recita, luego el que más sabe de la sunna, el que emigró antes y el mayor; es válida la dirección del niño que discierne, del ciego, etc."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "الأحق بالإمامة",
+        "text": "الاحق بالامامة الأقرأ لكتاب الله، فإن استووا في القراءة فالاعلم بالسنة، فإن استووا، فالاقدم هجرة، فإن استووا، فالاقدم هجرة، فإن استووا، فالاكبر سنا.\n١ - فعن أبي سعيد قال، قال رسول الله صلى الله عليه وسلم: (إذا كانوا ثلاثة فليؤمهم أحدهم، وأحقهم بالامامة اقرؤهم) رواه أحمد ومسلم والنسائي.\nوالمراد بالأقرأ الاكثر حفظا لحديث عمرو بن سلمة، وفيه: (ليؤمكم أكثركم قرآنا) .\n٢ - وعن ابن مسعود قال: قال رسول الله صلى الله عليه وسلم: يؤم القوم أقرؤهم لكتاب الله، فإن كانوا في القراءة سواء، فأعلمهم، بالسنة، فإن كانوا في السنة سواء، فأقدمهم هجرة، فإن كانوا في الهجرة سواء، فأقدمهم سنا ولا يؤمن الرجل الرجل في سلطانه، ولا يقعد في بيته على تكرمته (1) إلا بإذنه) .\nوفي لفظ: (لا يؤمن الرجل الرجل في أهله ولا  سلطانه) رواه أحمد ومسلم، ورواه سعيد بن منصور، لكن قال فيه: (لا يؤم الرجل الرجل في سلطانه إلا بإذنه، ولا يقعد على تكرمته في بيته إلا بإذنه، ومعنى هذا أن السلطان وصاحب البيت والمجلس وإمام المجلس أحق بالامامة من غيره، ما لم يأذن واحد منهم.\nفعن أبي هريرة عن النبي صلى الله عليه وسلم قال: (لا يحل لرجل يؤمن بالله واليوم الاخر أن يؤم قوما إلا بإذنهم، ولا يخص نفسه بدعوة دونهم فإن فعل فقد خانهم) رواه أبو داود."
+      },
+      {
+        "heading": "من تصح إمامتهم",
+        "text": "تصح إمامة الصبي المميز، والاعمى، والقائم بالقاعد، والقاعد بالقائم، والمفترض بالمتنفل، والمتنفل بالمفترض والمتوضئ بالمتيمم، والمتيمم بالمتوضئ والمسافر بالمقيم، والمقيم بالمسافر، والمفضول بالفاضل فقد صلى عمرو بن سلمة بقومه وله من العمر ست أو سبع سنين، واستخلف رسول الله صلى الله عليه وسلم ابن أم مكتوم على المدينة مرتين يصلي بهم، وهو أعمى، وصلى رسول الله صلى الله عليه وسلم خلف أب ي بكر في مرضه الذي مات فيه قاعدا، وصلى في بيته جالسا وهو مريض وصلى وراءه قوم قياما فأشار إليهم أن اجلسوا فلما انصرف قال: (إنما جعل الامام ليؤتم به: فإذا ركع فاركعوا، وإذا رفع فارفعوا وإذا صلى جالسا فصلوا جلوسا وراءه) (2) وكان معاذ يصلي مع النبي صلى الله عليه وسلم الاخرة ثم يرجع إلى قومه فيصلي بهم تلك الصلاة، فكانت صلاته له تطوعا ولهم فريضة العشاء.\nوعن محجن بن الادرع قال: أتيت النبي صلى الله عليه وسلم وهو في المسجد فحضرت الصلاة، فصلى ولم أصل فقال لي: (ألا صليت) ؟ قلت يا رسول الله إني قد صليت في الرحل ثم أتيتك. قال: (إذا جئت فصل معهم واجعلها نافلة) .\nورأى رسول الله صلى الله عليه وسلم رجلا يصلي وحده فقال: (ألا رجل يتصدق على هذا فيصلي معه) وصلى عمرو بن العاص إماما وهو متيمم وأقره الرسول صلى الله عليه وسلم على ذلك، وصلى رسول الله صلى الله عليه وسلم بالناس بمكة زمن الفتح ركعتين ركعتين  إلا المغرب وكان يقول: (يا أهل مكة قوموا فصلوا ركعتين أخريين فإنا قوم سفر.\n) وإذا صلى المسافر خلف المقيم أتى الصلاة أربعا ولو أدرك معه أقل من ركعة، فعن ابن عباس أنه سئل: ما بال المسافر يصلي ركعتين إذا انفرد وأربعا إذا ائتم بمقيم؟ فقال: تلك السنة.\nوفي لفظ أنه قال له موسى بن سلمة: إنا إذا كنا معكم صلينا أربعا وإذا رجعنا صلينا ركعتين؟.\nفقال تلك سنة أبي القاسم صلى الله عليه وسلم.\nرواه أحمد."
+      },
+      {
+        "heading": "من لا تصح إمامتهم",
+        "text": "لا تصح إمامة معذور (3) لصحيح ولا لمعذور مبتلى بغير عذره (4) عند جمهور العلماء.\nوقالت المالكية تصح إمامته للصحيح مع الكراهة.\n(1) التكرمة: ما يفرش لصاحب المنزل ويبسط له خاصة.\n(2) مذهب إسحاق والاوزاعي وابن المنذر والظاهرية أنه لا يجوز اقتداء القادر على القيام بالجالس لعذر، بل عليه أن يجلس تبعا له، لهذا الحديث. وقيل إنه منسوخ.\n(3) كمن به انطلاق البطن أو سلس البول أو انفلات الريح.\n(4) كاقتداء من به سلس بمن به انفلات ريح."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Quién tiene más derecho a dirigir la oración",
+        "text": "Tiene más derecho a dirigir la oración el que mejor recita el Libro de Dios; si son iguales en la recitación, el que más conoce la sunna; si son iguales, el que emigró antes; si son iguales, el de más edad.\n1. De Abu Sa‘id, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Si son tres, que los dirija uno de ellos; y el que más derecho tiene a dirigirlos es el que mejor recita». Lo relataron Ahmad, Muslim y an-Nasa’i. Y por «el que mejor recita» se entiende el que más memoriza, por el hadiz de ‘Amr ibn Salima, en el que [se dice]: «Que os dirija el que de vosotros más Corán tenga».\n2. Y de Ibn Mas‘ud, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Dirige a la gente el que mejor recite el Libro de Dios; si son iguales en la recitación, el que más sepa de la sunna; si son iguales en la sunna, el que antes emigró; si son iguales en la emigración, el de más edad. Y que ningún hombre dirija a otro en su autoridad, ni se siente en su casa en su sitio de honor (1) salvo con su permiso».\nY en otra expresión: «Que ningún hombre dirija a otro en su familia ni en su autoridad». Lo relataron Ahmad y Muslim; y lo relató Sa‘id ibn Mansur, pero dijo en él: «Que no dirija un hombre a otro en su autoridad sin su permiso, ni se siente en su sitio de honor en su casa sin su permiso». El sentido de esto es que el gobernante, el dueño de la casa, el dueño de la reunión y el imam de la reunión tienen más derecho a dirigir que los demás mientras uno de ellos no dé permiso.\nY de Abu Hurayra, de parte del Profeta, la paz y las bendiciones de Dios sean con él, que dijo: «No le es lícito a un hombre que cree en Dios y en el Último Día dirigir a un pueblo salvo con su permiso, ni reservarse una súplica sin ellos; si lo hace, los ha traicionado». Lo relató Abu Dawud."
+      },
+      {
+        "heading": "Quiénes tienen válida la dirección de la oración",
+        "text": "Es válida la dirección del niño que discierne, del ciego, del que está de pie respecto del que está sentado, del que está sentado respecto del que está de pie, del que ora una obligatoria respecto del que ora una voluntaria, del que ora una voluntaria respecto del que ora una obligatoria, del que tiene ablución respecto del que tiene tayammum, del que tiene tayammum respecto del que tiene ablución, del viajero respecto del residente, del residente respecto del viajero, y del menos virtuoso respecto del más virtuoso. Pues ‘Amr ibn Salima dirigió a su gente teniendo seis o siete años; el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dejó a Ibn Umm Maktum como sustituto en Medina en dos ocasiones, dirigiéndoles en la oración siendo ciego; el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, oró sentado detrás de Abu Bakr en la enfermedad de la que murió; y oró en su casa sentado estando enfermo, y oraron detrás de él unos hombres de pie, y les hizo señal de que se sentaran; cuando terminó dijo: «El imam ha sido puesto solo para que se le siga: cuando se incline, inclinaos; cuando se levante, levantaos; y si ora sentado, orad sentados detrás de él» (2). Y Mu‘adh oraba la última oración con el Profeta, la paz y las bendiciones de Dios sean con él, luego volvía a su gente y les dirigía esa misma oración: era para él voluntaria y para ellos la obligatoria de la noche.\nY de Mihyan ibn al-Adra‘, que dijo: Vine al Profeta, la paz y las bendiciones de Dios sean con él, que estaba en la mezquita; llegó la hora de la oración, él oró y yo no oré; me dijo: «¿No has orado?». Dije: ¡Mensajero de Dios! He orado en mi morada y luego he venido a ti. Dijo: «Cuando vengas, ora con ellos y hazla voluntaria».\nY el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, vio a un hombre orar solo y dijo: «¿No hay un hombre que dé limosna a este, orando con él?». Y ‘Amr ibn al-‘As dirigió la oración estando en tayammum y el Mensajero lo confirmó en ello. Y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dirigió a la gente en La Meca, en el año de la conquista, de dos en dos rak‘as, salvo el magrib, y decía: «¡Gente de La Meca! Levantaos y orad otras dos rak‘as, pues somos gente de viaje».\nY si el viajero ora detrás del residente, hace la oración de cuatro, aun cuando alcance con él menos de una rak‘a. De Ibn ‘Abbas: que se le preguntó: ¿Qué pasa con el viajero que ora dos rak‘as cuando está solo y cuatro cuando sigue a un residente? Dijo: «Esa es la sunna». Y en otra expresión: que Musa ibn Salama le dijo: Cuando estamos con vosotros oramos cuatro y cuando volvemos oramos dos. Dijo: «Esa es la sunna de Abu l-Qasim, la paz y las bendiciones de Dios sean con él». Lo relató Ahmad."
+      },
+      {
+        "heading": "Quiénes no tienen válida la dirección de la oración",
+        "text": "Según la mayoría de los sabios, no es válida la dirección de una persona con excusa (3) respecto de una sana, ni respecto de una persona con excusa aquejada de otra distinta de la suya (4). Y dijeron los malikíes: su dirección respecto del sano es válida, con reprobación.\n(1) «Sitio de honor» (takrima): lo que se tiende para el dueño de la casa y se extiende solo para él.\n(2) La doctrina de Ishaq, al-Awza‘i, Ibn al-Mundhir y los zahiríes es que no es lícito que quien puede estar de pie siga al que está sentado por excusa, sino que debe sentarse siguiéndolo, por este hadiz. Y se dijo que está abrogado.\n(3) Como quien tiene diarrea, incontinencia de orina o escape de gases.\n(4) Como que siga el que tiene incontinencia de orina a quien tiene escape de gases."
+      }
+    ]
+  }
+},
+{
+  "id": "imama-mara-fasiq-mufaraqa-iada",
+  "title": {
+    "ar": "إمامة المرأة، والفاسق والمبتدع، ومفارقة الإمام، وإعادة الصلاة",
+    "es": "Dirección de la mujer, del libertino y del innovador; separarse del imam; repetir la oración"
+  },
+  "summary": {
+    "ar": "يستحب أن تؤم المرأة النساء، وتكره إمامة الفاسق والمبتدع، ويجوز مفارقة الإمام لعذر، وتشرع إعادة الصلاة مع الجماعة نافلة.",
+    "es": "Se recomienda que la mujer dirija a las mujeres; se reprueba la dirección del libertino y del innovador; es lícito separarse del imam por excusa y repetir la oración con la congregación como voluntaria."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "إستحباب إمامة المرأة للنساء",
+        "text": "فقد كانت عائشة رضي الله عنها تؤم النساء وتقف معهن في الصف، وكانت أم سلمة تفعله، وجعل رسول الله صلى الله عليه وسلم ورقة مؤذنا يؤذن لها وأمرها أن تؤم أهل دارها في الفرائض."
+      },
+      {
+        "heading": "إمامة الرجل النساء فقط",
+        "text": "روى أبو يعلى والطبراني في الاوسط بسند حسن أبي بن كعب جاء إلى النبي صلى الله عليه وسلم فقال: يا رسول الله عملت الليلة عملا.\nقال: (ما هو) قال: نسوة معي في الدار قلن إنك تقرأ ولا نقرأ فصل بنا، فصليت ثمانيا والوتر.\nفسكت النبي صلى الله عليه وسلم قال: فرأينا سكوته رضا."
+      },
+      {
+        "heading": "كراهة إمامة الفاسق والمبتدع",
+        "text": "روى البخاري ان ابن عمر كان يصلي خلف الحجاج.\nوروى مسلم أن أبا سعيد الخدري صلى خلف مروان صلاة العيد، وصلى ابن مسعود خلف الوليد ابن عقبة بن أبي معيط - وقد كان يشرب الخمر، وصلى بهم يوما الصبح أربعا  وجلده عثمان بن عفان على ذلك - وكان الصحابة والتابعون يصلون خلف ابن عبيد، وكان متهما بالالحاد وداعيا إلى الضلال، والاصل الذي ذهب إليه العلماء أن كل من صحت صلاته لنفسه صحت صلاته لغيره، ولكنهم مع ذلك كرهوا الصلاة خلف الفاسق والمبتدع، لما رواه أبو داود وابن حبان وسكت عنه أبو داود والمنذري عن السائب بن خلاد أن رجلا أم قوما فبصق في القبلة ورسول الله صلى الله عليه وسلم ينظر إليه، فقال رسول الله صلى الله عليه وسلم (لا يصلي لكم) (1) فأراد بعد ذلك أن يصلي بهم، فمنعوه وأخبروه يقول النبي صلى الله عليه وسلم فذكر ذلك للنبي فقال: (نعم، إنك آذيت الله ورسوله) ."
+      },
+      {
+        "heading": "جواز مفارقة الإمام لعذر",
+        "text": "يجوز لمن دخل الصلاة مع الامام أن يخرج منها بنية المفارقة ويتمها وحده ذا أطال الامام الصلاة.\nويلحق بهذه الصورة حدوث مرض أو خوف ضياع مال أو تلفه أو فوات رفقة أو حصول غلبة نوم، ونحو ذلك.\nلما رواه الجماعة عن جابر قال: كان معاذ يصلي مع رسول الله صلى الله عليه وسلم صلاة العشاء ثم يرجع إلى قومه فيؤمهم، فأخر النبي صلى الله عليه وسلم العشاء فصلى معه ثم رجع إلى قومه فقرأ سورة البقرة فتأخر رجل فصلى وحده فقيل له.\nنافقت يا فلان، قال: ما نافقت، ولكن لاتين رسول الله صلى الله عليه وسلم فأخبره: فأتى النبي صلى الله عليه وسلم فذكر له ذلك فقال: (أفتان أنت يا معاذ، أفتان أنت يا معاذ، اقرأ سورة كذا وكذا) ."
+      },
+      {
+        "heading": "ما جاء في إعادة الصلاة مع الجماعة",
+        "text": "عن يزيد الاسود قال: صلينا مع النبي صلى الله عليه وسلم الفجر بمنى فجاء رجلان حتى وقفا على رواحلهما، فأمر النبي صلى الله عليه وسلم فجئ بهما تريد فرائصهما (2) فقال لهما: (ما منعكما أن تصليا مع الناس ... ألستما مسلمين؟) قالا: بلى يا رسول الله إنا كنا قد صلينا في رحالنا. فقال لهما: (إذا صليتما في حالكما ثم أتيتما الامام فصليا معه فإنها لكما نافلة) .\nرواه أحمد وأبو داود.\nورواه النسائي والترمذي بلفظ: (إذا صليتما في رحالكما ثم أتيتما مسجد جماعة فصليا معهم، فإنها لكما نافلة) قال الترمذي: حديث حسن صحيح وصححه أيضا ابن السكن.\nففي هذا الحديث دليل على مشروعية إعادة الصلاة بنية التطوع لمن صلى الفرض في جماعة أو منفردا إذا أدرك جماعة أخرى في المسجد: وقد روى أن حذيفة أعاد الظهر والعصر والمغرب، وقد كان صلاهما في جماعة، كما روي عن أنس أنه صلى مع أبي موسى الصبح في المربد (3) ثم انتهيا إلى المسجد الجامع فأقيمت الصلاة فصليا مع المغيرة بن شعبة.\nوأما قول الرسول صلى الله عليه وسلم في الحديث الصحيح: (لا تصلوا صلاة في يوم مرتين) فقد قال ابن عبد البر: اتفق أحمد وإسحاق أن ذلك أن يصلي الرجل صلاة مكتوبة عليه ثم يقوم بعد الفراغ فيعيدها على الفرض أيضا.\nوأما من صلى الثانية مع الجماعة على أنها نافلة اقتداء بالنبي في أمره بذلك فليس ذلك من إعادة الصلاة في اليوم مرتين لان الاولى فريضة والثانية نافلة، فلا إعادة حينئذ.\n(1) لا يصلي لكم: نفي بمعنى النهى.\n(2) أي يضطرب اللحم الذي بين الجنب والكتف من الخوف.\n(3) المربد: موضع تجفيف الحبوب والتمر (الجرن)"
+      }
+    ],
+    "es": [
+      {
+        "heading": "Se recomienda que la mujer dirija a las mujeres",
+        "text": "‘A’isha, que Dios esté complacido con ella, dirigía a las mujeres y se ponía con ellas en la fila; y Umm Salama hacía lo mismo. Y el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, designó a Waraqa un muecín que hiciera la llamada para ella, y le ordenó dirigir a la gente de su casa en las obligatorias."
+      },
+      {
+        "heading": "El hombre que dirige solo a mujeres",
+        "text": "Relataron Abu Ya‘la y at-Tabarani en al-Awsat, con cadena buena, que Ubayy ibn Ka‘b vino al Profeta, la paz y las bendiciones de Dios sean con él, y dijo: «¡Mensajero de Dios! Esta noche hice una obra». Dijo: «¿Cuál es?». Dijo: Unas mujeres en mi casa dijeron: «Tú recitas y nosotras no recitamos; dirígenos». Y oré con ellas ocho [rak‘as] y el witr. El Profeta, la paz y las bendiciones de Dios sean con él, guardó silencio. Dijo: Y vimos su silencio como aprobación."
+      },
+      {
+        "heading": "Es reprobable la dirección del libertino y del innovador",
+        "text": "Relató al-Bujari que Ibn ‘Umar oraba detrás de al-Hayyay. Y relató Muslim que Abu Sa‘id al-Judri oró la oración de la fiesta detrás de Marwan; e Ibn Mas‘ud oró detrás de al-Walid ibn ‘Uqba ibn Abi Mu‘ayt —que bebía vino y un día dirigió a la gente en el Subh con cuatro [rak‘as], y ‘Uzman ibn ‘Affan lo flageló por ello—; y los compañeros y los tabi‘un oraban detrás de Ibn ‘Ubayd, a quien se acusaba de ateísmo y de llamar al extravío. Y la regla de la que parten los sabios es que todo aquel cuya oración es válida para sí mismo, su oración es válida para otros; pero, con todo, reprobaron orar detrás del libertino y del innovador, por lo que relataron Abu Dawud e Ibn Hibban —y Abu Dawud y al-Mundhiri guardaron silencio sobre ello— de as-Sa’ib ibn Jallad: que un hombre dirigió a un pueblo y escupió en dirección a la quibla mientras el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, lo miraba; y dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Que no ore [más] con vosotros» (1). Luego quiso después dirigirlos, pero se lo impidieron y le informaron de lo que había dicho el Profeta; lo mencionó al Profeta y dijo: «Sí; has hecho daño a Dios y a Su Mensajero»."
+      },
+      {
+        "heading": "Es lícito separarse del imam por una excusa",
+        "text": "Quien entró en la oración con el imam puede salir de ella con la intención de separarse y completarla solo si el imam la alargó. Se equipara a este caso la aparición de una enfermedad, el temor a que se pierda o se dañe un bien, a perder la compañía de viaje, a que le venza el sueño y similares.\nPor lo que relató la Yama‘a de Yabir, que dijo: Mu‘adh oraba con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la oración de la noche y luego volvía a su gente y los dirigía. El Profeta, la paz y las bendiciones de Dios sean con él, retrasó la oración de la noche; oró [Mu‘adh] con él y luego volvió a su gente y recitó la sura de al-Baqara. Un hombre se retiró y oró solo; se le dijo: «Te has vuelto hipócrita, fulano». Dijo: No me he vuelto hipócrita, pero iré al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y se lo contaré. Fue al Profeta, la paz y las bendiciones de Dios sean con él, y se lo contó, y dijo: «¿Eres tú un causante de tentación (fattan), Mu‘adh? ¿Eres tú un causante de tentación, Mu‘adh? Recita tal sura y tal sura»."
+      },
+      {
+        "heading": "Lo relativo a repetir la oración con la congregación",
+        "text": "De Yazid al-Aswad, que dijo: Oramos el Fayr con el Profeta, la paz y las bendiciones de Dios sean con él, en Mina; llegaron dos hombres y se detuvieron sobre sus monturas; ordenó el Profeta, la paz y las bendiciones de Dios sean con él, que los trajeran, y los trajeron temblándoles los músculos (2), y les dijo: «¿Qué os impidió orar con la gente? ¿No sois musulmanes?». Dijeron: Sí, Mensajero de Dios, pero habíamos orado en nuestras moradas. Les dijo: «Si habéis orado en vuestra morada y luego venís al imam, orad con él, pues será para vosotros voluntaria». Lo relataron Ahmad y Abu Dawud. Y lo relataron an-Nasa’i y at-Tirmidhi con la expresión: «Si habéis orado en vuestras moradas y luego venís a una mezquita de congregación, orad con ellos, pues será para vosotros voluntaria». Dijo at-Tirmidhi: hadiz hasan sahih; y lo declaró también sahih Ibn as-Sakan.\nEn este hadiz hay prueba de que es legislado repetir la oración con intención de voluntaria para quien oró la obligatoria en congregación o en solitario, si alcanza otra congregación en la mezquita. Y se ha transmitido que Hudhayfa repitió el dhuhr, el ‘asr y el magrib habiéndolos orado en congregación; y se transmitió de Anas que oró el Subh con Abu Musa en el mirbad (3), luego llegaron a la mezquita mayor, se hizo la iqama y oraron con al-Mugira ibn Shu‘ba.\nY en cuanto a lo que dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, en el hadiz sahih: «No oréis una oración dos veces en un día», dijo Ibn ‘Abd al-Barr: Ahmad e Ishaq coinciden en que esto se refiere a que un hombre ore una oración obligatoria que le corresponde y luego, al terminar, se levante y la repita también como obligatoria. En cambio quien ora la segunda con la congregación como voluntaria, siguiendo al Profeta en su orden de hacerlo, eso no es repetir la oración dos veces en el día, pues la primera es obligatoria y la segunda voluntaria; no hay repetición entonces.\n(1) «Que no ore con vosotros»: negación con sentido de prohibición.\n(2) Es decir, se les agita la carne entre el costado y el hombro por el miedo.\n(3) Al-mirbad: lugar donde se secan los granos y los dátiles (la era)."
+      }
+    ]
+  }
+},
+{
+  "id": "adab-imam-ulu-istikhlaf-karaha",
+  "title": {
+    "ar": "آداب الإمام بعد السلام، وعلو الإمام والمأموم، والحائل، والاستخلاف، ومن أم قوما يكرهونه",
+    "es": "Normas tras el taslim, la elevación, lo que se interpone, el relevo del imam y quien dirige a quienes lo aborrecen"
+  },
+  "summary": {
+    "ar": "ينصرف الإمام عن يمينه أو شماله، ويكره علوه على المأموم، ويجوز الاقتداء مع الحائل، ويستخلف الإمام لعذر، ولا ترفع صلاة من أم قوما يكرهونه.",
+    "es": "El imam se vuelve a derecha o izquierda; se reprueba que esté más alto que el seguidor; se puede seguir con algo interpuesto; el imam puede nombrar relevo; y quien dirige a gente que lo aborrece no ve elevada su oración."
+  },
+  "content": {
+    "ar": [
+      {
+        "heading": "استحباب انحراف الامام عن يمينه أو شماله بعد السلام ثم انتقاله من مصلاه (1)",
+        "text": "لحديث قبيضة بن وهب عن أبيه قال: كان النبي صلى الله عليه وسلم يؤمنا فينصرف على جانبيه جميعا، على يمينه وعلى شماله.\nرواه أبو داود وابن ماجه والترمذي وقال: حديث حسن.\nوعليه العمل عند أهل العلم أنه ينصرف على أي جانبيه شاء. وقد صح الامران عن النبي صلى الله عليه وسلم.\nوعن عائشة أن النبي صلى الله عليه وسلم كان إذا سلم لم يقعد الا مقدار ما يقول: (اللهم أنت السلام ومنك السلام تباركت يا ذا الجلال والاكرام) . رواه أحمد ومسلم والترمذي وابن ماجه.\nوعند أحمد والبخاري عن أم سلمة قالت: (كان رسول الله صلى الله عليه وسلم إذا سلم قام النساء حين يقضي تسليمه وهو يمكث  في مكانه يسيرا قبل أن يقوم.\nقالت: فنرى - والله أعلم - أن ذلك كان لكي ينصرف النساء قبل أن يدركهن الرجال."
+      },
+      {
+        "heading": "علو الامام أو المأموم",
+        "text": "يكره أن يقف الامام أعلى من المأموم، فعن أبي مسعود الانصاري قال: (نهى رسول الله صلى الله عليه وسلم أن يقوم الامام فوق شئ والناس خلفه) يعني أسفل منه، رواه الدارقطني وسكت عنه الحافظ في التلخيص.\nوعن همام ابن الحارث أن حذيفة أم الناس بالمدائن على دكان (2) فأخذ أبو مسعود بقميصه فجبذه (3) فلما فرغ من صلاته قال: ألم تعلم أنهم كانوا ينهون عن ذلك؟ قال: بلى، فذكرت حين جذبتني.\nرواه أبو داود والشافعي والبيهقي وصححه الحاكم وابن خزيمة وابن حبان.\nفإن كان للامام غرض من ارتفاعه على المأموم فإنه لا كراهة حينئذ، فعن سهل بن سعد الساعدي قال: (رأيت النبي صلى الله عليه وسلم جلس على المنبر أول يوم وضع فكبر وهو عليه ثم ركع ثم نزل القهقهري (4) وسجد في أصل المنبر ثم عاد فلما فرغ أقبل عن الناس فقال: (أيها الناس إنما صنعت هذا لتأتموا بي ولتتعلموا صلاتي) رواه أحمد والبخاري ومسلم.\nوأما ارتفاع المأموم على الامام فجائز، لما رواه سعيد بن منصور والشافعي والبيهقي وذكره البخاري تعليقا عن أبي هريرة أنه صلى على ظهر المسجد بصلاة الامام.\nوعن أنس أنه كان يجمع في دار أبي نافع عن يمين المسجد في غرفة قدر قامة منها لها باب مشرف على مسجد بالبصرة فكان أنس يجمع فيها ويأتم بالامام، وسكت عليه الصحابة. رواه سعيد بن منصور في سننه.\nقال الشوكاني: وأما ارتفاع المؤتم فإن كان مفرطا بحيث يكون فوق ثلاثمائة ذراع على وجه لا يمكن المؤتم العلم بأفعال الامام فهو ممنوع بالاجماع من غير فرق بين المسجد وغيره، وإن كان دون ذلك المقدار فالاصل الجواز حتى يقوم  دليل على المنع، ويعضد هذا الاصل فعل أبي هريرة المذكور ولم ينكر عليه."
+      },
+      {
+        "heading": "اقتداء المأموم بالامام مع الحائل بينهما",
+        "text": "يجوز اقتداء المأموم بالامام وبينهما حائل إذا علم انتقالاته برؤية أو سماع (5) .\nقال البخاري، قال الحسن: لا بأس أن تصلي وبينك وبينه نهر.\nوقال أبو مجلز: يأتم بالامام وان كان بينهما طريق أو جدار إذا سمع تكبيرة الاحرام. انتهى.\nوقد تقدم حديث صلاة النبي صلى الله عليه وسلم والناس يأتمون به من وراء الحجرة يصلون بصلاته."
+      },
+      {
+        "heading": "حكم الائتمام بمن ترك فرضا",
+        "text": "تصح إمامة من أخل بترك شرط أو ركن إذا أتم المأموم وكان غير عالم بما تركه الامام، لحديث أبي هريرة أن النبي صلى الله عليه وسلم قال: (يصلون بكم، فإن أصابوا فلكم ولهم، وان أخطأوا فلكم وعليهم) رواه أحمد والبخاري.\nوعن سهل قال، سمعت رسول الله صلى الله عليه وسلم يقول: (الامام ضامن فإن أحسن فله ولهم، وإن أساء فعليه) يعني ولا عليهم، رواه ابن ماجه.\nوصح عن عمر أنه صلى بالناس وهو جنب، ولم يعلم، فأعاد ولم يعيدوا."
+      },
+      {
+        "heading": "الاستخلاف",
+        "text": "إذا عرض للامام وهو في الصلاة عذر كأن ذكر أنه محدث، أو سبقه الحدث فله أن يستخلف غيره ليكمل الصلاة بالمأمومين.\nفعن عمرو بن ميمون قال: إني لقائم ما بيني وبين عمر - غداة أصيب - إلا عبد الله بن عباس فما هو إلا أن كبر فسمعته يقول: قتلني أو أكلني الكلب حين طعنه وتناول عمر عبد الرحمن بن عوف فقدمه فصلى بهم صلاة خفيفة. رواه البخاري.\nوعن أبي رزين قال: صلى علي ذات يوم فرعف فأخذ بيد رجل فقدمه ثم انصرف، رواه سعيد بن منصور.\nوقال أحمد: ان استخلف الامام فقد استخلف عمر وعلي، وإن صلوا وحدانا فقد طعن معاوية وصلى الناس وحدانا من حيث طعن، وأتموا صلاتهم."
+      },
+      {
+        "heading": "من أم قوما يكرهونه",
+        "text": "جاءت الاحاديث تحظر أن يؤم رجل جماعة وهم له كارهون، والعبرة بالكراهة الكراهة الدينية التي لها سبب شرعي، فعن ابن عباس عن رسول الله صلى الله عليه وسلم أنه قال: (ثلاثة لا ترفع صلاتهم فوق رؤوسهم شبرا: رجل أم قوما وهم له كارهون، وامرأة باتت وزوجها عليها ساخط. وأخوان متصارمان) رواه ابن ماجه، قال العراقي: إسناده حسن.\nوعن عبد الله بن عمرو أن رسول الله صلى الله عليه وسلم كان يقول: (ثلاثة لا يقبل الله منهم صلاة: من تقدم قوما وهم له كارهون، ورجل أتى الصلاة دبارا (6) ورجل اعتبد محرره (7)) رواه أبو داود وابن ماجه.\nقال الترمذي: وقد كره قوم أن يؤم الرجل قوما وهم له كارهون، فإذا كان الامام غير ظالم فإنما الاثم على من كرهه.\n(1) وبعد المغرب والصبح لا ينتقل حتى يقول (لا إله إلا الله وحده لا شريك له له الملك وله الحمد يحيي ويميت وهو على كل شئ قدير) عشرا، لان الفضيلة المترتبة على الفعل مقيدة بقولها قبل أن يثني رجله.\n(2) المدائن: مدينة كانت بالعراق، دكان. مكان مرتفع.\n(3) جبذه: أخذه بشدة.\n(4) القهقرى: المشي إلى الخلف.\n(5) أفتى العلماء بعدم الصحة خلف الراديو.\n(6) الدبار: أن يأتيها بعد أن تفونه.\n(7) اتخذ عبده المعتق عبدا."
+      }
+    ],
+    "es": [
+      {
+        "heading": "Se recomienda que el imam se vuelva a su derecha o izquierda tras el taslim y deje su lugar de oración (1)",
+        "text": "Por el hadiz de Qabisa ibn Wahb, de su padre, que dijo: El Profeta, la paz y las bendiciones de Dios sean con él, nos dirigía y se volvía por ambos lados, tanto a su derecha como a su izquierda. Lo relataron Abu Dawud, Ibn Maya y at-Tirmidhi, que dijo: hadiz hasan. Y es lo que se practica según la gente del conocimiento: que se vuelva por el lado que quiera; y ambas cosas son auténticas del Profeta, la paz y las bendiciones de Dios sean con él.\nY de ‘A’isha: que el Profeta, la paz y las bendiciones de Dios sean con él, cuando daba el taslim no permanecía sentado sino el tiempo de decir: «¡Oh Dios! Tú eres la Paz y de Ti viene la paz; bendito eres, Dueño de la Majestad y la Generosidad». Lo relataron Ahmad, Muslim, at-Tirmidhi e Ibn Maya.\nY según Ahmad y al-Bujari, de Umm Salama, que dijo: «Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, daba el taslim, las mujeres se levantaban en cuanto terminaba su taslim, y él permanecía en su sitio un poco antes de levantarse». Dijo: Entendemos —y Dios sabe más— que eso era para que las mujeres se marcharan antes de que los hombres las alcanzaran."
+      },
+      {
+        "heading": "La elevación del imam o del seguidor",
+        "text": "Es reprobable que el imam se sitúe más alto que los seguidores. De Abu Mas‘ud al-Ansari, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió que el imam se ponga de pie sobre algo mientras la gente está detrás», es decir, más abajo que él. Lo relató ad-Daraqutni y el Hafiz guardó silencio sobre ello en at-Talkhis.\nY de Hammam ibn al-Harit: que Hudhayfa dirigió a la gente en al-Mada’in (2) sobre un banco/estrado elevado; Abu Mas‘ud lo tomó de la camisa y tiró de él (3); cuando terminó su oración le dijo: «¿No sabías que ellos prohibían eso?». Dijo: Sí, lo recordé cuando me tiraste. Lo relataron Abu Dawud, ash-Shafi‘i y al-Bayhaqi, y lo declararon sahih al-Hakim, Ibn Juzayma e Ibn Hibban.\nPero si el imam tiene un propósito en elevarse sobre el seguidor, entonces no hay reprobación. De Sahl ibn Sa‘d as-Sa‘idi, que dijo: «Vi al Profeta, la paz y las bendiciones de Dios sean con él, sentarse en el minbar el primer día en que fue colocado; dijo el takbir estando sobre él, luego se inclinó, después descendió retrocediendo (4) y se postró al pie del minbar, luego volvió; y cuando terminó se dirigió a la gente y dijo: “¡Gente! Hice esto solo para que me siguierais y aprendierais mi oración”». Lo relataron Ahmad, al-Bujari y Muslim.\nEn cuanto a que el seguidor esté más alto que el imam, es lícito, por lo que relataron Sa‘id ibn Mansur, ash-Shafi‘i y al-Bayhaqi, y lo mencionó al-Bujari como transmisión sin cadena (ta‘liq) de Abu Hurayra: que oró sobre el techo de la mezquita con la oración del imam. Y de Anas: que hacía la oración del viernes en la casa de Abu Nafi‘, a la derecha de la mezquita, en una habitación alta a la altura de un hombre, que tenía una puerta que daba a una mezquita de Basora; Anas hacía allí la congregación y seguía al imam, y los compañeros callaron sobre ello. Lo relató Sa‘id ibn Mansur en su Sunan.\nDijo ash-Shawkani: En cuanto a la elevación del seguidor, si es excesiva, de modo que esté a más de trescientos codos de forma que el seguidor no pueda conocer los actos del imam, está prohibida por consenso, sin diferencia entre la mezquita y otro lugar; y si es menos que esa medida, la regla es la licitud hasta que haya prueba de la prohibición, y respalda esta regla el acto de Abu Hurayra mencionado, que no se le reprobó."
+      },
+      {
+        "heading": "Seguir al imam con algo que se interpone entre ambos",
+        "text": "Es lícito que el seguidor siga al imam aunque haya algo entre ambos, si conoce sus movimientos por la vista o el oído (5). Dijo al-Bujari: Dijo al-Hasan: «No hay inconveniente en que ores y entre tú y él haya un río». Y dijo Abu Miylaz: Sigue al imam aunque haya entre ambos un camino o una pared si oye el takbir de ihram. Fin [de la cita].\nY ya se mencionó el hadiz de la oración del Profeta, la paz y las bendiciones de Dios sean con él, mientras la gente lo seguía desde detrás del aposento, orando con su oración."
+      },
+      {
+        "heading": "Regla de seguir a quien omitió una obligación",
+        "text": "Es válida la dirección de quien descuidó una condición o un pilar, si el seguidor completó [su oración] y no sabía lo que el imam omitió, por el hadiz de Abu Hurayra de que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Os dirigirán en la oración; si aciertan, es para vosotros y para ellos; y si yerran, es para vosotros y contra ellos». Lo relataron Ahmad y al-Bujari.\nY de Sahl, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «El imam es garante: si obra bien, es para él y para ellos; y si obra mal, es contra él», es decir, y no contra ellos. Lo relató Ibn Maya.\nY es auténtico de ‘Umar que dirigió a la gente estando en estado de impureza mayor sin saberlo; él repitió y ellos no repitieron."
+      },
+      {
+        "heading": "La sustitución del imam (istijlaf)",
+        "text": "Si al imam, estando en la oración, le sobreviene una excusa, como recordar que está sin ablución o que se le adelantó la impureza, puede designar a otro que complete la oración con los seguidores.\nDe ‘Amr ibn Maymun, que dijo: Yo estaba de pie, sin que hubiera entre ‘Umar y yo —la mañana en que fue herido— sino ‘Abd Allah ibn ‘Abbas; apenas dijo el takbir lo oí decir: «Me ha matado —o: me ha devorado— el perro», cuando lo apuñaló; y ‘Umar tomó a ‘Abd ar-Rahman ibn ‘Awf y lo adelantó, y oró con ellos una oración ligera. Lo relató al-Bujari.\nY de Abu Razin, que dijo: ‘Ali oró un día y le sangró la nariz; tomó de la mano a un hombre, lo adelantó y luego se retiró. Lo relató Sa‘id ibn Mansur.\nY dijo Ahmad: Si [el imam] designa sustituto, ‘Umar y ‘Ali lo designaron; y si oran cada uno por su cuenta, a Mu‘awiya lo apuñalaron y la gente oró cada uno por su cuenta desde donde lo apuñalaron, y completaron su oración."
+      },
+      {
+        "heading": "Quien dirige a un pueblo que lo aborrece",
+        "text": "Vinieron hadices que prohíben que un hombre dirija a una congregación que le es aversa; y lo que cuenta es la aversión religiosa, que tiene una causa legal. De Ibn ‘Abbas, de parte del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que dijo: «Tres cuya oración no se eleva ni un palmo por encima de sus cabezas: un hombre que dirige a un pueblo que lo aborrece, una mujer que pasa la noche con su marido enojado con ella, y dos hermanos que se han apartado». Lo relató Ibn Maya; dijo al-‘Iraqi: su cadena es buena.\nY de ‘Abd Allah ibn ‘Amr: que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decía: «Tres de los que Dios no acepta oración: quien se pone al frente de un pueblo que lo aborrece; un hombre que viene a la oración de espaldas (6); y un hombre que esclaviza a su liberto (7)». Lo relataron Abu Dawud e Ibn Maya.\nDijo at-Tirmidhi: Una gente reprobó que un hombre dirija a un pueblo que lo aborrece; pero si el imam no es opresor, el pecado recae sobre quien lo aborrece.\n(1) Y tras el magrib y el subh no se marcha hasta decir diez veces «No hay más dios que Dios, único, sin asociado; Suyo es el dominio y Suya la alabanza; da la vida y da la muerte, y Él tiene poder sobre toda cosa», porque la virtud que se deriva de ello está condicionada a decirlo antes de plegar las piernas.\n(2) Al-Mada’in: ciudad que estaba en Irak. «Dukkan»: lugar elevado.\n(3) «Yabadhahu»: lo tomó con fuerza.\n(4) Al-qahqara: caminar hacia atrás.\n(5) Los sabios dictaminaron que no es válida [la oración] detrás de la radio.\n(6) Ad-dibar: que venga a ella después de que la haya perdido.\n(7) Es decir, que tome por esclavo a su esclavo liberado."
+      }
+    ]
+  }
+}
+      ]
     }
   ]
 };
