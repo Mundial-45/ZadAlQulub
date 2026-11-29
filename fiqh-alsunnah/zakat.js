@@ -789,6 +789,156 @@ window.FiqhBooks.zakat = {
               }
             ]
           }
+        },
+        {
+          "id": "asal-khilaf",
+          "title": {
+            "ar": "زكاة العسل",
+            "es": "El zakat de la miel"
+          },
+          "summary": {
+            "ar": "اختلاف العلماء في وجوب الزكاة في العسل ونصابه.",
+            "es": "La discrepancia de los sabios sobre la obligatoriedad del zakat en la miel y su nisab."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "العسل: اختلاف العلماء",
+                "text": "وقال الشافعي: واختياري ألا يؤخذ منه، لأن السنن والآثار ثابتة فيما يؤخذ منه، وليست ثابتة فيه، فكان عفوا.\nوقال ابن المنذر: ليس في وجوب الصدقة في العسل خبر يثبت، ولا إجماع، فلا زكاة فيه، وهو قول الجمهور.\nوذهب الحنفية، وأحمد: إلى أن في العسل زكاة، لأنه وإن لم يصح في إيجابه حديث، إلا أنه جاء فيه آثار يقوي بعضها بعضا، ولأنه يتولد من نور الشجر، والزهر، ويكال ويدخر، فوجبت فيه الزكاة، كالحب والتمر، ولأن الكلفة فيه دون الكلفة في الزروع والثمار.\nواشترط أبو حنيفة في إيجاب الزكاة في العسل، أن يكون في أرض عشرية ولم يشترط نصابا له، فيؤخذ العشر من قليله وكثيره.\nوعكس الإمام أحمد، فاشترط أن يبلغ نصابا، وهو عشرة أفراق، والفرق ستة عشر رطلا عراقيا (١) .\nوسوى بين وجوده في الأرض الخراجية، أو العشرية.\nوقال أبو يوسف: نصابه عشرة أرطال.\nوقال محمد: بل هو خمسة أفراق.\nوالفرق، ستة وثلاثون رطلا.\nوهذا ظاهر كلام أحمد.\n(١) الرطل العراقي ١٣٠ درهما."
+              }
+            ],
+            "es": [
+              {
+                "heading": "La miel: la discrepancia de los sabios",
+                "text": "Dijo ash-Shafi‘i: «Mi preferencia es que no se tome de ella, porque las sunan y los atar son firmes en lo que se toma, y no son firmes en esto; por tanto es algo perdonado».\nDijo Ibn al-Mundhir: «No hay en la obligatoriedad de la sadaqa sobre la miel ningún informe que sea firme ni consenso; por tanto no hay zakat en ella», y es la opinión de la mayoría.\nLos hanafíes y Ahmad sostuvieron que en la miel hay zakat, porque, aunque no sea auténtico ningún hadiz que la haga obligatoria, han llegado sobre ella atar que se refuerzan unos a otros; porque se engendra de la flor del árbol y de las flores, se mide y se almacena, de modo que es obligatorio el zakat en ella como en el grano y el dátil; y porque su esfuerzo es menor que el de los cultivos y frutos.\nAbu Hanifa condicionó la obligatoriedad del zakat en la miel a que esté en tierra de diezmo y no le fijó nisab, de modo que se toma el diezmo de lo poco y de lo mucho.\nEl imam Ahmad hizo lo contrario: exigió que alcance un nisab, que es de diez afraq, siendo el faraq dieciséis libras iraquíes (1), y igualó que se halle en tierra de jaraŷ o de diezmo.\nDijo Abu Yusuf: su nisab son diez libras. Dijo Muhammad: más bien son cinco afraq, y el faraq son treinta y seis libras. Y esto es lo manifiesto de las palabras de Ahmad.\n(1) La libra iraquí son 130 dirhams."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anam-section",
+      "title": {
+        "ar": "زكاة الحيوان",
+        "es": "El zakat del ganado"
+      },
+      "topics": [
+        {
+          "id": "hayawan-shurut",
+          "title": {
+            "ar": "زكاة الحيوان: شروطها",
+            "es": "El zakat del ganado: sus condiciones"
+          },
+          "summary": {
+            "ar": "وجوب الزكاة في الإبل والبقر والغنم، وشرط النصاب والحول والسوم، وخلاف مالك والليث.",
+            "es": "La obligatoriedad del zakat en camellos, vacas y ovejas; condiciones de nisab, año y pastoreo libre; y la discrepancia de Malik y al-Layth."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "زكاة الحيوان",
+                "text": "[زكاة الحيوان]\nجاءت الأحاديث الصحيحة، مصرحة بإيجاب الزكاة في الإبل، والبقر، والغنم، وأجمعت الامة على العمل.\nويشترط لإيجاب الزكاة فيها: (١) أن تبلغ نصابا (٢) وأن يحول عليها الحول (٣) وأن تكون سائمة، أي راعية من الكلا المباح أكثر العام (٢) .\nوالجمهور على اعتبار هذا الشرط، ولم يخالف فيه غير مالك، والليث فإنهما أوجبا الزكاة في المواشي مطلقا: سواء أكانت سائمة، أو معلوفة، عاملة (١) أو غير عاملة.\nلكن الأحاديث جاءت مصرحة بالتقييد بالسائمة، وهو يفيد بمفهومه: أن المعلوفة لا زكاة فيها، لأنه لا بد للكلام عن فائدة، صونا له عن اللغو.\nقال ابن عبد البر: لا أعلم أحدا قال بقول مالك، والليث، من فقهاء الأمصار.\n(٢) هذا رأيي أبي حنيفة وأحمد. وعند الشافعي: إن علفت قدرا تعيش بدونه وجبت فيها الزكاة وإلا فلا، وهي تصبر على العلف يومين لا أكثر.\n(١) (عاملة) أي معدة للحمل وغيره."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El zakat del ganado",
+                "text": "Han llegado hadices auténticos que declaran explícitamente la obligatoriedad del zakat en los camellos, las vacas y las ovejas, y la comunidad coincidió en actuar así.\nPara que el zakat sea obligatorio en ellos se exige: (1) que alcancen el nisab; (2) que transcurra sobre ellos el año; (3) que sean sa’ima, es decir, que pasten del pasto lícito la mayor parte del año (1).\nLa mayoría sostiene esta condición, y solo discreparon Malik y al-Layth, que hicieron obligatorio el zakat en el ganado de modo absoluto: sea sa’ima o alimentado con forraje, de trabajo (2) o no.\nPero los hadices llegaron declarando explícitamente la restricción a la sa’ima, lo cual indica por su sentido contrario que en la alimentada con forraje no hay zakat, pues las palabras tienen que tener una utilidad, para preservarlas de ser vanas.\nDijo Ibn ‘Abd al-Barr: «No conozco a nadie de los juristas de las ciudades que dijera lo que dijeron Malik y al-Layth».\n(1) Es la opinión de Abu Hanifa y Ahmad. Según ash-Shafi‘i: si se la alimenta con forraje en cantidad con la que pueda vivir sin pasto, es obligatorio el zakat en ella; si no, no; y resiste el forraje dos días, no más.\n(2) ‘Amila: la destinada a la carga y similares."
+              }
+            ]
+          }
+        },
+        {
+          "id": "ibil",
+          "title": {
+            "ar": "زكاة الإبل",
+            "es": "El zakat de los camellos"
+          },
+          "summary": {
+            "ar": "فريضة الإبل من خمس إلى ما زاد، وأسنان الصدقة وبدلها، وعمل أبي بكر بكتاب الصدقة.",
+            "es": "La tabla del zakat de los camellos desde cinco, las edades de los animales y su sustitución, y la aplicación de Abu Bakr del escrito de la sadaqa."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "زكاة الإبل",
+                "text": "[زكاة الإبل]\nلا شيء في الإبل حتى تبلغ خمسا، فإذا بلغت خمسا، سائمة، وحال عليها الحول، ففيها شاة (٢) .\nفإذا بلغت عشرا، ففيها شاتان، وهكذا كلما زادت خمسا زادت شاة.\nفإذا بلغت خمسا وعشرين، ففيها بنت مخاض (وهي التي لها سنة ودخلت في الثانية) أو ابن لبون (٣) (وهو الذي له سنتان ودخل في الثالثة) .\nفإذا بلغت ستا وثلاثين ففيها ابنة لبون.\nوفي ست وأربعين حقة (وهي التي لها ثلاث سنين ودخلت في الرابعة) .\nوفي إحدى وستين جذعة (وهي التي لها أربع سنين ودخلت في الخامسة) وفي ست وسبعين بنتا لبون.\nوفي إحدى وتسعين حقتان، إلى مائة وعشرين.\nفإذا زادت، ففي كل أربعين، ابنة لبون.\nوفي كل خمسين حقة.\nفإذا تباين أسنان الإبل في فرائض الصدقات، فمن بلغت عنده صدقة الجذعة - وليست عنده جذعة، وعنده حقة - فإنها تقبل منه، ويجعل معها شاتين إن استيسرتا له، أو عشرين درهما.\nومن بلغت عنده صدقة الحقة - وليست عنده إلا جذعة - فإنها تقبل منه ويعطيه المصدق عشرين درهما، أو شاتين.\nومن بلغت عنده صدقة الحقة - وليست عنده. وعنده ابنة لبون - فإنها تقبل منه، ويجعل معها شاتين، إن استيسرتا له، أو عشرين درهما.\nومن بلغت عنده صدقة ابنة لبون - وليست عنده إلا حقة - فإنها تقبل منه، ويعطيه المصدق عشرين درهما أو شاتين.\nومن بلغت عنده صدقة ابنة لبون - وليست عنده ابنة لبون، وعنده ابنة مخاض - فإنها تقبل منه، ويجعل معها شاتين، إن استيسرتا له أو عشرين درهما.\nومن بلغت عنده صدقة ابنة مخاض - وليس عنده إلا ابن لبون ذكر - فإنه يقبل منه، وليس معه شيء.\nومن لم تكن معه إلا أربع من الإبل، فليس فيها شيء، إلا أن يشاء ربها (١) .\nهذه فريضة صدقة الإبل، التي عمل بها الصديق رضي الله عنه، بمحضر من الصحابة، ولم يخالفه أحد.\nفعن الزهري عن سالم عن أبيه قال: كان رسول الله صلى الله عليه وسلم قد كتب الصدقة، ولم يخرجها إلى عماله حتى توفي فأخرجها أبو بكر رضي الله عنه فعمل بها حتى توفي، ثم أخرجها عمر رضي الله عنه من بعده فعمل بها، قال: فلقد هلك عمر يوم هلك، وإن ذلك لمقرون بوصيته.\n(٢) (شاة) أي جذع من الضأن، وهو ما أتى عليه أكثر السنة. أو ثني من المعز، وهو ما له سنة.\n(٣) لا يؤخذ الذكور في الزكاة إذا كان في النصاب إناث غير ابن اللبون عند عدم وجود بنت المخاض، فإذا كانت الإبل كلها ذكور جاز أخذ الذكور.\n(١) قال الشوكاني: ذلك ونحوه يدل على أن الزكاة واجبة في العين ولو كانت القيمة هي الواجبة لكان ذكر ذلك عبثا، لأنها تختلف باختلاف الأزمنة والأمكنة."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El zakat de los camellos",
+                "text": "No hay nada en los camellos hasta que alcancen cinco. Cuando llegan a cinco, sa’ima y con el año cumplido, llevan una oveja (1). Al llegar a diez, dos ovejas; y así, por cada cinco más, una oveja más.\nAl llegar a veinticinco: una bint makhad (la que tiene un año y entró en el segundo) o un ibn labun (2) (el que tiene dos años y entró en el tercero).\nAl llegar a treinta y seis: una bint labun.\nEn cuarenta y seis: una hiqqa (la que tiene tres años y entró en el cuarto).\nEn sesenta y uno: una ŷadha‘a (la que tiene cuatro años y entró en el quinto). En setenta y seis: dos bint labun.\nEn noventa y uno: dos hiqqa, hasta ciento veinte.\nSi pasa de ahí: por cada cuarenta, una bint labun; y por cada cincuenta, una hiqqa.\nSi difieren las edades de los camellos en las obligaciones de sadaqa: a quien le corresponde la sadaqa de una ŷadha‘a y no tiene ŷadha‘a sino una hiqqa, se le acepta, y añade con ella dos ovejas si le resultan fáciles, o veinte dirhams. A quien le corresponde la sadaqa de una hiqqa y solo tiene una ŷadha‘a, se le acepta y el recaudador le da veinte dirhams o dos ovejas.\nA quien le corresponde la sadaqa de una hiqqa y [no tiene hiqqa] sino una bint labun, se le acepta y añade dos ovejas si le resultan fáciles, o veinte dirhams. A quien le corresponde la sadaqa de una bint labun y solo tiene una hiqqa, se le acepta y el recaudador le da veinte dirhams o dos ovejas.\nA quien le corresponde la sadaqa de una bint labun y no tiene bint labun sino una bint makhad, se le acepta y añade dos ovejas si le resultan fáciles, o veinte dirhams. A quien le corresponde la sadaqa de una bint makhad y solo tiene un ibn labun macho, se le acepta y no añade nada.\nY quien no tiene sino cuatro camellos, no hay en ellos nada, salvo que su dueño quiera (3).\nEsta es la obligación de la sadaqa de los camellos, con la que actuó as-Siddiq (que Dios esté complacido con él) en presencia de los compañeros, sin que nadie le contradijera.\nDe az-Zuhri, de Salim, de su padre: «El Mensajero de Dios (que Dios le bendiga y le dé paz) dejó escrita la sadaqa pero no la envió a sus gobernadores hasta que murió; Abu Bakr (que Dios esté complacido con él) la sacó y actuó según ella hasta su muerte; luego ‘Umar (que Dios esté complacido con él) la sacó tras él y actuó según ella». Dijo: «‘Umar murió el día que murió, y aquello estaba unido a su testamento».\n(1) Shat: un ŷadha‘ de ovino —el que ha pasado la mayor parte del año— o un thani de caprino —el que tiene un año—.\n(2) No se toman machos en el zakat si en el nisab hay hembras, salvo el ibn labun cuando no existe bint makhad; si los camellos son todos machos, es lícito tomar machos.\n(3) Dijo ash-Shawkani: esto y similares indican que el zakat es obligatorio sobre la cosa misma; si lo obligatorio fuera el valor, mencionarlo habría sido en vano, porque varía según las épocas y los lugares."
+              }
+            ]
+          }
+        },
+        {
+          "id": "baqar-ghanam",
+          "title": {
+            "ar": "زكاة البقر والغنم",
+            "es": "El zakat de las vacas y las ovejas"
+          },
+          "summary": {
+            "ar": "نصاب البقر والتبيع والمسنة، ونصاب الغنم وما يجوز إخراجه من الذكور.",
+            "es": "El nisab de las vacas, el tabi‘ y la musinna, el de las ovejas y cuándo se pueden dar machos."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "زكاة البقر",
+                "text": "زكاة البقر (٢) :\nوأما البقر فلا شيء فيها، حتى تبلغ ثلاثين سائمة، فإذا بلغت ثلاثين سائمة، وحال عليها الحول ففيها تبيع، أو تبيعة (وهو ما له سنة) ولا شيء فيها غير ذلك حتى تبلغ أربعين، فإذا بلغت أربعين ففيها مسنة (٣) (وهي ما لها سنتان) ولا شيء فيها حتى تبلغ ستين، فإذا بلغت ستين، ففيها تبيعان.\nوقال غيرهم: يلزم في الأربعين مسنة أنثى، فقط إلا إذا كانت كلها ذكورا فإنه يجوز الآخراج منها اتفاقا.\nوفي السبعين مسنة، وتبيع، وفي الثمانين، مسنتان، وفي التسعين، ثلاثة أتباع.\nوفي المائة، مسنة، وتبيعان، وفي العشرة والمائة، مسنتان، وتبيع.\nوفي العشرين والمائة، ثلاث مسنات، أو أربعة أتباع وهكذا ما زاد ففي كل ثلاثين، تبيع، وفي كل أربعين مسنة.\n(٢) يشمل الجاموس.\n(٣) مذهب الأحناف أنه يجوز إخراج المسنة والمسن."
+              },
+              {
+                "heading": "زكاة الغنم",
+                "text": "زكاة الغنم (١) :\nلا زكاة في الغنم حتى تبلغ أربعين، فإذا بلغت أربعين سائمة وحال عليها الحول، ففيها شاة، إلى مائة وعشرين، فإذا بلغت مائة وإحدى وعشرين\nففيها شاتان، إلى مائتين، فإذا بلغت مائتين وواحدة، ففيها ثلاث شياه، إلى ثلاثمائة، فإذا زادت على ثلاثمائة، ففي كل مائة شاة.\nويؤخذ الجذع من الضأن، والثني من المعز.\nهذا ويجوز إخراج الذكور في الزكاة اتفاقا، إذا كان نصاب الغنم كله ذكورا.\nفإن كان إناثا، أو ذكورا وإناثا، جاز إخراج الذكور عند الأحناف وتعينت الأنثى عند غيرهم.\n(١) يشمل الضأن والمعز، وهما جنس واحد، يضم أحدهما إلى الآخر بالإجماع، كما قال ابن المنذر."
+              }
+            ],
+            "es": [
+              {
+                "heading": "El zakat de las vacas",
+                "text": "En cuanto a las vacas (1), no hay nada en ellas hasta que alcancen treinta sa’ima. Al llegar a treinta sa’ima y cumplir el año, llevan un tabi‘ o una tabi‘a (el de un año); y no hay en ellas nada más hasta cuarenta. Al llegar a cuarenta, una musinna (2) (la de dos años); y nada hasta sesenta. Al llegar a sesenta, dos tabi‘.\nOtros dijeron: en cuarenta es obligatoria una musinna hembra solamente, salvo que todas sean machos, caso en que es lícito sacar de ellos por consenso.\nEn setenta, una musinna y un tabi‘; en ochenta, dos musinna; en noventa, tres tabi‘. En cien, una musinna y dos tabi‘; en ciento diez, dos musinna y un tabi‘; en ciento veinte, tres musinna o cuatro tabi‘; y así, lo que exceda: por cada treinta, un tabi‘, y por cada cuarenta, una musinna.\n(1) Incluye el búfalo.\n(2) Según los hanafíes, es lícito dar la musinna o el musinn."
+              },
+              {
+                "heading": "El zakat de las ovejas",
+                "text": "No hay zakat en las ovejas (1) hasta que alcancen cuarenta. Al llegar a cuarenta sa’ima y cumplir el año, una oveja, hasta ciento veinte; al llegar a ciento veintiuna, dos ovejas, hasta doscientas; al llegar a doscientas una, tres ovejas, hasta trescientas; y si pasan de trescientas, por cada cien, una oveja.\nSe toma el ŷadha‘ del ovino y el thani del caprino.\nEs lícito dar machos en el zakat por consenso si el nisab de ovejas son todo machos; y si son hembras, o machos y hembras, es lícito dar machos según los hanafíes, y para los demás está determinada la hembra.\n(1) Incluye ovino y caprino, que son un solo género y se unen el uno al otro por consenso, como dijo Ibn al-Mundhir."
+              }
+            ]
+          }
+        },
+        {
+          "id": "awqas-la-yukhadh",
+          "title": {
+            "ar": "الأوقاص وما لا يؤخذ في الزكاة",
+            "es": "Los awqas y lo que no se toma en el zakat"
+          },
+          "summary": {
+            "ar": "ما بين الفريضتين عفو، ومراعاة حق الغني والفقير، وما لا يجوز أخذه.",
+            "es": "Lo que hay entre dos obligaciones queda exento; consideración de los derechos del rico y del pobre; lo que no se debe tomar."
+          },
+          "content": {
+            "ar": [
+              {
+                "heading": "الأوقاص",
+                "text": "[حكم الأوقاص]\nالأوقاص: جمع وقص، وهي ما بين الفريضتين، وهو باتفاق العلماء عفو لا زكاة فيه.\nفقد ثبت من كلام النبي صلى الله عليه وسلم في صدقة الإبل: (فإذا بلغت خمسا وعشرين، ففيها بنت مخاض أنثى، فإذا بلغت ستا وثلاثين، إلى خمس وأربعين، ففيها بنت لبون أنثى) .\nوفي صدقة البقر يقول: (فإذا بلغت ثلاثين ففيها عجل تابع، جذع أو جذعة، حتى تبلغ أربعين، فإذا بلغت أربعين، ففيها بقرة مسنة) .\nوفي صدقة الغنم يقول: (وفي سائمة الغنم، إذا كانت أربعين، ففيها شاة، إلى عشرين ومائة) .\nفما بين الخمس والعشرين، وبين الست والثلاثين من الإبل وقص، لا شيء فيها.\nوما بين الثلاثين، وبين الأربعين من البقر وقص كذلك.\nوهكذا في الغنم."
+              },
+              {
+                "heading": "ما لا يؤخذ في الزكاة",
+                "text": "[ما لا يؤخذ في الزكاة]\nيجب مراعاة حق أرباب الأموال عند أخذ الزكاة من أموالهم، فلا يؤخذ من كرائمها وخيارها، إلا إذا سمحت أنفسهم بذلك.\nكما يجب مراعاة حق الفقير.\nفلا يجوز أخذ الحيوان المعيب، عيبا يعتبر نقصا عند ذي الخبرة بالحيوان، إلا إذا كانت كلها معيبة وإنما تخرج الزكاة من وسط المال.\n١ - ففي كتاب أبي بكر: (ولا تؤخذ في الصدقة هرمة (١) ، ولا ذات عوار (٢) ، ولا تيس) .\nوعن سفيان بن عبد الله الثقفي: (أن عمر رضي الله عنه نهى المصدق أن يأخذ الأكولة (٣) ، والربى (٤) ، والماخض (٥) وفحل الغنم (٦)) .\n٣ - عن عبد الله بن معاوية الغاضري: أن النبي صلى الله عليه وسلم قال: (ثلاث من فعلهن فقد طعم طعم الإيمان: من عبد الله وحده، وأن لا إله إلا هو، وأعطى زكاة ماله، طيبة بها نفسه. رافدة عليه (٧) كل عام، ولا يعطى الهرمة، ولا الدرنة (٨) ولا المريضة، ولا الشرط (٩) ولا اللئيمة (١٠) ، ولكن من وسط أموالكم، فإن الله لم يسألكم خيره، ولم يأمركم بشره) رواه أبو داود، والطبراني، بسند جيد.\n(١) (هرمة) أي التي سقطت أسنانها.\n(٢) (ذات عوار) أي العوراء.\n(٣) (الأكولة) أي العاقر من الشاة.\n(٤) (الربى) أي الشاة تربى في البيت للبنها.\n(٥) (الماخض) أي التي حان ولادها.\n(٦) فحل الغنم) أي التيس المعد للنزو.\n(٧) من الرفد، وهو الإعانة، أي معينة له على أداء الزكاة.\n(٨) (الدرنة) أي الجرباء.\n(٩) (الشرط) أي صغار المال وشراره.\n(١٠) (اللئيمة) أي البخيلة باللبن."
+              }
+            ],
+            "es": [
+              {
+                "heading": "Los awqas",
+                "text": "Awqas es el plural de waqs: lo que hay entre dos obligaciones; por acuerdo de los sabios es perdonado y no lleva zakat.\nPues consta en palabras del Profeta (que Dios le bendiga y le dé paz) sobre la sadaqa de los camellos: «Cuando alcancen veinticinco, llevan una bint makhad hembra; y cuando alcancen treinta y seis, hasta cuarenta y cinco, llevan una bint labun hembra».\nY sobre la sadaqa de las vacas dice: «Cuando alcancen treinta, llevan un ternero tabi‘, ŷadha‘ o ŷadha‘a, hasta que alcancen cuarenta; y cuando alcancen cuarenta, llevan una vaca musinna».\nY sobre la sadaqa de las ovejas dice: «Y en las ovejas sa’ima, cuando son cuarenta, una oveja, hasta ciento veinte».\nAsí, entre veinticinco y treinta y seis camellos hay un waqs, en el que no hay nada; entre treinta y cuarenta vacas hay igualmente un waqs; y lo mismo en las ovejas."
+              },
+              {
+                "heading": "Lo que no se toma en el zakat",
+                "text": "Hay que respetar el derecho de los dueños de los bienes al tomar el zakat de sus bienes: no se toma lo más selecto y lo mejor, salvo que ellos lo den de buen grado. Y hay que respetar también el derecho del pobre: no es lícito tomar el animal con un defecto que los entendidos consideren merma, salvo que todos estén defectuosos; el zakat se saca de lo intermedio del bien.\n1 - En el escrito de Abu Bakr: «No se toma en la sadaqa una vieja (1), ni una con defecto [tuerta] (2), ni un macho cabrío».\nY de Sufyan ibn ‘Abd Allah ath-Thaqafi: que ‘Umar (que Dios esté complacido con él) prohibió al recaudador tomar la akula (3), la rubba (4), la makhid (5) y el semental del rebaño (6).\n3 - De ‘Abd Allah ibn Mu‘awiya al-Ghadiri: que el Profeta (que Dios le bendiga y le dé paz) dijo: «Tres cosas, quien las hace ha probado el sabor de la fe: quien adora a Dios solo, y que no hay dios sino Él, y entrega el zakat de sus bienes de buen grado, ayudándole [a pagarlo] (7) cada año, y no da la vieja, ni la sarnosa (8), ni la enferma, ni la ruin (9), ni la tacaña (10), sino de lo intermedio de sus bienes, pues Dios no os pide lo mejor de ellos ni os ordena lo peor». Lo transmitieron Abu Dawud y at-Tabarani, con cadena buena.\n(1) Hirma: la que perdió los dientes.\n(2) Dhat ‘awar: la tuerta.\n(3) Al-akula: la oveja estéril [destinada a engorde].\n(4) Ar-rubba: la oveja criada en casa por su leche.\n(5) Al-makhid: la que está a punto de parir.\n(6) Fahl al-ganam: el macho cabrío destinado a la monta.\n(7) De rifd, que es la ayuda: es decir, que le ayuda a cumplir el zakat.\n(8) Ad-darina: la sarnosa.\n(9) Ash-sharat: los animales pequeños y los peores del ganado.\n(10) Al-la’ima: la tacaña con la leche."
+              }
+            ]
+          }
         }
       ]
     },
