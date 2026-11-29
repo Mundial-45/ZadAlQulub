@@ -870,6 +870,169 @@ window.FiqhBooks.janaiz = {
        }
       ]
      }
+    },
+    {
+     "id": "janaza-hukm",
+     "title": {
+      "ar": "الصلاة على الميت: حكمها وفضلها وشروطها",
+      "es": "La oración fúnebre: su norma, su mérito y sus condiciones"
+     },
+     "summary": {
+      "ar": "الصلاة على الجنازة فرض كفاية، وفضلها (القيراط)، وشروطها وما تختلف فيه عن سائر الصلوات.",
+      "es": "La oración por el difunto es obligación colectiva; su mérito (el qirat), sus condiciones y en qué se distingue de las demás oraciones."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "حكم الصلاة على الميت",
+        "text": "حكمها: من المتفق عليه بين أئمة الفقه، أن الصلاة على الميت، فرض كفاية، لامر رسول الله صلى الله عليه وسلم بها، ولمحافظة المسلمين عليها.\nروى البخاري ومسلم عن أبي هريرة: أن النبي صلى الله عليه وسلم كان يؤتى بالرجل المتوفى عليه الدين فيسأل هل ترك لدينه فضلا؟ فإن حدث أنه ترك وفاء صلى، وإلا، قال للمسلمين: \" صلوا على صاحبكم \"."
+       },
+       {
+        "heading": "فضل الصلاة على الجنازة",
+        "text": "فضلها: ١ - روى الجماعة عن أبي هريرة: أن النبي صلى الله عليه وسلم قال: \" من تبع جنازة وصلى عليها، فله قيراط [القيراط ١٦ / ١ من الدرهم. وقيل في معناه: إن العمل يتجسم على قدر جرم الجبل المذكور تثقيلا للميزان.] .\nومن تبعها حتى يفرغ منها فله قيراطان، أصغرهما مثل أحد \" أو [أو: للشك.] \" أحدهما مثل أحد \".\n٢ - وروى مسلم عن خباب رضي الله عنه، قال: يا عبد الله بن عمر، ألا تسمع ما يقول أبو هريرة؟ إنه سمع رسول الله صلى الله عليه وسلم يقول: \" من خرج مع جنازة من بيتها وصلى عليها ثم تبعها حتى تدفن كان له قيراطان من أجر، كل قيراط مثل أحد. ومن صلى عليها ثم رجع [في هذا دليل على أنه لا استئذان عند الانصراف من صاحب الجنازة.] كان له مثل أحد. \" فأرسل ابن عمر رضي الله عنهما خبابا إلى عائشة يسألها عن قول أبي هريرة ثم يرجع إليه فيخبره ما قالت، فقال: قالت عائشة: صدق أبو هريرة فقال ابن عمر رضي الله عنهما: لقد فرطنا في قراريط كثيرة."
+       },
+       {
+        "heading": "شروط الصلاة على الجنازة",
+        "text": "شروطها: صلاة الجنازة يتناولها لفظ الصلاة، فيشترط فيها الشروط التي تفر ض في سائر الصلوات المكتوبة من الطهارة الحقيقية والطهارة من الحدث الاكبر والاصغر واستقبال القبلة وستر العورة.\nروى مالك عن نافع: أن عبد الله بن عمر رضي الله عنهما كان يقول: لا يصلي الرجل على الجنازة إلا وهو طاهر.\nوتختلف عن سائر الصلوات المفروضة، في أنه لا يشترط فيها الوقت، بل تؤدى في جميع الاوقات متى حضرت، ولو في أوقات النهي [يراجع \" فقه السنة \" بصدد \" أوقات النهي \".] . عند الاحناف والشافعية. وكره أحمد وابن المبارك وإسحاق الصلاة على الجنازة وقت الطلوع والاستواء والغروب، إلا إن خيف عليها التغير."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Norma de la oración por el difunto",
+        "text": "(1) Su norma: está acordado entre los imames del fiqh que la oración por el difunto es una obligación colectiva (fard kifaya), porque el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, la ordenó y por la constancia de los musulmanes en ella.\nAl-Bujari y Muslim relataron de Abu Hurayra: que al Profeta, la paz y las bendiciones de Dios sean con él, se le traía el hombre fallecido que tenía una deuda y preguntaba si había dejado algo con que pagarla; si se le decía que había dejado con qué saldarla, rezaba por él, y si no, decía a los musulmanes: «Rezad por vuestro compañero»."
+       },
+       {
+        "heading": "Mérito de la oración fúnebre",
+        "text": "(2) Su mérito: 1. El grupo relató de Abu Hurayra: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien sigue un cortejo fúnebre y reza por él, tendrá un qirat [el qirat es 1/16 de dirham; y se dijo sobre su sentido: que la obra se corporiza según el tamaño de la montaña mencionada, para dar peso a la balanza].\nY quien lo sigue hasta terminar con él, tendrá dos qirat, el menor de los cuales es como Uhud» o [o: por duda] «uno de ellos es como Uhud».\n2. Y Muslim relató de Jabbab, que Dios esté complacido con él, que dijo: «¡‘Abd Allah ibn ‘Umar! ¿No oyes lo que dice Abu Hurayra? Él oyó al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: “Quien sale con un cortejo fúnebre desde su casa, reza por él y luego lo sigue hasta que se lo entierra, tendrá dos qirat de recompensa, cada qirat como Uhud. Y quien reza por él y luego regresa [en esto hay prueba de que no se pide permiso a la familia del difunto al marcharse], tendrá [un qirat] como Uhud”». Entonces Ibn ‘Umar, que Dios esté complacido con ambos, envió a Jabbab a ‘A’isha para que le preguntara por lo que dijo Abu Hurayra y luego volviera a informarle de lo que ella dijera. Dijo: «‘A’isha dijo: Abu Hurayra dice la verdad». Y dijo Ibn ‘Umar: «Hemos desperdiciado muchos qirat»."
+       },
+       {
+        "heading": "Condiciones de la oración fúnebre",
+        "text": "(3) Sus condiciones: a la oración fúnebre le alcanza el término «oración», por lo que se le exigen las condiciones que se imponen a las demás oraciones prescritas: la pureza real, la pureza de la impureza mayor y menor, orientarse a la qibla y cubrir la ‘awra.\nMalik relató de Nafi‘: que ‘Abd Allah ibn ‘Umar, que Dios esté complacido con ambos, decía: «El hombre no reza por el difunto sino estando puro».\nY se diferencia de las demás oraciones prescritas en que no se le exige tiempo [determinado]: se realiza en todo momento cuando se presenta, incluso en los tiempos de prohibición [véase «Fiqh as-Sunna» sobre «los tiempos de prohibición»], según los hanafíes y los shafi‘íes. Y Ahmad, Ibn al-Mubarak e Ishaq desaprobaron la oración fúnebre al salir el sol, al mediodía y al ponerse, salvo que se tema que el cuerpo cambie."
+       }
+      ]
+     }
+    },
+    {
+     "id": "janaza-arkan",
+     "title": {
+      "ar": "أركان صلاة الجنازة",
+      "es": "Los pilares de la oración fúnebre"
+     },
+     "summary": {
+      "ar": "النية، القيام، التكبيرات الأربع ورفع اليدين، الفاتحة والصلاة على النبي، الدعاء وأدعيته المأثورة، الدعاء بعد الرابعة، والسلام.",
+      "es": "La intención, estar en pie, los cuatro takbir y el levantar las manos, la Fatiha y la bendición al Profeta, la súplica y sus fórmulas transmitidas, la súplica tras el cuarto takbir y el saludo final."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "النية والقيام",
+        "text": "(٤) أركانها: صلاة الجنازة لها أركان تتركب منها حقيقتها ولو ترك منها ركن بطلت ووقعت غير معتد بها شرعا، نذكرها فيما يلي:\n١ - النية لقول الله تعالى: ﴿وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ﴾ [البينة: 5] وقول رسول الله صلى الله عليه وسلم: \" إنما الاعمال بالنيات، وإنما لكل امرئ ما نوى \".\nوتقدم حقيقة النية وأن محلها القلب وأن التلفظ بها غير مشروع.\n٢ - القيام للقادر عليه: وهو ركن عند جمهور العلماء، فلا تصح الصلاة على الميت لمن صلى عليه راكبا أو قاعدا من غير عذر.\nقال في المغني: لا يجوز أن يصلي على الجنائز وهو راكب لانه يفوت القيام الواجب، وهذا قول أبي حنيفة والشافعي وأبي ثور: ولا أعلم فيه خلافا، ويستحب أن يقبض بيمينه على شماله أثناء القيام كما يفعل في الصلاة، وقيل: لا. والاول أولى."
+       },
+       {
+        "heading": "التكبيرات الأربع ورفع اليدين",
+        "text": "٣ - التكبيرات الاربع.\nلما رواه البخاري ومسلم عن جابر: أن النبي صلى الله عليه وسلم صلى على النجاشي فكبر أربعا.\nقال الترمذي: والعمل على هذا عند أكثر أهل العلم من أصحاب النبي صلى الله عليه وسلم وغيرهم يرون التكبير على الجنازة أربع تكبيرات، وهو قول سفيان ومالك وابن المبارك والشافعي وأحمد وإسحاق.\nرفع اليدين عند التكبير:\nوالسنة عدم رفع اليدين في صلاة الجنازة، إلا في أول تكبيرة فقط، لانه\nلم يأت عن النبي صلى الله عليه وسلم أنه رفع في شئ من تكبيرات الجنازة إلا في أول تكبيرة فقط.\nقال الشوكاني: بعد ذكر الخلاف ومناقشة أدلة كل: والحاصل أنه لم يثبت في غير التكبيرة الاولى شئ يصلح للاحتجاج به عن النبي صلى الله عليه وسلم. وأفعال الصحابة وأقوالهم لاحجة فيها، فينبغي أن يقتصر على الرفع عند تكبيرة الاحرام لانه لم يشرع في غيرها، إلا عند الانتقال من ركن إلى ركن كما في سائر الصلوات، ولا انتقال في صلاة الجنازة."
+       },
+       {
+        "heading": "الفاتحة والصلاة على النبي",
+        "text": "٤ و ٥ - قراءة الفاتحة سرا والصلاة والسلام على الرسول [مذهب أبي حنيفة ومالك أنها لها ركنين وسيأتي كلام الترمذي في ذلك.] ، لما رواه الشافعي في مسنده عن أبي أمامة بن سهل أنه أخبره رجل من أصحاب النبي صلى الله عليه وسلم أن السنة في الصلاة على الجنازة أن يكبر الامام، ثم يقرأ بفاتحة الكتاب بعد التكبيرة الاولى سرا في نفسه، ثم يصلي على النبي صلى الله عليه وسلم، ويخلص الدعاء في الجنازة في التكبيرات، ولا يقرأ في شئ منهن، ثم يسلم سرا في نفسه [رأي الجمهور أن القراءة والصلاة على النبي والدعاء والسلام يسن الاسرار بها إلا بالنسبة للامام فانه يسن له الجهر بالتكبير والتسليم للاعلام.] .\nقال في الفتح: وإسناده صحيح.\nوروى البخاري عن طلحة بن عبد الله قال: صليت مع ابن عباس على جنازة فقرأ بفاتحة الكتاب، فقال: إنها من السنة.\nورواه الترمذي وقال: والعمل على هذا عند بعض أهل العلم من الصحابة وغيرهم يختارون أن يقرأ بفاتحة الكتاب بعد التكبيرة الاولى.\nوهو قول الشافعي وأحمد وإسحق.\nوقال بعضهم: لايقرأ في الصلاة على الجنازة، إنما هو الثناء على الله تعالى، والصلاة على نبيه صلى الله عليه وسلم، والدعاء للميت، وهو قول الثوري وغيره من أهل الكوفة.\nومن حجج القائلين بفرضية القراءة: أن الرسول صلى الله عليه وسلم سماها صلاة بقوله: \" صلوا على صاحبكم \"، وقال: \" لاصلاة لمن لايقرأ بأم القرآن \".\nصيغة الصلاة والسلام على رسول الله وموضعها:\nوتؤدى الصلاة والسلام على رسول الله بأي صيغة، ولو قال اللهم صل على محمد، لكفى.\nواتباع المأثور أفضل مثل: اللهم صل على محمد وعلى آل محمد كما صليت على إبراهيم وعلى آل إبراهيم، وبارك على محمد وعلى آل محمد كمال باركت على إبراهيم وعلى آل إبراهيم في العالمين إنك حميد مجيد.\nويؤتى بها بعد التكبيرة الثانية كما هو الظاهر، وإن لم يرد ما يدل على تعيين موضعها."
+       },
+       {
+        "heading": "الدعاء للميت",
+        "text": "٦ - الدعاء: وهو ركن باتفاق الفقهاء، لقول رسول الله صلى الله عليه وسلم: \" إذا صليتم على الميت فأخلصوا له الدعاء \".\nرواه أبو داود والبيهقي وابن حبان وصححه.\nويتحقق بأي دعاء مهما قل، والمستحب فيه أن يدعو بأية دعوة من الدعوات المأثورة الآتية: ١ - قال أبو هريرة: دعا رسول الله صلى الله عليه وسلم في الصلاة على الجنازة فقال: \" اللهم أنت ربها، وأنت خلقتها، وأنت رزقتها، وأنت هديتها للاسلام، وأنت قبضت روحها، وأنت أعلم بسرها وعلانيتها، جئنا شفعاء له، فاغفر له ذنبه \".\n٢ - وعن وائلة بن الاسقع قال: صلى بنا النبي صلى الله عليه وسلم على رجل من المسلمين فسمعته يقول: \" اللهم إن فلان بن فلان في ذمتك، وحبل [الذمة: الحفظ، والحبل: العهد.] جوارك. فقه من فتنة القبر وعذاب النار، وأنت أهل الوفاء والحق. اللهم فاغفر له وارحمه فإنك أنت الغفور الرحيم \".\nرواهما أحمد وأبو داود.\n٣ - عن عوف بن مالك قال: سمعت رسول الله صلى الله عليه وسلم - وقد صلى على جنازة - يقول: \" اللهم اغفر له وارحمه واعف عنه وعافه وأكرم نزله، ووسع مدخله، واغسله بماء وثلج وبرد، ونقه من الخطايا كما ينقى الثوب الابيض من الدنس، وأبدله دارا خيرا من داره وأهلا خيرا من أهله وزوجا خيرا من زوجه، وقه فتنة القبر وعذاب النار \".\nرواه مسلم.\n٤ - عن أبي هريرة قال: صلى رسول الله صلى الله عليه وسلم على جنازة فقال: \" اللهم اغفر لحينا وميتنا، وصغيرنا وكبيرنا وذكرنا وأنثانا وشاهدنا وغائبنا، اللهم من أحييته منا فأحيه على الاسلام، ومن توفيته منا فتوفه على الايمان، اللهم لا تحرمنا أجره، ولا تضلنا بعده \".\nرواه أحمد وأصحاب السنن.\nفإذا كان المصلى عليه طفلا استحب أن يقول المصلي: اللهم اجعله لنا سلفا وفرطا وذخرا.\nرواه البخاري والبيهقي من كلام الحسن.\nقال النووي: وإن كان صبيا أو صبية اقتصر على ما في حديث: \" اللهم اغفر لحينا وميتنا..الخ \"، وضم اليه: \" اللهم اجعله فرطا لابويه وسلفا وذخرا وعظة واعتبارا وشفيعا وثقل به موازينهما وأفرغ الصبر على قلوبهما ولا تفتنهما بعده، ولاتحرمهما أجره \".\nموضع هذه الادعية: قال الشوكاني: وأعلم أنه لم يرد تعيين موضع هذه الادعية فإذا شاء المصلي جاء بما يختار منها دفعة، إما بعد فراغه من التكبير أو بعد التكبيرة الاولى أو الثانية أو الثالثة، أو يفرقه بين كل تكبيرتين، أو يدعو بين كل تكبيرتين بواحد من هذه الادعية، ليكون مؤديا لجميع ما روي عنه صلى الله عليه وسلم.\nقال: والظاهر أنه يدعو بهذه الالفاظ الواردة في هذه الاحاديث، سواء كان الميت ذكرا، أو أنثى، ولا يحول الضمائر المذكرة إلى صيغة التأنيث، إذا كان الميت أنثى، لان مرجعها الميت، وهو يقال عن الذكر والانثى."
+       },
+       {
+        "heading": "الدعاء بعد التكبيرة الرابعة",
+        "text": "(٧) الدعاء بعد التكبيرة الرابعة: يستحب الدعاء بعد التكبيرة الرابعة، وإن كان المصلي دعا بعد التكبيرة الثالثة، لما رواه أحمد عن عبد الله بن أبي أوفى أنه ماتت له ابنة فكبر عليها أربعا، ثم قام بعد الرابعة قدر ما بين التكبيرتين يدعو.\nثم قال: كان رسول الله صلى الله عليه وسلم يصنع في الجنازة هكذا.\nوقال الشافعي: يقول بعدها: اللهم لا تحرمنا أجره، ولاتفتنا بعده.\nوقال ابن أبي هريرة: كان المتقدمون يقولون بعد الرابعة: اللهم ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار."
+       },
+       {
+        "heading": "السلام",
+        "text": "(٨) السلام: وهو متفق على فرضيته بين الفقهاء ما عدا أبا حنيفة القائل بأن التسليمتين يمينا وشمالا واجبتان وليستا ركنين، استدلوا على الفرضية بأن صلاة الجنازة صلاة، وتحليل الصلاة التسليم.\nوقال ابن مسعود: التسليم على الجنازة مثل التسليم في الصلاة.\nوأقله: السلام عليكم، أو سلام عليكم.\nوذهب أحمد إلى أن التسليمة الواحدة هي السنة، يسلمها عن يمينه، ولا بأس إن سلم تلقاء وجهه، استدلالا بفعل رسول الله صلى الله عليه وسلم وبفعل الاصحاب الذين كانون يسلمون تسليمة واحدة، ولم يعرف لهم مخالف في عصرهم.\nواستحب الشافعي تسليمتين، يبدأ بالاولى ملتفتا إلى يمينه ويختم بالاخرى ملتفتا إلى يساره، قال ابن حزم: والتسليمة الثانية ذكر وفعل خير."
+       }
+      ],
+      "es": [
+       {
+        "heading": "La intención y estar en pie",
+        "text": "(4) Sus pilares: la oración fúnebre tiene pilares de los que se compone su realidad; si se omite uno de ellos, se invalida y queda sin validez legal. Los mencionamos a continuación:\n1. La intención, por la palabra de Dios, Exaltado sea: «únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad» (98:5), y por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Las obras valen por las intenciones, y cada hombre tendrá lo que se haya propuesto».\nYa se explicó la realidad de la intención, que su lugar es el corazón y que pronunciarla no es legislado.\n2. Estar en pie para quien pueda: es un pilar según la mayoría de los sabios; no es válida la oración por el difunto de quien reza montado o sentado sin excusa.\nDijo [Ibn Qudama] en al-Mugni: No es lícito rezar por los difuntos montado, porque se pierde el estar en pie obligatorio; esta es la opinión de Abu Hanifa, ash-Shafi‘i y Abu Thawr: y no conozco en ello desacuerdo. Y se recomienda sujetar con la derecha la izquierda durante el estar en pie, como se hace en la oración; y se dijo: no. Y lo primero es lo preferible."
+       },
+       {
+        "heading": "Los cuatro takbir y levantar las manos",
+        "text": "3. Los cuatro takbir.\nPor lo que relataron al-Bujari y Muslim de Yabir: que el Profeta, la paz y las bendiciones de Dios sean con él, rezó por an-Nayashi y pronunció cuatro takbir.\nDijo at-Tirmidhi: Y se obra conforme a esto entre la mayoría de la gente de ciencia, de los Compañeros del Profeta, la paz y las bendiciones de Dios sean con él, y otros: opinan que los takbir en la oración fúnebre son cuatro; y es la opinión de Sufyan, Malik, Ibn al-Mubarak, ash-Shafi‘i, Ahmad e Ishaq.\nLevantar las manos en el takbir:\nLa Sunna es no levantar las manos en la oración fúnebre salvo en el primer takbir únicamente, porque\nno ha llegado del Profeta, la paz y las bendiciones de Dios sean con él, que las levantara en ninguno de los takbir fúnebres salvo en el primero únicamente.\nDijo ash-Shawkani, tras mencionar el desacuerdo y discutir las pruebas de cada parte: En suma, no se ha establecido del Profeta, la paz y las bendiciones de Dios sean con él, nada en otro takbir distinto del primero que sirva de argumento. Y los actos y palabras de los Compañeros no son prueba; por tanto conviene limitarse a levantar [las manos] en el takbir de apertura, pues no se legisló en otro, salvo al pasar de un pilar a otro como en las demás oraciones, y en la oración fúnebre no hay tal paso."
+       },
+       {
+        "heading": "La Fatiha y la bendición al Profeta",
+        "text": "4 y 5. Recitar la Fatiha en voz baja y las bendiciones y la paz sobre el Mensajero [en la escuela de Abu Hanifa y Malik son dos pilares y se verá más abajo lo que dijo at-Tirmidhi al respecto], por lo que relató ash-Shafi‘i en su Musnad de Abu Umama ibn Sahl, a quien informó un hombre de los Compañeros del Profeta, la paz y las bendiciones de Dios sean con él, de que la Sunna en la oración fúnebre es que el imam pronuncie el takbir, luego recite la Fatiha del Libro tras el primer takbir en voz baja para sí, luego pida bendiciones sobre el Profeta, la paz y las bendiciones de Dios sean con él, y haga súplica sincera por el difunto en los [demás] takbir, sin recitar nada en ellos, y luego salude en voz baja para sí [la opinión de la mayoría es que es Sunna decir en voz baja la recitación, la bendición al Profeta, la súplica y el saludo, salvo el imam, para quien es Sunna pronunciar en voz alta el takbir y el saludo para avisar].\nDijo [Ibn Hayar] en al-Fath: Y su cadena es sahih.\nY al-Bujari relató de Talha ibn ‘Abd Allah que dijo: Recé con Ibn ‘Abbas por un difunto y recitó la Fatiha del Libro, y dijo: «Es parte de la Sunna».\nY lo relató at-Tirmidhi y dijo: Se obra conforme a esto entre algunos de la gente de ciencia, de los Compañeros y otros, que prefieren recitar la Fatiha del Libro tras el primer takbir.\nY es la opinión de ash-Shafi‘i, Ahmad e Ishaq.\nY algunos dijeron: No se recita en la oración fúnebre; es solo la alabanza a Dios, Exaltado sea, la bendición sobre Su Profeta, la paz y las bendiciones de Dios sean con él, y la súplica por el difunto; y es la opinión de ath-Thawri y otros de la gente de Kufa.\nY entre los argumentos de quienes sostienen que la recitación es obligatoria: que el Mensajero, la paz y las bendiciones de Dios sean con él, la llamó oración al decir: «Rezad por vuestro compañero», y dijo: «No hay oración para quien no recita la Madre del Corán».\nLa fórmula de la bendición y la paz sobre el Mensajero de Dios y su lugar:\nLa bendición y la paz sobre el Mensajero de Dios se realizan con cualquier fórmula; aunque dijera «¡Oh Dios! Bendice a Muhammad», bastaría.\nY seguir lo transmitido es mejor, como: «¡Oh Dios! Bendice a Muhammad y a la familia de Muhammad como bendijiste a Ibrahim y a la familia de Ibrahim, y bendice a Muhammad y a la familia de Muhammad como bendijiste a Ibrahim y a la familia de Ibrahim en los mundos; ciertamente Tú eres digno de alabanza, glorioso».\nY se dice tras el segundo takbir, según lo aparente, aunque no ha llegado nada que determine su lugar."
+       },
+       {
+        "heading": "La súplica por el difunto",
+        "text": "6. La súplica: es un pilar por acuerdo de los juristas, por la palabra del Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «Cuando recéis por el difunto, hacedle súplica sincera».\nLo relataron Abu Dawud, al-Bayhaqi e Ibn Hibban, que lo declaró sahih.\nSe cumple con cualquier súplica por breve que sea, y lo recomendable es suplicar con alguna de las súplicas transmitidas siguientes: 1. Dijo Abu Hurayra: El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, suplicó en la oración fúnebre y dijo: «¡Oh Dios! Tú eres su Señor, Tú la creaste, Tú la sustentaste, Tú la guiaste al Islam, Tú tomaste su alma; Tú conoces mejor su secreto y su manifiesto. Hemos venido como intercesores por él: perdona su pecado».\n2. Y de Wa’ila ibn al-Asqa‘: Dijo: El Profeta, la paz y las bendiciones de Dios sean con él, rezó con nosotros por un hombre de los musulmanes y lo oí decir: «¡Oh Dios! Fulano hijo de fulano está bajo Tu protección y la cuerda [adh-dhimma: la protección; al-habl: el pacto] de Tu amparo.\nPreserva[lo] de la prueba de la tumba y del castigo del Fuego; Tú eres digno de la fidelidad y de la verdad.\n¡Oh Dios! Perdónalo y ten misericordia de él, pues Tú eres el Perdonador, el Misericordioso».\nLos dos los relataron Ahmad y Abu Dawud.\n3. De ‘Awf ibn Malik, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él —cuando rezó por un cortejo fúnebre— decir: «¡Oh Dios! Perdónalo, ten misericordia de él, indúltalo y concédele bienestar; honra su morada, ensancha su entrada, lávalo con agua, nieve y granizo, límpialo de las faltas como se limpia el vestido blanco de la suciedad, dale a cambio una casa mejor que su casa, una familia mejor que su familia y una esposa mejor que su esposa, y presérvalo de la prueba de la tumba y del castigo del Fuego».\nLo relató Muslim.\n4. De Abu Hurayra, que dijo: El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, rezó por un cortejo fúnebre y dijo: «¡Oh Dios! Perdona a nuestro vivo y a nuestro muerto, a nuestro pequeño y a nuestro grande, a nuestro varón y a nuestra hembra, a nuestro presente y a nuestro ausente. ¡Oh Dios! A quien de nosotros haces vivir, hazlo vivir en el Islam, y a quien de nosotros haces morir, hazlo morir en la fe. ¡Oh Dios! No nos prives de su recompensa ni nos extravíes tras él».\nLo relataron Ahmad y los autores de los Sunan.\nSi el difunto es un niño, es recomendable que quien reza diga: «¡Oh Dios! Hazlo para nosotros un antecesor, un adelantado [farat] y un tesoro».\nLo relataron al-Bujari y al-Bayhaqi como palabras de al-Hasan.\nDijo an-Nawawi: Y si es un niño o una niña, basta con lo que está en el hadiz «¡Oh Dios! Perdona a nuestro vivo y a nuestro muerto…», y se le añade: «¡Oh Dios! Hazlo adelantado para sus padres, antecesor, tesoro, lección, enseñanza e intercesor; con él haz pesar sus balanzas, derrama la paciencia sobre sus corazones, no los pongas a prueba tras él y no los prives de su recompensa».\nEl lugar de estas súplicas: Dijo ash-Shawkani: Sábete que no ha llegado nada que determine el lugar de estas súplicas; si el que reza quiere, hace de una vez la que elija de ellas, bien al terminar los takbir, o tras el primer takbir, o el segundo o el tercero; o las reparte entre cada dos takbir, o suplica entre cada dos takbir con una de estas súplicas, para cumplir todo lo que se ha relatado de él, la paz y las bendiciones de Dios sean con él.\nDijo: Y lo aparente es que suplica con estas palabras que vienen en estos hadices, sea el difunto varón o hembra, y no cambia los pronombres masculinos a femenino si el difunto es mujer, porque su referente es «el difunto», que se dice tanto del varón como de la hembra."
+       },
+       {
+        "heading": "La súplica tras el cuarto takbir",
+        "text": "(7) La súplica tras el cuarto takbir: es recomendable suplicar tras el cuarto takbir, aunque el que reza hubiera suplicado tras el tercero, por lo que relató Ahmad de ‘Abd Allah ibn Abi Awfà: que se le murió una hija, pronunció por ella cuatro takbir, y luego, tras el cuarto, se quedó en pie el tiempo que hay entre dos takbir suplicando.\nLuego dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, hacía así en la oración fúnebre».\nY dijo ash-Shafi‘i: Dice tras él: «¡Oh Dios! No nos prives de su recompensa y no nos pongas a prueba tras él».\nY dijo Ibn Abi Hurayra: Los antiguos decían tras el cuarto: «¡Oh Dios, Señor nuestro! Danos en este mundo algo bueno y en el Más Allá algo bueno, y presérvanos del castigo del Fuego»."
+       },
+       {
+        "heading": "El saludo final",
+        "text": "(8) El saludo: los juristas están de acuerdo en que es obligatorio, salvo Abu Hanifa, que dice que los dos saludos, a la derecha y a la izquierda, son obligatorios (wayib) pero no pilares. Se basaron para su obligatoriedad en que la oración fúnebre es una oración, y lo que desliga de la oración es el saludo.\nDijo Ibn Mas‘ud: «El saludo en la oración fúnebre es como el saludo en la oración».\nY lo mínimo es: «as-salamu ‘alaykum» o «salamun ‘alaykum».\nAhmad opinó que un solo saludo es la Sunna: lo da hacia su derecha, y no hay inconveniente si saluda de frente, tomando como prueba la acción del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y la de los Compañeros que daban un solo saludo, sin que se conozca que alguno de su época los contradijera.\nAsh-Shafi‘i recomendó dos saludos: comienza el primero girándose a su derecha y termina con el otro girándose a su izquierda. Dijo Ibn Hazm: Y el segundo saludo es una invocación y una buena obra."
+       }
+      ]
+     }
+    },
+    {
+     "id": "janaza-kayfiya",
+     "title": {
+      "ar": "كيفية الصلاة على الجنازة وموقف الإمام والصفوف",
+      "es": "Cómo se reza por el difunto, dónde se coloca el imam y las filas"
+     },
+     "summary": {
+      "ar": "صفة الصلاة، موقف الإمام من الرجل والمرأة، الصلاة على أكثر من ميت، الصفوف الثلاثة وتكثير الجماعة.",
+      "es": "Cómo se realiza la oración, dónde se coloca el imam respecto al hombre y a la mujer, rezar por varios difuntos, las tres filas y la multitud de asistentes."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "كيفية الصلاة على الجنازة",
+        "text": "أن يقف المصلي بعد استكمال شروط الصلاة ناويا الصلاة على من حضر من الموتى رافعا يديه مع تكبيرة الاحرام، ثم يضع يده اليمنى على اليسرى ويشرع في قراءة الفاتحة، ثم يكبر ويصلي على النبي، ثم يكبر ويدعو للميت، ثم يكبر ويدعو، ثم يسلم."
+       },
+       {
+        "heading": "موقف الإمام من الرجل والمرأة",
+        "text": "موقف الامام من الرجل والمرأة من السنة أن يقوم الامام حذاء رأس الرجل، ووسط المرأة لحديث أنس، أنه صلى على جنازة رجل، فقام عند رأسه فلما رفعت، أتي بجنازة امرأة، فصلى عليها فقام وسطها [روي أنه كان يقوم عند عجيزتها ولا منافاة بين الروايتين لان العجيزة يصدق عليه أنها وسط.] ، فسئل عن ذلك وقيل له: هكذا كان رسول الله صلى الله عليه وسلم يقوم من الرجل حيث قمت، ومن المرأة حيث قمت؟ قال: نعم.\nرواه أحمد وأبو داود وابن ماجه والترمذي وحسنه.\nقال الطحاوي وهذا أحب إلينا فقد قوته الآثار التي رويناها عن النبي صلى الله عليه وسلم."
+       },
+       {
+        "heading": "الصلاة على أكثر من واحد",
+        "text": "الصلاة على أكثر من واحد إذا اجتمع أكثر من ميت وكانوا ذكورا أو إناثا صفوا واحدا بعد واحد بين الامام والقبلة ليكونوا جميعا بين يدي الامام ووضع الافضل مما يلي الامام، وصلى عليهم جميعا صلاة واحدة.\nوإن كانوا رجالا ونساء جاز أن يصلي على الرجال وحدهم والنساء وحدهن، وجاز أن يصلي عليهم جميعا، وصفت الرجال أمام الامام، وجعلت النساء مما يلي القبلة.\nوعن نافع عن ابن عمر رضي الله عنهما أنه صلى على تسع جنائز رجال ونساء فجعل الرجال مما يلي الامام، وجعل النساء مما يلي القبلة، وصفهم صفا واحدا.\nووضعت جنازة أم كلثوم بنت علي امرأة عمر، وابن لها - يقال له زيد - والامام يومئذ سعيد بن العاص، وفي الناس يومئذ ابن عباس وأبو هريرة وأبو سعيد وأبو قتادة.\nفوضع الغلام مما يلي الامام قال رجل: فأنكرت ذلك، فنظرت إلى ابن عباس وأبي هريرة، وأبي سعيد وأبي قتادة.\nفقلت: ما هذا؟.\nقالوا: هي السنة.\nرواه النسائي والبيهقي.\nقال الحافظ: وإسناده صحيح.\nوفي الحديث: أن الصبي إذا صلي عليه مع امرأة كان الصبي مما يلي الامام، والمرأة مما يلي القبلة.\nوإن كان فيه رجال ونساء وصبيان كان الصبيان مما يلي الرجال."
+       },
+       {
+        "heading": "استحباب الصفوف الثلاثة وتسويتها",
+        "text": "يستحب أن يصف المصلون على الجنازة ثلاثة صفوف [أقل صف اثنان.] وأن تكون مستوية، لما رواه مالك بن هبيرة قال، قال رسول الله صلى الله عليه وسلم: \" ما من مؤمن يموت فيصلي عليه أمة من المسلمين يبلغون أن يكونوا ثلاثة صفوف إلا غفر له \" فكان مالك ابن هبيرة يتحرى إذا قل أهل الجنازة أن يجعلهم ثلاثة صفوف.\nرواه أحمد وأبو داود وابن ماجه والترمذي وحسنه، والحاكم وصححه.\nقال أحمد: أحب إذا كان فيهم قلة أن يجعلهم ثلاثة صفوف.\nقالوا: فإن كان وراءه أربعة كيف يجعلهم؟ قال: يجعلهم صفين، في كل صف رجلين، وكره أن يكونوا ثلاثة فيكون في صف رجل واحد."
+       },
+       {
+        "heading": "استحباب الجمع الكثير",
+        "text": "ويستحب تكثير جماعة الجنازة لما جاء عن عائشة: أن النبي صلى الله عليه وسلم قال: \" ما من ميت يصلي عليه أمة من المسلمين يبلغون مائة. كلهم يشفعون [يخلصون له الدعاء ويسألون له المغفرة.] له إلا شفعوا \" [قبلت شفاعتهم.] رواه أحمد ومسلم والترمذي.\nوعن ابن عباس قال: سمعت رسول الله صلى الله عليه وسلم يقول: \" ما من رجل مسلم يموت فيقوم على جنازته أربعون رجلا، لا يشركون بالله شيئا إلا شفعهم الله فيه. \" رواه أحمد ومسلم وأبو داود."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Cómo se realiza la oración fúnebre",
+        "text": "El orante se pone en pie tras cumplir las condiciones de la oración, con la intención de rezar por los difuntos presentes, levanta las manos con el takbir de apertura, luego coloca la mano derecha sobre la izquierda y comienza la recitación de la Fatiha; luego pronuncia el takbir y bendice al Profeta; luego pronuncia el takbir y suplica por el difunto; luego pronuncia el takbir y suplica; luego saluda."
+       },
+       {
+        "heading": "Dónde se coloca el imam respecto al hombre y a la mujer",
+        "text": "Es Sunna que el imam se coloque a la altura de la cabeza del hombre y del medio de la mujer, por el hadiz de Anas: que rezó por el cortejo fúnebre de un hombre y se colocó junto a su cabeza; cuando se lo llevaron, se trajo el cortejo de una mujer, rezó por ella y se colocó en su medio [se relató que se ponía a la altura de sus caderas, y no hay contradicción entre las dos versiones, porque las caderas pueden llamarse «el medio»]. Se le preguntó por ello y se le dijo: «¿Así hacía el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, que se ponía con el hombre donde tú te pusiste y con la mujer donde tú te pusiste?». Dijo: «Sí».\nLo relataron Ahmad, Abu Dawud, Ibn Maya y at-Tirmidhi, que lo declaró hasan.\nDijo at-Tahawi: Y esto es lo que preferimos, pues lo han fortalecido los relatos que transmitimos del Profeta, la paz y las bendiciones de Dios sean con él."
+       },
+       {
+        "heading": "Rezar por más de un difunto",
+        "text": "Si se reúnen varios difuntos, varones o mujeres, se alinean uno tras otro entre el imam y la qibla para que todos estén delante del imam, y se coloca al mejor junto al imam, y se reza por todos con una sola oración.\nY si son hombres y mujeres, es lícito rezar por los hombres solos y por las mujeres solas, y es lícito rezar por todos juntos: se colocan los hombres delante del imam y se pone a las mujeres hacia la qibla.\nDe Nafi‘, de Ibn ‘Umar, que Dios esté complacido con ambos: que rezó por nueve cortejos, hombres y mujeres, y puso a los hombres junto al imam y a las mujeres hacia la qibla, y los alineó en una sola fila.\nY se colocó el cortejo de Umm Kulzum, hija de ‘Ali y esposa de ‘Umar, y el de un hijo suyo —llamado Zayd—; el imam aquel día era Sa‘id ibn al-‘As, y entre la gente estaban Ibn ‘Abbas, Abu Hurayra, Abu Sa‘id y Abu Qatada.\nSe puso al muchacho junto al imam. Dijo un hombre: Lo desaprobé, y miré a Ibn ‘Abbas, Abu Hurayra, Abu Sa‘id y Abu Qatada.\nDije: «¿Qué es esto?».\nDijeron: «Es la Sunna».\nLo relataron an-Nasa’i y al-Bayhaqi.\nDijo al-Hafiz [Ibn Hayar]: Y su cadena es sahih.\nY en el hadiz: que si se reza por un niño junto con una mujer, el niño queda junto al imam y la mujer hacia la qibla.\nY si hay hombres, mujeres y niños, los niños quedan junto a los hombres."
+       },
+       {
+        "heading": "Es recomendable formar tres filas y alinearlas",
+        "text": "Es recomendable que los que rezan por el difunto se pongan en tres filas [lo mínimo de una fila son dos] y que sean regulares, por lo que relató Malik ibn Hubayra, que dijo: Dijo el Mensajero de Dios, la paz y las bendiciones de Dios sean con él: «No hay creyente que muera y rece por él una comunidad de musulmanes que lleguen a formar tres filas sin que le sea perdonado». Y Malik ibn Hubayra procuraba, cuando eran pocos los del cortejo, ponerlos en tres filas.\nLo relataron Ahmad, Abu Dawud, Ibn Maya y at-Tirmidhi, que lo declaró hasan, y al-Hakim, que lo declaró sahih.\nDijo Ahmad: Me gusta, si son pocos, ponerlos en tres filas.\nDijeron: «Si detrás de él hay cuatro, ¿cómo los pone?». Dijo: «Los pone en dos filas, en cada fila dos hombres»; y desaprobó que fueran tres, de modo que en una fila hubiera un solo hombre."
+       },
+       {
+        "heading": "Es recomendable una gran concurrencia",
+        "text": "Se recomienda aumentar la concurrencia del cortejo fúnebre, por lo que vino de ‘A’isha: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «No hay difunto por el que rece una comunidad de musulmanes que lleguen a cien, todos intercediendo [yushfa‘un: le hacen súplica sincera y piden perdón para él] por él, sin que su intercesión sea aceptada [qubilat shafa‘atuhum]». Lo relataron Ahmad, Muslim y at-Tirmidhi.\nY de Ibn ‘Abbas, que dijo: Oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «No hay hombre musulmán que muera y se pongan junto a su cortejo cuarenta hombres que no asocien nada a Dios sin que Dios acepte su intercesión por él». Lo relataron Ahmad, Muslim y Abu Dawud."
+       }
+      ]
+     }
     }
    ]
   }
