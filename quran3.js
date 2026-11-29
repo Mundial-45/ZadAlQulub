@@ -229,7 +229,7 @@
     $('q3ZPlus').onclick = function () { setZoom(zoomLevel() + 0.25, true); };
     $('q3ZMinus').onclick = function () { setZoom(zoomLevel() - 0.25, true); };
     $('q3ShX').onclick = function () { sheet(false); };
-    $('q3ShRep').onclick = function () { ayRep = !ayRep; if (ayEl) ayEl.loop = ayRep; $('q3ShRep').classList.toggle('on', ayRep); };
+    $('q3ShRep').onclick = function () { ayRep = !ayRep; $('q3ShRep').classList.toggle('on', ayRep); };
     $('q3ShPlay').onclick = ayPlay;
     $('q3ShStop').onclick = ayStop;
     $('q3ShSeek').oninput = function () { if (ayEl && ayEl.duration) ayEl.currentTime = ayEl.duration * this.value / 1000; };
@@ -542,31 +542,62 @@
   }
 
   // Lector de una aleya en la hoja inferior: Repetir (bucle), Play, Stop.
-  var ayEl = null, aySi = -1, ayN = 0, ayRep = false;
+  // La aleya Warsh se traduce a numeracion Hafs con Q3_AUDMAP (quran3_audmap.js): una aleya Warsh puede abarcar 2 ficheros Hafs.
+  var ayEl = null, aySi = -1, ayN = 0, ayRep = false, ayList = [], ayIdx = 0, audMap = null;
+  function loadAudMap(cb) {
+    if (audMap) { cb(); return; }
+    function build() {
+      audMap = (window.Q3_AUDMAP || []).map(function (row) {
+        return row.split(',').map(function (t) {
+          var p = /p$/.test(t), r = t.replace('p', '').split(':'), a = parseInt(r[0], 10), b = r[1] ? parseInt(r[1], 10) : a;
+          return { a: a, b: b, part: p };
+        });
+      });
+      cb();
+    }
+    if (window.Q3_AUDMAP) { build(); return; }
+    var sc = document.createElement('script'); sc.src = 'quran3_audmap.js'; sc.onload = build;
+    sc.onerror = function () { toast(isEs() ? 'No se pudo cargar la tabla de aleyas' : 'تعذّر تحميل جدول الآيات'); };
+    document.head.appendChild(sc);
+  }
+  function hafsOf(si, n) { return audMap && audMap[si] && audMap[si][n - 1] || null; }
   function ayPlay() {
     if (aySi < 0) return;
-    var sr = Q3S[aySi];
-    if (sr && sr.hafs !== sr.ayahs) { toast(isEs() ? 'Esta sura tiene numeración distinta (Warsh/Hafs): audio por aleya aún no disponible. Usa Escuchar sura.' : 'ترقيم هذه السورة يختلف بين ورش وحفص: الصوت لكل آية غير متاح بعد'); return; }
-    audStop();
-    var u = audUrl(aySi, ayN);
+    if (ayEl && ayEl.paused && ayEl.src && ayList.length) { ayEl.play().catch(function () {}); return; }
+    loadAudMap(function () {
+      var m = hafsOf(aySi, ayN);
+      if (!m) { toast(isEs() ? 'Aleya no encontrada en la tabla Warsh→Hafs' : 'الآية غير موجودة في الجدول'); return; }
+      audStop(); ayStop();
+      ayList = []; for (var k = m.a; k <= m.b; k++) ayList.push(k); ayIdx = 0;
+      if (m.part) toast(isEs() ? 'Esta aleya de Warsh es parte de una aleya Hafs: suena la aleya Hafs completa.' : 'هذه الآية جزء من آية في رواية حفص: يُشغَّل مقطع الآية كاملًا');
+      ayLoad();
+    });
+  }
+  function ayLoad() {
     if (!ayEl) {
       ayEl = new Audio(); ayEl.preload = 'auto';
       ayEl.onerror = function () { toast(isEs() ? 'No se pudo cargar el audio (¿sin conexión?)' : 'تعذّر تحميل الصوت'); ayStop(); };
       ayEl.ontimeupdate = ayEl.onloadedmetadata = function () {
-        if (!ayEl) return; var d = ayEl.duration || 0, c = ayEl.currentTime || 0, f = function (x) { x = Math.floor(x); return Math.floor(x / 60) + ':' + ('0' + (x % 60)).slice(-2); };
+        if (!ayEl) return;
+        var d = ayEl.duration || 0, c = ayEl.currentTime || 0, f = function (x) { x = Math.floor(x); return Math.floor(x / 60) + ':' + ('0' + (x % 60)).slice(-2); };
         $('q3ShCur').textContent = f(c); $('q3ShDur').textContent = f(d); if (d) $('q3ShSeek').value = Math.round(c / d * 1000);
       };
+      ayEl.onended = function () {
+        if (ayIdx + 1 < ayList.length) { ayIdx++; ayLoad(); return; }
+        if (ayRep) { ayIdx = 0; ayLoad(); return; }
+        var b = $('q3ShPlay'); if (b) b.classList.remove('on');
+        ayList = []; $('q3ShSeek').value = 0;
+      };
       ayEl.onplay = function () { var b = $('q3ShPlay'); if (b) b.classList.add('on'); };
-      ayEl.onpause = function () { var b = $('q3ShPlay'); if (b) b.classList.remove('on'); };
+      ayEl.onpause = function () { var b = $('q3ShPlay'); if (b && ayEl && !ayEl.ended) b.classList.remove('on'); };
     }
-    ayEl.loop = ayRep;
-    if (ayEl.getAttribute('data-u') !== u) { ayEl.setAttribute('data-u', u); ayEl.src = u; }
-    else if (ayEl.ended) ayEl.currentTime = 0;
+    ayEl.src = AUD_BASE + pad3(aySi + 1) + pad3(ayList[ayIdx]) + '.mp3';
     var p = ayEl.play(); if (p && p.catch) p.catch(function () {});
   }
   function ayStop() {
     var sk = $('q3ShSeek'); if (sk) sk.value = 0; if ($('q3ShCur')) { $('q3ShCur').textContent = '0:00'; $('q3ShDur').textContent = '0:00'; }
-    if (ayEl) { ayEl.onerror = ayEl.ontimeupdate = ayEl.onloadedmetadata = null; ayEl.pause(); ayEl.removeAttribute('src'); ayEl.removeAttribute('data-u'); ayEl = null; }
+    if (ayEl) { ayEl.onerror = ayEl.ontimeupdate = ayEl.onloadedmetadata = ayEl.onended = null; ayEl.pause(); ayEl.removeAttribute('src'); ayEl = null; }
+    ayList = [];
     var b = $('q3ShPlay'); if (b) b.classList.remove('on');
   }
   var infoRaf = 0;

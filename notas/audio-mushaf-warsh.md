@@ -13,8 +13,9 @@ Idea: poner «lectura de Corán» (escuchar mientras se sigue el texto) en el Mu
 - La numeración de aleyas en Warsh puede diferir de Hafs: verificar con la numeración de quran3_ayas.js antes de enlazar.
 - Derechos: las grabaciones son de cada recitador. El usuario debe confirmar que EveryAyah permite este uso (pendiente de preguntar a EveryAyah).
 
-## Numeración (aviso del usuario)
-EveryAyah numera como Hafs (6236 aleyas). El Mushaf Warsh (Q3_AYAS) tiene 6214. Difieren 50 suras (2, 4, 5, 6, 8, 9, 11, 13, 14, 17-24, 26, 27, 30, 31, 35, 36, 38-42, 44-47, 52, 53, 55-58, 67, 71, 73-75, 79, 89, 96, 99, 101, 106, 107).
-- Sura completa: se recorren los ficheros Hafs 1..N (hecho).
-- Audio por aleya: solo en suras con el mismo recuento; en las otras falta una tabla Warsh→Hafs (pendiente).
-- Ojo: la traducción/tafsir de la hoja inferior también está indexada por aleya y puede desfasarse en esas suras.
+## Numeración Warsh → Hafs (resuelto)
+EveryAyah numera como Hafs (6236); el Mushaf Warsh (Madani last) tiene 6214. Tabla en `quran3_audmap.js`, generada desde @quran.ws/qiraat-ayah-map (warsh-to-hafs): coincide con Q3_AYAS en las 114 suras.
+- 78 aleyas Warsh abarcan 2 aleyas Hafs (p. ej. Fatiha 1 = Hafs 1+2): suenan los dos ficheros seguidos.
+- 114 aleyas Warsh son mitades de una aleya Hafs (p. ej. Fatiha 6 y 7 = Hafs 7): suena la aleya Hafs completa (aviso al usuario).
+- Sura completa: se recorren los ficheros Hafs 1..N.
+- La traducción/tafsir (QuranEnc) ya está indexada con numeración Warsh: no hace falta convertirla.
