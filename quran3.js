@@ -942,6 +942,20 @@
     setTimeout(function () { show(start, true); }, 0);
   }
   window.showQuran3 = function (page) { open(page, true); };
+  // Abre el Mushaf en la sura n y la deja a la vista (la primera página de una sura suele empezar con el final de la anterior).
+  window.q3GoSura = function (n) {
+    var p = window.q3SuraPage(n); window.showQuran3(p);
+    var tries = 0;
+    setTimeout(function jump() {
+      var y = SURA_START[n - 1]; if (y == null || y < 0) return;
+      var pg = $('q3Pages'), el = pg && pg.childNodes[p - 1], bx = el && el.childNodes[3];
+      var r = bx && bx.getBoundingClientRect();
+      if (!r || !r.height) { if (++tries < 20) setTimeout(jump, 150); return; }
+      programmatic++;
+      window.scrollTo(0, Math.max(0, r.top + window.pageYOffset + r.height * y / 1000 - window.innerHeight * 0.35));
+      setTimeout(function () { programmatic = Math.max(0, programmatic - 1); }, 150);
+    }, 500);
+  };
   window.q3SuraPage = function (n) { var x = Q3S[n - 1]; return x && x.page ? x.page : 1; };
 
   var origHide = window.hideAllViews;

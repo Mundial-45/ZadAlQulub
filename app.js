@@ -687,6 +687,10 @@ function applyXrefs(html, item, field) {
 function global_openAzkar() { if (typeof window.openAzkarSection === 'function') window.openAzkarSection(); }
 function openXref(el) {
   const sec = el.dataset.xs, grp = el.dataset.xg, num = parseInt(el.dataset.xn, 10);
+  if (el.dataset.xsura && typeof window.q3GoSura === 'function') {
+    window.q3GoSura(parseInt(el.dataset.xsura, 10));
+    return;
+  }
   if (!grp) {
     if (sec === 'quran' && typeof showQuranView === 'function') showQuranView();
     else if (sec === 'azkar' && typeof global_openAzkar === 'function') global_openAzkar();
@@ -760,6 +764,7 @@ function renderItemLinks(item, isEs) {
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
     const sn = (names[l.section] || ['', ''])[isEs ? 1 : 0];
     const label = isEs ? (l.es || l.ar) : (l.ar || l.es);
+    if (l.sura) return `<a href="#" class="zad-xref zad-chip" data-xs="quran" data-xsura="${l.sura}">📖 ${isEs ? 'Leer en el Mushaf' : 'اقرأ في المصحف'}: ${label}</a>`;
     return `<a href="#" class="zad-xref zad-chip" data-xs="${l.section}" data-xg="${l.group}"${l.num ? ` data-xn="${l.num}"` : ''}>↗ ${pre} ${sn}: ${label}${l.num ? ` (${isEs ? 'n.º ' : 'رقم '}${l.num})` : ''}</a>`;
   }).join('') + '</div>';
 }

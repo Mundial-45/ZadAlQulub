@@ -185,6 +185,7 @@
         setTimeout(jump, 300);
       } else if (a.category === 'quran') {
         var ms = /^sura:(\d+)$/.exec(a.contentId || '');
+        if (ms && typeof W.q3GoSura === 'function') { W.q3GoSura(parseInt(ms[1], 10)); return; }
         if (ms && typeof W.showQuran3 === 'function' && typeof W.q3SuraPage === 'function') { W.showQuran3(W.q3SuraPage(parseInt(ms[1], 10))); return; }
         var m = /^page:(\d+)$/.exec(a.contentId || '');
         if (m && typeof openQuranPage === 'function') openQuranPage(parseInt(m[1], 10)); else showQuranView();

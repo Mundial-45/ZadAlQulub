@@ -728,6 +728,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سُورَةَ الْمُلْكِ",
+                    "links": [{ "section": "quran", "sura": 67, "ar": "سُورَةُ الْمُلْكِ", "es": "Sura Al-Mulk" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q067.opus"
                     ]
@@ -740,6 +741,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سُورَةَ السَّجْدَةِ",
+                    "links": [{ "section": "quran", "sura": 32, "ar": "سُورَةُ السَّجْدَةِ", "es": "Sura As-Sajdah" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q032.opus"
                     ]
