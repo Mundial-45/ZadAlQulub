@@ -128,6 +128,8 @@ Notas del índice:
 
 - 2026-11-29 (sesión 12): salah, págs. web 126-132 de Shamela (pp. impresas 131-137): 1 tema nuevo en «صفة الصلاة» (حديث أبي مالك الأشعري y حديث المسيء صلاته) y nueva sección «فرائض الصلاة» con 6 temas (النية con 98:5; تكبيرة الإحرام; القيام con 2:238; قراءة الفاتحة y las tres posturas sobre la basmala; من لم يحسن القراءة; الركوع con 22:77). Aleyas literales de QuranEnc (spanish_garcia; fragmentos donde Sabiq cita parte). Erratas corregidas de la edición digital: «التفظ»→«التلفظ», «رايحة»→«رابحة», «عمر بن حصين»→«عمران», «عبد الله بن عمر»→«عمرو» (hadiz de la oración sentado), «منذلين»→«متذللين», «لا تعلق بها»→«لا تعلق لها», «إعانة اللهفان»→«إغاثة اللهفان», «معتركا لاهل», «والنسائي والبيهقي»→«ورواه», hamzas normalizadas. sw.js zad-v151, fiqh_admin.js ?v=20261129b. Dorar/Sunnah.com no consultados. Queda: salah desde id 132 (después del ruku‘: الاعتدال، السجود، الجلوس والتشهد...), luego sunan, zakat...
 
+- 2026-11-29 (sesión 13): EN CURSO (01:10 UTC): salah desde id 132 (الاعتدال، السجود...).
+
 ## Pendiente de verificar
 - I'tikaf: confirmar si es capítulo dentro de الصيام en la obra (no aparece como tema de primer nivel).
 - Títulos en español del índice: orientativos, a revisar al crear cada libro.
