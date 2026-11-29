@@ -3810,6 +3810,269 @@ window.FiqhBooks.salah = {
           }
         ]
       }
+    },
+    {
+      "id": "mubah-fath-hamd-sujud-mushaf",
+      "title": {
+        "ar": "ما يباح في الصلاة: الفتح على الإمام، الحمد عند العطاس، السجود على الثوب، الأعمال المباحة، القراءة من المصحف",
+        "es": "Lo permitido en la oración: corregir al imam, alabar a Dios al estornudar, prosternarse sobre la ropa, otros actos lícitos y leer del Mushaf"
+      },
+      "summary": {
+        "ar": "الفتح على الإمام، وحمد الله عند العطاس، والسجود على الثوب لعذر، وتلخيص ابن القيم للأعمال المباحة، والقراءة من المصحف.",
+        "es": "Corregir al imam, alabar a Dios al estornudar, prosternarse sobre la ropa por una excusa, el resumen de Ibn al-Qayyim sobre los actos lícitos y la lectura del Mushaf."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الفتح على الإمام",
+            "text": "(٨) الفتح على الإمام: إذا نسي الإمام آية يفتح عليه المؤتم فيذكره تلك الآية، سواء كان قرأ القدر الواجب أم لا.\nفعن ابن عمر أن النبي صلى الله عليه وسلم صلى صلاة فقرأ فيها فالتبس عليه فلما فرغ قال لأبي: (أشهدت معنا؟) قال: نعم. قال: (فما منعك أن تفتح علي؟) رواه أبو داود وغيره ورجاله ثقات."
+          },
+          {
+            "heading": "حمد الله عند العطاس أو عند حدوث نعمة",
+            "text": "(٩) حمد الله عند العطاس أو عند حدوث نعمة (١):\nفعن رفاعة بن رافع قال: صليت خلف رسول الله صلى الله عليه وسلم فعطست فقلت: الحمد لله حمدا كثيرا طيبا مباركا فيه كما يحب ربنا ويرضى. فلما صلى رسول الله صلى الله عليه وسلم قال: (من المتكلم في الصلاة؟) فلم يتكلم أحد، ثم قال الثانية فلم يتكلم أحد، ثم قال الثالثة فقال رفاعة: أنا يا رسول الله، فقال: (والذي نفس محمد بيده لقد ابتدرها بضع وثلاثون ملكا أيهم يصعد بها) رواه النسائي والترمذي ورواه البخاري بلفظ آخر.\n(١) أما كظم التثاؤب فإنه مستحب، ففي البخاري عن أبي هريرة أن النبي صلى الله عليه وسلم قال: (إذا تثاءب أحدكم في الصلاة فليكظم ما استطاع ولا يقل (ها) فإن ذلك من الشيطان، يضحك منه)."
+          },
+          {
+            "heading": "السجود على ثياب المصلي أو عمامته لعذر",
+            "text": "(١٠) السجود على ثياب المصلي أو عمامته لعذر: فعن ابن عباس أن النبي صلى الله عليه وسلم صلى في ثوب واحد يتقي بفضوله حر الأرض وبردها. رواه أحمد بسند صحيح. فإن كان لغير عذر كره."
+          },
+          {
+            "heading": "تلخيص بقية الأعمال المباحة في الصلاة",
+            "text": "(١١) تلخيص بقية الأعمال المباحة في الصلاة: لخص ابن القيم بعض الأعمال المباحة التي كان يعملها رسول الله صلى الله عليه وسلم في الصلاة فقال: وكان صلى الله عليه وسلم يصلي وعائشة معترضة بينه وبين القبلة فإذا سجد غمزها بيده فقبضت رجلها وإذا قام بسطتها، وكان صلى الله عليه وسلم يصلي فجاءه الشيطان ليقطع عليه صلاته فأخذه فخنقه حتى سال لعابه على يده، وكان يصلي على المنبر (١) ويركع عليه فإذا جاءت السجدة نزل القهقرى فسجد على الأرض ثم صعد عليه، وكان يصلي إلى جدار فجاءت بهيمة تمر بين يديه فما زال يدارئها (٢) حتى لصق بطنه بالجدار، ومرت من ورائه، وكان يصلي فجاءته جاريتان من بني عبد المطلب قد اقتتلتا فأخذهما بيده فنزع إحداهما من الأخرى وهو في الصلاة. ولفظ أحمد فيه: فأخذتا بركبتي صلى الله عليه وسلم فنزع بينهما أو فرق بينهما ولم ينصرف، وكان يصلي فمر بين يديه غلام فقال بيده هكذا (٣) فرجع، ومرت بين يديه جارية فقال بيده هكذا، فمضت، فلما صلى رسول الله صلى الله عليه وسلم قال: (هن أغلب) ذكره الإمام أحمد وهو في السنن. وكان ينفخ في صلاته، وأما حديث (النفخ في الصلاة كلام) فلا أصل له عن رسول الله صلى الله عليه وسلم وإنما رواه سعيد في سننه عن ابن عباس رضي الله عنهما من قوله - إن صح - وكان يبكي في صلاته، وكان يتنحنح في صلاته.\nقال علي بن أبي طالب رضي الله عنه: كان لي من رسول الله صلى الله عليه وسلم ساعة آتيه فيها، فإذا أتيته استأذنت فإن وجدته يصلي تنحنح فدخلت وإن وجدته فارغا أذن لي. ذكره النسائي وأحمد، ولفظ أحمد: كان لي من رسول الله صلى الله عليه وسلم مدخل من الليل والنهار وكنت إذا دخلت عليه وهو يصلي تنحنح. رواه أحمد وعمل به فكان يتنحنح في صلاته ولا يرى النحنحة مبطلة للصلاة، وكان يصلي حافيا تارة ومنتعلا أخرى. كذا قال عبد الله بن عمر، وأمر بالصلاة بالنعل مخالفة لليهود، وكان يصلي في الثوب الواحد وفي الثوبين تارة، وهو أكثر.\n(١) كان لمنبره صلى الله عليه وسلم ثلاث درجات، وكان يفعل ذلك ليراه المصلون خلفه فيتعلمون الصلاة منه.\n(٢) يدارئها: أي يدافعها.\n(٣) فقال بيده هكذا: أي أشار بها ليرجع."
+          },
+          {
+            "heading": "القراءة من المصحف",
+            "text": "(١٢) القراءة من المصحف: فإن ذكوان مولى عائشة كان يؤمها في رمضان من المصحف، رواه مالك. وهذا مذهب الشافعية. قال النووي: ولو قلب أوراقه أحيانا في صلاته لم تبطل، ولو نظر في مكتوب غير القرآن وردد ما فيه في نفسه لم تبطل صلاته وإن طال، لكن يكره. نص عليه الشافعي في الإملاء."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Corregir al imam",
+            "text": "(8) Corregir al imam: si el imam olvida una aleya, quien reza detrás de él puede ayudarlo recordándosela, haya recitado o no la parte obligatoria.\nDe Ibn ‘Umar: que el Profeta, la paz y las bendiciones de Dios sean con él, dirigió una oración y se confundió en la recitación; cuando terminó dijo a Ubayy: «¿Estuviste con nosotros?». Dijo: «Sí». Dijo: «¿Y qué te impidió corregirme?». Lo relató Abu Dawud y otros, y sus transmisores son fiables."
+          },
+          {
+            "heading": "Alabar a Dios al estornudar o ante una bendición",
+            "text": "(9) Alabar a Dios al estornudar o cuando sucede una bendición (1):\nDe Rifa‘a ibn Rafi‘, que dijo: «Recé detrás del Mensajero de Dios, la paz y las bendiciones de Dios sean con él, y estornudé, y dije: “Alabado sea Dios con una alabanza abundante, buena y bendecida, como la ama y la aprueba nuestro Señor”. Cuando el Mensajero de Dios terminó la oración dijo: “¿Quién ha hablado en la oración?”. Nadie habló. Lo dijo una segunda vez y nadie habló; lo dijo una tercera vez y Rifa‘a dijo: “Yo, Mensajero de Dios”. Dijo: “Por Aquel en cuya mano está el alma de Muhammad, más de treinta ángeles se apresuraron a ella [a ver] cuál de ellos la elevaría”». Lo relataron an-Nasa’i y at-Tirmidhi, y al-Bujari con otra expresión.\n(1) En cuanto a reprimir el bostezo, es recomendable. En al-Bujari, de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros bostece en la oración, que lo reprima cuanto pueda y no diga “¡ha!”, pues eso viene del demonio, que se ríe de ello»."
+          },
+          {
+            "heading": "Prosternarse sobre la ropa o el turbante por una excusa",
+            "text": "(10) Prosternarse sobre la ropa del orante o sobre su turbante por una excusa: de Ibn ‘Abbas: que el Profeta, la paz y las bendiciones de Dios sean con él, rezó con una sola prenda, protegiéndose con su sobrante del calor y del frío de la tierra. Lo relató Ahmad con una cadena sahih. Si es sin excusa, es reprobable."
+          },
+          {
+            "heading": "Resumen de otros actos lícitos",
+            "text": "(11) Resumen de los demás actos lícitos en la oración: Ibn al-Qayyim resumió algunos de los actos lícitos que realizaba el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, en la oración, y dijo: «Rezaba mientras ‘A’isha estaba atravesada entre él y la qibla; cuando se prosternaba le tocaba con la mano y ella recogía el pie, y cuando se levantaba lo extendía. Rezaba y vino a él el demonio para cortarle la oración; lo agarró y lo estranguló hasta que su saliva corrió sobre su mano. Rezaba sobre el minbar (1) y se inclinaba sobre él; cuando llegaba la prosternación bajaba de espaldas y se prosternaba en el suelo, y luego volvía a subir. Rezaba hacia una pared y pasó delante de él un animal; no dejó de apartarlo (2) hasta que pegó el vientre a la pared, y pasó por detrás de él. Rezaba y vinieron a él dos niñas de los Banu ‘Abd al-Muttalib que se habían peleado; las tomó con la mano y separó a una de la otra estando en la oración. La expresión de Ahmad en ello: “Se agarraron a las rodillas del Profeta, la paz y las bendiciones de Dios sean con él, y las separó, o las apartó, sin interrumpir [la oración]”. Rezaba y pasó delante de él un muchacho; dijo con su mano así (3) y se volvió; pasó delante de él una niña y dijo con su mano así, y siguió su camino; cuando terminó de rezar el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: “Ellas son más fuertes”. Lo mencionó el imam Ahmad y está en las Sunan. Soplaba en su oración; en cuanto al dicho «soplar en la oración es hablar», no tiene base en el Mensajero de Dios, la paz y las bendiciones de Dios sean con él,, sino que lo relató Sa‘id en sus Sunan de Ibn ‘Abbas, que Dios esté complacido con ambos, como dicho suyo —si es que es auténtico—. Lloraba en su oración y carraspeaba en su oración.\nDijo ‘Ali ibn Abi Talib, que Dios esté complacido con él: «Tenía con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, un momento en el que iba a verlo; cuando iba le pedía permiso, y si lo encontraba rezando carraspeaba y yo entraba, y si lo encontraba libre me daba permiso». Lo mencionaron an-Nasa’i y Ahmad, y la expresión de Ahmad es: «Tenía con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, un acceso de noche y de día, y cuando entraba y él rezaba, carraspeaba». Lo relató Ahmad, y obraba conforme a ello: carraspeaba en su oración y no consideraba que el carraspeo la invalidara. Rezaba descalzo unas veces y calzado otras —así dijo ‘Abd Allah ibn ‘Umar—, y ordenó rezar con sandalias para diferenciarse de los judíos. Rezaba con una sola prenda y a veces con dos, y esto era lo más frecuente».\n(1) El minbar del Profeta, la paz y las bendiciones de Dios sean con él, tenía tres escalones, y lo hacía para que lo vieran los que rezaban detrás de él y aprendieran de él la oración.\n(2) «Yudari’uha»: es decir, la apartaba.\n(3) «Dijo con su mano así»: es decir, le hizo una seña con ella para que se volviera."
+          },
+          {
+            "heading": "Leer del Mushaf",
+            "text": "(12) Leer del Mushaf: Dhakwan, liberto de ‘A’isha, la dirigía en la oración en Ramadán leyendo del Mushaf. Lo relató Malik. Y esta es la postura de los shafi‘íes. Dijo an-Nawawi: «Si pasara las hojas de vez en cuando en su oración, no se invalida; y si mirara un escrito que no fuera el Corán y repitiera para sí lo que dice, su oración no se invalida aunque se alargue, pero es reprobable». Lo dejó establecido ash-Shafi‘i en al-Imla’."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mubah-shaghl-qalb-khushu",
+      "title": {
+        "ar": "ما يباح في الصلاة: شغل القلب بغير أعمال الصلاة وأهمية الخشوع",
+        "es": "Lo permitido en la oración: ocupar el corazón con algo ajeno a los actos de la oración y la importancia del recogimiento"
+      },
+      "summary": {
+        "ar": "الصلاة صحيحة مع شغل القلب لكن ينبغي الإقبال على الله، وما يكتب للمرء من صلاته إلا ما عقل منها.",
+        "es": "La oración es válida aunque el corazón se distraiga, pero conviene volverse hacia Dios: al siervo solo se le registra de su oración lo que comprende de ella."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "شغل القلب بغير أعمال الصلاة",
+            "text": "(١٣) شغل القلب بغير أعمال الصلاة: فعن أبي هريرة أن النبي صلى الله عليه وسلم قال: (إذا نودي للصلاة أدبر الشيطان وله ضراط حتى لا يسمع الأذان، فإذا قضى الأذان أقبل، فإذا ثوب بها (١) أدبر، فإذا قضى التثويب أقبل حتى يخطر بين المرء ونفسه يقول: اذكر كذا، اذكر كذا لما لم يكن يذكر حتى يظن الرجل لا يدري كم صلى، فإن لم يدر أحدكم ثلاثا صلى أم أربعا فليسجد سجدتين وهو جالس) رواه البخاري ومسلم. وقال البخاري: قال عمر: إني لأجهز جيشي وأنا في الصلاة.\nومع أن الصلاة في هذه الحالة صحيحة مجزئة (٢) فإنه ينبغي للمصلي أن يقبل بقلبه على ربه ويصرف عنه الشواغل بالتفكير في معنى الآيات والتفهم لحكمة كل عمل من أعمال الصلاة فإنه لا يكتب للمرء من صلاته إلا ما عقل منها.\nفعند أبي داود والنسائي وابن حبان عن عمار بن ياسر قال: سمعت رسول الله صلى الله عليه وسلم يقول: (إن الرجل لينصرف وما كتب له إلا عشر صلاته، تسعها ثمنها، سبعها، سدسها، خمسها، ربعها، ثلثها، نصفها)."
+          },
+          {
+            "heading": "حديث ابن عباس عند البزار وحديث زيد بن خالد",
+            "text": "وروى البزار عن ابن عباس أن النبي صلى الله عليه وسلم قال: (قال الله عز وجل: إنما أتقبل الصلاة ممن تواضع بها لعظمتي (٣) ولم يستطل بها على خلقي (٤)، ولم يبت مصرا على معصيتي (٥) وقطع النهار في ذكري، ورحم المسكين وابن السبيل والأرملة، ورحم المصاب، ذلك نوره كنور الشمس، أكلؤه بعزتي (٦)، واستحفظه ملائكتي، أجعل له في الظلمة نورا وفي الجهالة حلما، ومثله في خلقي كمثل الفردوس في الجنة).\nوروى أبو داود عن زيد بن خالد أن النبي صلى الله عليه وسلم قال: (من توضأ فأحسن وضوءه، ثم صلى ركعتين لا يسهو فيهما غفر له ما تقدم من ذنبه)."
+          },
+          {
+            "heading": "حديث عثمان بن أبي العاص والحديث القدسي في قسمة الصلاة",
+            "text": "وروى مسلم عن عثمان بن أبي العاص قال، قلت: يا رسول الله إن الشيطان قد حال بيني وبين صلاتي وبين قراءتي يلبسها علي، فقال صلى الله عليه وسلم: (ذاك شيطان يقال له خنزب فإذا أحسسته فتعوذ بالله منه واتفل عن يسارك ثلاثا) قال: ففعلت فأذهبه الله عني.\nوروي عن أبي هريرة أن رسول الله صلى الله عليه وسلم قال: (قال الله عز وجل: قسمت الصلاة (٧) بيني وبين عبدي نصفين ولعبدي ما سأل) فإذا قال (الحمد لله رب العالمين) قال الله عز وجل: حمدني عبدي، وإذا قال (الرحمن الرحيم) قال عز وجل: أثنى علي عبدي، وإذا قال (مالك يوم الدين) قال: مجدني عبدي وفوض إلي عبدي، وإذا قال (إياك نعبد وإياك نستعين) قال: هذا بيني وبين عبدي، ولعبدي ما سأل، فإذا قال (اهدنا الصراط المستقيم صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالين) قال: هذا لعبدي ولعبدي ما سأل.\n(١) فإذا ثوب بها: أي أقيمت.\n(٢) ولا ثواب إلا بقدر الخشوع.\n(٣) خفض جناحه لجلالي.\n(٤) لم يترفع عليهم.\n(٥) لم يقض ليلة مصرا على المعصية.\n(٦) أكلؤه بعزتي: أي أرعاه وأحفظه.\n(٧) قسمت الصلاة: أي الفاتحة."
+          }
+        ],
+        "es": [
+          {
+            "heading": "El corazón ocupado en algo ajeno a los actos de la oración",
+            "text": "(13) Ocupar el corazón con algo ajeno a los actos de la oración: de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando se llama a la oración, el demonio da la espalda soltando ventosidades para no oír la llamada; cuando termina la llamada, vuelve; cuando se pronuncia la iqama (1), vuelve a dar la espalda; cuando termina la iqama, vuelve hasta interponerse entre el hombre y su alma, diciéndole: “Recuerda esto, recuerda aquello”, cosas que no recordaba, hasta que el hombre no sabe cuánto ha rezado. Si uno de vosotros no sabe si ha rezado tres o cuatro, que haga dos prosternaciones estando sentado». Lo relataron al-Bujari y Muslim. Y dijo al-Bujari: Dijo ‘Umar: «Preparo mi ejército mientras estoy en la oración».\nAunque la oración en este caso es válida y suficiente (2), conviene que el orante dirija su corazón a su Señor y aparte de sí las distracciones, reflexionando sobre el sentido de las aleyas y comprendiendo la sabiduría de cada acto de la oración, pues a la persona solo se le registra de su oración lo que comprende de ella.\nPues en Abu Dawud, an-Nasa’i e Ibn Hibban, de ‘Ammar ibn Yasir, que dijo: oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «El hombre se marcha [de la oración] y no se le ha registrado de ella sino una décima parte; una novena parte, una octava, una séptima, una sexta, una quinta, una cuarta, un tercio, la mitad»."
+          },
+          {
+            "heading": "Hadiz de Ibn ‘Abbas relatado por al-Bazzar y hadiz de Zayd ibn Jalid",
+            "text": "Y al-Bazzar relató de Ibn ‘Abbas que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Dijo Dios, Poderoso y Majestuoso: “Solo acepto la oración de quien se humilla con ella ante Mi grandeza (3), no se enorgullece con ella sobre Mis criaturas (4), no pasa la noche persistiendo en desobedecerme (5), ocupa el día en recordarme, se compadece del pobre, del viajero, de la viuda y del afligido. Esa es su luz, como la luz del sol; lo custodio con Mi poder (6), encargo a Mis ángeles que lo guarden, le pongo luz en la oscuridad y mansedumbre en la ignorancia; y su ejemplo entre Mis criaturas es como el del Paraíso de al-Firdaws en el Jardín”».\nY Abu Dawud relató de Zayd ibn Jalid que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Quien haga la ablución y la haga bien, y luego rece dos rak‘as sin distraerse en ellas, se le perdonará lo anterior de sus pecados»."
+          },
+          {
+            "heading": "Hadiz de ‘Uzman ibn Abi l-‘As y el hadiz qudsi sobre la división de la oración",
+            "text": "Y Muslim relató de ‘Uzman ibn Abi l-‘As, que dijo: Dije: «Mensajero de Dios, el demonio se ha interpuesto entre mí y mi oración y mi recitación, confundiéndomelas». Dijo el Profeta, la paz y las bendiciones de Dios sean con él,: «Ese es un demonio llamado Janzab; cuando lo sientas, busca refugio en Dios contra él y escupe levemente a tu izquierda tres veces». Dijo: Lo hice y Dios me lo quitó.\nY se relató de Abu Hurayra que el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, dijo: «Dijo Dios, Poderoso y Majestuoso: “He dividido la oración (7) entre Mí y Mi siervo en dos mitades, y para Mi siervo es lo que pida”. Cuando [el siervo] dice (“Alabado sea Dios, Señor de los mundos”), dice Dios, Poderoso y Majestuoso: “Mi siervo Me ha alabado”; cuando dice (“El Compasivo, el Misericordioso”), dice: “Mi siervo Me ha ensalzado”; cuando dice (“Dueño del Día del Juicio”), dice: “Mi siervo Me ha glorificado y se ha encomendado a Mí”; cuando dice (“A Ti solo adoramos y a Ti solo pedimos ayuda”), dice: “Esto es entre Mí y Mi siervo, y para Mi siervo es lo que pida”; y cuando dice (“Guíanos por el camino recto, el camino de aquellos a quienes has favorecido, no el de aquellos que han incurrido en la ira ni el de los extraviados”), dice: “Esto es para Mi siervo, y para Mi siervo es lo que pida”».\n(1) «Cuando se pronuncia la iqama».\n(2) Y no hay recompensa sino en la medida del recogimiento.\n(3) Bajó su ala ante Mi majestad.\n(4) No se engrandeció sobre ellos.\n(5) No pasó la noche persistiendo en la desobediencia.\n(6) «Lo custodio con Mi poder»: es decir, lo cuido y lo protejo.\n(7) «He dividido la oración»: es decir, la Fatiha."
+          }
+        ]
+      }
+    }
+  ]
+},
+{
+  "id": "makruhat-section",
+  "title": {
+    "ar": "مكروهات الصلاة",
+    "es": "Lo reprobable en la oración"
+  },
+  "intro": {
+    "ar": "ما يكره للمصلي فعله في الصلاة.",
+    "es": "Lo que es reprobable que el orante haga en la oración."
+  },
+  "topics": [
+    {
+      "id": "makruhat-1-6",
+      "title": {
+        "ar": "مكروهات الصلاة (١-٦): العبث، التخصر، رفع البصر، النظر إلى ما يلهي، تغميض العينين، الإشارة باليدين عند السلام",
+        "es": "Lo reprobable en la oración (1-6): jugar con la ropa o el cuerpo, poner la mano en la cintura, elevar la vista al cielo, mirar lo que distrae, cerrar los ojos y hacer señas con las manos al saludar"
+      },
+      "summary": {
+        "ar": "يكره للمصلي ترك سنة من السنن، والعبث، والتخصر، ورفع البصر إلى السماء، والنظر إلى ما يلهي، والإشارة باليدين عند السلام.",
+        "es": "Es reprobable para el orante omitir una sunna de la oración, jugar con la ropa o el cuerpo, poner la mano en la cintura, elevar la vista al cielo, mirar lo que distrae y hacer señas con las manos al saludar."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "مكروهات الصلاة: العبث بالثوب أو البدن",
+            "text": "[مكروهات الصلاة]\nيكره للمصلي أن يترك سنة من سنن الصلاة المتقدم ذكرها، ويكره له أيضا ما يأتي:\n(١) العبث بثوبه أو ببدنه إلا إذا دعت إليه الحاجة فإنه حينئذ لا يكره: فعن معيقب قال: سألت النبي صلى الله عليه وسلم عن مسح الحصى في الصلاة فقال: (لا تمسح الحصى وأنت تصلي فإن كنت لا بد فاعلا فواحدة: تسوية الحصى) رواه الجماعة.\nوعن أبي ذر أن النبي صلى الله عليه وسلم قال: (إذا قام أحدكم إلى الصلاة فإن الرحمة تواجهه فلا يمسح الحصى) أخرجه أحمد وأصحاب السنن.\nوعن أم سلمة أن النبي صلى الله عليه وسلم قال لغلام له يقال له يسار، وكان قد نفخ في الصلاة: (ترب وجهك لله) رواه أحمد بإسناد جيد."
+          },
+          {
+            "heading": "التخصر ورفع البصر إلى السماء",
+            "text": "(٢) التخصر في الصلاة: فعن أبي هريرة قال: نهى رسول الله صلى الله عليه وسلم عن الاختصار في الصلاة. رواه أبو داود وقال: يعني يضع يده على خاصرته.\n(٣) رفع البصر إلى السماء: فعن أبي هريرة أن النبي صلى الله عليه وسلم قال: (لينتهين أقوام يرفعون أبصارهم إلى السماء في الصلاة أو لتخطفن أبصارهم) رواه أحمد ومسلم والنسائي."
+          },
+          {
+            "heading": "النظر إلى ما يلهي وتغميض العينين",
+            "text": "(٤) النظر إلى ما يلهي: فعن عائشة أن النبي صلى الله عليه وسلم صلى في خميصة لها أعلام (١) فقال: (شغلتني أعلام هذه، اذهبوا بها إلى أبي جهم (٢) وائتوني بأنبجانيته) (٣) رواه البخاري ومسلم.\nوروى البخاري عن أنس قال: كان قرام لعائشة (٤) سترت به جانب بيتها فقال لها النبي صلى الله عليه وسلم: (أميطي قرامك، فإنه لا تزال تصاويره تعرض لي في صلاتي).\nوفي هذا الحديث دليل على أن استثبات الخط المكتوب في الصلاة لا يفسدها.\n(٥) تغميض العينين: كرهه البعض وجوزه البعض بلا كراهة، والحديث المروي في الكراهة لم يصح. قال ابن القيم: والصواب أن يقال: إن كان تفتيح العين لا يخل بالخشوع فهو أفضل وإن كان يحول بينه وبين الخشوع لما في قبلته من الزخرفة والتزويق أو غيره مما يشوش عليه قلبه فهناك لا يكره التغميض قطعا والقول باستحبابه في هذه الحال أقرب إلى أصول الشرع ومقاصده من القول بالكراهة."
+          },
+          {
+            "heading": "الإشارة باليدين عند السلام",
+            "text": "(٦) الإشارة باليدين عند السلام: فعن جابر بن سمرة قال: كنا نصلي خلف النبي صلى الله عليه وسلم فقال: (ما بال هؤلاء يسلمون بأيديهم كأنها أذناب خيل شمس (٥) إنما يكفي أحدكم أن يضع يده على فخذه ثم يقول: السلام عليكم السلام عليكم) رواه النسائي وغيره وهذا لفظه.\n(١) الخميصة: هي كساء من خز أو صوف معلم.\n(٢) أبو جهم: هو عامر بن حذيفة.\n(٣) الأنبجانية: كساء غليظ له وبر ولا علم له. وأبو جهم كان قد أهدى النبي صلى الله عليه وسلم الخميصة وطلب أنبجانيته بدلها جبرا لخاطره.\n(٤) كان قرام لعائشة: أي ستر رقيق.\n(٥) الشمس: جمع شموس، النفور من الدواب."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Lo reprobable en la oración: jugar con la ropa o el cuerpo",
+            "text": "[Lo reprobable en la oración]\nEs reprobable para el orante omitir una de las sunan de la oración antes mencionadas, y también lo siguiente:\n(1) Jugar con su ropa o con su cuerpo, salvo que haya necesidad, pues entonces no es reprobable: de Mu‘ayqib, que dijo: Pregunté al Profeta, la paz y las bendiciones de Dios sean con él, sobre alisar la grava en la oración y dijo: «No alises la grava mientras rezas; y si no tienes más remedio, hazlo una sola vez: nivelar la grava». Lo relató al-Yama‘a.\nY de Abu Dharr, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros se pone a rezar, la misericordia lo enfrenta; que no toque la grava». Lo transmitieron Ahmad y los autores de las Sunan.\nY de Umm Salama: que el Profeta, la paz y las bendiciones de Dios sean con él, dijo a un siervo suyo llamado Yasar, que había soplado en la oración: «¡Pon tu rostro en el polvo por Dios!». Lo relató Ahmad con una cadena buena."
+          },
+          {
+            "heading": "Poner la mano en la cintura y elevar la vista al cielo",
+            "text": "(2) Poner la mano en la cintura (at-takhassur) en la oración: de Abu Hurayra, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió el ijtisar en la oración». Lo relató Abu Dawud y dijo: es decir, poner la mano sobre la cintura.\n(3) Elevar la vista al cielo: de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Que desistan unos pueblos de elevar su vista al cielo en la oración, o les será arrebatada la vista». Lo relataron Ahmad, Muslim y an-Nasa’i."
+          },
+          {
+            "heading": "Mirar lo que distrae y cerrar los ojos",
+            "text": "(4) Mirar lo que distrae: de ‘A’isha, que el Profeta, la paz y las bendiciones de Dios sean con él, rezó con una jamisa suya que tenía marcas (1) y dijo: «Las marcas de esta me han distraído; llevadla a Abu Yahm (2) y traedme su anbiyaniyya (3)». Lo relataron al-Bujari y Muslim.\nY al-Bujari relató de Anas, que dijo: ‘A’isha tenía una cortina fina (4) con la que cubrió un lado de su casa, y el Profeta, la paz y las bendiciones de Dios sean con él, le dijo: «Quita tu cortina, pues sus figuras siguen presentándose ante mí en mi oración».\nEn este hadiz hay prueba de que fijar la vista en lo escrito durante la oración no la invalida.\n(5) Cerrar los ojos: algunos lo reprobaron y otros lo permitieron sin reprobación; y el hadiz transmitido sobre la reprobación no es sahih. Dijo Ibn al-Qayyim: «Lo correcto es decir: si tener los ojos abiertos no afecta al recogimiento, es preferible; y si se interpone entre él y el recogimiento por los adornos y pinturas que hay en su qibla u otras cosas que le perturban el corazón, entonces cerrarlos no es reprobable en absoluto, y decir que es recomendable en ese caso está más cerca de los fundamentos de la Ley y de sus finalidades que decir que es reprobable»."
+          },
+          {
+            "heading": "Hacer señas con las manos al saludar",
+            "text": "(6) Hacer señas con las manos al dar el saludo final: de Yabir ibn Samura, que dijo: «Rezábamos detrás del Profeta, la paz y las bendiciones de Dios sean con él, y dijo: “¿Qué les pasa a estos que saludan con sus manos como si fueran colas de caballos esquivos (5)? Le basta a uno de vosotros poner la mano sobre el muslo y luego decir: la paz sea con vosotros, la paz sea con vosotros”». Lo relató an-Nasa’i y otros, y esta es su expresión.\n(1) La jamisa: manto de seda o de lana con marcas.\n(2) Abu Yahm: es ‘Amir ibn Hudhayfa.\n(3) La anbiyaniyya: manto grueso, con pelo y sin marcas. Abu Yahm había regalado la jamisa al Profeta, la paz y las bendiciones de Dios sean con él, y este pidió su anbiyaniyya a cambio, para consolarlo.\n(4) «Qiram de ‘A’isha»: una cortina fina.\n(5) «Ash-shums»: plural de shamus, las bestias que huyen espantadas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "makruhat-7-11",
+      "title": {
+        "ar": "مكروهات الصلاة (٧-١١): السدل وتغطية الفم، الصلاة بحضرة الطعام، مدافعة الأخبثين، مغالبة النوم، التزام مكان خاص",
+        "es": "Lo reprobable en la oración (7-11): el sadl y cubrirse la boca, rezar con la comida servida, contener la necesidad, rezar con sueño y apropiarse de un lugar de la mezquita"
+      },
+      "summary": {
+        "ar": "السدل وتغطية الفم، والصلاة بحضرة الطعام، وبمدافعة الأخبثين، وعند غلبة النوم، والتزام مكان خاص من المسجد.",
+        "es": "El sadl y cubrirse la boca, rezar con la comida servida, rezar conteniendo la orina o el excremento, rezar vencido por el sueño y apropiarse de un lugar de la mezquita."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "تغطية الفم والسدل",
+            "text": "(٧) تغطية الفم والسدل: فعن أبي هريرة قال: (نهى رسول الله صلى الله عليه وسلم عن السدل في الصلاة، وأن يغطي الرجل فاه). رواه الخمسة والحاكم وقال: صحيح على شرط مسلم.\nقال الخطابي: السدل إرسال الثوب حتى يصيب الأرض، وقال الكمال بن الهمام: ويصدق أيضا على لبس القباء من غير إدخال اليدين في كمه."
+          },
+          {
+            "heading": "الصلاة بحضرة الطعام",
+            "text": "(٨) الصلاة بحضرة الطعام: فعن عائشة أن النبي صلى الله عليه وسلم قال: (إذا وضع العشاء وأقيمت الصلاة فابدءوا بالعشاء) (١) رواه أحمد ومسلم.\nوعن نافع أن ابن عمر كان يوضع له الطعام وتقام الصلاة فلا يأتيها حتى يفرغ وإنه يسمع قراءة الإمام. رواه البخاري.\nقال الخطابي: إنما أمر النبي صلى الله عليه وسلم أن يبدأ بالطعام لتأخذ النفس حاجتها منه فيدخل المصلي في صلاته وهو ساكن الجأش لا تنازعه نفسه شهوة الطعام فيعجله ذلك عن إتمام ركوعها وسجودها وإيفاء حقوقها."
+          },
+          {
+            "heading": "الصلاة مع مدافعة الأخبثين",
+            "text": "(٩) الصلاة مع مدافعة الأخبثين ونحوهما مما يشغل القلب: لما رواه أحمد وأبو داود والترمذي وحسنه عن ثوبان أن النبي صلى الله عليه وسلم قال: (ثلاث لا تحل لأحد أن يفعلهن: لا يؤم رجل قوما فيخص نفسه بالدعاء دونهم فإن فعل فقد خانهم (٢) ولا ينظر في قعر بيت قبل أن يستأذن، فإن فعل فقد دخل (٣) ولا يصلي وهو حاقن (٤) حتى يتخفف).\nوعند أحمد ومسلم وأبي داود عن عائشة قالت: سمعت رسول الله صلى الله عليه وسلم يقول: (لا يصلي أحد بحضرة الطعام، ولا هو يدافعه الأخبثان)."
+          },
+          {
+            "heading": "الصلاة عند مغالبة النوم والتزام مكان خاص",
+            "text": "(١٠) الصلاة عند مغالبة النوم: عن عائشة أن النبي صلى الله عليه وسلم قال: (إذا نعس أحدكم فليرقد حتى يذهب عنه النوم، فإنه إذا صلى وهو ناعس لعله يذهب يستغفر فيسب نفسه) رواه الجماعة.\nوعن أبي هريرة أن النبي صلى الله عليه وسلم قال: (إذا قام أحدكم من الليل فاستعجم القرآن على لسانه (٥) فلم يدر ما يقول فليضطجع) رواه أحمد ومسلم.\n(١١) التزام مكان خاص من المسجد للصلاة فيه غير الإمام: فعن عبد الرحمن بن شبل قال: (نهى رسول الله صلى الله عليه وسلم عن نقرة الغراب، وافتراش السبع، وأن يوطن الرجل الأماكن في المسجد كما يوطن البعير) (٦) رواه أحمد وابن خزيمة وابن حبان والحاكم وصححه.\n(١) قال الجمهور: يندب تقديم تناول الطعام على الصلاة إن كان الوقت متسعا وإلا لزم تقديم الصلاة. وقال ابن حزم وبعض الشافعية: يطلب تقديم الطعام وإن ضاق الوقت.\n(٢) هذا في الدعاء الذي يجهر فيه الإمام ويشارك فيه المؤتمون، بخلاف دعاء السر الذي يخص به الإمام نفسه فإنه لا يكره.\n(٣) فقد دخل، أي حكمه حكم الداخل بلا إذن.\n(٤) وهو حاقن: أي حابس للبول.\n(٥) فاستعجم القرآن على لسانه: أي اشتد عليه النطق لغلبة النوم.\n(٦) يجعل له مكانا خاصا كالبعير لا يبرك إلا في مكان خاص اعتاده."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Cubrirse la boca y el sadl",
+            "text": "(7) Cubrirse la boca y el sadl: de Abu Hurayra, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió el sadl en la oración y que el hombre se cubra la boca». Lo relataron los Cinco y al-Hakim, que dijo: sahih según la condición de Muslim.\nDijo al-Jattabi: el sadl es dejar caer la prenda hasta que toque el suelo; y dijo Kamal ibn al-Humam: también se aplica a llevar el qaba’ sin meter las manos en sus mangas."
+          },
+          {
+            "heading": "Rezar con la comida servida",
+            "text": "(8) Rezar con la comida servida: de ‘A’isha, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando se sirva la cena y se pronuncie la iqama de la oración, empezad por la cena» (1). Lo relataron Ahmad y Muslim.\nY de Nafi‘: que a Ibn ‘Umar le servían la comida y se pronunciaba la iqama y no acudía a la oración hasta terminar, aunque oía la recitación del imam. Lo relató al-Bujari.\nDijo al-Jattabi: el Profeta, la paz y las bendiciones de Dios sean con él, solo ordenó comenzar por la comida para que el alma tome de ella lo que necesita y el orante entre en su oración con el ánimo sereno, sin que su alma le dispute el deseo de comer, lo cual lo apresuraría y le impediría completar la inclinación y la prosternación y dar a la oración sus derechos."
+          },
+          {
+            "heading": "Rezar conteniendo la necesidad",
+            "text": "(9) Rezar conteniendo la orina o el excremento y cosas semejantes que ocupan el corazón: por lo que relataron Ahmad, Abu Dawud y at-Tirmidhi, que lo declaró hasan, de Zawban, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Hay tres cosas que no es lícito a nadie hacer: que un hombre dirija a unos y se reserve la súplica para sí sin ellos, pues si lo hace los ha traicionado (2); que se mire en el interior de una casa antes de pedir permiso, pues si lo hace es como si hubiera entrado (3); y que rece reteniendo la orina (4) hasta que se alivie».\nY en Ahmad, Muslim y Abu Dawud, de ‘A’isha, que dijo: oí al Mensajero de Dios, la paz y las bendiciones de Dios sean con él, decir: «Que nadie rece con la comida servida ni conteniendo las dos inmundicias»."
+          },
+          {
+            "heading": "Rezar vencido por el sueño y apropiarse de un lugar",
+            "text": "(10) Rezar vencido por el sueño: de ‘A’isha, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros sienta sueño, que se acueste hasta que se le pase, pues si reza adormilado quizá vaya a pedir perdón y se insulte a sí mismo». Lo relató al-Yama‘a.\nY de Abu Hurayra, que el Profeta, la paz y las bendiciones de Dios sean con él, dijo: «Cuando uno de vosotros se levante de noche y el Corán se le trabe en la lengua (5) y no sepa lo que dice, que se acueste». Lo relataron Ahmad y Muslim.\n(11) Apropiarse de un lugar particular de la mezquita para rezar en él, quien no sea el imam: de ‘Abd ar-Rahman ibn Shibl, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, prohibió el picoteo del cuervo, el extenderse como las fieras y que el hombre se apropie de lugares en la mezquita como se apropia el camello (6)». Lo relataron Ahmad, Ibn Juzayma, Ibn Hibban y al-Hakim, que lo declaró sahih.\n(1) La mayoría dijo: se recomienda anteponer la comida a la oración si el tiempo es amplio; si no, es obligatorio anteponer la oración. Ibn Hazm y algunos shafi‘íes dijeron: se pide anteponer la comida aunque se estreche el tiempo.\n(2) Esto se refiere a la súplica que el imam pronuncia en voz alta y en la que participan los que rezan detrás de él; no a la súplica en secreto que el imam se reserva para sí, que no es reprobable.\n(3) «Es como si hubiera entrado»: es decir, se le aplica el juicio del que entra sin permiso.\n(4) «Haqin»: el que retiene la orina.\n(5) «Se le trabe el Corán en la lengua»: es decir, le resulta difícil pronunciar por el sueño que lo vence.\n(6) Se reserva un lugar propio, como el camello, que solo se echa en un sitio particular al que está acostumbrado."
+          }
+        ]
+      }
+    }
+  ]
+},
+{
+  "id": "mubtilat-section",
+  "title": {
+    "ar": "مبطلات الصلاة",
+    "es": "Lo que invalida la oración"
+  },
+  "intro": {
+    "ar": "الأفعال التي تبطل الصلاة ويفوت المقصود منها.",
+    "es": "Los actos que invalidan la oración y hacen perder su finalidad."
+  },
+  "topics": [
+    {
+      "id": "mubtilat-akl-kalam",
+      "title": {
+        "ar": "مبطلات الصلاة (١-٣): الأكل والشرب عمدا، والكلام عمدا",
+        "es": "Lo que invalida la oración (1-3): comer y beber deliberadamente y hablar deliberadamente"
+      },
+      "summary": {
+        "ar": "تبطل الصلاة بالأكل والشرب عمدا وبالكلام عمدا في غير مصلحة الصلاة، ولا تبطل بالكلام ناسيا أو جاهلا.",
+        "es": "La oración se invalida por comer y beber deliberadamente y por hablar deliberadamente sin que sea por un asunto de la oración; no se invalida si se habla por olvido o por ignorancia."
+      },
+      "content": {
+        "ar": [
+          {
+            "heading": "الأكل والشرب عمدا",
+            "text": "[مبطلات الصلاة]\nتبطل الصلاة ويفوت المقصود منها بفعل من الأفعال الآتية:\n(١ و ٢) الأكل والشرب عمدا: قال ابن المنذر: أجمع أهل العلم على أن من أكل أو شرب في صلاة الفرض عامدا (١) أن عليه الإعادة، وكذا في صلاة التطوع عند الجمهور لأن ما أبطل الفرض يبطل التطوع (٢).\n(١) قالت الشافعية والحنابلة: لا تبطل الصلاة بالأكل أو الشرب ناسيا أو جاهلا، وكذا لو كان بين الأسنان دون الحمصة فابتلعه.\n(٢) عن طاوس وإسحاق أنه لا بأس بالشرب لأنه عمل يسير. وعن سعيد بن جبير وابن الزبير أنهما شربا في التطوع."
+          },
+          {
+            "heading": "الكلام عمدا في غير مصلحة الصلاة",
+            "text": "(٣) الكلام عمدا في غير مصلحة الصلاة: فعن زيد بن أرقم قال: كنا نتكلم في الصلاة، يكلم الرجل منا صاحبه وهو إلى جنبه في الصلاة، حتى نزلت (وقوموا لله قانتين) فأمرنا بالسكوت ونهينا عن الكلام، رواه الجماعة.\nوعن ابن مسعود قال: كنا نسلم على النبي صلى الله عليه وسلم وهو في الصلاة فيرد علينا، فلما رجعنا من عند النجاشي سلمنا عليه فلم يرد علينا فقلنا: يا رسول الله كنا نسلم عليك في الصلاة فترد علينا؟ فقال: (إن في الصلاة لشغلا) (١) رواه البخاري ومسلم."
+          },
+          {
+            "heading": "الكلام جاهلا أو ناسيا أو لإصلاح الصلاة",
+            "text": "فإن تكلم جاهلا بالحكم أو ناسيا فالصلاة صحيحة، فعن معاوية بن الحكم السلمي قال: بينما أنا أصلي مع رسول الله صلى الله عليه وسلم إذ عطس رجل من القوم فقلت: يرحمك الله، فرماني القوم بأبصارهم. فقلت: واثكل أمياه، ما شأنكم تنظرون إلي؟ فجعلوا يضربون بأيديهم على أفخاذهم فلما رأيتهم يصمتونني، لكني سكت (٢). فلما صلى رسول الله صلى الله عليه وسلم فبأبي وأمي ما رأيت معلما قبله ولا بعده أحسن تعليما منه. فوالله ما كهرني (٣) ولا ضربني ولا شتمني قال: (إن هذه الصلاة لا يصلح فيها شيء من كلام الناس، إنما هي التسبيح والتكبير وقراءة القرآن) رواه أحمد ومسلم وأبو داود والنسائي.\nفهذا معاوية بن الحكم قد تكلم جاهلا بالحكم فلم يأمره النبي صلى الله عليه وسلم بإعادة الصلاة.\nوأما عدم البطلان بكلام الناس فلحديث أبي هريرة قال: صلى بنا رسول الله صلى الله عليه وسلم الظهر أو العصر فسلم فقال له ذو اليدين (٤): أقصرت الصلاة أم نسيت يا رسول الله؟ فقال له رسول الله صلى الله عليه وسلم: (لم تقصر ولم أنس) فقال: بلى قد نسيت يا رسول الله، فقال النبي صلى الله عليه وسلم: (أحق ما يقول ذو اليدين؟) قالوا: نعم. فصلى ركعتين أخريين ثم سجد سجدتين. رواه البخاري ومسلم.\nوجوز المالكية الكلام لإصلاح الصلاة بشرط ألا يكثر عرفا وألا يفهم المقصود بالتسبيح.\nوقال الأوزاعي: من تكلم في صلاته عامدا بشيء يريد به إصلاح الصلاة لم تبطل صلاته. وقال في رجل صلى العصر فجهر بالقرآن فقال رجل من ورائه: إنها العصر، لم تبطل صلاته.\n(١) إن في الصلاة لشغلا: مانعا من الكلام.\n(٢) لكني سكت: أي أرادوا أن أسكت فأردت أن أكلمهم لكني سكت.\n(٣) فوالله ما كهرني: أي ما انتهرني أو عبس في وجهي.\n(٤) ذو اليدين: صحابي سمي بذلك لطول كان في يديه."
+          }
+        ],
+        "es": [
+          {
+            "heading": "Comer y beber deliberadamente",
+            "text": "[Lo que invalida la oración]\nLa oración se invalida y se pierde su finalidad por alguno de los siguientes actos:\n(1 y 2) Comer y beber deliberadamente: dijo Ibn al-Mundhir: Los sabios están de acuerdo en que quien come o bebe deliberadamente (1) en una oración obligatoria debe repetirla; y también en la oración voluntaria, según la mayoría, porque lo que invalida la obligatoria invalida la voluntaria (2).\n(1) Los shafi‘íes y los hanbalíes dijeron: la oración no se invalida por comer o beber por olvido o ignorancia; ni si lo que queda entre los dientes es menos que un garbanzo y lo traga.\n(2) De Tawus e Ishaq: que no hay inconveniente en beber, porque es una acción leve. Y de Sa‘id ibn Yubayr e Ibn az-Zubayr: que bebieron durante una oración voluntaria."
+          },
+          {
+            "heading": "Hablar deliberadamente sin que sea por un asunto de la oración",
+            "text": "(3) Hablar deliberadamente sin que sea por un asunto de la oración: de Zayd ibn Arqam, que dijo: «Hablábamos en la oración; uno de nosotros hablaba con su compañero, que estaba a su lado, en la oración, hasta que descendió (“Y estad en pie ante Dios con devoción”) y se nos ordenó guardar silencio y se nos prohibió hablar». Lo relató al-Yama‘a.\nY de Ibn Mas‘ud, que dijo: «Saludábamos al Profeta, la paz y las bendiciones de Dios sean con él, mientras rezaba y nos respondía; cuando regresamos de [la corte del] Negus lo saludamos y no nos respondió, y dijimos: “Mensajero de Dios, te saludábamos en la oración y nos respondías”. Dijo: “En la oración hay una ocupación (1)”». Lo relataron al-Bujari y Muslim."
+          },
+          {
+            "heading": "Hablar por ignorancia, por olvido o para corregir la oración",
+            "text": "Si habla ignorando la norma o por olvido, la oración es válida. De Mu‘awiya ibn al-Hakam as-Sulami, que dijo: «Mientras rezaba con el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, estornudó un hombre de entre la gente y dije: “¡Que Dios tenga misericordia de ti!”. La gente me clavó la mirada, y dije: “¡Ay, mi madre me pierda! ¿Qué os pasa que me miráis?”. Empezaron a golpearse los muslos con las manos, y cuando vi que me hacían callar, callé (2). Cuando el Mensajero de Dios, la paz y las bendiciones de Dios sean con él, terminó de rezar —¡mi padre y mi madre sean su rescate!— no he visto antes ni después de él un maestro que enseñara mejor. ¡Por Dios!, no me reprendió (3), ni me golpeó, ni me insultó, sino que dijo: “En esta oración no es apropiado nada del habla de la gente; solo es tasbih, takbir y recitación del Corán”». Lo relataron Ahmad, Muslim, Abu Dawud y an-Nasa’i.\nEste Mu‘awiya ibn al-Hakam habló ignorando la norma y el Profeta, la paz y las bendiciones de Dios sean con él, no le ordenó repetir la oración.\nY respecto a que no se invalida por hablar con la gente [por olvido], está el hadiz de Abu Hurayra, que dijo: «El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, nos dirigió el dhuhr o el ‘asr y dio el saludo; Dhu l-Yadayn (4) le dijo: “¿Se ha acortado la oración o lo has olvidado, Mensajero de Dios?”. El Mensajero de Dios, la paz y las bendiciones de Dios sean con él, le dijo: “Ni se ha acortado ni lo he olvidado”. Dijo: “Pero sí lo has olvidado, Mensajero de Dios”. Dijo el Profeta, la paz y las bendiciones de Dios sean con él,: “¿Es cierto lo que dice Dhu l-Yadayn?”. Dijeron: “Sí”. Entonces rezó otras dos rak‘as y luego hizo dos prosternaciones». Lo relataron al-Bujari y Muslim.\nLos malikíes permitieron hablar para corregir la oración, con la condición de que no sea mucho según la costumbre y de que no se pueda lograr lo pretendido con el tasbih.\nY dijo al-Awza‘i: quien hable deliberadamente en su oración con algo con lo que pretende corregir la oración, no se le invalida. Y dijo, sobre un hombre que rezó el ‘asr y recitó en voz alta, y un hombre detrás de él dijo: «Es el ‘asr»: su oración no se invalida.\n(1) «En la oración hay una ocupación»: algo que impide hablar.\n(2) «Pero callé»: es decir, querían que callara y yo quería hablarles, pero callé.\n(3) «No me reprendió»: ni me regañó ni frunció el ceño ante mí.\n(4) Dhu l-Yadayn: compañero así llamado por la longitud de sus brazos."
+          }
+        ]
+      }
     }
   ]
 }
