@@ -313,6 +313,333 @@ window.FiqhBooks.hajj = {
        }
       ]
      }
+    },
+    {
+     "id": "hajj-nadhr-sarura",
+     "title": {
+      "ar": "الحج بنذر على من لم يحج الفريضة، ولا صرورة في الإسلام",
+      "es": "Hayy por voto sin haber hecho el obligatorio; «no hay sarura en el Islam»"
+     },
+     "summary": {
+      "ar": "خلاف الصحابة فيمن حج نذرا ولم يحج حجة الإسلام، وحديث «لا صرورة في الإسلام».",
+      "es": "Discrepancia de los compañeros sobre quien hace el hayy por un voto sin haber cumplido el del Islam, y el hadiz «no hay sarura en el Islam»."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "من حج لنذر وعليه حجة الإسلام",
+        "text": "أفتى ابن عباس وعكرمة، بأن من حج لوفاء نذر عليه ولم يكن حج حجة\nالاسلام أنه يجزئ عنهما.\nوأفتى ابن عمر، وعطاء: بأنه يبدأ بفريضة الحج، ثم يفي بنذره."
+       },
+       {
+        "heading": "لا صرورة في الإسلام",
+        "text": "عن ابن عباس رضي الله عنهما قال: قال رسول الله صلى الله عليه وسلم: \" لاصرورة في الاسلام \" رواه أحمد وأبو داود.\nقال الخطابي: الصرورة تفسير تفسيرين.\n(أحدهما) أن الصرورة، هو الرجل الذي قد انقطع عن النكاح وتبتل، على مذهب رهبانية النصارى، ومنه قول النابغة: لو أنها عرضت الاشمط راهب - عبد الاله صرورة متعبد أدنا لبهجتها وحسن حديثها - ولخالها رشدا وإن لم يرشد (والوجه الآخر) أن الصرورة هو الرجل الذي لم يحج.\nفمعناه على هذا: أن سنة الدين أن لا يبقى أحد من الناس يستطيع الحج فلا يحج، فلا يكون صرورة في الاسلام.\nوقد يستدل به من يزعم أن الصرورة لا يجوز له أن يحج عن غيره.\nوتقدير الكلام عنده أن الصرورة إذا شرع في الحج عن غيره صار الحج عنه، وانقلب عن فرضه ليحصل معنى النفي، فلا يكون صرورة.\nوهذا مذهب الاوزاعي، والشافعي، وأحمد، وإسحاق.\nوقال مالك والثوري: حجه على مانواه.\nوإليه ذهب أصحاب الرأي.\nوقد روي ذلك عن الحسن البصري، وعطاء، والنخعي."
+       }
+      ],
+      "es": [
+       {
+        "heading": "Quien hace el hayy por un voto y debe el del Islam",
+        "text": "Ibn ‘Abbas y ‘Ikrima dictaminaron que quien hace el hayy para cumplir un voto que tenía y no había hecho el hayy del Islam, le basta por ambos.\nIbn ‘Umar y ‘Ata’ dictaminaron que comienza por el hayy obligatorio y luego cumple su voto."
+       },
+       {
+        "heading": "«No hay sarura en el Islam»",
+        "text": "De Ibn ‘Abbas, que dijo: dijo el Mensajero de Dios: «No hay sarura en el Islam». Lo transmitieron Ahmad y Abu Dawud.\nDijo al-Jattabi: «as-sarura» tiene dos explicaciones. (La primera) que as-sarura es el hombre que se ha apartado del matrimonio y se ha entregado al celibato (tabattul), según el monacato de los cristianos; de ahí el verso de an-Nabigha: «Si ella se presentara ante un monje de pelo canoso, siervo de Dios, sarura y devoto, se inclinaría ante su esplendor y la belleza de su conversación, y vería en su tío materno rectitud aunque no estuviera bien guiado». (La otra explicación) es que as-sarura es el hombre que no ha hecho el hayy. Según esto, el sentido es: la norma de la religión es que no quede nadie, de entre los que pueden hacer el hayy, sin hacerlo, de modo que no haya sarura en el Islam.\nCon este hadiz puede argumentar quien afirma que a la sarura no le es lícito hacer el hayy por otro; y la interpretación del texto según él es que si la sarura empieza el hayy en nombre de otro, el hayy pasa a ser suyo y se convierte de lo que hacía a su propia obligación, para que se cumpla el sentido de la negación, de modo que no sea sarura. Esta es la opinión de al-Awza‘i, ash-Shafi‘i, Ahmad e Ishaq. Dijeron Malik y ath-Thawri: su hayy es conforme a lo que intencionó; y a esto se inclinaron los partidarios del ra’y. Y esto se transmite de al-Hasan al-Basri, ‘Ata’ y an-Naja‘i."
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-qard-haram",
+     "title": {
+      "ar": "الاقتراض للحج والحج بمال حرام والركوب والمشي",
+      "es": "Préstamo para el hayy, hayy con dinero ilícito, ir montado o a pie"
+     },
+     "summary": {
+      "ar": "حكم الاقتراض للحج، والحج من مال حرام، وأيهما أفضل الركوب أم المشي.",
+      "es": "El préstamo para el hayy, el hayy con dinero ilícito y qué es mejor, ir montado o a pie."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الاقتراض للحج",
+        "text": "عن عبد الله بن أبي أوفى قال: سألت رسول الله صلى اللهعليه وسلم عن الرجل لم يحج، أو يستقرض للحج؟ قال: \" لا \"، رواه البيهقي."
+       },
+       {
+        "heading": "الحج من مال حرام",
+        "text": "ويجزئ الحج وإن كان المال حراما ويأثم عند الاكثر من العلماء.\nوقال الامام أحمد: لايجزئ، وهو الاصح لما جاء في الحديث الصحيح: \" إن الله طيب لا يقبل إلا طيبا \".\nوروى عن أبي هريرة أن النبي صلى الله عليه وسلم قال: \" إذا خرج الحاج حاجا بنفقة طيبة (١) ، ووضع رجله في الغرز (٢) فنادى: لبيك اللهم ناداه مناد من السماء: لبيك وسعديك (٣) زادك حلال، وراحلتك حلال وحجك مبرور غير مأزور (٤) وإذاخرج بالنفقة الخبيثة فوضع رجله في الغرز، فنادى: لبيك، ناداه مناد من السماء: لالبيك ولاسعد يك، زادك حرام، ونفقتك حرام، وحجك مأزور غير مأجور \".\nقال المنذري: رواه الطبراني في الاوسط، ورواه الاصبهاني من حديث أسلم مولى عمر بن الخطاب مرسلا مختصرا."
+       },
+       {
+        "heading": "¿Qué es mejor: ir montado o a pie?",
+        "text": "الركوب أم المشي؟ قال الحافظ في الفتح: قال ابن المنذر: اختلف في الركوب والمشي للحجاج أيهما أفضل؟ قال الجمهور: الركوب أفضل، لفعل النبي صلى الله عليه وسلم، ولكونه أعون على الدعاء والابتهال، ولما فيه من المنفعة.\nوقال إسحق بن راهويه: المشي أفضل لما فيه من التعب.\nويحتمل أن يقال: يختلف باختلاف الاحوال والاشخاص.\nروى البخاري عن أنس رضي الله عنه: أن النبي صلى الله عليه وسلم رأى شيخا يهادى (٥) بين ابنيه فقال: \" ما بال هذا؟ قالوا: نذر أن يمشي، قال:\nإن الله عز وجل عن تعذيب هذا نفسه لغني، وأمره أن يركب \".\n[الحواشي: (١) طيبة: حلال. (٢) الغرز. ركاب من جلد يعتمد عليه الراكب حين يركب. (٣) لبيك: أجاب الله حجك إجابة بعد إجابة. (٤) مبرور: مقبول، لا يخالطه وزر. مأزور: جالب للوزر والاثم. (٥) يهادى: يعتمد عليهما في المشي.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "El préstamo para el hayy",
+        "text": "De ‘Abdullah ibn Abi Awfa, que dijo: «Pregunté al Mensajero de Dios sobre el hombre que no ha hecho el hayy, ¿o toma un préstamo para el hayy?». Dijo: «No». Lo transmitió al-Bayhaqi."
+       },
+       {
+        "heading": "El hayy con dinero ilícito",
+        "text": "El hayy hecho con dinero ilícito es válido, aunque se peca, según la mayoría de los sabios. Dijo el imam Ahmad: no es válido, y es lo más correcto, por lo que consta en el hadiz sahih: «Dios es bueno y no acepta sino lo bueno».\nY se transmitió de Abu Hurayra que el Profeta dijo: «Cuando el peregrino sale a hacer el hayy con un gasto lícito (1), pone el pie en el estribo (2) y exclama: “Labbayka, Allahumma”, le llama un pregonero del cielo: “Labbayka wa sa‘dayk (3), tu provisión es lícita, tu montura es lícita y tu hayy es mabrur, sin carga de pecado (4)”. Y cuando sale con un gasto ilícito, pone el pie en el estribo y exclama “Labbayk”, le llama un pregonero del cielo: “No hay labbayk ni sa‘dayk; tu provisión es ilícita, tu gasto es ilícito y tu hayy es cargado de pecado, sin recompensa”». Dijo al-Mundhiri: lo transmitió at-Tabarani en al-Awsat, y lo transmitió al-Asbahani del hadiz de Aslam, liberto de ‘Umar ibn al-Jattab, como mursal y abreviado."
+       },
+       {
+        "heading": "¿Qué es mejor: ir montado o a pie?",
+        "text": "Dijo al-Hafiz en al-Fath: dijo Ibn al-Mundhir: se discrepó sobre ir montado o a pie para los peregrinos, ¿cuál es mejor? Dijo la mayoría: ir montado es mejor, por lo que hizo el Profeta, por ser más ayuda para la súplica y la invocación y por la utilidad que tiene. Y dijo Ishaq ibn Rahawayh: ir a pie es mejor por la fatiga que implica. Cabe decir que varía según las circunstancias y las personas.\nAl-Bujari transmitió de Anas, que Dios esté complacido con él, que el Profeta vio a un anciano que se apoyaba (5) en sus dos hijos y dijo: «¿Qué le pasa a este?». Dijeron: «Prometió por voto ir a pie». Dijo: «Dios, Poderoso y Majestuoso, no necesita que este se torture a sí mismo», y le ordenó montar.\n[Notas: (1) «Tayyiba»: lícita. (2) «Al-gharz»: estribo de cuero en que se apoya el jinete al montar. (3) «Labbayk»: Dios respondió a tu hayy, respuesta tras respuesta. (4) «Mabrur»: aceptado, sin mezcla de pecado; «ma’zur»: que trae pecado. (5) «Yuhada»: se apoya en ellos para caminar.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-tikassub",
+     "title": {
+      "ar": "التكسب والمكاري في الحج",
+      "es": "Comerciar y alquilar durante el hayy"
+     },
+     "summary": {
+      "ar": "جواز التجارة والإجارة في الحج وسبب نزول آية ليس عليكم جناح.",
+      "es": "Licitud del comercio y del alquiler durante el hayy y causa del descenso del aleya «no cometen ninguna falta»."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "التجارة والإجارة للحاج",
+        "text": "لا بأس للحاج أن يتاجر، ويؤاجر ويتكسب، وهو يؤدي أعمال الحج والعمرة.\nقال ابن عباس: إن الناس في أول الحج (١) كانوا يتبايعون بمنى وعرفة، وسوق ذي المجاز (٢) ومواسم الحج، فخافوا البيع وهم حرم.\nفأنزل الله تعالى: (ليس عليكم جناح (٣) أن تبتغوا فضلا من ربكم في مواسم الحج) رواه البخاري، ومسلم، والنسائي.\nوعن ابن عباس أيضا، في قوله تعالى: ﴿لَيۡسَ عَلَيۡكُمۡ جُنَاحٌ أَن تَبۡتَغُواْ فَضۡلٗا مِّن رَّبِّكُمۡ﴾ [البقرة ٢: ١٩٨] قال: كانوا لا يتجرون بمنى فأمروا أن يتجروا إذا أفاضوا من \" عرفات \" رواه أبو داود: وعن أبي أمامة التيمي: أنه قال لا بن عمر: إني رجل أكري (٤) في هذا الوجه وإن ناسا يقولون لي: أنه ليس لك حج فقال ابن عمر: أليس تحرم وتلبي، وتطوف بالبيت، وتفيض من عرفات، وترمي الجار، قال: قلت: بلى، قال: فإن لك حجا، جاء رجل إلى النبي صلى الله عليه وسلم فسأله عن مثل ما سألتني، فسكت عنه حتى نزلت هذه الآية: ﴿لَيۡسَ عَلَيۡكُمۡ جُنَاحٌ أَن تَبۡتَغُواْ فَضۡلٗا مِّن رَّبِّكُمۡ﴾ [البقرة ٢: ١٩٨] ، فأرسل إليه وقرأ عليه هذه الآية، وقال: \" لك حج \" رواه أبو داود، وسعيد بن منصور.\nوقال الحافظ المنذري أبو أمامة لايعرف اسمه.\nوعن ابن عباس رضي الله عنهما: أن رجلا سأله فقال: أؤجر نفسي من هؤلاء القوم فأنسك معهم المناسك، ألي أجر؟ قال ابن عباس: نعم ﴿أُوْلَٰٓئِكَ لَهُمۡ نَصِيبٞ مِّمَّا كَسَبُواْۚ وَٱللَّهُ سَرِيعُ ٱلۡحِسَابِ﴾ [البقرة ٢: ٢٠٢]. رواه البيهقي، والدراقطني.\n[الحواشي: (١) أي في الاسلام. (٢) \" ذو المجاز \" موضع بجوار عرفة. (٣) أي لا إثم عليكم، وإن تبتغوا فضلا من ربكم مع سفركم لتأدية ما افترضه الله عليكم من الحج، فالاذن في التجارة رخصة، والافضل تركها. (٤) \" أكري \" أي أؤجر الرواحل للركوب.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Comercio y alquiler del peregrino",
+        "text": "No hay mal en que el peregrino comercie, alquile y obtenga ganancia mientras cumple los actos del hayy y la umra.\nDijo Ibn ‘Abbas: «Al principio del hayy (1) la gente comerciaba en Mina, en ‘Arafa, en el mercado de Dhu l-Mayaz (2) y en las temporadas del hayy; luego temieron comerciar estando en ihram. Entonces Dios, Exaltado sea, hizo descender: “No cometen ninguna falta (3) si buscan el sustento de su Señor [comerciando]” [en las temporadas del hayy]». Lo transmitieron al-Bujari, Muslim y an-Nasa'i.\nY de Ibn ‘Abbas también, sobre Su palabra, Exaltado sea: «No cometen ninguna falta si buscan el sustento de su Señor», dijo: «No comerciaban en Mina, y se les ordenó comerciar cuando salgan en multitudes de ‘Arafat». Lo transmitió Abu Dawud.\nDe Abu Umama at-Taymi: dijo a Ibn ‘Umar: «Soy un hombre que alquila (4) camellos en esta ruta, y hay gente que me dice que no tengo hayy». Dijo Ibn ‘Umar: «¿No entras en ihram, pronuncias la talbiya, haces el tawaf de la Casa, sales de ‘Arafat y lapidas las yamras?». Dije: «Sí». Dijo: «Entonces tienes hayy. Un hombre vino al Profeta y le preguntó lo mismo que me has preguntado; calló hasta que descendió este aleya: “No cometen ninguna falta si buscan el sustento de su Señor”; mandó llamarlo, le recitó este aleya y dijo: “Tienes hayy”». Lo transmitieron Abu Dawud y Sa‘id ibn Mansur. Dijo al-Hafiz al-Mundhiri: no se conoce el nombre de Abu Umama.\nDe Ibn ‘Abbas, que Dios esté complacido con ambos: un hombre le preguntó: «Me alquilo a esta gente y hago con ellos los ritos; ¿tengo recompensa?». Dijo Ibn ‘Abbas: «Sí; “Éstos obtendrán su recompensa por lo que hicieron, y Dios es rápido en ajustar cuentas.”». Lo transmitieron al-Bayhaqi y ad-Daraqutni.\n[Notas: (1) Es decir, en el Islam. (2) «Dhu l-Mayaz»: lugar junto a ‘Arafa. (3) Es decir, no hay pecado en buscar el sustento de su Señor durante su viaje para cumplir lo que Dios les hizo obligatorio del hayy; el permiso de comerciar es una concesión, y lo mejor es dejarlo. (4) «Ukri»: alquilo las monturas para viajar. En la cita de la Ibn ‘Abbas, la lectura «fi mawasim al-hayy» (en las temporadas del hayy) figura en el texto de Sabiq y no en la recitación de Hafs.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-hijjat-rasul",
+     "title": {
+      "ar": "حجة رسول الله صلى الله عليه وسلم (حديث جابر)",
+      "es": "El hayy del Mensajero de Dios (hadiz de Yabir)"
+     },
+     "summary": {
+      "ar": "حديث جابر الطويل في صفة حجة النبي صلى الله عليه وسلم من الخروج من المدينة إلى الإفاضة والسقاية.",
+      "es": "El largo hadiz de Yabir sobre el hayy del Profeta: desde la salida de Medina hasta el tawaf al-ifada y el abrevadero de Zamzam."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "الخروج والإحرام من ذي الحليفة",
+        "text": "روى مسلم قال: حدثنا أبو بكر بن أبي شيبة، وإسحق بن إبراهيم جميعا، وعن حاتم، قال أبو بكر: حدثنا حاتم بن إسمعيل المدني، عن جعفر بن محمد، عن أبيه، قال: \" دخلنا على جابر بن عبد الله رضي الله عنه فسأل عن القوم حتى انتهى إلي؟ فقلت: أنا محمد بن علي بن حسين، فأهوى بيده إلى رأسي، فنزع زري الاعلى، ثم نزع زري الاسفل، ثم وضع كفه بين ثديي، وأنا يومئذ غلام شاب، فقال: مرحبا بك يا بن أخي، سل عما شئت؟ فسألته - وهو أعمى - وحضر وقت الصلاة، فقام في نساجة ملتحفا بها (١) ، كلما وضعها على منكبه رجع طرفاها إليه من صغرها، ورداؤه إلى جنبه على المشجب (٢) . فصلى بنا، فقلت: أخبرني عن حجة رسول الله صلى الله عليه وسلم، فقال بيده: فعقد تسعا. فقال: إن رسول الله صلى الله عليه وسلم مكث تسع (٣) سنين لم يحج، ثم أذن في الناس في العاشرة: أن رسول الله صلى الله عليه وسلم حاج فقدم المدينة بشر كثير كلهم يلتمس أن يأتم برسول الله صلى الله عليه وسلم، ويعمل مثل عمله. فخرجنا معه حتى أتينا ذا الخليفة: فولدت \" أسماء \" بنت عميس محمد بن أبي بكر، فأرسلت إلى رسول الله صلى الله عليه وسلم: كيف أصنع، قال: \" اغتسلي واستثفري (٤) بثوب وأحرمي \". فصلى رسول الله صلى الله عليه وسلم في المسجد ثم ركب \" القصواء \" (٥)"
+       },
+       {
+        "heading": "La talbiya",
+        "text": "حتى إذا استوت به ناقته على البيداء نظرت إلى مد بصري بين يديه من راكب وماش، وعن يمينه مثل ذلك، وعن يساره مثل ذلك، ومن خلفه مثل ذلك، ورسول الله صلى الله عليه وسلم بين أظهرنا، وعليه ينزل القرآن، وهو يعرف تأويله، وما عمل به من شئ عملنا به. فأهل (١) بالتوحيد: \" لبيك اللهم لبيك، لبيك لا شريك لك لبيك، إن\nالحمد والنعمة لك والملك، لا شريك لك \" وأهل الناس بهذا الذي يهلون به، فلم يرد رسول الله صلى الله عليه وسلم عليهم شيئا منه، ولزم رسول الله صلى الله عليه وسلم تلبيته."
+       },
+       {
+        "heading": "El tawaf y el sa‘i",
+        "text": "قال جابر رضي الله عنه: لسنا ننوي إلا الحج: لسنا نعرف العمرة، حتى إذا أتينا البيت معه، استلم الركن، فرمل ثلاثا، ومشى أربعا، ثم نفذ إلى مقام إبراهيم عليه السلام، فقرأ ﴿وَٱتَّخِذُواْ مِن مَّقَامِ إِبۡرَٰهِـۧمَ مُصَلّٗى﴾ [البقرة ٢: ١٢٥]. فجعل المقام بينه وبين البيت. فكان يقرأ في الركعتين \" قل هو الله أحد \" و \" قل يا أيها الكافرون \" ثم رجع إلى الركن فاستلمه، ثم خرج من الباب إلى الصفا.\nفلما دنا من الصفا قرأ: ﴿إِنَّ ٱلصَّفَا وَٱلۡمَرۡوَةَ مِن شَعَآئِرِ ٱللَّهِ﴾ [البقرة ٢: ١٥٨] أبدأ بما بدأ الله به، فبدأ بالصفا، فرقي عليه حتى رأى البيت، فاستقبل القبلة، فوحد الله وكبره وقال: \" لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شئ قدير، لا إله إلا الله وحده، أنجز وعده، ونصر عبده، وهزم الاحزاب وحده (٢) ، \"، ثم دعا بين ذلك، قال مثل هذا ثلاث مرات، ثم نزل إلى المروة، حتى إذا انصبت قدماه في بطن الوادي، سعى حتى إذا صعدنا مشى، حتى أتى المروة، ففعل على المروة كما فعل على الصفا.\nحتى إذا كان آخر طوافه على المروة، فقال. \" لو أني استقبلت من أمري ما استدبرت لم أسق الهدي، وجعلتها عمرة، فمن كان منكم ليس معه"
+       },
+       {
+        "heading": "Convertir el hayy en umra y la historia de ‘Ali y Fatima",
+        "text": "هدي فليحل، وليجعلها عمرة \".\nفقام سراقة بن مالك بن جعثم، فقال: يا رسول الله ألعامنا هذا أم لابد؟ فشبك رسول الله صلى الله عليه وسلم أصابعه، واحدة في الاخرى، وقال: \" دخلت العمرة في الحج مرتين، لابل لابد أبد \".\nوقدم علي من اليمن ببدن للنبي صلى الله عليه وسلم، فوجد فاطمة رضي الله عنها ممن حل، ولبست ثيابا صبيغا، واكتحلت، فأنكر ذلك عليها، فقالت: إن أبي أمرني بهذا.\nقال: فكان علي يقول بالعراق: فذهبت إلى رسول الله صلى الله عليه وسلم محرشا (١) على فاطمة للذي صنعت، مستفتيا لرسول الله صلى الله عليه وسلم فيما ذكرت عنه، فأخبرته أني أنكرت ذلك عليها، فقال: \" صدقت صدقت، ماذا قلت حين فرضت الحج؟.\n\" قال: قلت: \" اللهم إني أهل بما أهل به رسولك \".\nقال: \" فإن معي الهدي فلانحل.\n\" قال: فكان جماعة الهدي الذي قدم به علي من اليمن؟ والذي أتى به النبي صلى الله عليه وسلم، مائة.\nقال: فحل الناس كلهم وقصروا، إلا النبي صلى الله عليه وسلم، ومن كان معه هدي."
+       },
+       {
+        "heading": "El día de at-Tarwiya",
+        "text": "فلما كان يوم التروية (٢) ، توجهوا إلى منى فأهلوا بالحج، وركب رسول الله صلى الله عليه وسلم، فصلى بها الظهر والعصر، والمغرب، والعشاء، والفجر.\nثم مكث قليلا حتى طلعت الشمس، وأمر بقبة من شععر تضرب له بنمرة. فسار رسول الله صلى الله عليه وسلم، ولا تشك قريش ألا أنه واقف"
+       },
+       {
+        "heading": "Hacia ‘Arafa",
+        "text": "عند المشعر الحرام، كما كانت قريش تصنع في الجاهلية (١) .\nفأجاز (٢) رسول الله صلى الله عليه وسلم حتى أتى عرفة فوجد القبة قد ضربت له بنمرة، فنزل بها حتى إذا زاغت الشمس، أمر بالقصواء فرحلت (٣) له."
+       },
+       {
+        "heading": "خطبة عرفة",
+        "text": "فأتى بطن الوادي (٤) فخطب الناس، وقال: \" إن دماءكم وأموالكم حرام عليكم، كحرمة يومكم هذا، في شهركم هذا، في بلدكم هذا، ألا كل شئ من أمر الجاهلية تحت قدمي موضوع، ودماء الجاهلية موضوعة، وإن أول دم أضع من دمائنا، دم ابن ربيعة بن الحارث - كان مسترضعا في بني سعد، فقتلته هذيل - وربا الجاهلية موضوع (٥) وأول ربا أضع ربانا، ربا عباس بن عبد المطلب، فإنه موضوع كله، فاتقوا الله في النساء فإنكم أخذتموهن بأمان الله، واستحللتم فروجهن بكلمة الله، ولكم عليهن أن لا يوطئن فرشكم أحدا تكرهونه، فإن فعلن ذلك فاضربوهن ضربا غير مبرح، ولهن عليكم رزقهن وكسوتهن بالمعروف، وقد تركت فيكم ما لن تضلوا بعده، إن اعتصمتم به: كتاب الله، وأنتم تسألون عني، فما أنتم قائلون؟ قالوا: نشهد أنك قد بلغت وأديت ونصحت، فقال: بإصبعه السبابة (٦) يرفعها إلى السماء ينكتها إلى الناس، اللهم اشهد، اللهم فاشهد ثلاث مرات.\nتم"
+       },
+       {
+        "heading": "Las oraciones de dhuhr y ‘asr juntas y la estancia",
+        "text": "أذن، ثم أقام فصلى الظهر، ثم أقام فصلى العصر، ولم يصل بينهما شيئا (١) ثم ركب رسول الله صلى الله عليه وسلم حتى أتى الموقف فجعل بطن ناقته القصواء إلى الصخرات، وجعل جبل المشاة (٢) بين يديه واستقبل القبلة."
+       },
+       {
+        "heading": "La partida hacia al-Muzdalifa",
+        "text": "فلم يزل واقفا حتى غربت الشمس، وذهبت الصفرة قليلا حتى غاب القرص، وأردف أسامة خلفه.\nودفع رسول الله صلى الله عليه وسلم، وقد شنق (٣) للقصواء الزمام حتى إن رأسها ليصيب مورك رجله (٤) ويقول بيده اليمنى (٥) : \" أيها الناس، السكينة السكينة \" كلما أتى جبلا من الجبال أرخى لها قليلا حتى تصعد، حتى أتى المزدلفة فصلى بها المغرب والعشاء بأذان واحد وإقامتين، ولم يسبح بينهما شيئا."
+       },
+       {
+        "heading": "Al-Muzdalifa: la noche y el fayr",
+        "text": "ثم اضطجع رسول الله صلى الله عليه وسلم حتى طلع الفجر وصلى الفجر حين تبين له الصبح بأذان وإقامة.\nثم ركب القصواء، حتى أتى الشعر الحرام فاستقبل القبلة فدعاه وكبره وهلله ووحده، فلم يزل واقفا حتى أسفر جدا.\nفدفع قبل أن تطلع الشمس، وأردف الفضل بن عباس وكان رجلا حسن الشعر أبيض وسيما (٦) فلما دفع رسول الله صلى الله عليه وسلم مرت به ظعن (٧) يجرين فطفق الفضل ينظر إليهن، فوضع رسول الله صلى الله عليه وسلم يده على وجه الفضل فحول الفضل وجهه إلى الشق الآخر ينظر، فحول رسول الله صلى الله عليه وسلم يده من الشق الآخر على وجه الفضل، يصرف وجهه من الشق الآخر ينظر،"
+       },
+       {
+        "heading": "La lapidación, el sacrificio y el tawaf al-ifada",
+        "text": "حتى أتى بطن محسر. فحرك قليلا، ثم سلك الطريق الوسطى (١) التي تخرج على الجمرة الكبرى، حتى أتى الجمرة التي عند الشجرة فرماها بسبع حصيات يكبر مع كل حصاة منها مثل حصى الحذف، رمى من بطن الوادي (٢) .\nثم انصرف إلى المنحر فنحر ثلاثا وستين بيده ثم أعطى عليا فنحر ما غبر (٣) وأشركه في هديه، ثم أمر من كل بدنة ببضعة (٤) فجعلت في قدر، فطبخت فأكلا من لحمها وشربا من مرقها.\nثم ركب رسول الله صلى الله عليه وسلم، فأفاض إلى البيت (٥) فصلى بمكة الظهر.\nفأتى بني عبد الملك يسقون على زمزم، فقال: \" انزعوا (٦) بني عبد المطلب، فلولا أن يغلبكم الناس على سقايتكم (٧) لنزعت معكم \".\nفناولوه دلوا فشرب منه.\n[الحواشي: (١) نساجة: ثوب كالطيلسان. (٢) مشجب: اسم لاعواد يوضع عليها الثياب ومتاع البدن \" الشماعة \". (٣) \" مكث تسع سنين \". أي بالمدينة. (٤) \" الاستثفار \". أن تشد في وسطها شيئا، وتأخذ خرقة عريضة تجعلها على محل الدم وتشد طرفيها من قدامها ومن ورائها في ذلك الشدود في وسطها لمنع سيلان الدم. (٥) \" القصواء \" اسم لناقة النبي صلى الله عليه وسلم. (١) \" أهل \" من الاهلال: وهو رفع الصوت بالتلبية. (٢) هزم الاحزاب وحده: معناه: هزمهم بغير قتال من الآدميين ولا بسبب من جهتهم. والمراد بالاحزاب: الذين تحزبوا على رسول الله صلى الله عليه وسلم يوم الخندق. (١) \" التحريش \" الاغراء. والمراد هنا أن يذكر له ما يقضي عتابها. (٢) \" يوم التروية \" هو اليوم الثامن من ذي الحجة. (١) كانت قريش في الجاهلية تقف بالمشعر الحرام، وهو جبل بالمزدلفة يقال له فرح. وقيل: إن المشعر الحرام كل المزدلفة، وكان سائر العرب يتجاوزون المزدلفة ويقفون بعرفات، فظنت قريش أن النبي صلى الله عليه وسلم يقف في المشعر الحرام على عادتهم ولا يتجاوزه. فتجاوزه النبي صلى الله عليه وسلم إلى عرفات، لان الله تعالى أمره بذلك في قوله تعالى: \" ثم أفيضوا من حيث أفاض الناس \" أي سائر الناس العرب، غير قريش وإنما كانت قريش تقف بالمزدلفة لانها من الحرم، وكانوا يقولون: نحن أهل حرم الله، فلا نخرج منه. (٢) فأجاز: أي جاوز المزدلفة ولم يقف بها، بل توجه إلى عرفات. (٣) \" فرحلت \" أي جعل عليها الرحل. (٤) \" بطن الوادي \" هو وادي عرفة. (٥) \" موضوع \" أي باطل. (٦) \" فقال بإصبعه السبابة \" أي يقلبها ويرددها إلى الناس مشيرا إليهم. (١) \" فصلى الظهر ثم قام فصلى العصر ولم يصل بينهما الخ \": فيه دليل على أنه يشرع الجمع بين الظهر والعصر هناك في ذلك اليوم، وقد أجمعت الامة عليه، واختلفوا في سببه: فقيل: بسبب النسك وهو مذهب أبي حنيفة وبعض أصحاب الشافعي، وقال أكثر أصحاب الشافعي: هو بسبب السفر. (٢) \" جبل المشاة \" أي مجتمعهم. (٣) \" شنق \" أي ضم وضيق. (٤) \" المورك \" الموضع الذي يثني الراكب رجله عليه. قدام واسطة الرحل، إذا مل من الركوب. (٥) \" يقول بيده \" أي يشير بها قائلا: الزموا السكينة. وهي الرفق والطمأنينة. (٦) \" وسيما \" أي جميلا. (٧) \" الظعن \" جمع ظعينة - وهي البعير الذي عليه امرأة، ثم سميت به المرأة مجازا لملابسها البعير.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "La salida y el ihram en Dhu l-Hulayfa",
+        "text": "Transmitió Muslim: nos contó Abu Bakr ibn Abi Shayba e Ishaq ibn Ibrahim, ambos, de Hatim; dijo Abu Bakr: nos contó Hatim ibn Isma‘il al-Madani, de Ya‘far ibn Muhammad, de su padre, que dijo: «Entramos a ver a Yabir ibn ‘Abdillah, que Dios esté complacido con él, y preguntó por la gente hasta que llegó a mí. Dije: “Soy Muhammad ibn ‘Ali ibn al-Husayn”. Extendió la mano a mi cabeza, soltó mi botón superior, luego soltó el inferior y puso su palma entre mis pechos —yo era entonces un joven—. Dijo: “Bienvenido seas, sobrino; pregunta lo que quieras”. Le pregunté —y estaba ciego— y llegó la hora de la oración; se levantó envuelto en una prenda (nasaja) pequeña que, cada vez que se la ponía sobre el hombro, se le volvían a caer los extremos por su pequeñez, mientras su manto estaba a su lado en la percha. Rezó con nosotros. Dije: “Cuéntame del hayy del Mensajero de Dios”. Hizo con su mano el gesto de nueve [dedos] y dijo: “El Mensajero de Dios permaneció nueve años sin hacer el hayy; luego, en el décimo, anunció a la gente que el Mensajero de Dios iba a hacer el hayy. Llegó a Medina mucha gente, y todos buscaban seguir al Mensajero de Dios y hacer lo que él hiciera. Salimos con él hasta que llegamos a Dhu l-Hulayfa; allí dio a luz Asma' bint ‘Umays a Muhammad ibn Abi Bakr, y mandó a preguntar al Mensajero de Dios: ‘¿Qué hago?’. Dijo: ‘Báñate, ajústate con un paño (istathfiri) y entra en ihram’. El Mensajero de Dios rezó en la mezquita y luego montó a al-Qaswa'"
+       },
+       {
+        "heading": "La talbiya",
+        "text": "hasta que, cuando su camella se enderezó con él en al-Bayda', miré hasta donde me alcanzaba la vista delante de él: jinetes y peatones; y a su derecha lo mismo, a su izquierda lo mismo y detrás lo mismo. El Mensajero de Dios estaba entre nosotros, sobre él descendía el Corán y él conocía su interpretación; lo que hacía lo hacíamos nosotros. Pronunció la talbiya (ahalla) con la unicidad: «Labbayka Allahumma labbayk, labbayka la sharika laka labbayk, inna l-hamda wa-n-ni‘mata laka wa-l-mulk, la sharika lak» [Heme aquí, oh Dios, heme aquí; heme aquí, no tienes asociado, heme aquí; la alabanza, la gracia y la soberanía son Tuyas; no tienes asociado]. La gente pronunció la talbiya con lo que solían pronunciar, y el Mensajero de Dios no les rechazó nada de ello, y él se mantuvo en su talbiya."
+       },
+       {
+        "heading": "El tawaf y el sa‘i",
+        "text": "Dijo Yabir, que Dios esté complacido con él: «No teníamos otra intención que el hayy; no conocíamos la umra. Cuando llegamos con él a la Casa, tocó el Rukn [la Piedra Negra], hizo el ramal tres [vueltas] y caminó cuatro; luego fue al Maqam de Ibrahim, que la paz sea con él, y recitó: “Tomen el sitial de Abraham como lugar de oración” (2:125), y puso el Maqam entre él y la Casa. Recitó en las dos rak‘as “Qul huwa llahu ahad” y “Qul ya ayyuha l-kafirun”. Luego volvió al Rukn y lo tocó; luego salió por la puerta hacia as-Safa. Cuando se acercó a as-Safa, recitó: “[El recorrido entre las colinas de] As-Safa y Al-Marwah es un rito establecido por Dios” (2:158), [y dijo:] “Comienzo por lo que Dios comenzó”. Comenzó por as-Safa, subió hasta ver la Casa, se orientó a la quibla, proclamó la unicidad de Dios y Lo glorificó, y dijo: “La ilaha illa Llah wahdahu la sharika lah, lahu l-mulk wa-lahu l-hamd wa-huwa ‘ala kulli shay’in qadir; la ilaha illa Llah wahdah, anyaza wa‘dah, wa-nasara ‘abdah, wa-hazama l-ahzaba wahdah” [No hay más dios que Dios, solo, sin asociado; Suya es la soberanía y Suya la alabanza, y Él tiene poder sobre todo; no hay más dios que Dios, solo; cumplió Su promesa, auxilió a Su siervo y derrotó solo a los coaligados]. Luego suplicó entre medias y dijo esto tres veces. Luego descendió hacia al-Marwa; cuando sus pies bajaron al fondo del valle, corrió (sa‘a), y cuando subimos, caminó, hasta llegar a al-Marwa; e hizo en al-Marwa lo que hizo en as-Safa. Cuando llegó al final de su recorrido en al-Marwa, dijo: “Si yo hubiera sabido de mi asunto al principio lo que supe después, no habría traído la ofrenda y la habría convertido en umra; quien de ustedes no tenga consigo ofrenda"
+       },
+       {
+        "heading": "Convertir el hayy en umra; ‘Ali y Fatima",
+        "text": "[ofrenda], que se desacralice y la haga umra”». Se levantó Suraqa ibn Malik ibn Ju‘shum y dijo: «¡Mensajero de Dios! ¿Para este año nuestro o para siempre?». El Mensajero de Dios entrelazó sus dedos, uno con otro, y dijo: «La umra ha entrado en el hayy —dos veces—; no, sino para siempre, para siempre».\nLlegó ‘Ali de Yemen con camellos de ofrenda del Profeta y encontró a Fatima, que Dios esté complacido con ella, entre quienes se habían desacralizado: se había puesto ropa teñida y se había aplicado kohl; él lo reprobó. Ella dijo: «Mi padre me ordenó esto». Decía ‘Ali en Iraq: «Fui al Mensajero de Dios incitándolo contra Fatima por lo que había hecho, para consultar al Mensajero de Dios sobre lo que ella había dicho de él, y le informé de que se lo había reprobado. Dijo: “Ella dijo la verdad, dijo la verdad. ¿Qué dijiste cuando te impusiste el hayy?”. Dije: “Oh Dios, entro en ihram con lo mismo con que entró Tu Mensajero”. Dijo: “Yo traigo la ofrenda, así que no me desacralizo”». Y el total de las ofrendas que ‘Ali trajo de Yemen y las que trajo el Profeta fue de cien. Entonces se desacralizaron todos y se cortaron el pelo, salvo el Profeta y quienes llevaban ofrenda."
+       },
+       {
+        "heading": "El día de at-Tarwiya",
+        "text": "Cuando fue el día de at-Tarwiya, se dirigieron a Mina y entraron en ihram para el hayy; el Mensajero de Dios montó y rezó allí el dhuhr, el ‘asr, el maghrib, el ‘isha' y el fayr. Luego permaneció un poco hasta que salió el sol, y ordenó que se le plantara una tienda de pelo en Namira. El Mensajero de Dios se puso en marcha, y Quraysh no dudaba de que se detendría"
+       },
+       {
+        "heading": "Hacia ‘Arafa",
+        "text": "en al-Mash‘ar al-Haram, como hacía Quraysh en la yahiliyya. Pero el Mensajero de Dios lo sobrepasó hasta llegar a ‘Arafa, y encontró la tienda ya plantada para él en Namira; descendió allí hasta que el sol pasó el cenit; entonces ordenó que se aparejara a al-Qaswa'."
+       },
+       {
+        "heading": "El sermón de ‘Arafa",
+        "text": "Fue a la hondonada del valle y dirigió un sermón a la gente. Dijo: «Su sangre y sus bienes son sagrados para ustedes, como la sacralidad de este día suyo, en este mes suyo, en esta ciudad suya. Todo lo de la yahiliyya queda bajo mis pies, abolido; y la sangre de la yahiliyya es abolida, y la primera sangre que abolo de las nuestras es la sangre de Ibn Rabi‘a ibn al-Harith —estaba en lactancia entre los Banu Sa‘d y lo mató Hudhayl—; y la usura de la yahiliyya queda abolida, y la primera usura que abolo es la nuestra, la usura de al-‘Abbas ibn ‘Abd al-Muttalib, pues queda abolida toda ella. Teman a Dios respecto de las mujeres, pues ustedes las tomaron con el amparo de Dios y se hicieron lícitas para ustedes sus partes con la palabra de Dios. Tienen derecho sobre ellas a que no permitan que pise su lecho nadie que ustedes detesten; si lo hacen, golpéenlas sin dureza. Y ellas tienen derecho sobre ustedes a su sustento y su vestimenta conforme a lo reconocido. Y he dejado entre ustedes algo que no se extraviarán después de ello si se aferran a ello: el Libro de Dios. Y a ustedes se les preguntará por mí; ¿qué dirán?». Dijeron: «Testificamos que has transmitido, cumplido y aconsejado». Entonces dijo con su dedo índice, alzándolo hacia el cielo y señalándolo hacia la gente: «¡Oh Dios, sé testigo! ¡Oh Dios, sé testigo!», tres veces."
+       },
+       {
+        "heading": "Dhuhr y ‘asr juntas; el lugar de la estancia",
+        "text": "Luego se hizo el adhan, luego la iqama, y rezó el dhuhr; luego la iqama y rezó el ‘asr, y no rezó nada entre ambos. Luego montó el Mensajero de Dios hasta llegar al lugar de la estancia (mawqif); puso el vientre de su camella al-Qaswa' hacia las rocas, puso el Yabal al-Mushat delante de sí y se orientó a la quibla."
+       },
+       {
+        "heading": "La partida hacia al-Muzdalifa",
+        "text": "No dejó de estar de pie hasta que se puso el sol y se fue un poco el amarillo hasta que desapareció el disco; hizo montar a Usama detrás de él. El Mensajero de Dios partió, habiendo recogido (shanaqa) las riendas de al-Qaswa' hasta que su cabeza tocaba el mawrik de su pierna, y decía con su mano derecha: «¡Oh gente! ¡Calma, calma!». Cada vez que llegaba a una de las cuestas le soltaba un poco para que subiera, hasta que llegó a al-Muzdalifa, y allí rezó el maghrib y el ‘isha' con un solo adhan y dos iqamas, sin hacer ninguna oración voluntaria entre ellas."
+       },
+       {
+        "heading": "Al-Muzdalifa: la noche y el fayr",
+        "text": "Luego se tendió el Mensajero de Dios hasta que salió el alba, y rezó el fayr cuando se le aclaró la mañana, con un adhan y una iqama. Luego montó a al-Qaswa' hasta llegar a al-Mash‘ar al-Haram; se orientó a la quibla, suplicó, pronunció el takbir y el tahlil y proclamó la unicidad de Dios; y no dejó de estar de pie hasta que clareó mucho. Entonces partió antes de que saliera el sol, e hizo montar detrás de él a al-Fadl ibn ‘Abbas, hombre de hermoso cabello, blanco y de buen aspecto. Cuando el Mensajero de Dios partió, pasaron junto a él unas mujeres que iban de camino, y al-Fadl se puso a mirarlas; el Mensajero de Dios puso su mano sobre el rostro de al-Fadl, y al-Fadl giró el rostro al otro lado para mirar; el Mensajero de Dios cambió la mano al otro lado sobre el rostro de al-Fadl, apartándole el rostro del otro lado para que mirara,"
+       },
+       {
+        "heading": "Lapidación, sacrificio y tawaf al-ifada",
+        "text": "hasta que llegó a Batn Muhassir; aceleró un poco y luego tomó el camino del medio que sale hacia la Yamra grande, hasta llegar a la Yamra que está junto al árbol; la lapidó con siete guijarros, pronunciando el takbir con cada guijarro, del tamaño de piedrecillas de honda; lapidó desde el fondo del valle. Luego se dirigió al lugar del sacrificio y sacrificó sesenta y tres [camellos] con su mano; luego dio [el cuchillo] a ‘Ali, que sacrificó lo que quedaba, y lo hizo partícipe de su ofrenda. Luego ordenó que de cada camello se tomara un trozo, que se pusieron en una olla y se cocinaron; comieron ambos de su carne y bebieron de su caldo. Luego montó el Mensajero de Dios y se dirigió a la Casa y rezó en La Meca el dhuhr. Fue a los Banu ‘Abd al-Muttalib [en el texto: «‘Abd al-Malik»], que daban de beber en Zamzam, y dijo: «Saquen agua, Banu ‘Abd al-Muttalib; si no fuera porque la gente los dominaría en su abrevadero, la sacaría con ustedes». Le alcanzaron un cubo y bebió de él.\n[Notas: «Nasaja»: prenda como el taylasan. «Mishyab»: palos donde se ponen las ropas y enseres [percha]. Es decir, en Medina. «Al-istithfar»: que ponga un paño ancho sobre el lugar de la sangre y ate sus extremos por delante y por detrás a la cintura, para evitar que fluya la sangre. «Al-Qaswa'»: nombre de la camella del Profeta. «Ahalla»: elevar la voz con la talbiya. «Hazama l-ahzab wahdah»: los venció sin combate de los hombres ni por causa de ellos; «los coaligados» son quienes se confederaron contra el Mensajero de Dios el día del Foso. «At-tahrish»: la incitación; aquí, que le mencione lo que merece su reprensión. «El día de at-Tarwiya»: el octavo de Dhu l-Hiyya. Quraysh se detenía en la yahiliyya en al-Mash‘ar al-Haram, monte de al-Muzdalifa llamado Quzah; y se dijo que al-Mash‘ar al-Haram es toda al-Muzdalifa. El resto de los árabes pasaba de al-Muzdalifa y se detenía en ‘Arafat; Quraysh pensó que el Profeta se detendría en al-Mash‘ar al-Haram según su costumbre, pero él pasó a ‘Arafat porque Dios le ordenó, en Su palabra: «Luego avancen en multitudes por donde lo hace la gente» (2:199) [esto es, el resto de los árabes distintos de Quraysh]. Quraysh se detenía en al-Muzdalifa porque forma parte del Haram y decían: «Somos gente del Haram de Dios y no salimos de él». «Fa-ayaza»: pasó de al-Muzdalifa sin detenerse allí. «Rahhalat»: se le puso la montura. «Batn al-wadi»: el valle de ‘Arafa. «Mawdu‘»: nulo. «Bi-isba‘ihi s-sabbaba»: la gira y la repite hacia ellos, señalándolos. «Yabal al-Mushat»: donde se reúnen los que van a pie. «Shanaqa»: recogió y estrechó. «Al-mawrik»: el lugar donde el jinete apoya la pierna delante de la silla cuando se cansa. «Wasim»: hermoso. «Az-zu‘n»: plural de za‘ina: el camello con una mujer, y luego se llamó así a la mujer. El camino del medio: indica que seguirlo al volver de ‘Arafat es sunna; es distinto del camino por el que fue; fue a ‘Arafat por el camino de «Dabb» para cambiar de ruta, como hacía al ir a las dos fiestas. Es decir, que Mina, ‘Arafat y al-Muzdalifa quedaran a su derecha y La Meca a su izquierda. Sacrificó 63 [camellos]: indica que es recomendable multiplicar las ofrendas; la ofrenda del Profeta ese año fue de cien camellos; «ghabara»: quedó. «Al-bid‘a»: el trozo de carne. «Afada ila l-bayt»: hizo el tawaf al-ifada y luego rezó el dhuhr. «Inzi‘û»: saquen agua con los cubos y las cuerdas. Es decir: si no fuera por el temor de que la gente crea que esto es de los ritos del hayy y se agolpe sobre ello hasta dominarlos y desplazarlos del abrevadero, habría sacado agua con ustedes, por el gran mérito de este abrevadero.]"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-fawaid-jabir",
+     "title": {
+      "ar": "فوائد من حديث جابر",
+      "es": "Enseñanzas del hadiz de Yabir"
+     },
+     "summary": {
+      "ar": "ما استنبطه العلماء من حديث جابر في الإحرام والطواف والسعي وفسخ الحج إلى العمرة.",
+      "es": "Lo que los sabios dedujeron del hadiz de Yabir sobre el ihram, el tawaf, el sa‘i y la conversión del hayy en umra."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "فوائد الحديث",
+        "text": "مشتمل على جمل من الفوائد، ونفائس من مهمات القواعد، قال القاضي عياض: قد تكلم الناس على ما فيه من الفقه.\nوأكثروا، وصنف فيه أبو بكر بن المنذر جزءا كبيرا أخرج فيه من الفقه مائة ونيفا وخمسين نوعا.\nقال: ولو تقصى لزيد على هذا العدد قريب منه.\nقالوا: وفيه دلالة على أن غسل الاحرام سنة للنفساء والحائض ولغيرهما (١) قوله \" ثم سلك الطريق الوسطى \" فيه دليل على أن سلوك هذا الطريق في الرجوع من عرفات سنة.\nوهو غير الطريق الذي ذهب به إلى عرفات.\nوكان قد ذهب إلى عرفات من طريق \" ضب \" ليخالف الطريق كما كان يعمل في الخروج إلى العيدين في مخالفته طريق الذهاب والاياب.\nبالاولى.\nعلى استثفار الحائض والنفساء وعلى صحة إحرامهما، وأن يكون الاحرام عقب صلاة فرض أو نفل، وأن يرفع المحرم صوته بالتلبية، ويستحب الاقتصار على تلبية النبي صلى الله عليه وسلم.\nفإذا زاد فلا بأس، فقد زاد عمر: لبيك ذا النعماء والفضل الحسن، لبيك مرهوبا منك ومرغوبا إليك.\nوأنه ينبغي للحاج القدوم أولا إلى مكة ليطوف طواف القدوم وأن يستلم الركن - الحجر الاسود - قبل طوافه ويرمل في الثلاثة الاشواط الاولى، والرمل أسرع المشي مع تقارب الخطا وهو الخبب، وهذا الرمل يفعله ما عدا الركنين اليمانيين.\nثم يمشي أربعا على عادته وأنه يأتي بعد تمام طوافه مقام إبراهيم ويتلو ﴿وَٱتَّخِذُواْ مِن مَّقَامِ إِبۡرَٰهِـۧمَ مُصَلّٗى﴾ [البقرة ٢: ١٢٥].\nثم يجعل المقام بينه وبين البيت ويصلي ركعتين.\nويقرأ فيهما في الاولى - بعد الفاتحة - سورة \" الكافرون \" وفي الثانية - بعد الفاتحة - سورة \" الاخلاص \".\nودل الحديث أنه يشرع له الاستلام عند الخروج من المسجد كما فعله عند الدخول.\nواتفق العلماء: على أن الاستلام سنة.\nوأنه يسعى بعد الطواف ويبدأ من الصفا ويرقى إلى أعلاه ويقف عليه مستقبل القبلة ويذكر الله تعالى بهذا الذكر\nويدعو ثلاث مرات ويرمل في بطن الوادي وهو الذي يقال له \" بين الميلين \" وهو - أي الرمل - مشروع في كل مرة من السبعة الاشواط لا في الثلاثة الاول كما في طواف القدوم بالبيت، وأنه يرقى أيضا على المروة كما رقي على الصفا ويذكر ويدعو.\nوبتمام ذلك تتم عمرته.\nفإن حلق أو قصر صار حلالا.\nوهكذا فعل الصحابة الذين أمرهم صلى الله عليه وسلم بفسخ الحج إلى العمرة.\nوأما من كان قارنا، فإنه لا يحلق ولا يقصر، ويبقى على إحرامه ثم في\n[الحواشي: (٢) قوله: \" رمى من بطن الوادي \" أي بحيث تكون \" منى \" و \" عرفات \" و \" المزدلفة \" عن يمينه و \" مكة \" عن يساره. (٣) قوله: \" فنحر ثلاثا وستين الخ \" فيه دليل على استحباب تكثير الهدي وكان هدي النبي صلى الله عليه وسلم في تلك السنة مائة بدنة و \" غبر \" أي بقي. (٤) البضعة: أي القطعة من اللحم. (٥) \" فأفاض إلى البيت \" أي طاف بالبيت طواف الافاضة، ثم صلى الظهر. (٦) \" انزعوا \" أي استقوا بالدلاء وانزعوها بالرشاء (الحبال) . (٧) \" فلولا أن يغلبكم الناس على الخ. معناه لولا خوفي أن يعتقد الناس ذلك من مناسك الحج ويزدحمون عليه بحيث يغلبونكم ويدفعونكم عن الاستقاء لاستقيت معكم لكثرة فضيلة هذا الاستقاء.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Enseñanzas del hadiz",
+        "text": "Dijeron los sabios: sabe que este es un hadiz grandioso, que contiene un conjunto de beneficios y preciosas reglas de importancia. Dijo al-Qadi ‘Iyad: la gente ha hablado extensamente sobre el fiqh que contiene, y Abu Bakr ibn al-Mundhir compuso sobre él un gran tratado en el que extrajo del fiqh ciento cincuenta y tantos tipos [de reglas]; dijo: si se hubiera agotado, se habría añadido a este número casi otro tanto.\nDijeron: hay en él indicación de que el baño del ihram es sunna para la mujer en puerperio y la menstruante y, con mayor razón, para las demás; de que la menstruante y la mujer en puerperio se ajusten con un paño y de que su ihram es válido; de que el ihram se haga a continuación de una oración, obligatoria o voluntaria; de que quien entra en ihram eleve la voz con la talbiya; y es recomendable limitarse a la talbiya del Profeta; si añade, no hay mal: ‘Umar añadió: «Labbayka dha n-na‘ma'i wa-l-fadli l-hasan, labbayka marhuban minka wa-marghuban ilayk» [Heme aquí, Dueño de la gracia y del hermoso favor; heme aquí, temido ante Ti y deseado de Ti].\nY de que conviene que el peregrino llegue primero a La Meca para hacer el tawaf de llegada (qudum), toque el Rukn —la Piedra Negra— antes de su tawaf y haga el ramal en las tres primeras vueltas; el ramal es acelerar el paso con pasos cortos, que es el jabab, y se hace salvo entre los dos Rukn yemeníes; luego camina cuatro a su manera. Y de que tras completar su tawaf va al Maqam de Ibrahim y recita «Tomen el sitial de Abraham como lugar de oración»; luego pone el Maqam entre él y la Casa y reza dos rak‘as, recitando en la primera —tras la Fatiha— la sura «al-Kafirun» y en la segunda —tras la Fatiha— la sura «al-Ijlas». Y el hadiz indica que es legislado tocar [el Rukn] al salir de la mezquita como hizo al entrar; y los sabios coincidieron en que el toque (istilam) es sunna.\nY de que realiza el sa‘i después del tawaf, comienza en as-Safa, sube a lo alto, se detiene sobre ella orientado a la quibla y menciona a Dios, Exaltado sea, con este dhikr y suplica tres veces; y hace el ramal en el fondo del valle, que es lo que se llama «entre los dos hitos» (bayna l-milayn); y el ramal es legislado en cada una de las siete vueltas, no solo en las tres primeras como en el tawaf de llegada a la Casa; y sube también a al-Marwa como subió a as-Safa, y menciona y suplica. Con ello se completa su umra. Si se afeita o se corta el pelo, queda desacralizado; así hicieron los compañeros a quienes el Profeta ordenó convertir el hayy en umra. En cuanto a quien es qarin, no se afeita ni se corta el pelo, y permanece en su ihram, luego en"
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-sunan-yawm",
+     "title": {
+      "ar": "سنن يوم التروية وعرفة والمزدلفة والنحر",
+      "es": "Sunan del día de at-Tarwiya, ‘Arafa, al-Muzdalifa y el sacrificio"
+     },
+     "summary": {
+      "ar": "سنن الحج من يوم التروية إلى طواف الإفاضة، والخطب المسنونة.",
+      "es": "Las sunan del hayy desde el día de at-Tarwiya hasta el tawaf al-ifada, y los sermones sunna."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "يوم التروية وعرفة",
+        "text": "- وهو الثامن من ذي الحجة - يحرم من أراد الحج ممن حل من عمرته ويذهب هو ومن كان قارنا إلى منى، والسنة أن يصلي بمنى الصلوات الخمس، وأن يبيت بها هذه الليلة - وهي ليلة التاسع من ذي الحجة.\nومن السنة كذلك أن لا يخرج يوم عرفة من منى إلا بعد طلوع الشمس، ولا يدخل \" عرفات \" إلا بعد زوال الشمس.\nوبعد صلاة الظهر والعصر جميعا ب \" عرفات \" فإنه صلى الله عليه وسلم نزل بنمرة وليست من عرفات.\nولم يدخل صلى الله عليه وسلم الموقف إلا بعد الصلاتين.\nومن السنة أن يصلي بينهما شيئا، وأن يخطب الامام الناس قبل الصلاة، وهذه إحدى الخطب المسنونة في الحج.\nوالثانية - أي من الخطب المسنونة - يوم السابع من ذي الحجة يخطب عند الكعبة بعد صلاة الظهر.\nوالثالثة - أي من الخطب المسنونة - يوم النحر.\nوالرابعة - يوم النفر الاول.\nوفي الحديث سنن وآداب منها: أن يجعل الذهاب إلى الموقف عند فراغه من الصلاتين.\nوأن يقف - في عرفات - راكبا أفضل.\nوأن يقف عند الصخرات، عند موقف النبي صلى الله عليه وسلم، أو قريبا منه.\nوأن يقف مستقبل القبلة.\nوأن يبقي في الموقف حتى تغرب الشمس.\nويكون في وقوفه داعيا لله عزوجل، رافعا يديه إلى صدره، وأن يدفع بعد تحقق غروب الشمس بالسكينة، ويأمر الناس بها إن كان مطاعا."
+       },
+       {
+        "heading": "المزدلفة",
+        "text": "وصلى المغرب والعشاء جمعا بأذان واحد وإقامتين، دون أن يتطوع بينهما شيئا من الصلوات.\nوهذا الجمع متفق عليه بين العلماء.\nوإنما اختلفوا في سببه.\nفقيل: أنه نسك، وقيل: لانهم مسافرون، أي السفر هو العلة لمشروعية الجمع.\nومن السنن:\nالمبيت بمزدلفة، وهو مجمع على أنه نسك وإنما اختلفوا في كونه - أي المبيت - واجبا أو سنة.\nومن السنة، أن يصلي الصبح في المزدلفة ثم يدفع عنها بعد ذلك.\nفيأتي المشعر الحرام فيقف به، ويدعو.\nوالوقوف عنده من المناسك:"
+       },
+       {
+        "heading": "De al-Muzdalifa al tawaf al-ifada",
+        "text": "الفجر إسفارا بليغا، فيأتي بطن محسر فيسرع السير فيه، لانه محل غضب الله فيه على أصحاب الفيل.\nفلاينبغي الاناة فيه.\nولا البقاء فيه.\nفإذا أتى الجمرة - وهي جمرة العقبة - نزل ببطن الوادي رماها بسبع حصيات، كل حصاة كحبة الباقلاء - أي الفول - يكبر مع كل حصاة.\nثم ينصرف بعد ذلك إلى النحر فينحر - إن كان عنده هدى ثم يحلق بعد نحره.\nثم يرجع إلى مكة فيطوف طواف الافاضة - وهو الذي يقال له طواف الزيارة.\nومن بعده يحل له كل ما حرم عليه بالاحرام، حتى وطء النساء.\nوأما إذا رمى جمرة العقبة.\nولم يطف هذا الطواف فإنه يحل له كل شئ ماعد النساء.\nهذا هو هدي رسول الله صلى الله عليه وسلم في حجه والآتي به مقتد به، صلى الله عليه وسلم، وممتثل لقوله: \" خذوا عني مناسككم \" وحجه صحيح.\nوإليك تفصيل هذه الاعمال وبيان آراء العلماء، ومذهب كل منهم، في كل عمل من أعمال الحج."
+       }
+      ],
+      "es": [
+       {
+        "heading": "El día de at-Tarwiya y ‘Arafa",
+        "text": "[el día de at-Tarwiya] —que es el octavo de Dhu l-Hiyya— entra en ihram para el hayy quien se desacralizó de su umra, y va a Mina él y quien era qarin; y es sunna rezar en Mina las cinco oraciones y pasar allí la noche —que es la noche del noveno de Dhu l-Hiyya—. Es también sunna no salir de Mina el día de ‘Arafa sino después de salir el sol, y no entrar en ‘Arafat sino después del cenit del sol y después de rezar el dhuhr y el ‘asr juntos en Namira —pues el Profeta descendió en Namira, que no forma parte de ‘Arafat, y no entró en el lugar de la estancia sino tras las dos oraciones—. Es sunna no hacer entre ambas ninguna oración voluntaria, y que el imam dirija un sermón a la gente antes de la oración; este es uno de los sermones sunna del hayy. El segundo sermón sunna: el día séptimo de Dhu l-Hiyya, junto a la Ka‘ba, tras la oración del dhuhr. El tercero: el día del sacrificio (nahr). El cuarto: el día del primer regreso (nafr).\nY en el hadiz hay sunan y modales, entre ellos: ir al lugar de la estancia al terminar las dos oraciones; que es mejor permanecer en ‘Arafat montado; detenerse junto a las rocas, en el lugar de la estancia del Profeta o cerca de él; detenerse orientado a la quibla; permanecer en el lugar de la estancia hasta que se ponga el sol; que durante su estancia invoque a Dios, Poderoso y Majestuoso, con las manos alzadas hasta el pecho; y que parta tras comprobar la puesta del sol, con calma, y ordene la calma a la gente si se le obedece."
+       },
+       {
+        "heading": "Al-Muzdalifa",
+        "text": "Cuando llega a al-Muzdalifa, desciende y reza el maghrib y el ‘isha' juntos con un solo adhan y dos iqamas, sin hacer entre ellos ninguna oración voluntaria. Este jam‘ es unánime entre los sabios; solo discreparon sobre su causa: se dijo que es rito (nusuk), y se dijo que es porque son viajeros, es decir, que el viaje es la causa de la legislación del jam‘.\nEntre las sunan: pasar la noche en al-Muzdalifa, y hay consenso en que es rito; solo discreparon sobre si pasar la noche allí es obligatorio (wayib) o sunna. Y es sunna rezar el fayr en al-Muzdalifa y luego partir de allí; va a al-Mash‘ar al-Haram, se detiene en él y suplica; y la estancia allí es de los ritos."
+       },
+       {
+        "heading": "De al-Muzdalifa al tawaf al-ifada",
+        "text": "Luego parte de allí cuando clarea mucho el alba; llega a Batn Muhassir y acelera el paso en él, porque es el lugar donde cayó la ira de Dios sobre la gente del Elefante; no conviene detenerse ni permanecer en él. Cuando llega a la Yamra —la Yamrat al-‘Aqaba— desciende al fondo del valle y la lapida con siete guijarros, cada uno como un haba (baqilla) —es decir, un ful—, pronunciando el takbir con cada guijarro. Luego se dirige al lugar del sacrificio y sacrifica —si tiene ofrenda— y luego se afeita tras sacrificar. Luego vuelve a La Meca y hace el tawaf al-ifada —que se llama tawaf az-ziyara—; tras él le es lícito todo lo que le estaba prohibido por el ihram, incluso las relaciones con las mujeres. Y si lapidó la Yamrat al-‘Aqaba y no hizo este tawaf, le es lícito todo salvo las mujeres.\nEsta es la guía del Mensajero de Dios en su hayy; quien la cumple lo imita y cumple Su palabra: «Tomen de mí sus ritos», y su hayy es válido. Y a continuación, el detalle de estos actos y la exposición de las opiniones de los sabios y la doctrina de cada uno en cada acto del hayy."
+       }
+      ]
+     }
+    },
+    {
+     "id": "hajj-mawaqit",
+     "title": {
+      "ar": "المواقيت الزمانية والمكانية",
+      "es": "Los mawaqit de tiempo y de lugar"
+     },
+     "summary": {
+      "ar": "أشهر الحج والإحرام قبلها، والمواقيت المكانية الخمسة، والإحرام قبل الميقات.",
+      "es": "Los meses del hayy, el ihram antes de ellos, los cinco mawaqit de lugar y el ihram antes del miqat."
+     },
+     "content": {
+      "ar": [
+       {
+        "heading": "المواقيت",
+        "text": ".\nكمواعيد وميعاد، وهي مواقيت زمانية ومواقيت مكانية."
+       },
+       {
+        "heading": "المواقيت الزمانية",
+        "text": "هي الاوقات التي لا يصح شئ من أعمال الحج إلا فيها، وقد بينها الله تعالى في قوله: ﴿يَسۡـَٔلُونَكَ عَنِ ٱلۡأَهِلَّةِۖ قُلۡ هِيَ مَوَٰقِيتُ لِلنَّاسِ وَٱلۡحَجِّ﴾ [البقرة ٢: ١٨٩] وقال: ﴿ٱلۡحَجُّ أَشۡهُرٞ مَّعۡلُومَٰتٞ﴾ [البقرة ٢: ١٩٧] أي وقت أعمال الحج أشهر معلومات.\nوالعلماء مجمعون: على أن المراد بأشهر الحج شوال، وذو القعدة.\nواختلفوا في ذي الحجة.\nهل هو بكماله من أشهر الحج، أو عشر منه؟ فذهب ابن عمر، وابن عباس، وابن مسعود، والاحناف والشافعي، وأحمد، إلى الثاني.\nوذهب مالك إلى الاول.\nورجحه ابن حزم فقال: قال تعالى: ﴿ٱلۡحَجُّ أَشۡهُرٞ مَّعۡلُومَٰتٞ﴾ [البقرة ٢: ١٩٧] .\nولا يطلق على شهرين، وبعض آخر أشهر.\nوأيضا، فإن رمي الجمار - وهومن أعمال الحج - يعمل يوم الثالث عشر من ذي الحجة، وطواف الافاضة - وهو من فرائض الحج - يعمل في ذي الحجة كله بلا خلاف منهم، فصح أنها ثلاثة أشهر.\nوثمرة الخلاف تظهر، فيما وقع من أعمال الحج بعد النحر.\nفمن قال: إن ذا الحجة كله من الوقت، قال لم يلزمه دم التأخير.\nومن قال: ليس إلا العشر منه قال: يلزمه من التأخير."
+       },
+       {
+        "heading": "الإحرام بالحج قبل أشهره",
+        "text": "ذهب ابن عباس، وابن عمر، وجابر، والشافعي: إلى أنه لا يصح الاحرام بالحج إلا في أشهره (١) .\nقال البخاري: وقال ابن عمر رضي الله عنهما: أشهر الحج شوال، وذو القعدة، وعشر من ذي الحجة.\nوقال ابن عباس رضي الله عنهما: من السنة (٢) أن لا يحرم بالحج إلا في أشهر الحج.\nوروى ابن جرير عن ابن عباس رضي الله عنهما قال: لا يصح أن\nيحرم أحد بالحج، إلا في أشهر الحج.\nويرى الاحناف، ومالك، وأحمد: أن الاحرام بالحج قبل أشهره يصح مع الكراهة.\nورجح الشوكاني الرأي الاول، فقال: إلا أنه يقوي المنع من الاحرام قبل أشهر الحج، أن الله - سبحانه - ضرب لاعمال الحج أشهرأ معلومة.\nوالاحرام عمل من أعمال الحج.\nفمن ادعى أنه يصح قبلها فعليه الدليل."
+       },
+       {
+        "heading": "المواقيت المكانية",
+        "text": "المواقيت المكانية هي الاماكن التي يحرم منها من يريد الحج أو العمرة.\nولا يجوز لحاج أو معتمر أن يتجاوزها، دون أن يحرم.\nوقد بينها رسول الله صلى الله عليه وسلم: فجعل ميقات أهل المدينة \" ذا الحليفة \" (موضع بينه وبين مكة ٤٥٠ كيلومتر يقع في شمالها) .\nووقت (١) لاهل الشام \" الجحفة \" (موضع في الشمال الغربي من مكة بينه وبينها ١٨٧ كيلومتر، وهي قريبة من \" رابغ \" و \" رابغ \" بينها وبين \" مكة \" ٢٠٤ كيلومتر: وقد صارت \" رابغ \" ميقات أهل مصر والشام، ومن يمر عليها بعد ذهاب معالم \" جحفة \") .\nوميقات أهل نجد \" قرن المنازل \" (جبل شرقي مكة يطل على عرفات، بينه وبين مكة ٩٤ كيلومتر) .\nوميقات أهل اليمن \" يلملم \" (جبل يقع جنوب مكة، بينه وبينها ٥٤ كيلومتر) .\nوميقات أهل العراق \" ذات عرق \" (موضع في الشمال الشرقي لمكة، بينه وبينها ٩٤ كيلومتر) .\nوقد نظمها بعضهم فقال: وقد نظمها بعضهم فقال: عرق العراق يلملم اليمن - وبذي الحليفة يحرم المدني والشام جحفة إن مررت بها - ولاهل نجد قرن فاستبن هذه هي المواقيت التي عينها رسول الله صلى الله عليه وسلم، وهي مواقيت لكل من مر بها، سواء كان من أهل تلك الجهات أم كان من جهة أخرى (١) .\nوقد جاء في كلامه صلى الله عليه وسلم قوله: \" هن لهن ولمن أتى عليهن من غيرهن لمن أراد الحج أو العمرة \".\nأي إن هذه المواقيت لاهل البلاد المذكورة ولمن مربها.\nوإن لم يكن من أهل تلك الآفاق المعينة فإنه يحرم منها إذا أتى مكة قاصدا النسك.\nومن كان بمكة وأراد الحج، فميقاته منازل مكة.\nوإن أراد العمرة، فميقاته الحل، فيخرج إليه ويحرم منه وأدنى ذلك \" التنعيم \".\nومن كان بين الميقات وبين مكة، فميقاته من منزله.\nقال ابن حزم: ومن كان طريقه لاتمر بشئ من هذه المواقيت فليحرم\nمن حيث شاء، برا أو بحرا."
+       },
+       {
+        "heading": "الإحرام قبل الميقات",
+        "text": "قال ابن المنذر: أجمع أهل العلم على أن من أحرم قبل الميقات أنه محرم، وهل يكره؟ قيل: نعم، لان قول الصحابة \" وقت رسول الله صلى الله عليه وسلم لاهل المدينة ذا الحليفة \" يقضي بالاهلال من هذه المواقيت، ويقضي بنفي النقص والزيادة، فإن لم تكن الزيادة محرمة، فلا أقل من أن يكون تركها أفضل.\n[الحواشي: (١) وقالوا فيمن أحرم قبلها أحل بعمرة ولا يجزئه عن إحرام الحج. (٢) قول الصحابي: من السنة كذا. يعطي حكم المرفوع إلى النبي صلى الله عليه وسلم. (١) \" وقت \": أي حدد. (١) فإذا أراد الشامي الحج فدخل المدينة فميقاته، ذو الحليفة، لاجتيازه عليها ولا يؤخر حتى يأتي \" رابغ \" التي هي ميقاته الاصلي، فإن أخر أساء ولزمه دم عند الجمهور.]"
+       }
+      ],
+      "es": [
+       {
+        "heading": "Los mawaqit",
+        "text": "«Mawaqit» es el plural de «miqat», como «mawa‘id» y «mi‘ad». Hay mawaqit de tiempo y mawaqit de lugar."
+       },
+       {
+        "heading": "Los mawaqit de tiempo",
+        "text": "Son los tiempos fuera de los cuales no es válido ningún acto del hayy, y Dios, Exaltado sea, los explicó en Su palabra: «Diles: “Son una señal para que la gente pueda fijar sus fechas y para la peregrinación”» (2:189), y dijo: «La peregrinación se realiza en unos meses específicos» (2:197); es decir, el tiempo de los actos del hayy son meses conocidos.\nLos sabios coinciden en que los meses del hayy son Shawwal y Dhu l-Qa‘da; discreparon sobre Dhu l-Hiyya: ¿es completo uno de los meses del hayy o solo diez [días] de él? Ibn ‘Umar, Ibn ‘Abbas, Ibn Mas‘ud, los hanafíes, ash-Shafi‘i y Ahmad sostuvieron lo segundo. Malik sostuvo lo primero, y lo dio por preferible Ibn Hazm, que dijo: Dios, Exaltado sea, dijo «meses conocidos», y no se llama «meses» a dos meses y parte de otro. Además, la lapidación de las yamras —que es de los actos del hayy— se hace el día trece de Dhu l-Hiyya, y el tawaf al-ifada —que es de las obligaciones del hayy— se hace en todo Dhu l-Hiyya sin discrepancia entre ellos; por tanto es válido que son tres meses. El fruto de la discrepancia se manifiesta en lo que se hace de los actos del hayy después del sacrificio: quien dice que todo Dhu l-Hiyya es tiempo, dice que no le corresponde sacrificio (dam) por retraso; y quien dice que solo son los diez [días], dice que le corresponde por el retraso."
+       },
+       {
+        "heading": "Entrar en ihram para el hayy antes de sus meses",
+        "text": "Ibn ‘Abbas, Ibn ‘Umar, Yabir y ash-Shafi‘i sostuvieron que no es válido entrar en ihram para el hayy sino en sus meses (1). Dijo al-Bujari: dijo Ibn ‘Umar, que Dios esté complacido con ambos: los meses del hayy son Shawwal, Dhu l-Qa‘da y diez [días] de Dhu l-Hiyya. Y dijo Ibn ‘Abbas, que Dios esté complacido con ambos: es de la sunna (2) no entrar en ihram para el hayy sino en los meses del hayy. Ibn Yarir transmitió de Ibn ‘Abbas que dijo: no es válido que nadie entre en ihram para el hayy sino en los meses del hayy.\nLos hanafíes, Malik y Ahmad opinan que entrar en ihram para el hayy antes de sus meses es válido, aunque desaconsejado (makruh). Ash-Shawkani dio preferencia a la primera opinión y dijo: lo que refuerza la prohibición de entrar en ihram antes de los meses del hayy es que Dios, Glorificado sea, fijó para los actos del hayy meses conocidos, y el ihram es uno de los actos del hayy; quien afirme que es válido antes de ellos, que aporte la prueba."
+       },
+       {
+        "heading": "Los mawaqit de lugar",
+        "text": "Los mawaqit de lugar son los lugares desde donde entra en ihram quien quiere hacer el hayy o la umra, y no es lícito al peregrino del hayy o de la umra rebasarlos sin entrar en ihram. El Mensajero de Dios los explicó: fijó como miqat de la gente de Medina «Dhu l-Hulayfa» (lugar a 450 km de La Meca, situado al norte de ella). Y fijó (1) para la gente de ash-Sham «al-Yuhfa» (lugar al noroeste de La Meca, a 187 km, cercano a «Rabigh»; «Rabigh» está a 204 km de La Meca, y se ha convertido en el miqat de la gente de Egipto y ash-Sham y de quien pasa por ella, tras desaparecer los vestigios de al-Yuhfa). El miqat de la gente de Nayd es «Qarn al-Manazil» (monte al este de La Meca que domina ‘Arafat, a 94 km de La Meca). El miqat de la gente de Yemen es «Yalamlam» (monte al sur de La Meca, a 54 km). Y el miqat de la gente de Iraq es «Dhat ‘Irq» (lugar al noreste de La Meca, a 94 km). Alguien los puso en verso: «‘Irq para Iraq, Yalamlam para Yemen, y en Dhu l-Hulayfa entra en ihram el de Medina; y ash-Sham, al-Yuhfa si pasas por ella, y para la gente de Nayd Qarn; obsérvalo».\nEstos son los mawaqit que fijó el Mensajero de Dios, y son mawaqit para todo el que pasa por ellos, sea de esas regiones o venga de otra (2). En sus palabras, que la paz y las bendiciones de Dios sean con él, consta: «Son para ellos y para quien llegue a ellos de otros que quiera el hayy o la umra». Es decir, estos mawaqit son para la gente de los países mencionados y para quien pase por ellos, aunque no sea de esas regiones señaladas; entra en ihram desde ellos cuando llega a La Meca con intención de hacer el rito.\nQuien está en La Meca y quiere el hayy, su miqat es su residencia en La Meca; y si quiere la umra, su miqat es al-Hill [fuera del Haram], por lo que sale a él y entra en ihram, y lo más cercano es at-Tan‘im. Quien está entre el miqat y La Meca, su miqat es su casa. Dijo Ibn Hazm: quien en su camino no pasa por ninguno de estos mawaqit, que entre en ihram desde donde quiera, por tierra o por mar."
+       },
+       {
+        "heading": "Entrar en ihram antes del miqat",
+        "text": "Dijo Ibn al-Mundhir: la gente de ciencia coincide en que quien entra en ihram antes del miqat está en ihram. ¿Es desaconsejado? Se dijo que sí, porque la expresión de los compañeros «el Mensajero de Dios fijó para la gente de Medina Dhu l-Hulayfa» exige que se entre en ihram desde estos mawaqit, y excluye la disminución y el aumento; y si el aumento no es ilícito, al menos es mejor abandonarlo.\n[Notas: (1) Y dijeron: quien entra en ihram antes de ellos se desacraliza con una umra, y no le vale como ihram del hayy. (2) El dicho del compañero «es de la sunna tal cosa» tiene el valor de una transmisión elevada hasta el Profeta (marfu‘). (En los mawaqit de lugar) (1) «Waqqata»: fijó. (2) Si un shami quiere el hayy y entra en Medina, su miqat es Dhu l-Hulayfa, por pasar por ella; no debe retrasarse hasta Rabigh, que es su miqat original; si retrasa, obra mal y le corresponde un sacrificio según la mayoría.]"
+       }
+      ]
+     }
     }
    ]
   },
