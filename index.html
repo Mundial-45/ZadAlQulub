@@ -159,11 +159,11 @@
 
     <!-- VIEW 3: تفاصيل القراءة (قائمة جميع أذكار المجموعة) -->
     <div id="detailView" class="hidden space-y-6">
-      <div class="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 py-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 py-2">
         <button type="button" onclick="goBackToSection()" class="flex items-center text-sm font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/50 px-3 py-1.5 rounded-xl border border-emerald-200 dark:border-emerald-800">
           <span class="btn-back-label">رجوع</span>
         </button>
-        <h2 id="itemGroupTitle" class="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 text-center px-2"></h2>
+        <h2 id="itemGroupTitle" style="order:5;flex:0 0 100%" class="text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100 text-center px-2"></h2>
         
         <button type="button" onclick="resetAllInGroup()" id="resetAllBtn" class="text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-red-600 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700">
           إعادة ضبط الكل
