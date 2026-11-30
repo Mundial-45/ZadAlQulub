@@ -933,7 +933,8 @@ h1, h2, h3, #headerTitle,
   gap: 0 !important;
 }
 
-.zad-xref { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.zad-xref { color: #047857; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.dark .zad-xref { color: #6ee7b7; }
 .zad-chip, .zad-chip-sm { color: #047857; font-weight: 800; }
 .dark .zad-chip, .dark .zad-chip-sm { color: #6ee7b7; }
 
