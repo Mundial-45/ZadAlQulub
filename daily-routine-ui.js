@@ -28,7 +28,7 @@
   /* ───────── Estilos ───────── */
   var CSS = [
     '.rt-view{display:block;font-family:inherit}.rt-view.hidden{display:none}',
-    '.rt-eve{position:fixed;left:.8rem;right:.8rem;bottom:.9rem;z-index:60;display:flex;align-items:flex-start;gap:.6rem;padding:.8rem .9rem;border-radius:1rem;background:#fffaf0;border:1px solid #c9a35a;box-shadow:0 4px 18px rgba(0,0,0,.3);color:#5b3a12;font-weight:700;line-height:1.7;max-width:34rem;margin:0 auto}html.dark .rt-eve{background:#1e293b;border-color:#8a6d2f;color:#fde68a}.rt-eve .rt-ev-x{flex:none;width:2rem;height:2rem;border:0;border-radius:50%;background:rgba(0,0,0,.08);color:inherit;font-size:1rem;cursor:pointer}html.dark .rt-eve .rt-ev-x{background:rgba(255,255,255,.12)}',
+    '.rt-eve{position:fixed;left:.8rem;right:.8rem;bottom:.9rem;z-index:60;display:flex;align-items:flex-start;gap:.6rem;padding:.8rem .9rem;border-radius:1rem;background:#fffaf0;border:1px solid #c9a35a;box-shadow:0 4px 18px rgba(0,0,0,.3);color:#5b3a12;font-weight:700;line-height:1.7;max-width:34rem;margin:0 auto}html.dark .rt-eve{background:#1e293b;border-color:#8a6d2f;color:#fde68a}.rt-eve .rt-ev-x{flex:none;width:2rem;height:2rem;border:0;border-radius:50%;background:rgba(0,0,0,.08);color:inherit;font-size:1rem;cursor:pointer}html.dark .rt-eve .rt-ev-x{background:rgba(255,255,255,.12)}.rt-eve{flex-wrap:wrap}.rt-eve .rt-ev-t{flex:1;min-width:0}.rt-eve .rt-ev-r{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700}.rt-eve .rt-ev-s{border:1px solid #c9a35a;background:transparent;color:inherit;border-radius:1rem;padding:.25rem .7rem;font:inherit;font-size:.8rem;cursor:pointer}html.dark .rt-eve .rt-ev-s{border-color:#8a6d2f}',
     '.rt-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-bottom:.75rem;border-bottom:1px solid #e2e8f0;margin-bottom:1rem}',
     'html.dark .rt-head{border-color:#1e293b}',
     '.rt-btn{font-size:.85rem;font-weight:700;border-radius:.8rem;padding:.45rem .8rem;cursor:pointer;font-family:inherit;border:1px solid #a7f3d0;background:#ecfdf5;color:#047857}',
@@ -99,6 +99,8 @@
   }
   var K_EVE = 'zad_eve_notice_closed';
   function evKey() { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  var K_SNZ = 'zad_eve_notice_snooze', eveTimer = 0;
+  function snoozeUntil() { try { var o = JSON.parse(localStorage.getItem(K_SNZ) || 'null'); return o && o.day === evKey() ? o.until : 0; } catch (e) { return 0; } }
   function removeEve() { var o = view && view.querySelector('.rt-eve'); if (o) o.remove(); }
   // Ventana flotante de víspera (ayuno de mañana): solo en la pantalla principal, desde las 16:00; no vuelve si se cierra ese día.
   function showEve() {
@@ -106,13 +108,25 @@
     if (screen !== 'main' || !view || D.dayAdapt === false || typeof R.eveNotice !== 'function') return;
     var n = R.eveNotice(new Date()); if (!n) return;
     try { if (localStorage.getItem(K_EVE) === evKey()) return; } catch (e) {}
+    var su = snoozeUntil();
+    if (su && Date.now() < su) { clearTimeout(eveTimer); eveTimer = setTimeout(function () { if (view && !view.classList.contains('hidden')) showEve(); }, su - Date.now() + 500); return; }
     var box = mk('div', 'rt-eve'); box.setAttribute('role', 'status');
     var x = mk('button', 'rt-ev-x', '✕'); x.type = 'button'; x.setAttribute('aria-label', es() ? 'Cerrar' : 'إغلاق');
     x.onclick = function () { try { localStorage.setItem(K_EVE, evKey()); } catch (e) {} box.remove(); };
-    box.appendChild(mk('div', '', es() ? n.es : n.ar)); box.appendChild(x);
+    box.appendChild(mk('div', 'rt-ev-t', es() ? n.es : n.ar)); box.appendChild(x);
+    var row = mk('div', 'rt-ev-r'); row.appendChild(mk('span', '', es() ? 'Recordármelo en:' : 'ذَكِّرْنِي بَعْدَ:'));
+    [1, 2, 3].forEach(function (h) {
+      var s = mk('button', 'rt-ev-s', es() ? h + ' h' : h + ' ' + (h === 1 ? 'سَاعَةٍ' : h === 2 ? 'سَاعَتَيْنِ' : 'سَاعَاتٍ')); s.type = 'button';
+      s.onclick = function () {
+        try { localStorage.setItem(K_SNZ, JSON.stringify({ day: evKey(), until: Date.now() + h * 3600000 })); } catch (e) {}
+        box.remove(); showEve();
+      };
+      row.appendChild(s);
+    });
+    box.appendChild(row);
     view.appendChild(box);
   }
-  function hideMine() { removeEve(); if (view) view.classList.add('hidden'); }
+  function hideMine() { clearTimeout(eveTimer); removeEve(); if (view) view.classList.add('hidden'); }
   function setDir() { if (view) view.setAttribute('dir', es() ? 'ltr' : 'rtl'); }
 
   function show(scr, push) {
