@@ -176,9 +176,9 @@ const ruqyahData = [
           },
           {
             "itemNumber": 15,
-            "text": "بِسْمِ اللَّهِ، أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
-            "latin": "Bismillāhi, aʿūdhu bi-kalimātillāhit-tāmmati min ghaḍabihī wa ʿiqābih, wa sharri ʿibādih, wa min hamazātish-shayāṭīni wa an yaḥḍurūn.",
-            "explanationEs": "En el nombre de Allah, me refugio en las palabras perfectas de Allah de Su ira y Su castigo, del mal de Sus siervos, de los susurros de los demonios y de que se presenten ante mí.",
+            "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ.",
+            "latin": "Aʿūdhu bi-kalimāti Allāhi at-tāmmāti min ghaḍabihi wa ʿiqābih, wa sharri ʿibādih, wa min hamazāti ash-shayāṭīni wa an yaḥḍurūn.",
+            "explanationEs": "Me refugio en las palabras perfectas de Allah, de Su ira, de Su castigo, del mal de Sus siervos y de las incitaciones de los demonios y de que se presenten ante mí.",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
