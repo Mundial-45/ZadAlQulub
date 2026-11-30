@@ -1012,6 +1012,22 @@
     sp[1].textContent = es ? 'Lectura completa del Corán según la recitación Warsh' : 'المصحف الشريف كاملًا برواية ورش عن نافع';
   }
 
+  // Pantalla activa mientras el Mushaf está abierto (Wake Lock; en Android WebView se intenta también KEEP_SCREEN_ON vía bridge)
+  var wl = null;
+  function mushafOpen() { var v = $('quran3View'); return !!(v && !v.classList.contains('hidden') && v.offsetParent !== null); }
+  function wakeSync() {
+    try {
+      var on = mushafOpen() && document.visibilityState === 'visible';
+      if (window.AndroidBridge && typeof window.AndroidBridge.keepScreenOn === 'function') window.AndroidBridge.keepScreenOn(on);
+      if (on && !wl && navigator.wakeLock) {
+        wl = true;
+        navigator.wakeLock.request('screen').then(function (l) { wl = l; l.addEventListener('release', function () { if (wl === l) wl = null; }); }).catch(function () { wl = null; });
+      } else if (!on && wl && wl !== true) { var l2 = wl; wl = null; l2.release(); }
+    } catch (e) { wl = null; }
+  }
+  setInterval(wakeSync, 1500);
+  document.addEventListener('visibilitychange', wakeSync);
+
   var origLang = window.applyLanguageUI;
   if (typeof origLang === 'function') {
     window.applyLanguageUI = function () {
