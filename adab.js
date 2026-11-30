@@ -24,7 +24,7 @@
     cards: [
       { tAr: 'الْإِخْلَاصُ لِلَّهِ', tEs: 'La sinceridad hacia Allah',
         ar: 'أَنْ يَقْصِدَ الذَّاكِرُ بِذِكْرِهِ وَجْهَ اللَّهِ تَعَالَى وَحْدَهُ؛ فَالْإِخْلَاصُ شَرْطُ قَبُولِ الْأَعْمَالِ، وَلَا يَتْرُكُ الذِّكْرَ خَوْفًا مِنَ الرِّيَاءِ.',
-        es: 'Recordar a Allah buscando solo Su complacencia: la sinceridad es la primera condición para que una obra sea aceptada. Y no se debe abandonar el dhikr por miedo a la ostentación.',
+        es: 'Recordar a Allah buscando solo Su complacencia: la sinceridad es condición para que una obra sea aceptada. Y no se debe abandonar el dhikr por miedo a la ostentación.',
         src: [iw(95545)] },
       { tAr: 'حُضُورُ الْقَلْبِ وَالتَّدَبُّرُ', tEs: 'Presencia del corazón y reflexión',
         ar: 'الْمَقْصُودُ مِنَ الذِّكْرِ حُضُورُ الْقَلْبِ؛ فَيَتَدَبَّرُ الذَّاكِرُ مَا يَقُولُ وَيَتَعَقَّلُ مَعْنَاهُ، وَمَنْ لَمْ يَتَدَبَّرْ فَلَا يُحْرَمُ الثَّوَابَ.',
@@ -245,10 +245,12 @@
     var anchor = document.getElementById('categoryListView');
     var parent = anchor && anchor.parentNode;
     if (!parent) return;
+    var ref = anchor;
     ['adab', 'thanaa'].forEach(function (k) {
       var v = mk('div', 'adab-view hidden');
       v.id = k + 'View';
-      parent.insertBefore(v, anchor.nextSibling);
+      parent.insertBefore(v, ref.nextSibling);
+      ref = v;
       views[k] = v;
     });
   }
@@ -326,7 +328,7 @@
     ensureViews();
     if (!views.adab) return;
     var viewName = kind === 'thanaa' ? 'thanaa' : 'adab';
-    window.hideAllViews();
+    if (typeof window.hideAllViews === 'function') window.hideAllViews();
     var data = kind === 'thanaa' ? THANAA : DATA[kind];
     if (!data) return;
     renderCards(views[viewName], data, kind);
@@ -410,7 +412,8 @@
       var v = views[k];
       if (v && !v.classList.contains('hidden')) {
         var st = window.history.state || {};
-        renderCards(v, k === 'thanaa' ? THANAA : DATA[st.kind || sec()], st.kind);
+        var d = k === 'thanaa' ? THANAA : DATA[st.kind || sec()];
+        if (d) renderCards(v, d, st.kind);
       }
     });
   };
