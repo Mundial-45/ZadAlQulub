@@ -933,8 +933,9 @@ h1, h2, h3, #headerTitle,
   gap: 0 !important;
 }
 
-.zad-xref { color: #047857; text-decoration: underline; text-underline-offset: 4px; font-weight: 800; cursor: pointer; }
-.dark .zad-xref { color: #6ee7b7; }
+.zad-xref { color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.zad-chip, .zad-chip-sm { color: #047857; font-weight: 800; }
+.dark .zad-chip, .dark .zad-chip-sm { color: #6ee7b7; }
 
 .zad-table-wrap { margin: 12px auto 4px; max-width: 360px; border: 2px solid #1e3a8a; border-radius: 10px; overflow: hidden; background: #fff; }
 .dark .zad-table-wrap { background: #0f172a; border-color: #6ee7b7; }

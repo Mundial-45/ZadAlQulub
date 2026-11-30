@@ -10,6 +10,9 @@ Idioma de trabajo: español.
 ## Solo hacer lo que se pide
 - Si el usuario solo pregunta, solo responder. No cambiar código ni borrar nada por una pregunta.
 
+## Enlaces dentro de un texto
+- Una palabra convertida en enlace conserva su fuente, tamaño, peso y color: solo se le añade la línea inferior (subrayado).
+
 ## Admin y editor
 - El modo admin y el editor de contenido (modales itemEditor/pendingPublish, token de GitHub) existen SOLO en la web de GitHub. NUNCA van en la app de Android.
 

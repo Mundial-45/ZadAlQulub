@@ -209,7 +209,7 @@
     'html.dark .adab-card h3{color:#34d399}',
     '.adab-ar{line-height:2.1;text-align:center;direction:rtl;font-weight:700;color:#0f172a;white-space:pre-line}',
     'html.dark .adab-ar{color:#f1f5f9}',
-    '.adab-q{color:#047857;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}html.dark .adab-q{color:#34d399}',
+    '.adab-q{color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}',
     '.adab-latin{font-style:italic;font-weight:600;color:#475569;margin-top:.6rem;direction:ltr;text-align:center;white-space:pre-line}',
     'html.dark .adab-latin{color:#cbd5e1}',
     '.adab-es{font-weight:700;color:#334155;margin-top:.6rem;direction:ltr;text-align:center;white-space:pre-line}',
