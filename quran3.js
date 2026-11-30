@@ -1004,7 +1004,7 @@
       q1.parentNode.insertBefore(card, q1);
     }
     q1.style.setProperty('display', 'none', 'important');
-    var es = isEs();
+    var es = typeof currentLang !== 'undefined' ? currentLang === 'es' : isEs(); // idioma de la app (no el de la traducción del Mushaf)
     card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Quran.webp" alt="" class="home-category-icon" loading="lazy" decoding="async"></span>' +
       '<span class="block"><span id="q3HomeTitle" class="block text-lg sm:text-xl font-extrabold"></span><span id="q3HomeSub" class="block text-amber-100 text-xs mt-0.5 line-clamp-1"></span></span>';
     var sp = [$('q3HomeTitle'), $('q3HomeSub')];
