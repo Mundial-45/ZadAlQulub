@@ -530,6 +530,7 @@ button[onclick="jumpToInputPage()"]:hover {
 #homeView .home-category-card {
   min-width:0;
   min-height:clamp(112px, 17vh, 158px);
+  height:auto; overflow:visible;
   padding:0.7rem 0.45rem !important;
   gap:0.45rem !important;
   border-radius:1rem !important;
@@ -548,7 +549,8 @@ button[onclick="jumpToInputPage()"]:hover {
 #homeView .home-category-card > span:last-child { min-width:0; width:100%; }
 #homeView .home-category-card [id$="Title"] {
   font-size:clamp(0.78rem, 1.7vw, 1rem) !important;
-  line-height:1.35 !important;
+  line-height:1.4 !important;
+  overflow:visible; overflow-wrap:anywhere;
   white-space:normal;
 }
 #homeView .home-category-card [id$="Sub"] {

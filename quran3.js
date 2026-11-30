@@ -26,7 +26,7 @@
   var Q3H = [1,11,19,28,37,45,53,63,70,79,88,97,105,115,124,132,141,150,158,167,175,184,193,201,211,220,229,239,247,257,266,276,286,295,304,314,323,333,343,352,361,372,380,388,398,407,418,426,435,444,455,466,475,484,495,506,514,525,535,545].map(function (p, i) { return { id: i + 1, page: p }; });
   function hizbOf(p) { var h = 1; for (var i = 0; i < Q3H.length; i++) { if (Q3H[i].page <= p) h = Q3H[i].id; else break; } return h; }
 
-  function trEs() { var v = get(K_TR); return v ? v === 'es' : appEs(); }
+  function trEs() { return appEs(); }
   function appEs() { return typeof currentLang !== 'undefined' && currentLang === 'es'; }
   function isEs() { return trEs(); }
   function adminOk() { return true; } // Mushaf de Medina: público
@@ -752,7 +752,7 @@
       [['ar', 'العربية'], ['es', 'Español']].forEach(function (L) {
         var r = mk('div', 'q3-row' + ((trEs() ? 'es' : 'ar') === L[0] ? ' cur' : ''));
         r.appendChild(mk('span', 'font-bold', L[1]));
-        r.onclick = function () { set(K_TR, L[0]); sheet(false); panel(false); applyLabels(); };
+        r.onclick = function () { sheet(false); panel(false); if (typeof currentLang !== 'undefined' && currentLang !== L[0]) { currentLang = L[0]; try { localStorage.setItem('app_lang', L[0]); } catch (e) {} applyLanguageUI(); } else applyLabels(); };
         box.appendChild(r);
       });
     } else if (tab === 'a') { renderAyas(box, q, es, pageLbl); }
