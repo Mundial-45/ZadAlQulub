@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v250';
+const CACHE_VERSION = 'zad-v251';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -40,6 +40,7 @@ const CORE_FILES = [
   'tailwind.min.css',
   'app_styles.css',
   'fonts/fonts.css',
+  'fonts/hafs.18.ttf',
   'card_bg.avif',
   'manifest.webmanifest',
   'Iconos/apple-touch-icon.png',

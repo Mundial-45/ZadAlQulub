@@ -108,7 +108,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّـٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
+              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
               "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
@@ -124,7 +124,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّـٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
+              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
               "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
@@ -140,7 +140,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّـٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
+              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
               "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
@@ -156,7 +156,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّـٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
+              "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
               "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
@@ -268,7 +268,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ أَوۡ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا﴾",
+              "ar": "﴿وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا﴾",
               "es": "Si los saludan respondan con un saludo igual o mejor. Dios tiene en cuenta todas las cosas",
               "refAr": "[النساء: 86]",
               "refEs": "Corán 4:86 (An-Nisā’)"
@@ -380,7 +380,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿۞يَـٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
+              "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
               "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene domino absoluto y es digno de toda alabanza",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
@@ -467,7 +467,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّـٰقُ ٱلۡعَلِيمُ﴾",
+              "ar": "﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾",
               "es": "Tu Señor es el Creador, el que todo lo sabe",
               "refAr": "[الحجر: 86]",
               "refEs": "Corán 15:86 (Al-Ḥijr)"
@@ -707,7 +707,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿فَأُوْلَـٰٓئِكَ عَسَى ٱللَّهُ أَن يَعۡفُوَ عَنۡهُمۡۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورٗا﴾",
+              "ar": "﴿فَأُوْلَٰٓئِكَ عَسَى ٱللَّهُ أَن يَعۡفُوَ عَنۡهُمۡۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورٗا﴾",
               "es": "A ellos Dios los perdonará, porque Dios es Remisorio, Indulgente",
               "refAr": "[النساء: 99]",
               "refEs": "Corán 4:99 (An-Nisā’)"
@@ -755,7 +755,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلۡعَزِيزُ ٱلۡغَفَّـٰرُ﴾",
+              "ar": "﴿رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ﴾",
               "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio",
               "refAr": "[ص: 66]",
               "refEs": "Corán 38:66 (Ṣād)"
@@ -771,7 +771,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿۞وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡرٜىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ﴾",
+              "ar": "﴿وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ﴾",
               "es": "Dijo [Noé]: \"¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso\"",
               "refAr": "[هود: 41]",
               "refEs": "Corán 11:41 (Hūd)"
@@ -787,7 +787,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿۞يَـٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
+              "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
               "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene domino absoluto y es digno de toda alabanza",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
@@ -954,7 +954,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿يَـٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾",
+              "ar": "﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾",
               "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso",
               "refAr": "[الإنفطار: 6]",
               "refEs": "Corán 82:6 (Al-Infiṭār)"
@@ -1050,7 +1050,7 @@
             "noteEs": "En el Corán",
             "proof": {
               "type": "quran",
-              "ar": "﴿۞وَإِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحٗاۚ قَالَ يَٰقَوۡمِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥۖ هُوَ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَٱسۡتَعۡمَرَكُمۡ فِيهَا فَٱسۡتَغۡفِرُوهُ ثُمَّ تُوبُوٓاْ إِلَيۡهِۚ إِنَّ رَبِّي قَرِيبٞ مُّجِيبٞ﴾",
+              "ar": "﴿وَإِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحٗاۚ قَالَ يَٰقَوۡمِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥۖ هُوَ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَٱسۡتَعۡمَرَكُمۡ فِيهَا فَٱسۡتَغۡفِرُوهُ ثُمَّ تُوبُوٓاْ إِلَيۡهِۚ إِنَّ رَبِّي قَرِيبٞ مُّجِيبٞ﴾",
               "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: \"¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas\"",
               "refAr": "[هود: 61]",
               "refEs": "Corán 11:61 (Hūd)"

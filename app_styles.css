@@ -15,11 +15,11 @@ body {
 
 .custom-text-size {
   font-size: var(--app-font-size, 1.125rem);
-  font-family: 'Amiri Quran', 'Amiri', serif;
+  font-family: 'Hafs18', 'Amiri Quran', 'Amiri', serif;
 }
 
 .quran-font {
-  font-family: 'Amiri Quran', 'Amiri', serif;
+  font-family: 'Hafs18', 'Amiri Quran', 'Amiri', serif;
 }
 
 /* Header Fail-Safe Styles */
@@ -808,7 +808,7 @@ h1, h2, h3, #headerTitle,
 #homeView .home-category-card [id$="Title"],
 #buttonsGrid h3, .group-title { font-family: 'Montserrat', 'Cairo', system-ui, sans-serif !important; }
 /* Citas: ﴿…﴾ con la fuente del Corán y «…» con la del hadiz; el resto del texto, Amiri Quran */
-.inline-quran { font-family: 'KFGQPC Hafs', 'Scheherazade New', serif; font-size: 1.12em; font-weight: 400; line-height: 2.3; }
+.inline-quran { font-family: 'Hafs18', 'KFGQPC Hafs', 'Scheherazade New', serif; font-size: 1.12em; font-weight: 400; line-height: 2.3; }
 .inline-hadith { font-family: 'Lateef', 'Scheherazade New', 'Crimson Pro', serif; font-size: 1.25em; }
 .custom-text-size .inline-quran { font-size: 1.15em; font-weight: 400 !important; line-height: inherit; }
 .custom-text-size .inline-hadith { font-size: 1.2em; }

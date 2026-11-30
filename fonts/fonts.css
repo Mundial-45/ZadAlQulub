@@ -6,6 +6,7 @@
    - Transliteración: Lora
    Todas salvo la del Corán: SIL Open Font License 1.1 (ver OFL-*.txt) */
 @font-face{font-family:'KFGQPC Hafs';font-style:normal;font-weight:400;font-display:block;src:url('KFGQPC-UthmanicHafs.ttf') format('truetype')}
+@font-face{font-family:'Hafs18';font-style:normal;font-weight:400;font-display:block;src:url('hafs.18.ttf') format('truetype');unicode-range:U+0600-060B,U+060D-061A,U+061C-061E,U+0620-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
 @font-face{font-family:'Lateef';font-style:normal;font-weight:400;font-display:block;src:url('Lateef-Regular.woff') format('woff')}
 @font-face{font-family:'Scheherazade New';font-style:normal;font-weight:400;font-display:block;src:url('ScheherazadeNew-Regular.woff') format('woff')}
 @font-face{font-family:'Scheherazade New';font-style:normal;font-weight:500 900;font-display:block;src:url('ScheherazadeNew-Bold.woff') format('woff')}

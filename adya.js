@@ -7,7 +7,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 1,
-      "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ۝﴾",
+      "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
       "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego».",
       "note": "سورة البقرة من الآية 201",
@@ -15,7 +15,7 @@ const adyaData = [
     },
     {
       "itemNumber": 2,
-      "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
+      "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٥٠﴾",
       "latin": "Rabbanā afrigh ʿalaynā ṣabran wa thabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "«¡Señor nuestro! Danos paciencia, mantennos firmes y concédenos la victoria sobre los que niegan la verdad».",
       "note": "سورة البقرة من الآية 250",
@@ -25,7 +25,7 @@ const adyaData = [
     },
     {
       "itemNumber": 3,
-      "text": "﴿رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
       "latin": "Rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā. Rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalal-ladhīna min qablinā. Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā waghfir lanā warḥamnā. Anta Mawlānā fanṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "«¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad».",
       "note": "سورة البقرة من الآية 286",
@@ -33,7 +33,7 @@ const adyaData = [
     },
     {
       "itemNumber": 4,
-      text: "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ۝﴾",
+      text: "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٨﴾",
       latin: "Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wa hab lanā min ladunka raḥmah, innaka Antal-Wahhāb.",
       explanationEs: "«¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.»",
       "note": "سورة آل عمران الآية 8",
@@ -41,7 +41,7 @@ const adyaData = [
     },
     {
       "itemNumber": 5,
-      "text": "﴿رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوۡمࣲ لَّا رَيۡبَ فِيهِۚ إِنَّ ٱللَّهَ لَا يُخۡلِفُ ٱلۡمِيعَادَ۝﴾",
+      "text": "﴿رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوۡمٖ لَّا رَيۡبَ فِيهِۚ إِنَّ ٱللَّهَ لَا يُخۡلِفُ ٱلۡمِيعَادَ ٩﴾",
       "latin": "Rabbanā innaka jāmiʿu n-nāsi li-yawmin lā rayba fīh, innallāha lā yukhliful-mīʿād.",
       "explanationEs": "«¡Señor nuestro! [Atestiguamos que] Tú reunirás a los seres humanos para un Día ineludible. Allah no falta jamás a Su promesa».",
       "note": "سورة آل عمران الآية 9",
@@ -51,7 +51,7 @@ const adyaData = [
     },
     {
       "itemNumber": 6,
-      "text": "﴿رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ۝﴾",
+      "text": "﴿رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
       "latin": "Rabbanā innanā āmannā faghfir lanā dhunūbanā wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego».",
       "note": "سورة آل عمران من الآية 16",
@@ -59,7 +59,7 @@ const adyaData = [
     },
     {
       "itemNumber": 7,
-      "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ۝﴾",
+      "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
       "latin": "Qāla Rabbi hab lī min ladunka dhurriyyatan ṭayyibah, innaka Samīʿud-duʿāʾ.",
       "explanationEs": "Dijo: «¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos».",
       "note": "سورة آل عمران من الآية 38",
@@ -67,7 +67,7 @@ const adyaData = [
     },
     {
       "itemNumber": 8,
-      text: "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ۝﴾",
+      text: "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٥٣﴾",
       latin: "Rabbanā āmannā bimā anzalta wat-tabaʿnar-Rasūla fak-tubnā maʿash-shāhidīn.",
       explanationEs: "«¡Señor nuestro! Creemos en lo que has revelado y seguimos al Mensajero. Cuéntanos entre los que dan testimonio de fe».",
       "note": "سورة آل عمران الآية 53",
@@ -75,7 +75,7 @@ const adyaData = [
     },
     {
       "itemNumber": 9,
-      "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ١٤٧﴾",
       "latin": "Rabbanā ghfir lanā dhunūbanā wa isrāfanā fī amrinā wa thabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "«¡Señor nuestro! Perdona nuestros pecados y nuestros excesos. Afirma nuestros pasos y concédenos el triunfo sobre los que rechazan la verdad».",
       "note": "سورة آل عمران من الآية 147",
@@ -83,7 +83,7 @@ const adyaData = [
     },
     {
       "itemNumber": 10,
-      "text": "﴿رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ۝ رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ۝ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ۝ رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ۝﴾",
+      "text": "﴿رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ١٩١ رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ ١٩٢ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣ رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ ١٩٤﴾",
       "latin": "Rabbanā mā khalaqta hādhā bāṭilan, subḥānaka fa-qinā ʿadhāban-nār. Rabbanā innaka man tudkhilin-nāra faqad akhzaytahū wa mā liẓ-ẓālimīna min anṣār. Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-rabbikum fa-āmannā. Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār. Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād.",
       "explanationEs": "«¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, y los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa».",
       "note": "سورة آل عمران من الآيات 191-194",
@@ -91,7 +91,7 @@ const adyaData = [
     },
     {
       "itemNumber": 11,
-      "text": "﴿رَبَّنَآ ءَامَنَّا فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ۝﴾",
+      "text": "﴿رَبَّنَآ ءَامَنَّا فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٨٣﴾",
       "latin": "Rabbanā āmannā fa-ktubnā maʿash-shāhidīn.",
       "explanationEs": "«¡Señor nuestro! Creemos, cuéntanos entre quienes dan testimonio [de la verdad del Islam]».",
       "note": "سورة المائدة من الآية 83",
@@ -101,7 +101,7 @@ const adyaData = [
     },
     {
       "itemNumber": 12,
-      "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "سورة الأعراف من الآية 23",
@@ -109,7 +109,7 @@ const adyaData = [
     },
     {
       "itemNumber": 13,
-      "text": "﴿قَالُواْ رَبَّنَا لَا تَجۡعَلۡنَا مَعَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿قَالُواْ رَبَّنَا لَا تَجۡعَلۡنَا مَعَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٤٧﴾",
       "latin": "Qālū Rabbanā lā tajʿalnā maʿal-qawmiẓ-ẓālimīn.",
       "explanationEs": "Dijeron: «¡Señor nuestro! No nos juntes con la gente que cometió injusticias».",
       "note": "سورة الأعراف من الآية 47",
@@ -117,7 +117,7 @@ const adyaData = [
     },
     {
       "itemNumber": 14,
-      "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ۝﴾",
+      "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
       "latin": "Rabbanā afrigh ʿalaynā ṣabran wa tawaffanā muslimīn.",
       "explanationEs": "«¡Señor nuestro! Danos paciencia y haznos morir musulmanes, sometidos a Ti».",
       "note": "سورة الأعراف من الآية 126",
@@ -125,7 +125,7 @@ const adyaData = [
     },
     {
       "itemNumber": 15,
-      "text": "﴿حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ۝﴾",
+      "text": "﴿حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ ١٢٩﴾",
       "latin": "ḥasbiyallāhu lā ilāha illā Huwa, ʿalayhi tawakkaltu wa Huwa Rabbul-ʿArshil-ʿAẓīm.",
       "explanationEs": "«Me es suficiente con Allah, no hay otra divinidad salvo Él, a Él me encomiendo y Él es el Señor del Trono grandioso».",
       "note": "سورة التوبة من الآية 129",
@@ -133,7 +133,7 @@ const adyaData = [
     },
     {
       "itemNumber": 16,
-      "text": "﴿عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ۝ وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ۝﴾",
+      "text": "﴿عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ ٨٥ وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٨٦﴾",
       "latin": "ʿalallāhi tawakkalnā. Rabbanā lā tajʿalnā fitnatan lil-qawmiẓ-ẓālimīn, wa najjinā bi-raḥmatika minal-qawmil-kāfirīn.",
       "explanationEs": "«En Allah nos encomendamos. ¡Señor nuestro! No permitas que los opresores nos sometan a una prueba y sálvanos, por Tu misericordia, de la gente que se niega a creer».",
       "note": "سورة يونس من الآيات 85-86",
@@ -141,7 +141,7 @@ const adyaData = [
     },
     {
       "itemNumber": 17,
-      "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ۝﴾",
+      "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ ٤٧﴾",
       "latin": "Rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihī ʿilm, wa illā taghfir lī wa tarḥamnī akun minal-khāsirīn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores».",
       "note": "سورة هود من الآية 47",
@@ -149,7 +149,7 @@ const adyaData = [
     },
     {
       "itemNumber": 18,
-      "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ۝﴾",
+      "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.",
       "explanationEs": "«¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica.»",
       "note": "سورة إبراهيم الآية 40",
@@ -157,7 +157,7 @@ const adyaData = [
     },
     {
       "itemNumber": 19,
-      "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ۝﴾",
+      "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       "explanationEs": "«¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.»",
       "note": "سورة إبراهيم الآية 41",
@@ -165,7 +165,7 @@ const adyaData = [
     },
     {
       "itemNumber": 20,
-      "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا۝﴾",
+      "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
       "latin": "Rabbi adkhilnī mudkhala ṣidqin wa akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan-naṣīrā.",
       "explanationEs": "«¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie».",
       "note": "سورة الإسراء من الآية 80",
@@ -173,7 +173,7 @@ const adyaData = [
     },
     {
       "itemNumber": 21,
-      "text": "﴿رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا۝﴾",
+      "text": "﴿رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا ١٠﴾",
       "latin": "Rabbanā ātinā min ladunka raḥmatan wa hayyiʾ lanā min amrinā rashadā.",
       "explanationEs": "«¡Señor nuestro! Concédenos una misericordia de Tu parte y facilita nuestro asunto con rectitud».",
       "note": "سورة الكهف من الآية 10",
@@ -181,7 +181,7 @@ const adyaData = [
     },
     {
       "itemNumber": 22,
-      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي۝ وَيَسِّرۡ لِيٓ أَمۡرِي۝ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي۝ يَفۡقَهُواْ قَوۡلِي۝﴾",
+      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
       "latin": "Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.",
       "explanationEs": "«¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras».",
       "note": "سورة طه من الآيات 25-28",
@@ -189,7 +189,7 @@ const adyaData = [
     },
     {
       "itemNumber": 23,
-      "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا۝﴾",
+      "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.",
       "explanationEs": "«Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento».",
       "note": "سورة طه الآية 114",
@@ -197,7 +197,7 @@ const adyaData = [
     },
     {
       "itemNumber": 24,
-      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       "explanationEs": "«No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos».",
       "note": "سورة الأنبياء من الآية 87",
@@ -207,7 +207,7 @@ const adyaData = [
     },
     {
       "itemNumber": 25,
-      "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ۝﴾",
+      "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
       "latin": "Rabbi lā tadharnī fardan wa Anta khayrul-wārithīn.",
       "explanationEs": "«¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos».",
       "note": "سورة الأنبياء من الآية 89",
@@ -215,7 +215,7 @@ const adyaData = [
     },
     {
       "itemNumber": 26,
-      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ۝﴾",
+      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
       "latin": "Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí».",
       "note": "سورة المؤمنون من الآيات 97-98",
@@ -223,7 +223,7 @@ const adyaData = [
     },
     {
       "itemNumber": 27,
-      "text": "﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ۝﴾",
+      "text": "﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١٠٩﴾",
       "latin": "Rabbanā āmannā faghfir lanā warḥamnā wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor nuestro! Creemos; perdónanos y ten misericordia de nosotros, pues Tú eres el mejor de los misericordiosos».",
       "note": "سورة المؤمنون من الآية 109",
@@ -231,7 +231,7 @@ const adyaData = [
     },
     {
       "itemNumber": 28,
-      "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ۝﴾",
+      "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨﴾",
       "latin": "Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos».",
       "note": "سورة المؤمنون من الآية 118",
@@ -239,7 +239,7 @@ const adyaData = [
     },
     {
       "itemNumber": 29,
-      "text": "﴿رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا۝ إِنَّهَا سَآءَتۡ مُسۡتَقَرࣰّا وَمُقَامࣰا۝﴾",
+      "text": "﴿رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا ٦٥ إِنَّهَا سَآءَتۡ مُسۡتَقَرّٗا وَمُقَامٗا ٦٦﴾",
       "latin": "Rabbanā-ṣrif ʿannā ʿadhāba jahannam, inna ʿadhābahā kāna gharāmā, innahā sāʾat mustaqarran wa muqāmā.",
       "explanationEs": "«¡Señor nuestro! Sálvanos del castigo del Infierno, porque su castigo será permanente, será una morada terrible y un mal destino».",
       "note": "سورة الفرقان من الآيات 65-66",
@@ -249,7 +249,7 @@ const adyaData = [
     },
     {
       "itemNumber": 30,
-      "text": "﴿رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءࣲ رَّحۡمَةࣰ وَعِلۡمࣰا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ۝ رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ۝ وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذࣲ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ۝﴾",
+      "text": "﴿رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءٖ رَّحۡمَةٗ وَعِلۡمٗا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ ٧ رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٨ وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذٖ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ ٩﴾",
       "latin": "Rabbanā wasiʿta kulla shayʾin raḥmatan wa ʿilman fa-ghfir lilladhīna tābū wattabaʿū sabīlaka wa qihim ʿadhābal-jaḥīm. Rabbanā wa adkhilhum jannāti ʿadninil-latī waʿattahum wa man ṣalaḥa min ābāʾihim wa azwājihim wa dhurriyyātihim, innaka antal-ʿAzīzul-Ḥakīm. Wa qihimus-sayyiʾāt, wa man taqis-sayyiʾāti yawmaʾidhin faqad raḥimtah, wa dhālika huwal-fawzul-ʿaẓīm.",
       "explanationEs": "«¡Señor nuestro! Tú lo abarcas todo con Tu misericordia y sabiduría. Perdona a quienes se arrepienten y siguen Tu camino, y presérvalos del castigo del Fuego. ¡Señor nuestro! E introdúcelos en los Jardines del Edén que les prometiste, junto a sus padres, esposas y descendientes que fueron piadosos y creyentes. Tú eres el Poderoso, el Sabio. Y presérvalos de las malas obras; a quien Tú preserves de las malas obras ese día, ya le habrás concedido Tu misericordia. Ese es el gran triunfo».",
       "note": "سورة غافر 7-9",
@@ -259,7 +259,7 @@ const adyaData = [
     },
     {
       "itemNumber": 31,
-      "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلࣰّا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفࣱ رَّحِيمٌ۝﴾",
+      "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
       "latin": "Rabbanā-ghfir lanā wa li-ikhwāninal-ladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, rabbanā innaka Raʾūfun Raḥīm.",
       "explanationEs": "«¡Señor nuestro! Perdónanos, a nosotros y a nuestros hermanos que nos han precedido en la fe. No infundas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro!, Tú eres Compasivo, Misericordioso».",
       "note": "سورة الحشر من الآية 10",
@@ -671,7 +671,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 71,
-      "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "سورة الأعراف 23",
@@ -681,7 +681,7 @@ const adyaData = [
     },
     {
       "itemNumber": 72,
-      "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ۝﴾",
+      "text": "﴿رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمٞۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ ٤٧﴾",
       "latin": "Rabbi innī aʿūdhu bika an asʾalaka mā laysa lī bihī ʿilm, wa illā taghfir lī wa tarḥamnī akun minal-khāsirīn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de pedirte algo de lo que no tengo conocimiento. Si no me perdonas y tienes misericordia de mí, seré de los perdedores».",
       "note": "سورة هود 47",
@@ -691,7 +691,7 @@ const adyaData = [
     },
     {
       "itemNumber": 73,
-      "text": "﴿رَّبِّ أَنزِلۡنِي مُنزَلࣰا مُّبَارَكࣰا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ۝﴾",
+      "text": "﴿رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ ٢٩﴾",
       "latin": "Rabbi anzilnī munzalan mubārakan wa anta khayrul-munzilīn.",
       "explanationEs": "«¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino».",
       "note": "سورة المؤمنون 29",
@@ -701,7 +701,7 @@ const adyaData = [
     },
     {
       "itemNumber": 74,
-      "text": "﴿رَبِّ إِنَّ قَوۡمِي كَذَّبُونِ۝ فَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحࣰا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ۝﴾",
+      "text": "﴿رَبِّ إِنَّ قَوۡمِي كَذَّبُونِ ١١٧ فَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحٗا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ ١١٨﴾",
       "latin": "Rabbi inna qawmī kadhdhabūn, fa-ftaḥ baynī wa baynahum fatḥan wa najjinī wa man maʿiya minal-muʾminīn.",
       "explanationEs": "«¡Señor mío! Mi pueblo me ha desmentido. Juzga definitivamente entre ellos y yo. Salva a los creyentes que están conmigo, y a mí con ellos».",
       "note": "سورة الشعراء 117-118",
@@ -711,7 +711,7 @@ const adyaData = [
     },
     {
       "itemNumber": 75,
-      "text": "﴿أَنِّي مَغۡلُوبࣱ فَٱنتَصِرۡ۝﴾",
+      "text": "﴿أَنِّي مَغۡلُوبٞ فَٱنتَصِرۡ ١٠﴾",
       "latin": "Annī maghlūbun fa-ntaṣir.",
       "explanationEs": "«¡Me han vencido, Te pido ayuda!»",
       "note": "سورة القمر 10",
@@ -721,7 +721,7 @@ const adyaData = [
     },
     {
       "itemNumber": 76,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.»",
       "note": "سورة نوح 28",
@@ -731,7 +731,7 @@ const adyaData = [
     },
     {
       "itemNumber": 77,
-      "text": "﴿رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ۝﴾",
+      "text": "﴿رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ ١٢٧﴾",
       "latin": "Rabbanā taqabbal minnā, innaka antas-Samīʿul-ʿAlīm.",
       "explanationEs": "«¡Señor nuestro! Acepta nuestra obra. Tú eres el que todo lo oye, todo lo sabe».",
       "note": "سورة البقرة 127",
@@ -741,7 +741,7 @@ const adyaData = [
     },
     {
       "itemNumber": 78,
-      "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةࣰ مُّسۡلِمَةࣰ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ۝﴾",
+      "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "Rabbanā wa-jʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan lak, wa arinā manāsikanā wa tub ʿalaynā, innaka antat-Tawwābur-Raḥīm.",
       "explanationEs": "«¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso».",
       "note": "سورة البقرة 128",
@@ -751,7 +751,7 @@ const adyaData = [
     },
     {
       "itemNumber": 79,
-      "text": "﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنࣰا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ۝﴾",
+      "text": "﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ ٣٥﴾",
       "latin": "Rabbi-jʿal hādhal-balada āminan wa-jnubnī wa baniyya an naʿbudal-aṣnām.",
       "explanationEs": "«¡Señor mío! Haz que esta ciudad sea un lugar seguro, y protégeme junto a mi descendencia de caer en la adoración de ídolos».",
       "note": "سورة إبراهيم 35",
@@ -761,7 +761,7 @@ const adyaData = [
     },
     {
       "itemNumber": 80,
-      "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ۝﴾",
+      "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.",
       "explanationEs": "«¡Señor mío! Haz que yo mantenga la oración y también parte de mi descendencia. ¡Señor nuestro! Acepta mi súplica.»",
       "note": "سورة إبراهيم 40",
@@ -771,7 +771,7 @@ const adyaData = [
     },
     {
       "itemNumber": 81,
-      "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ۝﴾",
+      "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       "explanationEs": "«¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.»",
       "note": "سورة إبراهيم 41",
@@ -781,7 +781,7 @@ const adyaData = [
     },
     {
       "itemNumber": 82,
-      "text": "﴿رَبِّ هَبۡ لِي حُكۡمࣰا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ۝ وَٱجۡعَل لِّي لِسَانَ صِدۡقࣲ فِي ٱلۡأٓخِرِينَ۝ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ۝﴾ ﴿وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ۝﴾",
+      "text": "﴿رَبِّ هَبۡ لِي حُكۡمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ٨٣ وَٱجۡعَل لِّي لِسَانَ صِدۡقٖ فِي ٱلۡأٓخِرِينَ ٨٤ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ ٨٥﴾ ﴿وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ ٨٧﴾",
       "latin": "Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm. … Wa lā tukhzinī yawma yubʿathūn.",
       "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias».\n«Y no me humilles el Día de la Resurrección».",
       "note": "سورة الشعراء 83، 84، 85، 87",
@@ -792,7 +792,7 @@ const adyaData = [
     },
     {
       "itemNumber": 83,
-      "text": "﴿رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ۝﴾",
+      "text": "﴿رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ ١٠٠﴾",
       "latin": "Rabbi hab lī minaṣ-ṣāliḥīn.",
       "explanationEs": "«¡Señor mío! Concédeme un hijo justo».",
       "note": "سورة الصافات 100",
@@ -802,7 +802,7 @@ const adyaData = [
     },
     {
       "itemNumber": 84,
-      "text": "﴿رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ۝ رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةࣰ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ۝﴾",
+      "text": "﴿رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٤ رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٥﴾",
       "latin": "Rabbanā ʿalayka tawakkalnā wa ilayka anabnā wa ilaykal-maṣīr. Rabbanā lā tajʿalnā fitnatan lilladhīna kafarū wa-ghfir lanā rabbanā, innaka antal-ʿAzīzul-Ḥakīm.",
       "explanationEs": "«¡Señor nuestro! A Ti nos encomendamos, a Ti pedimos perdón y a Ti volveremos. ¡Señor nuestro! No permitas que los que se han negado a creer nos persigan, ni hagas de nosotros una causa por la cual se alejen [del Islam]. Perdónanos, ¡Señor nuestro! Tú eres el Poderoso, el Sabio».",
       "note": "سورة الممتحنة 4-5",
@@ -812,7 +812,7 @@ const adyaData = [
     },
     {
       "itemNumber": 85,
-      "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ۝﴾",
+      "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ ١٦٩﴾",
       "latin": "Rabbi najjinī wa ahlī mimmā yaʿmalūn.",
       "explanationEs": "«¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen».",
       "note": "سورة الشعراء 169",
@@ -822,7 +822,7 @@ const adyaData = [
     },
     {
       "itemNumber": 86,
-      "text": "﴿رَبِّ ٱنصُرۡنِي عَلَى ٱلۡقَوۡمِ ٱلۡمُفۡسِدِينَ۝﴾",
+      "text": "﴿رَبِّ ٱنصُرۡنِي عَلَى ٱلۡقَوۡمِ ٱلۡمُفۡسِدِينَ ٣٠﴾",
       "latin": "Rabbi-nṣurnī ʿalal-qawmil-mufsidīn.",
       "explanationEs": "«¡Señor mío! Concédeme la victoria sobre el pueblo corrupto».",
       "note": "سورة العنكبوت 30",
@@ -832,7 +832,7 @@ const adyaData = [
     },
     {
       "itemNumber": 87,
-      "text": "﴿رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمࣰا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ۝﴾",
+      "text": "﴿رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
       "latin": "Rabbi qad ātaytanī minal-mulki wa ʿallamtanī min taʾwīlil-aḥādīth, fāṭiras-samāwāti wal-arḍ, anta waliyyī fid-dunyā wal-ākhira, tawaffanī musliman wa alḥiqnī biṣ-ṣāliḥīn.",
       "explanationEs": "«¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos».",
       "note": "سورة يوسف 101",
@@ -842,7 +842,7 @@ const adyaData = [
     },
     {
       "itemNumber": 88,
-      "text": "﴿رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ۝﴾",
+      "text": "﴿رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ ٨٩﴾",
       "latin": "Rabbanā-ftaḥ baynanā wa bayna qawminā bil-ḥaqqi wa anta khayrul-fātiḥīn.",
       "explanationEs": "«¡Señor nuestro! Juzga entre nosotros y nuestro pueblo, Tú eres el mejor de los jueces».",
       "note": "سورة الأعراف 89",
@@ -852,7 +852,7 @@ const adyaData = [
     },
     {
       "itemNumber": 89,
-      "text": "﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ۝﴾",
+      "text": "﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
       "latin": "Annī massaniyaḍ-ḍurru wa anta arḥamur-rāḥimīn.",
       "explanationEs": "«[¡Oh, Allah! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso».",
       "note": "سورة الأنبياء 83",
@@ -862,7 +862,7 @@ const adyaData = [
     },
     {
       "itemNumber": 90,
-      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       "explanationEs": "«No hay otra divinidad excepto Tú. ¡Glorificado seas! En verdad, he sido de los injustos».",
       "note": "سورة الأنبياء 87",
@@ -872,7 +872,7 @@ const adyaData = [
     },
     {
       "itemNumber": 91,
-      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي۝ وَيَسِّرۡ لِيٓ أَمۡرِي۝ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي۝ يَفۡقَهُواْ قَوۡلِي۝﴾",
+      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
       "latin": "Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.",
       "explanationEs": "«¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras».",
       "note": "سورة طه 25-28",
@@ -892,7 +892,7 @@ const adyaData = [
     },
     {
       "itemNumber": 93,
-      "text": "﴿رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٢١﴾",
       "latin": "Rabbi najjinī minal-qawmiẓ-ẓālimīn.",
       "explanationEs": "«¡Señor mío! Protégeme de los opresores».",
       "note": "سورة القصص 21",
@@ -902,7 +902,7 @@ const adyaData = [
     },
     {
       "itemNumber": 94,
-      "text": "﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرࣲ فَقِيرࣱ۝﴾",
+      "text": "﴿رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
       "latin": "Rabbi innī limā anzalta ilayya min khayrin faqīr.",
       "explanationEs": "«¡Señor mío! Realmente necesito cualquier gracia que me concedas».",
       "note": "سورة القصص 24",
@@ -912,7 +912,7 @@ const adyaData = [
     },
     {
       "itemNumber": 95,
-      "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ۝﴾",
+      "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ١٥١﴾",
       "latin": "Rabbi-ghfir lī wa li-akhī wa adkhilnā fī raḥmatik, wa anta arḥamur-rāḥimīn.",
       "explanationEs": "«¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso».",
       "note": "سورة الأعراف 151",
@@ -922,7 +922,7 @@ const adyaData = [
     },
     {
       "itemNumber": 96,
-      "text": "﴿أَنتَ وَلِيُّنَا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَاۖ وَأَنتَ خَيۡرُ ٱلۡغَٰفِرِينَ۝ وَٱكۡتُبۡ لَنَا فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةࣰ وَفِي ٱلۡأٓخِرَةِ إِنَّا هُدۡنَآ إِلَيۡكَۚ﴾",
+      "text": "﴿أَنتَ وَلِيُّنَا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَاۖ وَأَنتَ خَيۡرُ ٱلۡغَٰفِرِينَ ١٥٥ وَٱكۡتُبۡ لَنَا فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ إِنَّا هُدۡنَآ إِلَيۡكَۚ﴾",
       "latin": "Anta waliyyunā fa-ghfir lanā wa-rḥamnā wa anta khayrul-ghāfirīn. Wa-ktub lanā fī hādhihid-dunyā ḥasanatan wa fil-ākhirati innā hudnā ilayk.",
       "explanationEs": "«Tú eres nuestro protector, perdónanos y ten misericordia de nosotros. Tú eres el más Indulgente. Concédenos bienestar en esta vida y en la otra; nos hemos vuelto a Ti arrepentidos».",
       "note": "سورة الأعراف 155-156",
@@ -932,7 +932,7 @@ const adyaData = [
     },
     {
       "itemNumber": 97,
-      "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحࣰا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ۝﴾",
+      "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
       "latin": "Rabbi awziʿnī an ashkura niʿmatakal-latī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādikaṣ-ṣāliḥīn.",
       "explanationEs": "«¡Señor mío! Haz que Te agradezca los favores que nos has concedido, tanto a mí como a mis padres, que haga obras de bien que Te complazcan, y cuéntame, por Tu misericordia, entre Tus siervos justos».",
       "note": "سورة النمل 19",
@@ -942,7 +942,7 @@ const adyaData = [
     },
     {
       "itemNumber": 98,
-      "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَهَبۡ لِي مُلۡكࣰا لَّا يَنۢبَغِي لِأَحَدࣲ مِّنۢ بَعۡدِيٓۖ إِنَّكَ أَنتَ ٱلۡوَهَّابُ۝﴾",
+      "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَهَبۡ لِي مُلۡكٗا لَّا يَنۢبَغِي لِأَحَدٖ مِّنۢ بَعۡدِيٓۖ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٣٥﴾",
       "latin": "Rabbi-ghfir lī wa hab lī mulkan lā yanbaghī li-aḥadin min baʿdī, innaka antal-Wahhāb.",
       "explanationEs": "«¡Señor mío! Perdóname y concédeme un reino que no corresponda a nadie después de mí; Tú eres el Dadivoso».",
       "note": "سورة ص 35",
@@ -952,7 +952,7 @@ const adyaData = [
     },
     {
       "itemNumber": 99,
-      "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ۝﴾",
+      "text": "﴿قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
       "latin": "Qāla Rabbi hab lī min ladunka dhurriyyatan ṭayyibah, innaka Samīʿud-duʿāʾ.",
       "explanationEs": "Dijo: «¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos».",
       "note": "سورة آل عمران 38",
@@ -962,7 +962,7 @@ const adyaData = [
     },
     {
       "itemNumber": 100,
-      "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ۝﴾",
+      "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
       "latin": "Rabbi lā tadharnī fardan wa Anta khayrul-wārithīn.",
       "explanationEs": "«¡Señor mío! No me dejes solo [sin descendencia], aunque Tú eres el mejor de los herederos».",
       "note": "سورة الأنبياء 89",
@@ -972,7 +972,7 @@ const adyaData = [
     },
     {
       "itemNumber": 101,
-      "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا۝﴾",
+      "text": "﴿رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
       "latin": "Rabbi adkhilnī mudkhala ṣidqin wa akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan-naṣīrā.",
       "explanationEs": "«¡Señor mío! Haz que mi entrada y mi salida sean sinceras, y concédeme una autoridad que me auxilie».",
       "note": "سورة الإسراء 80",
@@ -982,7 +982,7 @@ const adyaData = [
     },
     {
       "itemNumber": 102,
-      "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا۝﴾",
+      "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.",
       "explanationEs": "«Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento».",
       "note": "سورة طه 114",
@@ -992,7 +992,7 @@ const adyaData = [
     },
     {
       "itemNumber": 103,
-      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ۝﴾",
+      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
       "latin": "Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí».",
       "note": "سورة المؤمنون 97-98",
@@ -1002,7 +1002,7 @@ const adyaData = [
     },
     {
       "itemNumber": 104,
-      "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ۝﴾",
+      "text": "﴿رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨﴾",
       "latin": "Rabbi ghfir warḥam wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor mío! Perdona y ten misericordia, pues Tú eres el mejor de los misericordiosos».",
       "note": "سورة المؤمنون 118",
@@ -1019,7 +1019,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 382,
-      "text": "﴿الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَلَهُ الْحَمْدُ فِي الْآخِرَةِ وَهُوَ الْحَكِيمُ الْخَبِيرُ ۝ يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا وَهُوَ الرَّحِيمُ الْغَفُورُ﴾",
+      "text": "﴿ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ وَلَهُ ٱلۡحَمۡدُ فِي ٱلۡأٓخِرَةِۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ ١ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۚ وَهُوَ ٱلرَّحِيمُ ٱلۡغَفُورُ﴾",
       "latin": "Al-ḥamdu lillāhi alladhī lahū mā fis-samāwāti wa mā fil-arḍi wa lahul-ḥamdu fil-ākhirati wa huwal-ḥakīmul-khabīr. yaʿlamu mā yaliju fil-arḍi wa mā yakhruju minhā wa mā yanzilu mina s-samāʾi wa mā yaʿruju fīhā wa huwar-raḥīmul-ghafūr.",
       "explanationEs": "«Alabado sea Allah, a Quien pertenece cuanto hay en los cielos y en la tierra; y a Él pertenece la alabanza en la Otra Vida. Él es el Sabio, el Bien Informado. Sabe lo que penetra en la tierra y lo que sale de ella, lo que desciende del cielo y lo que asciende a él. Y Él es el Misericordioso, el Perdonador».",
       "note": "سورة سبأ 1–2",
@@ -1027,7 +1027,7 @@ const adyaData = [
     },
     {
       "itemNumber": 383,
-      "text": "﴿الْحَمْدُ لِلَّهِ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ جَاعِلِ الْمَلَائِكَةِ رُسُلًا أُولِي أَجْنِحَةٍ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ يَزِيدُ فِي الْخَلْقِ مَا يَشَاءُ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾",
+      "text": "﴿ٱلۡحَمۡدُ لِلَّهِ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ جَاعِلِ ٱلۡمَلَٰٓئِكَةِ رُسُلًا أُوْلِيٓ أَجۡنِحَةٖ مَّثۡنَىٰ وَثُلَٰثَ وَرُبَٰعَۚ يَزِيدُ فِي ٱلۡخَلۡقِ مَا يَشَآءُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
       "latin": "Al-ḥamdu lillāhi fāṭiris-samāwāti wal-arḍi jāʿilil-malāʾikati rusulan ulī ajniḥatin mathnā wa thulātha wa rubāʿ, yazīdu fil-khalqi mā yashāʾ, innallāha ʿalā kulli shayʾin qadīr.",
       "explanationEs": "«Alabado sea Allah, Creador de los cielos y de la tierra, que hizo de los ángeles mensajeros dotados de alas, de dos en dos, de tres en tres y de cuatro en cuatro. Aumenta en la creación lo que quiere. Ciertamente Allah tiene poder sobre todas las cosas».",
       "note": "سورة فاطر 1",
@@ -1268,7 +1268,7 @@ const adyaData = [
     },
     {
       "itemNumber": 115,
-      "text": "﴿فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا۝ يُرْسِلِ السَّمَاءَ عَلَيْكُم مِّدْرَارًا۝ وَيُمْدِدْكُم بِأَمْوَالٍ وَبَنِينَ وَيَجْعَل لَّكُمْ جَنَّاتٍ وَيَجْعَل لَّكُمْ أَنْهَارًا۝﴾",
+      "text": "﴿فَقُلۡتُ ٱسۡتَغۡفِرُواْ رَبَّكُمۡ إِنَّهُۥ كَانَ غَفَّارٗا ١٠ يُرۡسِلِ ٱلسَّمَآءَ عَلَيۡكُم مِّدۡرَارٗا ١١ وَيُمۡدِدۡكُم بِأَمۡوَٰلٖ وَبَنِينَ وَيَجۡعَل لَّكُمۡ جَنَّٰتٖ وَيَجۡعَل لَّكُمۡ أَنۡهَٰرٗا ١٢﴾",
       "latin": "Fa-qultus-taghfirū Rabbakum innahū kāna ghaffārā. Yursilis-samāʾa ʿalaykum midrārā. Wa yumdidkum bi-amwālin wa banīna wa yajʿal lakum jannātin wa yajʿal lakum anhārā.",
       "explanationEs": "Entonces dije: «Pedid perdón a vuestro Señor, pues Él es sumamente Perdonador. Enviará sobre vosotros lluvias abundantes del cielo, os proveerá de bienes e hijos, y os concederá jardines y ríos».",
       "note": "سورة نوح الآيات 10-12",
@@ -1395,7 +1395,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 127,
-      "text": "﴿رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا۝﴾",
+      "text": "﴿رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا ٧٤﴾",
       "latin": "Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin waj-ʿalnā lil-muttaqīna imāmā.",
       "explanationEs": "«¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor (de Allah)».",
       "note": "سورة الفرقان من الآية 74",
@@ -1485,7 +1485,7 @@ const adyaData = [
     },
     {
       "itemNumber": 136,
-      "text": "﴿رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ﴾",
+      "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ﴾",
       "latin": "Rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa aṣliḥ lī fī dhurriyyatī. Innī tubtu ilayka wa innī mina al-muslimīn.",
       "explanationEs": "«¡Oh, Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes.»",
       "note": "سورة الأحقاف من الآية 15",
@@ -1512,7 +1512,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 138,
-      "text": "﴿رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الخَاسِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
       "latin": "Rabbanā ẓalamnā anfusanā wa in lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos». (Al-A'raf: 23)",
       "note": "سورة الأعراف الآية 23",
@@ -1522,7 +1522,7 @@ const adyaData = [
     },
     {
       "itemNumber": 139,
-      text: "﴿رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي۝﴾",
+      text: "﴿رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي﴾",
       latin: "Rabbi innī ẓalamtu nafsī fagh-fir lī.",
       explanationEs: "Dijo: «¡Señor mío! He sido injusto conmigo mismo, perdóname.» Y Él lo perdonó, porque Él es el Indulgente, el Misericordioso. (Al-Qasas: 16)",
       "note": "سورة القصص من الآية 16",
@@ -1530,7 +1530,7 @@ const adyaData = [
     },
     {
       "itemNumber": 140,
-      "text": "﴿رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَا أُمَّةً مُسْلِمَةً لَكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ۝﴾",
+      "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "Rabbanā waj-ʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan laka wa arinā manāsikanā wa tub ʿalaynā innaka Antat-Tawwābur-Raḥīm.",
       "explanationEs": "«¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga (como una nación de musulmanes). Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso». (Al-Baqarah: 128)",
       "note": "سورة البقرة الآية 128",
@@ -1540,7 +1540,7 @@ const adyaData = [
     },
     {
       "itemNumber": 141,
-      "text": "﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الحِسَابُ۝﴾",
+      "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
@@ -1550,7 +1550,7 @@ const adyaData = [
     },
     {
       "itemNumber": 142,
-      "text": "﴿رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ۝﴾",
+      "text": "﴿رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
       "latin": "Rabbanā innanā āmannā fagh-fir lanā dhunūbanā wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego». (Ali 'Imran: 16)",
       "note": "سورة آل عمران الآية 16",
@@ -1560,7 +1560,7 @@ const adyaData = [
     },
     {
       "itemNumber": 143,
-      "text": "﴿رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الأَبْرَارِ۝﴾",
+      "text": "﴿رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣﴾",
       "latin": "Rabbanā fagh-fir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār.",
       "explanationEs": "¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. (Ali 'Imran: 193)",
       "note": "سورة آل عمران من الآية 193",
@@ -1570,7 +1570,7 @@ const adyaData = [
     },
     {
       "itemNumber": 144,
-      "text": "﴿رَبَّنَا آمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَأَنْتَ خَيْرُ الرَّاحِمِينَ۝﴾",
+      "text": "﴿رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١٠٩﴾",
       "latin": "Rabbanā āmannā fagh-fir lanā war-ḥamnā wa Anta khayrur-rāḥimīn.",
       "explanationEs": "«¡Señor nuestro! Creemos en Ti; perdónanos y ten misericordia de nosotros. Tú eres el mejor de los misericordiosos.» (Al-Mu'minun: 109)",
       "note": "سورة المؤمنون الآية 109",
@@ -1580,7 +1580,7 @@ const adyaData = [
     },
     {
       "itemNumber": 145,
-      "text": "﴿رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ۝﴾",
+      "text": "﴿رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ ٨﴾",
       "latin": "Rabbanā atmim lanā nūranā wagh-fir lanā innaka ʿalā kulli shayʾin qadīr.",
       "explanationEs": "«¡Señor nuestro! Perfecciona nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso». (At-Tahrim: 8)",
       "note": "سورة التحريم من الآية 8",
@@ -1590,7 +1590,7 @@ const adyaData = [
     },
     {
       "itemNumber": 146,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
@@ -1600,7 +1600,7 @@ const adyaData = [
     },
     {
       "itemNumber": 147,
-      text: "﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ۝﴾",
+      text: "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       latin: "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       explanationEs: "«No hay otra divinidad excepto Tú; ¡glorificado seas! Ciertamente he sido de los injustos.» (Al-Anbiya: 87)",
       "note": "سورة الأنبياء الآية 87",
@@ -1608,7 +1608,7 @@ const adyaData = [
     },
     {
       "itemNumber": 148,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ۝﴾",
+      "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ١٥١﴾",
       "latin": "Rabbigh-fir lī wa li-akhī wa adkhilnā fī raḥmatika wa Anta arḥamar-rāḥimīn.",
       "explanationEs": "«¡Señor mío! Perdona a mi hermano y a mí, y ten misericordia de nosotros. Tú eres el más Misericordioso». (Al-A'raf: 151)",
       "note": "سورة الأعراف الآية 151",
@@ -1915,7 +1915,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 178,
-      text: "﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الحِسَابُ۝﴾",
+      text: "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       latin: "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41)",
       "note": "سورة إبراهيم الآية 41",
@@ -1923,7 +1923,7 @@ const adyaData = [
     },
     {
       "itemNumber": 179,
-      "text": "﴿رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا۝﴾",
+      "text": "﴿رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا ٢٤﴾",
       "latin": "Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā.",
       "explanationEs": "«¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño». (Al-Isra: 24)",
       "note": "سورة الإسراء من الآية 24",
@@ -1933,7 +1933,7 @@ const adyaData = [
     },
     {
       "itemNumber": 180,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
@@ -2260,7 +2260,7 @@ const adyaData = [
   items: [
     {
       "itemNumber": 212,
-      "text": "﴿رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا۝﴾",
+      "text": "﴿رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا ٢٤﴾",
       "latin": "Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā.",
       "explanationEs": "«¡Señor mío! Ten misericordia de ellos como ellos la tuvieron conmigo cuando me criaron siendo niño». (Al-Isra: 24)",
       "note": "سورة الإسراء من الآية 24",
@@ -2270,7 +2270,7 @@ const adyaData = [
     },
     {
       "itemNumber": 213,
-      text: "﴿رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ۝ رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الحِسَابُ۝﴾",
+      text: "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠ رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       latin: "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī Rabbanā wa taqabbal duʿāʾ. Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
       explanationEs: "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. ¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 40-41)",
       "note": "سورة إبراهيم الآيات 40-41",
@@ -2278,7 +2278,7 @@ const adyaData = [
     },
     {
       "itemNumber": 214,
-      "text": "﴿رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ۝﴾",
+      "text": "﴿رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
       "latin": "Rabbi awziʿnī an ashkura niʿmatakal-latī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādikaṣ-ṣāliḥīn.",
       "explanationEs": "¡Señor mío! Inspírame para que Te agradezca las bendiciones que me has concedido a mí y a mis padres, para que realice buenas obras que sean de Tu agrado, e introdúceme, por Tu misericordia, entre Tus siervos virtuosos.",
       "note": "سورة النمل من الآية 19",
@@ -2288,7 +2288,7 @@ const adyaData = [
     },
     {
       "itemNumber": 215,
-      "text": "﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ۝﴾",
+      "text": "﴿رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
       "latin": "Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār.",
       "explanationEs": "«¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego». (Al-Baqarah: 201)",
       "note": "سورة البقرة الآية 201",
@@ -2298,7 +2298,7 @@ const adyaData = [
     },
     {
       "itemNumber": 216,
-      "text": "﴿رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى القَوْمِ الكَافِرِينَ۝﴾",
+      "text": "﴿رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
       "latin": "Rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā, Rabbanā wa lā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalal-ladhīna min qablinā, Rabbanā wa lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā wagh-fir lanā war-ḥamnā Anta Mawlānā fan-ṣurnā ʿalal-qawmil-kāfirīn.",
       "explanationEs": "¡Señor nuestro! No nos castigues si olvidamos algo o cometemos un error. ¡Señor nuestro! No nos impongas una carga pesada como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas aquello que no podemos soportar. Absuelve nuestros pecados, perdónanos y ten misericordia de nosotros. Tú eres nuestro Protector, así que concédenos la victoria frente a la gente incrédula.",
       "note": "سورة البقرة من الآية 286",
@@ -2685,7 +2685,7 @@ const adyaData = [
     },
     {
       "itemNumber": 254,
-      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos.",
       "note": "دعوة ذي النون (يونس عليه السلام)",
@@ -2932,7 +2932,7 @@ const adyaData = [
     },
     {
       "itemNumber": 278,
-      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ۝﴾",
+      "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
       "latin": "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
       "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos.",
       "note": "الترمذي",
@@ -3036,7 +3036,7 @@ const adyaData = [
           "itemNumber": 361,
           "subtitleAr": "مِنَ الْقُرْآنِ: حُسْنُ الْخَاتِمَةِ",
           "subtitleEs": "Del Corán: un buen final",
-          "text": "﴿أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ۝﴾",
+          "text": "﴿أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
           "latin": "Anta waliyyī fid-dunyā wal-ākhirah, tawaffanī musliman wa-alḥiqnī biṣ-ṣāliḥīn.",
           "explanationEs": "Tú eres mi protector en esta vida y en la otra. Hazme morir como musulmán y reúneme con los justos. Súplica del profeta Yusuf (que la paz sea con él). (Yusuf: 101)",
           "note": "سورة يوسف من الآية 101"
@@ -3045,7 +3045,7 @@ const adyaData = [
           "itemNumber": 362,
           "subtitleAr": "مِنَ الْقُرْآنِ: الثَّبَاتُ عِنْدَ الْمَوْتِ",
           "subtitleEs": "Del Corán: firmeza al morir",
-          "text": "﴿رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ۝﴾",
+          "text": "﴿رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
           "latin": "Rabbanā afrigh ʿalaynā ṣabran wa-tawaffanā muslimīn.",
           "explanationEs": "¡Señor nuestro! Derrama sobre nosotros paciencia y haznos morir como musulmanes. Súplica de los magos de Faraón cuando los amenazó de muerte y se mantuvieron firmes en la fe. (Al-A'raf: 126)",
           "note": "سورة الأعراف من الآية 126"
@@ -3149,7 +3149,7 @@ const adyaData = [
           "itemNumber": 369,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلسَّابِقِينَ بِالْإِيمَانِ",
           "subtitleEs": "Del Corán: por los creyentes que nos precedieron",
-          "text": "﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ۝﴾",
+          "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
           "latin": "Rabbanā-ghfir lanā wa-li-ikhwāninā-lladhīna sabaqūnā bil-īmān, wa lā tajʿal fī qulūbinā ghillan lilladhīna āmanū, Rabbanā innaka Raʾūfun Raḥīm.",
           "explanationEs": "¡Señor nuestro! Perdónanos a nosotros y a nuestros hermanos que nos precedieron en la fe, y no pongas en nuestros corazones rencor hacia los creyentes. ¡Señor nuestro! Tú eres Compasivo, Misericordioso. (Al-Hashr: 10)",
           "note": "سورة الحشر الآية 10",
@@ -3161,7 +3161,7 @@ const adyaData = [
           "itemNumber": 370,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلْوَالِدَيْنِ وَالْمُؤْمِنِينَ",
           "subtitleEs": "Del Corán: por los padres y los creyentes",
-          "text": "﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ۝﴾",
+          "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
           "latin": "Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.",
           "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta. Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41)",
           "note": "سورة إبراهيم الآية 41",
@@ -3173,7 +3173,7 @@ const adyaData = [
           "itemNumber": 371,
           "subtitleAr": "مِنَ الْقُرْآنِ: لِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
           "subtitleEs": "Del Corán: por los creyentes y las creyentes",
-          "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ۝﴾",
+          "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ﴾",
           "latin": "Rabbi-ghfir lī wa-liwālidayya wa-liman dakhala baytiya muʾminan wa-lil-muʾminīna wal-muʾmināt.",
           "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien entre en mi casa siendo creyente, y a los creyentes y las creyentes. Súplica del profeta Nuh (que la paz sea con él). (Nuh: 28)",
           "note": "سورة نوح من الآية 28",
