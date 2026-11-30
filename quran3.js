@@ -131,6 +131,7 @@
       '#q3Sheet .sh-p{position:absolute;left:.6rem;right:.6rem;bottom:100%;margin-bottom:.5rem;direction:ltr;background:rgba(255,248,230,.97);border:1px solid #c9a35a;border-radius:1rem;box-shadow:0 2px 10px rgba(0,0,0,.35);padding:.45rem .6rem .5rem}#q3Sheet .sh-pr{display:flex;align-items:center;gap:.5rem;font-size:.65rem;color:#6b5a3a;font-variant-numeric:tabular-nums}#q3Sheet .sh-pr input{flex:1;min-width:0;accent-color:#5b3a12;cursor:pointer}#q3Sheet .sh-pb{display:flex;justify-content:center;gap:.5rem;margin-top:.3rem}#q3Sheet .sh-pb button{flex:1;max-width:7.5rem;height:2.3rem;border:1px solid #b8862b;border-radius:1.2rem;background:rgba(184,134,43,.15);color:#5b3a12;font-weight:800;font-size:.92rem;cursor:pointer;font-family:inherit}#q3Sheet .sh-pb button.on{background:#d97706;color:#fff;border-color:#d97706}' +
       '#q3Rail{position:fixed;top:0;bottom:0;right:0;width:4.2rem;max-width:24vw;z-index:61;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;background:transparent;pointer-events:none;transform:translateX(110%);transition:transform .2s;direction:ltr}' +
       '#q3Rail.open{transform:none}' +
+      '#q3Hint{position:fixed;left:.8rem;right:.8rem;bottom:1rem;z-index:70;max-width:30rem;margin:0 auto;display:flex;align-items:flex-start;gap:.6rem;padding:.85rem .95rem;border-radius:1rem;background:#fffaf0;border:1px solid #c9a35a;box-shadow:0 4px 18px rgba(0,0,0,.35);color:#5b3a12;font-weight:700;line-height:1.75}#q3Hint.nt{background:#1e293b;border-color:#8a6d2f;color:#fde68a}#q3Hint button{flex:none;width:2rem;height:2rem;border:0;border-radius:50%;background:rgba(0,0,0,.08);color:inherit;font-size:1rem;cursor:pointer}#q3Hint.nt button{background:rgba(255,255,255,.12)}' +
       '#q3Rail [data-rt=p] .ic{color:#047857}#q3Aud{position:fixed;left:50%;bottom:.7rem;transform:translateX(-50%);z-index:56;display:none;align-items:center;gap:.15rem;direction:ltr;max-width:calc(100% - 1rem);box-sizing:border-box;height:2.9rem;padding:0 .4rem 0 .9rem;background:rgba(255,248,230,.96);border:1px solid #c9a35a;border-radius:1.5rem;box-shadow:0 2px 10px rgba(0,0,0,.35);color:#5b3a12;font-family:"Amiri Quran","Amiri",serif;font-size:.95rem;white-space:nowrap}#q3Aud.on{display:flex}#q3Aud.nt{background:rgba(25,25,25,.94);border-color:#8a6d2f;color:#ffd54f}#q3Aud.nt button{color:#ffd54f}#q3Aud button{background:transparent;border:0;color:#5b3a12;font-size:1.15rem;width:2.3rem;height:2.3rem;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}#q3Aud span{overflow:hidden;text-overflow:ellipsis;margin-right:.3rem;max-width:11rem}' +
       '#q3Rail button{pointer-events:auto;width:3.1rem;height:3.1rem;max-width:18vw;max-height:18vw;border-radius:50%;border:2px solid rgba(255,255,255,.9);background:radial-gradient(circle at 35% 30%,#fff,#dfeaf5 70%,#b9cbe0);box-shadow:0 2px 8px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.72rem;line-height:1;color:#7a1d1d;cursor:pointer;padding:0;font-family:inherit}' +
       '#q3Rail button.on{border-color:#f59e0b;box-shadow:0 0 0 2px #f59e0b,0 2px 8px rgba(0,0,0,.4)}' +
@@ -941,7 +942,23 @@
     }
     setTimeout(function () { show(start, true); }, 0);
   }
-  window.showQuran3 = function (page) { open(page, true); };
+  // Aviso de bienvenida: una sola vez (la primera vez que se abre el Mushaf desde esta versión).
+  function firstHint() {
+    var K = 'zad_q3_hint_v1';
+    try { if (localStorage.getItem(K)) return; localStorage.setItem(K, '1'); } catch (e) { return; }
+    var old = $('q3Hint'); if (old) old.remove();
+    var b = document.createElement('div'); b.id = 'q3Hint'; b.setAttribute('role', 'status');
+    if (get(K_NIGHT) === '1') b.className = 'nt';
+    b.setAttribute('dir', isEs() ? 'ltr' : 'rtl');
+    var t = document.createElement('div');
+    t.textContent = isEs()
+      ? 'Pulsa sobre la página para ver el menú desplegable. Pulsa largo sobre una aleya para ver la traducción y reproducir el audio.'
+      : 'اضغط على الصفحة لإظهار القائمة. واضغط مطولًا على الآية لعرض التفسير وتشغيل الصوت.';
+    var x = document.createElement('button'); x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', isEs() ? 'Cerrar' : 'إغلاق');
+    x.onclick = function () { b.remove(); };
+    b.appendChild(t); b.appendChild(x); document.body.appendChild(b);
+  }
+  window.showQuran3 = function (page) { open(page, true); setTimeout(firstHint, 900); };
   // Abre el Mushaf en la sura n y la deja a la vista (la primera página de una sura suele empezar con el final de la anterior).
   window.q3GoSura = function (n) {
     var p = window.q3SuraPage(n); window.showQuran3(p);

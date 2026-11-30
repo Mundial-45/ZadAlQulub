@@ -116,20 +116,22 @@
       out.push(DA(w === 1 ? 'mon_fast' : 'thu_fast', w === 1 ? 'صِيَامُ يَوْمِ الِاثْنَيْنِ' : 'صِيَامُ يَوْمِ الْخَمِيسِ', w === 1 ? 'Ayuno del lunes (sunna)' : 'Ayuno del jueves (sunna)', 'custom', null, 'after_fajr'));
     if (h && !ramadan && !eid && h.day >= 13 && h.day <= 15 && !(w === 1 || w === 4))
       out.push(DA('white_fast', 'صِيَامُ الْأَيَّامِ الْبِيضِ (١٣ وَ١٤ وَ١٥)', 'Ayuno de los días blancos (13, 14 y 15 del mes lunar)', 'custom', null, 'after_fajr'));
-    // Aviso de víspera: desde las 14:00, si mañana toca ayuno sunna (lunes, jueves o días blancos), recordar la intención y el suhur.
-    if (d.getHours() >= 14) {
-      var t2 = new Date(d.getTime() + 86400000), w2 = t2.getDay(), h2 = hijriParts(t2);
-      var ram2 = h2 && h2.month === 9, eid2 = h2 && ((h2.month === 10 && h2.day === 1) || (h2.month === 12 && h2.day >= 10 && h2.day <= 13));
-      var DN = [['الْأَحَد', 'domingo'], ['الِاثْنَيْنِ', 'lunes'], ['الثُّلَاثَاءِ', 'martes'], ['الْأَرْبِعَاءِ', 'miércoles'], ['الْخَمِيسِ', 'jueves'], ['الْجُمُعَةِ', 'viernes'], ['السَّبْتِ', 'sábado']];
-      if (!ram2 && !eid2 && !ramadan) {
-        var white2 = h2 && h2.day >= 13 && h2.day <= 15;
-        if (w2 === 1 || w2 === 4)
-          out.push(DA('eve_fast', 'غَدًا يَوْمُ ' + DN[w2][0] + ': نِيَّةُ الصِّيَامِ اللَّيْلَةَ وَالسَّحُورُ', 'Mañana ' + DN[w2][1] + ': ayuno (sunna). Haz la intención esta noche y toma el suhur', 'custom', null, 'after_maghrib'));
-        else if (white2)
-          out.push(DA('eve_white', 'غَدًا مِنَ الْأَيَّامِ الْبِيضِ: نِيَّةُ الصِّيَامِ اللَّيْلَةَ وَالسَّحُورُ', 'Mañana es día blanco (' + h2.day + ' del mes lunar): ayuno. Haz la intención esta noche y toma el suhur', 'custom', null, 'after_maghrib'));
-      }
-    }
     return out;
+  };
+
+  // Aviso de víspera (ventana flotante, no una actividad): desde las 16:00, si mañana toca ayuno sunna (lunes, jueves o días blancos).
+  R.eveNotice = function (d) {
+    d = d || new Date();
+    if (d.getHours() < 16) return null;
+    var h = hijriParts(d), t2 = new Date(d.getTime() + 86400000), w2 = t2.getDay(), h2 = hijriParts(t2);
+    var ram = h && h.month === 9, ram2 = h2 && h2.month === 9, eid2 = h2 && ((h2.month === 10 && h2.day === 1) || (h2.month === 12 && h2.day >= 10 && h2.day <= 13));
+    if (ram || ram2 || eid2) return null;
+    var DN = [['الْأَحَد', 'domingo'], ['الِاثْنَيْنِ', 'lunes'], ['الثُّلَاثَاءِ', 'martes'], ['الْأَرْبِعَاءِ', 'miércoles'], ['الْخَمِيسِ', 'jueves'], ['الْجُمُعَةِ', 'viernes'], ['السَّبْتِ', 'sábado']];
+    if (w2 === 1 || w2 === 4)
+      return { ar: 'غَدًا يَوْمُ ' + DN[w2][0] + ': صِيَامُ سُنَّةٍ. انْوِ الصِّيَامَ اللَّيْلَةَ وَتَسَحَّرْ.', es: 'Mañana ' + DN[w2][1] + ': ayuno (sunna). Haz la intención esta noche y toma el suhur.' };
+    if (h2 && h2.day >= 13 && h2.day <= 15)
+      return { ar: 'غَدًا مِنَ الْأَيَّامِ الْبِيضِ: صِيَامُ سُنَّةٍ. انْوِ الصِّيَامَ اللَّيْلَةَ وَتَسَحَّرْ.', es: 'Mañana es día blanco (' + h2.day + ' del mes lunar): ayuno. Haz la intención esta noche y toma el suhur.' };
+    return null;
   };
 
   R.uid = function (p) { return (p || 'u') + '_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };

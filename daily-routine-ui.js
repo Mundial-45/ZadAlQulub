@@ -28,6 +28,7 @@
   /* ───────── Estilos ───────── */
   var CSS = [
     '.rt-view{display:block;font-family:inherit}.rt-view.hidden{display:none}',
+    '.rt-eve{position:fixed;left:.8rem;right:.8rem;bottom:.9rem;z-index:60;display:flex;align-items:flex-start;gap:.6rem;padding:.8rem .9rem;border-radius:1rem;background:#fffaf0;border:1px solid #c9a35a;box-shadow:0 4px 18px rgba(0,0,0,.3);color:#5b3a12;font-weight:700;line-height:1.7;max-width:34rem;margin:0 auto}html.dark .rt-eve{background:#1e293b;border-color:#8a6d2f;color:#fde68a}.rt-eve .rt-ev-x{flex:none;width:2rem;height:2rem;border:0;border-radius:50%;background:rgba(0,0,0,.08);color:inherit;font-size:1rem;cursor:pointer}html.dark .rt-eve .rt-ev-x{background:rgba(255,255,255,.12)}',
     '.rt-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-bottom:.75rem;border-bottom:1px solid #e2e8f0;margin-bottom:1rem}',
     'html.dark .rt-head{border-color:#1e293b}',
     '.rt-btn{font-size:.85rem;font-weight:700;border-radius:.8rem;padding:.45rem .8rem;cursor:pointer;font-family:inherit;border:1px solid #a7f3d0;background:#ecfdf5;color:#047857}',
@@ -96,7 +97,22 @@
     view = mk('div', 'rt-view hidden'); view.id = 'routineView'; main.appendChild(view);
     return view;
   }
-  function hideMine() { if (view) view.classList.add('hidden'); }
+  var K_EVE = 'zad_eve_notice_closed';
+  function evKey() { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function removeEve() { var o = view && view.querySelector('.rt-eve'); if (o) o.remove(); }
+  // Ventana flotante de víspera (ayuno de mañana): solo en la pantalla principal, desde las 16:00; no vuelve si se cierra ese día.
+  function showEve() {
+    removeEve();
+    if (screen !== 'main' || !view || D.dayAdapt === false || typeof R.eveNotice !== 'function') return;
+    var n = R.eveNotice(new Date()); if (!n) return;
+    try { if (localStorage.getItem(K_EVE) === evKey()) return; } catch (e) {}
+    var box = mk('div', 'rt-eve'); box.setAttribute('role', 'status');
+    var x = mk('button', 'rt-ev-x', '✕'); x.type = 'button'; x.setAttribute('aria-label', es() ? 'Cerrar' : 'إغلاق');
+    x.onclick = function () { try { localStorage.setItem(K_EVE, evKey()); } catch (e) {} box.remove(); };
+    box.appendChild(mk('div', '', es() ? n.es : n.ar)); box.appendChild(x);
+    view.appendChild(box);
+  }
+  function hideMine() { removeEve(); if (view) view.classList.add('hidden'); }
   function setDir() { if (view) view.setAttribute('dir', es() ? 'ltr' : 'rtl'); }
 
   function show(scr, push) {
@@ -139,6 +155,7 @@
   function render() {
     setDir(); view.innerHTML = '';
     if (screen === 'settings') renderSettings(); else if (screen === 'history') renderHistory(); else renderMain();
+    showEve();
   }
 
   function renderMain() {
