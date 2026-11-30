@@ -944,7 +944,7 @@ const adyaData = [
       "itemNumber": 98,
       "text": "﴿رَبِّ ٱغۡفِرۡ لِي وَهَبۡ لِي مُلۡكࣰا لَّا يَنۢبَغِي لِأَحَدࣲ مِّنۢ بَعۡدِيٓۖ إِنَّكَ أَنتَ ٱلۡوَهَّابُ۝﴾",
       "latin": "Rabbi-ghfir lī wa hab lī mulkan lā yanbaghī li-aḥadin min baʿdī, innaka antal-Wahhāb.",
-      "explanationEs": "«¡Señor mío! Perdóname y concédeme un reino [tan poderoso], que nadie pueda igualarlo después de mí; Tú eres el Dadivoso».",
+      "explanationEs": "«¡Señor mío! Perdóname y concédeme un reino que no corresponda a nadie después de mí; Tú eres el Dadivoso».",
       "note": "سورة ص 35",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q038-035.opus"
@@ -1020,7 +1020,7 @@ const adyaData = [
     {
       "itemNumber": 382,
       "text": "﴿الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَلَهُ الْحَمْدُ فِي الْآخِرَةِ وَهُوَ الْحَكِيمُ الْخَبِيرُ ۝ يَعْلَمُ مَا يَلِجُ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا وَمَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا وَهُوَ الرَّحِيمُ الْغَفُورُ﴾",
-      "latin": "al-ḥamdu lillāhi alladhī lahū mā fis-samāwāti wa mā fil-arḍi wa lahul-ḥamdu fil-ākhirati wa huwal-ḥakīmul-khabīr. yaʿlamu mā yaliju fil-arḍi wa mā yakhruju minhā wa mā yanzilu mina s-samāʾi wa mā yaʿruju fīhā wa huwar-raḥīmul-ghafūr.",
+      "latin": "Al-ḥamdu lillāhi alladhī lahū mā fis-samāwāti wa mā fil-arḍi wa lahul-ḥamdu fil-ākhirati wa huwal-ḥakīmul-khabīr. yaʿlamu mā yaliju fil-arḍi wa mā yakhruju minhā wa mā yanzilu mina s-samāʾi wa mā yaʿruju fīhā wa huwar-raḥīmul-ghafūr.",
       "explanationEs": "«Alabado sea Allah, a Quien pertenece cuanto hay en los cielos y en la tierra; y a Él pertenece la alabanza en la Otra Vida. Él es el Sabio, el Bien Informado. Sabe lo que penetra en la tierra y lo que sale de ella, lo que desciende del cielo y lo que asciende a él. Y Él es el Misericordioso, el Perdonador».",
       "note": "سورة سبأ 1–2",
       "noteEs": "Corán 34:1-2"
@@ -1028,7 +1028,7 @@ const adyaData = [
     {
       "itemNumber": 383,
       "text": "﴿الْحَمْدُ لِلَّهِ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ جَاعِلِ الْمَلَائِكَةِ رُسُلًا أُولِي أَجْنِحَةٍ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ يَزِيدُ فِي الْخَلْقِ مَا يَشَاءُ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ﴾",
-      "latin": "al-ḥamdu lillāhi fāṭiris-samāwāti wal-arḍi jāʿilil-malāʾikati rusulan ulī ajniḥatin mathnā wa thulātha wa rubāʿ, yazīdu fil-khalqi mā yashāʾ, innallāha ʿalā kulli shayʾin qadīr.",
+      "latin": "Al-ḥamdu lillāhi fāṭiris-samāwāti wal-arḍi jāʿilil-malāʾikati rusulan ulī ajniḥatin mathnā wa thulātha wa rubāʿ, yazīdu fil-khalqi mā yashāʾ, innallāha ʿalā kulli shayʾin qadīr.",
       "explanationEs": "«Alabado sea Allah, Creador de los cielos y de la tierra, que hizo de los ángeles mensajeros dotados de alas, de dos en dos, de tres en tres y de cuatro en cuatro. Aumenta en la creación lo que quiere. Ciertamente Allah tiene poder sobre todas las cosas».",
       "note": "سورة فاطر 1",
       "noteEs": "Corán 35:1"
@@ -1487,7 +1487,7 @@ const adyaData = [
       "itemNumber": 136,
       "text": "﴿رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ﴾",
       "latin": "Rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa aṣliḥ lī fī dhurriyyatī. Innī tubtu ilayka wa innī mina al-muslimīn.",
-      "explanationEs": "¡Oh, Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes",
+      "explanationEs": "«¡Oh, Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes.»",
       "note": "سورة الأحقاف من الآية 15",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20136.opus"
