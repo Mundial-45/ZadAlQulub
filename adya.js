@@ -35,7 +35,7 @@ const adyaData = [
       "itemNumber": 4,
       text: "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ۝﴾",
       latin: "Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wa hab lanā min ladunka raḥmah, innaka Antal-Wahhāb.",
-      explanationEs: "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.",
+      explanationEs: "«¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado y concédenos una misericordia de Tu parte. Tú eres el Dadivoso.»",
       "note": "سورة آل عمران الآية 8",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-008.opus"]
     },
@@ -102,7 +102,7 @@ const adyaData = [
     {
       "itemNumber": 12,
       "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ۝﴾",
-      "latin": "rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
+      "latin": "Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "سورة الأعراف من الآية 23",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-023.opus"]
@@ -126,7 +126,7 @@ const adyaData = [
     {
       "itemNumber": 15,
       "text": "﴿حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ۝﴾",
-      "latin": "ḥasbiyallāhu lā ilāha illā Hū, ʿalayhi tawakkaltu wa Huwa Rabbul-ʿArshil-ʿAẓīm.",
+      "latin": "ḥasbiyallāhu lā ilāha illā Huwa, ʿalayhi tawakkaltu wa Huwa Rabbul-ʿArshil-ʿAẓīm.",
       "explanationEs": "«Me es suficiente con Allah, no hay otra divinidad salvo Él, a Él me encomiendo y Él es el Señor del Trono grandioso».",
       "note": "سورة التوبة من الآية 129",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q009-129.opus"]
@@ -151,7 +151,7 @@ const adyaData = [
       "itemNumber": 18,
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ۝﴾",
       "latin": "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.",
-      "explanationEs": "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica.",
+      "explanationEs": "«¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica.»",
       "note": "سورة إبراهيم الآية 40",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"]
     },
@@ -159,7 +159,7 @@ const adyaData = [
       "itemNumber": 19,
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ۝﴾",
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
-      "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.",
+      "explanationEs": "«¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.»",
       "note": "سورة إبراهيم الآية 41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
     },
@@ -181,7 +181,7 @@ const adyaData = [
     },
     {
       "itemNumber": 22,
-      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي۝وَيَسِّرۡ لِيٓ أَمۡرِي۝ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي۝يَفۡقَهُواْ قَوۡلِي۝﴾",
+      "text": "﴿رَبِّ ٱشۡرَحۡ لِي صَدۡرِي۝ وَيَسِّرۡ لِيٓ أَمۡرِي۝ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي۝ يَفۡقَهُواْ قَوۡلِي۝﴾",
       "latin": "Rabbish-raḥ lī ṣadrī, wa yassir lī amrī, waḥ-lul ʿuqdatam-min-lisānī, yafqahū qawlī.",
       "explanationEs": "«¡Señor mío! Abre mi corazón, facilítame mi misión, desata el nudo de mi lengua para que comprendan mis palabras».",
       "note": "سورة طه من الآيات 25-28",
@@ -215,7 +215,7 @@ const adyaData = [
     },
     {
       "itemNumber": 26,
-      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ۝وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ۝﴾",
+      "text": "﴿رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ۝﴾",
       "latin": "Rabbi aʿūdhu bika min hamazātish-shayāṭīn, wa aʿūdhu bika rabbi an yaḥḍurūn.",
       "explanationEs": "«¡Señor mío! Me refugio en Ti de las sugestiones de los demonios y me refugio en Ti, Señor mío, de que se presenten ante mí».",
       "note": "سورة المؤمنون من الآيات 97-98",
@@ -251,7 +251,7 @@ const adyaData = [
       "itemNumber": 30,
       "text": "﴿رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءࣲ رَّحۡمَةࣰ وَعِلۡمࣰا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ۝ رَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ۝ وَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذࣲ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ۝﴾",
       "latin": "Rabbanā wasiʿta kulla shayʾin raḥmatan wa ʿilman fa-ghfir lilladhīna tābū wattabaʿū sabīlaka wa qihim ʿadhābal-jaḥīm. Rabbanā wa adkhilhum jannāti ʿadninil-latī waʿattahum wa man ṣalaḥa min ābāʾihim wa azwājihim wa dhurriyyātihim, innaka antal-ʿAzīzul-Ḥakīm. Wa qihimus-sayyiʾāt, wa man taqis-sayyiʾāti yawmaʾidhin faqad raḥimtah, wa dhālika huwal-fawzul-ʿaẓīm.",
-      "explanationEs": "«¡Señor nuestro! Tú lo abarcas todo con Tu misericordia y sabiduría. Perdona a quienes se arrepienten y siguen Tu camino, y presérvalos del castigo del Fuego. ¡Señor nuestro! Introdúcelos en los Jardines del Edén que les prometiste, junto a sus padres, esposas y descendientes que fueron piadosos y creyentes. Tú eres el Poderoso, el Sabio. Presérvalos de cometer pecados. Tú te apiadarás, cuando llegue el Día del Juicio, de aquel que haya sido preservado de cometer pecados. Ese será el gran éxito».",
+      "explanationEs": "«¡Señor nuestro! Tú lo abarcas todo con Tu misericordia y sabiduría. Perdona a quienes se arrepienten y siguen Tu camino, y presérvalos del castigo del Fuego. ¡Señor nuestro! E introdúcelos en los Jardines del Edén que les prometiste, junto a sus padres, esposas y descendientes que fueron piadosos y creyentes. Tú eres el Poderoso, el Sabio. Y presérvalos de las malas obras; a quien Tú preserves de las malas obras ese día, ya le habrás concedido Tu misericordia. Ese es el gran triunfo».",
       "note": "سورة غافر 7-9",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q040-007-009.opus"
@@ -535,8 +535,8 @@ const adyaData = [
     {
       "itemNumber": 58,
       "text": "رَبِّ أَعِنِّي وَلَا تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلَا تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلَا تَمْكُرْ عَلَيَّ، وَاهْدِنِي وَيَسِّرِ الْهُدَى لِي، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ، رَبِّ اجْعَلْنِي لَكَ شَكَّارًا، لَكَ ذَكَّارًا، لَكَ رَهَّابًا، لَكَ مِطْوَاعًا، لَكَ مُخْبِتًا، إِلَيْكَ أَوَّاهًا مُنِيبًا، رَبِّ تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَاهْدِ قَلْبِي، وَسَدِّدْ لِسَانِي، وَاسْلُلْ سَخِيمَةَ قَلْبِي",
-      "latin": "Rabbi aʿinnī wa lā tuʿin ʿalayya, wanṣurnī wa lā tanṣur ʿalayya, wamkur lī wa lā tamkur ʿalayya, wahdinī wa yassiril-hudā lī, wanṣurnī ʿalā man baghā ʿalayya. Rabbi ajʿalnī laka shakkāran, laka dhakkāran, laka rahhāban, laka miṭwāʿan, laka mukhbitan, ilayka awwāhan munībā. Rabbi taqabbal tawbatī, waghsil ḥawbatī, wa ajib daʿwatī, wa thabbit ḥujjatī, wahdi qalbī, wa saddid lisānī, waslul sakhīmata qalbī.\nRabbi-jʿalnī laka shakkāran, laka dhakkāran, laka rahhāban, laka miṭwāʿan, laka mukhbitan, ilayka awwāhan munīban.\nRabbi taqabbal tawbatī, wa-ghsil ḥawbatī, wa-ajib daʿwatī, wa-thabbit ḥujjatī, wa-saddid lisānī, wa-hdi qalbī, wa-s-lul sakhīmata ṣadrī.",
-      "explanationEs": "«Señor mío, ayúdame y no ayudes contra mí; dame la victoria y no la des contra mí; urde a mi favor y no urdas contra mí; guíame y facilítame la guía; ayúdame contra quien me agravie. Señor mío, hazme muy agradecido hacia Ti, muy recordador de Ti, muy temeroso de Ti, muy obediente a Ti, humilde ante Ti, suplicante y arrepentido hacia Ti. Señor mío, acepta mi arrepentimiento, lava mi pecado, responde a mi súplica, afirma mi argumento, guía mi corazón, endereza mi lengua y arranca el rencor de mi corazón».\n¡Señor mío! Haz que sea muy agradecido contigo, que Te recuerde constantemente, que Te tema profundamente, que Te obedezca plenamente, que sea humilde ante Ti, que vuelva a Ti con devoción y arrepentimiento.\n\n¡Señor mío! Acepta mi arrepentimiento, purifica mis faltas, responde a mi súplica, fortalece mis argumentos, endereza mi lengua, guía mi corazón y arranca de mi pecho todo rencor y resentimiento.",
+      "latin": "Rabbi aʿinnī wa lā tuʿin ʿalayya, wanṣurnī wa lā tanṣur ʿalayya, wamkur lī wa lā tamkur ʿalayya, wahdinī wa yassiril-hudā lī, wanṣurnī ʿalā man baghā ʿalayya. Rabbi ajʿalnī laka shakkāran, laka dhakkāran, laka rahhāban, laka miṭwāʿan, laka mukhbitan, ilayka awwāhan munībā. Rabbi taqabbal tawbatī, waghsil ḥawbatī, wa ajib daʿwatī, wa thabbit ḥujjatī, wahdi qalbī, wa saddid lisānī, waslul sakhīmata qalbī.",
+      "explanationEs": "«Señor mío, ayúdame y no ayudes contra mí; dame la victoria y no la des contra mí; urde a mi favor y no urdas contra mí; guíame y facilítame la guía; ayúdame contra quien me agravie. Señor mío, hazme muy agradecido hacia Ti, muy recordador de Ti, muy temeroso de Ti, muy obediente a Ti, humilde ante Ti, suplicante y arrepentido hacia Ti. Señor mío, acepta mi arrepentimiento, lava mi pecado, responde a mi súplica, afirma mi argumento, guía mi corazón, endereza mi lengua y arranca el rencor de mi corazón».",
       "note": "أبو داود والترمذي",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2058.opus"
@@ -672,7 +672,7 @@ const adyaData = [
     {
       "itemNumber": 71,
       "text": "﴿رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ۝﴾",
-      "latin": "rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
+      "latin": "Rabbanā ẓalamnā anfusanā wa illam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
       "explanationEs": "«¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos».",
       "note": "سورة الأعراف 23",
       "audioUrls": [
@@ -721,7 +721,7 @@ const adyaData = [
     },
     {
       "itemNumber": 76,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.»",
       "note": "سورة نوح 28",
@@ -763,7 +763,7 @@ const adyaData = [
       "itemNumber": 80,
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ۝﴾",
       "latin": "Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.",
-      "explanationEs": "¡Señor mío! Haz que yo mantenga la oración y también parte de mi descendencia. ¡Señor nuestro! Acepta mi súplica.",
+      "explanationEs": "«¡Señor mío! Haz que yo mantenga la oración y también parte de mi descendencia. ¡Señor nuestro! Acepta mi súplica.»",
       "note": "سورة إبراهيم 40",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"
@@ -773,7 +773,7 @@ const adyaData = [
       "itemNumber": 81,
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ۝﴾",
       "latin": "Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.",
-      "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.",
+      "explanationEs": "«¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio.»",
       "note": "سورة إبراهيم 41",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"
@@ -781,9 +781,9 @@ const adyaData = [
     },
     {
       "itemNumber": 82,
-      "text": "﴿رَبِّ هَبۡ لِي حُكۡمࣰا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ۝ وَٱجۡعَل لِّي لِسَانَ صِدۡقࣲ فِي ٱلۡأٓخِرِينَ۝ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ۝ وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ۝﴾",
-      "latin": "Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm, wa lā tukhzinī yawma yubʿathūn.",
-      "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias, y no me humilles el Día de la Resurrección».",
+      "text": "﴿رَبِّ هَبۡ لِي حُكۡمࣰا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ۝ وَٱجۡعَل لِّي لِسَانَ صِدۡقࣲ فِي ٱلۡأٓخِرِينَ۝ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ۝﴾ ﴿وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ۝﴾",
+      "latin": "Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm. … Wa lā tukhzinī yawma yubʿathūn.",
+      "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias».\n«Y no me humilles el Día de la Resurrección».",
       "note": "سورة الشعراء 83، 84، 85، 87",
       "audioUrls": [
         "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q026-083-085.opus",
@@ -1590,7 +1590,7 @@ const adyaData = [
     },
     {
       "itemNumber": 146,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
@@ -1828,7 +1828,7 @@ const adyaData = [
     },
     {
       "itemNumber": 170,
-      "text": "اللَّهُمَّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِأَهْلِي وَلِلْمُؤْمِنِينَ وَالمُؤْمِنَاتِ، الأَحْيَاءِ مِنْهُمْ وَالأَمْوَاتِ.",
+      "text": "اللَّهُمَّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِأَهْلِي وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، الأَحْيَاءِ مِنْهُمْ وَالأَمْوَاتِ.",
       "latin": "Allāhummagh-fir lī wa li-wālidayya wa li-ahlī wa lil-muʾminīna wal-muʾmināt, al-aḥyāʾi minhum wal-amwāt.",
       "explanationEs": "¡Oh Allah! Perdóname a mí, a mis padres, a mi familia, a los creyentes y a las creyentes, tanto a los vivos como a los fallecidos.",
       "note": "صيغة عامة مقترحة",
@@ -1933,7 +1933,7 @@ const adyaData = [
     },
     {
       "itemNumber": 180,
-      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
+      "text": "﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا۝﴾",
       "latin": "Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.",
       "explanationEs": "«¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición.» (Nuh: 28)",
       "note": "سورة نوح من الآية 28",
