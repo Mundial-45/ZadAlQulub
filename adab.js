@@ -131,7 +131,7 @@
         es: "Se permite recitar directamente sobre el agua o sobre aceite de oliva; luego el enfermo bebe de ella o se lava con ella, y se unge con el aceite." },
       { tAr: "رُقْيَةُ الْبَيْتِ بِالْمَاءِ", tEs: "Ruqya de la casa con agua",
         ar: "يُؤْخَذُ مَاءٌ طَاهِرٌ فِي إِنَاءٍ نَظِيفٍ، وَيُقْرَأُ عَلَيْهِ مَا تَيَسَّرَ مِنَ الْآيَاتِ وَالْأَدْعِيَةِ الْآتِيَةِ مَعَ النَّفْثِ فِيهِ.\nثُمَّ يُرَشُّ فِي أَرْجَاءِ الْبَيْتِ وَزَوَايَاهُ، وَيُجْتَنَبُ رَشُّهُ فِي الْخَلَاءِ وَالْأَمَاكِنِ النَّجِسَةِ، وَلَا يُصَبُّ الْبَاقِي فِي مَجَارِي الْمِيَاهِ، بَلْ يُشْرَبُ أَوْ يُغْتَسَلُ بِهِ.\nرَشُّ الْمَاءِ الْمَقْرُوءِ فِيهِ أَجَازَهُ بَعْضُ أَهْلِ الْعِلْمِ مِنْ بَابِ الرُّقْيَةِ بِالْمَاءِ، وَلَمْ يَرِدْ فِيهِ حَدِيثٌ خَاصٌّ.\nوَأَعْظَمُ حِصْنٍ لِلْبَيْتِ قِرَاءَةُ سُورَةِ الْبَقَرَةِ فِيهِ؛ قَالَ النَّبِيُّ ﷺ: «لَا تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ، إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ» (رَوَاهُ مُسْلِمٌ)، مَعَ ذِكْرِ اللَّهِ عِنْدَ دُخُولِهِ وَعِنْدَ الطَّعَامِ.",
-        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaitán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer." }
+        es: "Se toma agua pura en un recipiente limpio y se recita sobre ella lo que se pueda de las aleyas y súplicas siguientes, soplando suavemente sobre ella.\nDespués se rocía por las habitaciones y los rincones de la casa. Se evita rociarla en el baño y en lugares impuros, y el sobrante no se tira por el desagüe: se bebe o se usa para lavarse.\nRociar agua recitada lo permiten algunos sabios porque la ruqya con agua está permitida, pero no hay un hadiz específico sobre ello.\nLa mayor protección de la casa es recitar en ella la sura Al-Baqara. El Profeta ﷺ dijo: «No conviertan sus casas en tumbas; ciertamente, el Shaitán huye de la casa en la que se recita la sura Al-Baqara» (Muslim). Y también mencionar a Allah al entrar en casa y al comer.", links: [{ phrase: 'سُورَةُ الْبَقَرَةِ', sura: 2 }], linksEs: [{ phrase: 'la sura Al-Baqara. El Profeta', show: 'la sura Al-Baqara', sura: 2 }, { phrase: 'se recita la sura Al-Baqara»', show: 'la sura Al-Baqara', sura: 2 }] }
     ]
   };
 
@@ -209,6 +209,7 @@
     'html.dark .adab-card h3{color:#34d399}',
     '.adab-ar{line-height:2.1;text-align:center;direction:rtl;font-weight:700;color:#0f172a;white-space:pre-line}',
     'html.dark .adab-ar{color:#f1f5f9}',
+    '.adab-q{color:#047857;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}html.dark .adab-q{color:#34d399}',
     '.adab-latin{font-style:italic;font-weight:600;color:#475569;margin-top:.6rem;direction:ltr;text-align:center;white-space:pre-line}',
     'html.dark .adab-latin{color:#cbd5e1}',
     '.adab-es{font-weight:700;color:#334155;margin-top:.6rem;direction:ltr;text-align:center;white-space:pre-line}',
@@ -252,6 +253,29 @@
     });
   }
 
+  // Texto con enlaces a suras del Mushaf: links = [{phrase, sura}], el trozo `phrase` pasa a ser un enlace.
+  function linkedText(el, text, links) {
+    var parts = [{ t: text }];
+    (links || []).forEach(function (l) {
+      var out = [];
+      parts.forEach(function (p) {
+        var i = p.a ? -1 : p.t.indexOf(l.phrase);
+        if (i < 0) { out.push(p); return; }
+        var shown = l.show || l.phrase, pre = l.phrase.slice(0, l.phrase.indexOf(shown)), post = l.phrase.slice(l.phrase.indexOf(shown) + shown.length);
+        out.push({ t: p.t.slice(0, i) + pre });
+        out.push({ a: true, t: shown, sura: l.sura });
+        out.push({ t: post + p.t.slice(i + l.phrase.length) });
+      });
+      parts = out;
+    });
+    parts.forEach(function (p) {
+      if (!p.a) { el.appendChild(document.createTextNode(p.t)); return; }
+      var a = mk('a', 'adab-q', p.t); a.href = '#';
+      a.onclick = function (e) { e.preventDefault(); if (typeof window.q3GoSura === 'function') window.q3GoSura(p.sura); };
+      el.appendChild(a);
+    });
+  }
+
   function renderCards(view, data, kind) {
     var es = isEs();
     view.innerHTML = '';
@@ -269,9 +293,9 @@
     data.cards.forEach(function (c) {
       var card = mk('div', 'adab-card');
       card.appendChild(mk('h3', '', es ? c.tEs : c.tAr));
-      card.appendChild(mk('div', 'adab-ar custom-text-size', c.ar));
+      var arEl = mk('div', 'adab-ar custom-text-size'); linkedText(arEl, c.ar, c.links); card.appendChild(arEl);
       if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style', c.latin));
-      if (es) card.appendChild(mk('div', 'adab-es es-text-style', c.es));
+      if (es) { var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, c.es, c.linksEs); card.appendChild(esEl); }
       var srcs = (c.src || []).concat(c.srcExtra || []);
       if (srcs.length) {
         var box = mk('div', 'adab-src');
