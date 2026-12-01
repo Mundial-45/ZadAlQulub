@@ -13,6 +13,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": " آية الكرسي",
+                    "noteEs": "Ayat al-Kursi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
                     ]
@@ -25,6 +26,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الإخلاص",
+                    "noteEs": "Sura Al-Ikhlas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ],
@@ -38,6 +40,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الفلق",
+                    "noteEs": "Sura Al-Falaq",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
                     ]
@@ -50,6 +53,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الناس",
+                    "noteEs": "Sura An-Nas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
                     ]
@@ -302,6 +306,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الإخلاص",
+                    "noteEs": "Sura Al-Ikhlas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ]
@@ -314,6 +319,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الفلق",
+                    "noteEs": "Sura Al-Falaq",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
                     ]
@@ -326,6 +332,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الناس",
+                    "noteEs": "Sura An-Nas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
                     ],
@@ -576,6 +583,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الإخلاص، سورة الفلق، سورة الناس",
+                    "noteEs": "Suras Al-Ikhlas, Al-Falaq y An-Nas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus",
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus",
@@ -590,6 +598,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "آية الكرسي",
+                    "noteEs": "Ayat al-Kursi",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
                     ]
@@ -602,6 +611,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سورة البقرة الآيات 285-286",
+                    "noteEs": "Corán 2:285-286",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
                     ]
@@ -636,6 +646,7 @@ const azkarData = [
                     "count": 3,
                     "maxCount": 3,
                     "note": "ثلاث مرات",
+                    "noteEs": "Tres veces",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2054.opus"
                     ]
@@ -659,6 +670,7 @@ const azkarData = [
                     "count": 33,
                     "maxCount": 33,
                     "note": "تسبيح النوم",
+                    "noteEs": "Tasbih antes de dormir",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2056.opus"
                     ]
@@ -671,6 +683,7 @@ const azkarData = [
                     "count": 33,
                     "maxCount": 33,
                     "note": "تسبيح النوم",
+                    "noteEs": "Tasbih antes de dormir",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2057.opus"
                     ]
@@ -683,6 +696,7 @@ const azkarData = [
                     "count": 34,
                     "maxCount": 34,
                     "note": "تسبيح النوم",
+                    "noteEs": "Tasbih antes de dormir",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2058.opus"
                     ]
@@ -728,6 +742,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سُورَةَ الْمُلْكِ",
+                    "noteEs": "Sura Al-Mulk",
                     "links": [{ "section": "quran", "sura": 67, "ar": "سُورَةُ الْمُلْكِ", "es": "Sura Al-Mulk" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q067.opus"
@@ -741,6 +756,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سُورَةَ السَّجْدَةِ",
+                    "noteEs": "Sura As-Sajdah",
                     "links": [{ "section": "quran", "sura": 32, "ar": "سُورَةُ السَّجْدَةِ", "es": "Sura As-Sajdah" }],
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q032.opus"
@@ -754,6 +770,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "يُجعل آخر ما يقول قبل النوم",
+                    "noteEs": "Que sea lo último que se dice antes de dormir",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2064.opus"
                     ]
@@ -806,6 +823,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سورة آل عمران الآيات 190-200",
+                    "noteEs": "Corán 3:190-200",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q003-190-200.opus"
                     ]
@@ -1149,6 +1167,7 @@ const azkarData = [
                     "latin": "Allāhumma Rabba Jabrāʾīla wa Mīkāʾīla wa Isrāfīl, Fāṭiras-samāwāti wal-arḍ, ʿĀlimal-ghaybi wash-shahādah, Anta taḥkumu bayna ʿibādika fīmā kānū fīhi yakhtalifūn, ihdinī limākh-tulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashāʾu ilā ṣirāṭim-mustaqīm.",
                     "explanationEs": "¡Oh Allah! Señor de Yibril, Mikail e Israfil. Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto. Tú juzgas entre Tus siervos en aquello en lo que diferían. Guíame con Tu permiso hacia la verdad en aquello en lo que se discrepa, Tú guías a quien quieres hacia un camino recto. (Muslim)",
                     "note": "رواه مسلم",
+                    "noteEs": "Muslim",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -1670,6 +1689,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سورة الإخلاص، سورة الفلق، سورة الناس",
+                    "noteEs": "Suras Al-Ikhlas, Al-Falaq y An-Nas",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus",
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus",
@@ -1686,6 +1706,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "note": "سورة البقرة الآية 255",
+                    "noteEs": "Corán 2:255",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
                     ],
@@ -2087,6 +2108,7 @@ const azkarData = [
                     "maxCount": 1,
                     "noCounter": true,
                     "note": "سورة الحديد الآية 3",
+                    "noteEs": "Corán 57:3",
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q057-003.opus"
                     ],

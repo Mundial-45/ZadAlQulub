@@ -24,6 +24,7 @@ const ruqyahData = [
             "count": 7,
             "maxCount": 7,
             "note": "سورة الفاتحة",
+            "noteEs": "Sura Al-Fatiha",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -36,6 +37,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآية 255",
+            "noteEs": "Corán 2:255",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -48,6 +50,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
+            "noteEs": "Corán 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -60,6 +63,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الإخلاص",
+            "noteEs": "Sura Al-Ikhlas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
@@ -72,6 +76,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الفلق",
+            "noteEs": "Sura Al-Falaq",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
@@ -84,6 +89,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الناس",
+            "noteEs": "Sura An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -140,6 +146,7 @@ const ruqyahData = [
             "noteBefore": "يَضَعُ يَدَهُ عَلَى مَوْضِعِ الْأَلَمِ مِنْ جَسَدِهِ وَيَقُولُ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ يَقُولُ سَبْعَ مَرَّاتٍ: «أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ»",
             "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismillāh» tres veces y luego repite siete veces la segunda frase.",
             "note": "رَوَاهُ مُسْلِمٌ",
+            "noteEs": "Muslim",
             "stages": [
               3,
               7
@@ -168,6 +175,7 @@ const ruqyahData = [
             "latin": "Bismillāh, turbatu arḍinā, bi-rīqati baʿḍinā, yushfā saqīmunā, bi-idhni rabbinā.",
             "explanationEs": "En el nombre de Allah. El polvo de nuestra tierra, con la saliva de algunos de nosotros, sanará a nuestro enfermo con el permiso de nuestro Señor. (Bujari y Muslim)",
             "note": "رَوَاهُ الْبُخَارِيُّ وَمُسْلِمٌ",
+            "noteEs": "Bujari y Muslim",
             "count": 1,
             "maxCount": 1,
             "audioUrls": [
@@ -193,6 +201,7 @@ const ruqyahData = [
             "count": 7,
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
+            "noteEs": "Se dice siete veces al visitar a un enfermo (Abu Dawud y Tirmidhi)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
@@ -223,6 +232,7 @@ const ruqyahData = [
             "count": 7,
             "maxCount": 7,
             "note": "سورة الفاتحة",
+            "noteEs": "Sura Al-Fatiha",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -235,6 +245,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
+            "noteEs": "Corán 2:102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
@@ -249,6 +260,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "آية الكرسي",
+            "noteEs": "Ayat al-Kursi",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -261,6 +273,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
+            "noteEs": "Corán 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -273,6 +286,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
+            "noteEs": "Corán 7:117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
@@ -285,6 +299,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة يونس الآيات 79-82",
+            "noteEs": "Corán 10:79-82",
             "audioUrl": "",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
@@ -298,6 +313,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
+            "noteEs": "Corán 20:69 (fragmento)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
@@ -310,6 +326,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة الكافرون",
+            "noteEs": "Sura Al-Kafirun",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
@@ -322,6 +339,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الإخلاص",
+            "noteEs": "Sura Al-Ikhlas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
@@ -334,6 +352,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الفلق",
+            "noteEs": "Sura Al-Falaq",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
@@ -346,6 +365,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الناس",
+            "noteEs": "Sura An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -424,6 +444,7 @@ const ruqyahData = [
             "noteBefore": "يَضَعُ يَدَهُ عَلَى مَوْضِعِ الْأَلَمِ مِنْ جَسَدِهِ وَيَقُولُ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ يَقُولُ سَبْعَ مَرَّاتٍ: «أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ، وَأُحَاذِرُ»",
             "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismillāh» tres veces y luego repite siete veces la segunda frase.",
             "note": "رَوَاهُ مُسْلِمٌ",
+            "noteEs": "Muslim",
             "stages": [
               3,
               7
@@ -443,6 +464,7 @@ const ruqyahData = [
             "count": 7,
             "maxCount": 7,
             "note": "تُقَالُ سَبْعَ مَرَّاتٍ عِنْدَ عِيَادَةِ الْمَرِيضِ (رَوَاهُ أَبُو دَاوُدَ وَالتِّرْمِذِيُّ)",
+            "noteEs": "Se dice siete veces al visitar a un enfermo (Abu Dawud y Tirmidhi)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya16.opus"
             ]
@@ -473,6 +495,7 @@ const ruqyahData = [
             "count": 7,
             "maxCount": 7,
             "note": "سورة الفاتحة",
+            "noteEs": "Sura Al-Fatiha",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q001.opus"
             ]
@@ -485,6 +508,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآية 102",
+            "noteEs": "Corán 2:102",
             "audioUrl": "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-102.opus"
@@ -499,6 +523,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "آية الكرسي",
+            "noteEs": "Ayat al-Kursi",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-255.opus"
             ]
@@ -511,6 +536,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة البقرة الآيات 285-286",
+            "noteEs": "Corán 2:285-286",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q002-285-286.opus"
             ]
@@ -523,6 +549,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة الأعراف الآيات 117-122",
+            "noteEs": "Corán 7:117-122",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q007-117-122.opus"
             ]
@@ -535,6 +562,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة يونس الآيات 79-82",
+            "noteEs": "Corán 10:79-82",
             "audioUrl": "",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q010-079-082.opus"
@@ -548,6 +576,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة طه من الآية 69",
+            "noteEs": "Corán 20:69 (fragmento)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-069.opus"
             ]
@@ -560,6 +589,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "سورة الكافرون",
+            "noteEs": "Sura Al-Kafirun",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q109.opus"
             ]
@@ -572,6 +602,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الإخلاص",
+            "noteEs": "Sura Al-Ikhlas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
             ]
@@ -584,6 +615,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الفلق",
+            "noteEs": "Sura Al-Falaq",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q113.opus"
             ]
@@ -596,6 +628,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "سورة الناس",
+            "noteEs": "Sura An-Nas",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
             ]
@@ -608,6 +641,7 @@ const ruqyahData = [
             "count": 3,
             "maxCount": 3,
             "note": "مَنْ نَزَلَ مَنْزِلًا فَقَالَهَا لَمْ يَضُرَّهُ شَيْءٌ حَتَّى يَرْتَحِلَ مِنْهُ (رَوَاهُ مُسْلِمٌ)",
+            "noteEs": "Quien se detiene en un lugar y la dice, nada le dañará hasta que parta de él (Muslim)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya31.opus"
             ]
@@ -642,6 +676,7 @@ const ruqyahData = [
             "count": 1,
             "maxCount": 1,
             "note": "دُعَاءٌ عَلَّمَهُ جِبْرِيلُ النَّبِيَّ ﷺ لَمَّا كَادَتْهُ الشَّيَاطِينُ (رَوَاهُ أَحْمَدُ)",
+            "noteEs": "Súplica que Yibril enseñó al Profeta ﷺ cuando los demonios le tendieron trampas (Ahmad)",
             "audioUrls": [
               "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Ruqya/roqya52.opus"
             ]
