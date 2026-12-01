@@ -2081,7 +2081,7 @@ const azkarData = [
                     "itemNumber": 151,
                     "subtitleAr": "دُعَاءُ مَنْ أَصَابَهُ وَسْوَسَةٌ فِي الإِيمَانِ",
                     "subtitleEs": "Súplica para quien sufre de susurros/dudas sobre la fe",
-                    "text": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ۝﴾.",
+                    "text": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ۝﴾",
                     "latin": "Huwa al-awwalu wal-ākhiru waẓ-ẓāhiru wal-bāṭinu wa huwa bi-kulli shayʾin ʿalīm.",
                     "explanationEs": "Lee las palabras del Altísimo: Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas.",
                     "count": 1,
@@ -2117,8 +2117,8 @@ const azkarData = [
                     ],
                     "subtitleAr": "دُعَاءُ طَرْدِ الشَّيْطَانِ وَوَسَاوِسِهِ",
                     "subtitleEs": "Acciones para ahuyentar a Shaitán y sus susurros",
-                    "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.\n\n",
-                    "latin": "Aʿūdhu billāhi minash-shayṭāni ar-rajīm.\n",
+                    "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ.",
+                    "latin": "Aʿūdhu billāhi minash-shayṭāni ar-rajīm.",
                     "explanationEs": "Buscar refugio en Allah de él (diciendo: Aʿūdhu billāhi minash-shayṭāni ar-rajīm).",
                     "count": 1,
                     "maxCount": 1,
@@ -2164,7 +2164,7 @@ const azkarData = [
                       },
                       {
                         "field": "explanationEs",
-                        "phrase": "súplicas de recuerdo",
+                        "phrase": "adhkar",
                         "section": "azkar"
                       },
                       {
@@ -2702,7 +2702,7 @@ const azkarData = [
                         "subtitleAr": "دُعَاءُ دُخُولِ القَرْيَةِ أَوْ البَلْدَةِ",
                         "subtitleEs": "Súplica al entrar a un pueblo o ciudad",
                         "text": "اللَّهُمَّ رَبَّ السَّمَوَاتِ السَّبْعِ وَمَا أَظْلَلْنَ، وَرَبَّ الأَرَضِينَ السَّبْعِ وَمَا أَقْلَلْنَ، وَرَبَّ الشَّيَاطِينِ وَمَا أَضْلَلْنَ، وَرَبَّ الرِّيَاحِ وَمَا ذَرَيْنَ، أَسْأَلُكَ خَيْرَ هَذِهِ الْقَرْيَةِ، وَخَيْرَ أَهْلِهَا، وَخَيْرَ مَا فِيهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ أَهْلِهَا، وَشَرِّ مَا فِيهَا.",
-                        "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa mā aẓlaln, wa rabba al-araḍīna as-sabʿi wa mā aqlaln, wa rabba ash-shayāṭīni wa mā aḍlaln, wa rabba ar-riyāḥi wa mā dharayn, asʾaluka khayra hādhihi al-qaryah, wa khayra ahlihā, wa khayra mā fīhā, wa aʿūdhu bika min sharrihā, wa sharri ahlihā, wa sharri mā fīhā.",
+                        "latin": "Allāhumma rabba as-samāwāti as-sabʿi wa mā aẓlalna, wa rabba al-araḍīna as-sabʿi wa mā aqlalna, wa rabba ash-shayāṭīni wa mā aḍlalna, wa rabba ar-riyāḥi wa mā dharayna, asʾaluka khayra hādhihi al-qaryah, wa khayra ahlihā, wa khayra mā fīhā, wa aʿūdhu bika min sharrihā, wa sharri ahlihā, wa sharri mā fīhā.",
                         "explanationEs": "¡Oh Allah! Señor de los siete cielos y de lo que cubren, Señor de las siete tierras y de lo que sostienen, Señor de los demonios y de a quienes extravían, Señor de los vientos y de lo que dispersan. Te pido el bien de este pueblo, el bien de sus habitantes y el bien de lo que hay en él; y me refugio en Ti de su mal, del mal de sus habitantes y del mal de lo que hay en él.",
                         "count": 1,
                         "maxCount": 1,
