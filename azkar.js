@@ -22,7 +22,7 @@ const azkarData = [
                     "itemNumber": 2,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul huwal-lāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Surah Al-Ikhlas)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Sura Al-Ikhlas)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الإخلاص",
@@ -30,13 +30,12 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q112.opus"
                     ],
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 3,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Surah Al-Falaq)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Sura Al-Falaq)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الفلق",
@@ -49,7 +48,7 @@ const azkarData = [
                     "itemNumber": 4,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Allah es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos». (Surah An-Nas)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Allah es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos». (Sura An-Nas)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الناس",
@@ -68,8 +67,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%205.opus"
                     ],
-                    "note": "",
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 6,
@@ -302,7 +299,7 @@ const azkarData = [
                     "itemNumber": 26,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul huwal-lāhu aḥad. Allāhuṣ-ṣamad. Lam yalid wa lam yūlad. Wa lam yakul-lahū kufuwan aḥad.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Surah Al-Ikhlas)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Él es Allah, Uno. Allah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él». (Sura Al-Ikhlas)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الإخلاص",
@@ -315,7 +312,7 @@ const azkarData = [
                     "itemNumber": 27,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbil-falaq. Min sharri mā khalaq. Wa min sharri ghāsiqin idhā waqab. Wa min sharrin-naffāthāti fil-ʿuqad. Wa min sharri ḥāsidin idhā ḥasad.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Surah Al-Falaq)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia». (Sura Al-Falaq)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الفلق",
@@ -328,7 +325,7 @@ const azkarData = [
                     "itemNumber": 28,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
                     "latin": "Bismillāhir-raḥmānir-raḥīm. Qul aʿūdhu bi-rabbin-nās. Malikin-nās. Ilāhin-nās. Min sharril-waswāsil-khannās. Alladhī yuwaswisu fī ṣudūrin-nās. Minal-jinnati wan-nās.",
-                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Allah es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos». (Surah An-Nas)",
+                    "explanationEs": "En el nombre de Allah, el Compasivo, el Misericordioso. Di: «Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Allah es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos». (Sura An-Nas)",
                     "count": 3,
                     "maxCount": 3,
                     "note": "سورة الناس",
@@ -336,7 +333,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q114.opus"
                     ],
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 29,
@@ -436,8 +432,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2037.opus"
                     ],
-                    "note": "",
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 38,
@@ -471,8 +465,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2040.opus"
                     ],
-                    "note": "",
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 41,
@@ -484,8 +476,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2041.opus"
                     ],
-                    "note": "",
-                    "audioUrl": ""
                   },
                   {
                     "itemNumber": 42,
@@ -605,7 +595,7 @@ const azkarData = [
                   },
                   {
                     "itemNumber": 51,
-                    "text": "﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٢٨٥ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
+                    "text": "﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٢٨٥ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
                     "latin": "Āmana ar-rasūlu bimā unzila ilayhi min rabbihi wal-muʾminūn, kullun āmana billāhi wa-malāʾikatihi wa-kutubihi wa-rusulih, lā nufarriqu bayna aḥadin min rusulih, wa-qālū samiʿnā wa-aṭaʿnā ghufrānaka rabbanā wa-ilayka al-maṣīr. Lā yukallifullāhu nafsan illā wusʿahā, lahā mā kasabat wa-ʿalayhā mak-tasabat, rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā, rabbanā wa-lā taḥmil ʿalaynā iṣran kamā ḥamaltahu ʿalāl-ladhīna min qablinā, rabbanā wa-lā tuḥammilnā mā lā ṭāqata lanā bih, waʿfu ʿannā waghfir lanā war-ḥamnā, anta mawlānā fanṣurnā ʿalāl-qawmil-kāfirīn.",
                     "explanationEs": "El Mensajero y sus seguidores creen en lo que le fue revelado por su Señor [al Mensajero]. Todos creen en Allah, en Sus ángeles, en Sus Libros y en Sus Mensajeros [diciendo:] «No hacemos diferencia entre ninguno de Sus Mensajeros». Y dicen: «Oímos y obedecemos. Perdónanos Señor nuestro, que ante Ti retornaremos [para ser juzgados]». Allah no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. «¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad». — Isa García",
                     "count": 1,
@@ -766,7 +756,7 @@ const azkarData = [
                     "itemNumber": 64,
                     "text": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
                     "latin": "Allāhumma aslamtu nafsī ilayka, wa wajjahtu wajhī ilayka, wa fawwaḍtu amrī ilayka, wa aljaʾtu ẓahrī ilayka, raghbatan wa rahbatan ilayka, lā maljaʾa wa lā manjā minka illā ilayka, āmantu bikitābika alladhī anzalta, wa binabiyyika alladhī arsalta.",
-                    "explanationEs": "¡Oh, Allah! Me entrego a Ti, encomiendo a Ti todos mis asuntos, vuelvo mi rostro hacia Ti y me apoyo en Ti, anhelando Tu recompensa y temiendo Tu castigo. No hay refugio ni salvación de Ti sino en Ti. Creo en el Libro que has revelado y en el Profeta que has enviado",
+                    "explanationEs": "¡Oh, Allah! Me entrego a Ti, encomiendo a Ti todos mis asuntos, vuelvo mi rostro hacia Ti y me apoyo en Ti, anhelando Tu recompensa y temiendo Tu castigo. No hay refugio ni salvación de Ti sino en Ti. Creo en el Libro que has revelado y en el Profeta que has enviado.",
                     "count": 1,
                     "maxCount": 1,
                     "note": "يُجعل آخر ما يقول قبل النوم",
@@ -784,7 +774,7 @@ const azkarData = [
             "items": [
                   {
                     "itemNumber": 65,
-                    "text": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ",
+                    "text": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ.",
                     "latin": "Al-ḥamdu lillāhi-lladhī aḥyānā baʿda mā amātanā wa-ilayhi-n-nushūr.",
                     "explanationEs": "Alabado sea Allah, Quien nos devolvió la vida tras habernos hecho morir (dormir), y hacia Él es la resurrección.",
                     "count": 1,
@@ -806,7 +796,7 @@ const azkarData = [
                   },
                   {
                     "itemNumber": 67,
-                    "text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ",
+                    "text": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لِي بِذِكْرِهِ.",
                     "latin": "Al-ḥamdu lillāhi-lladhī ʿāfānī fī jasadī, wa-radda ʿalayya rūḥī, wa-adhina lī bi-dhikrih.",
                     "explanationEs": "Alabado sea Allah, Quien sanó mi cuerpo, me devolvió mi alma y me permitió recordarle.",
                     "count": 1,
@@ -818,8 +808,8 @@ const azkarData = [
                   {
                     "itemNumber": 68,
                     "text": "﴿إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ ١٩٠ ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ ١٩١ رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارٖ ١٩٢ رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣ رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ ١٩٤ فَٱسۡتَجَابَ لَهُمۡ رَبُّهُمۡ أَنِّي لَآ أُضِيعُ عَمَلَ عَٰمِلٖ مِّنكُم مِّن ذَكَرٍ أُنثَىٰۖ بَعۡضُكُم مِّنۢ بَعۡضٖۖ فَٱلَّذِينَ هَاجَرُواْ وَأُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأُوذُواْ فِي سَبِيلِي وَقَٰتَلُواْ وَقُتِلُواْ لَأُكَفِّرَنَّ عَنۡهُمۡ سَيِّـَٔاتِهِمۡ وَلَأُدۡخِلَنَّهُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ ثَوَابٗا مِّنۡ عِندِ ٱللَّهِۚ وَٱللَّهُ عِندَهُۥ حُسۡنُ ٱلثَّوَابِ ١٩٥ لَا يَغُرَّنَّكَ تَقَلُّبُ ٱلَّذِينَ كَفَرُواْ فِي ٱلۡبِلَٰدِ ١٩٦ مَتَٰعٞ قَلِيلٞ ثُمَّ مَأۡوَىٰهُمۡ جَهَنَّمُۖ وَبِئۡسَ ٱلۡمِهَادُ ١٩٧ لَٰكِنِ ٱلَّذِينَ ٱتَّقَوۡاْ رَبَّهُمۡ لَهُمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَا نُزُلٗا مِّنۡ عِندِ ٱللَّهِۗ وَمَا عِندَ ٱللَّهِ خَيۡرٞ لِّلۡأَبۡرَارِ ١٩٨ وَإِنَّ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ لَمَن يُؤۡمِنُ بِٱللَّهِ وَمَآ أُنزِلَ إِلَيۡكُمۡ وَمَآ أُنزِلَ إِلَيۡهِمۡ خَٰشِعِينَ لِلَّهِ لَا يَشۡتَرُونَ بِـَٔايَٰتِ ٱللَّهِ ثَمَنٗا قَلِيلًاۚ أُوْلَٰٓئِكَ لَهُمۡ أَجۡرُهُمۡ عِندَ رَبِّهِمۡۗ إِنَّ ٱللَّهَ سَرِيعُ ٱلۡحِسَابِ ١٩٩ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ ٢٠٠﴾",
-                    "latin": "Inna fī khalqis-samāwāti wal-arḍi wakhtilāfil-layli wan-nahāri la-āyātin li-ulil-albāb (190). Alladhīna yadhkurūnallāha qiyāman wa quʿūdan wa ʿalā junūbihim wa yatafakkarūna fī khalqis-samāwāti wal-arḍ, Rabbanā mā khalaqta hādhā bāṭilan subḥānaka fa-qinā ʿadhāban-nār (191). Rabbanā innaka man tudkhilin-nāra faqad akhzaytah, wa mā liẓ-ẓālimīna min anṣār (192). Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-Rabbikum fa-āmannā, Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār (193). Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād (194). Fastajāba lahum Rabbuhum annī lā uḍīʿu ʿamala ʿāmilin minkum min dhakarin aw unthā baʿḍukum min baʿḍ, fal-ladhīna hājarū wa ukhrijū min diyārihim wa ūdhū fī sabīlī wa qātalū wa qutilū la-ukaffiranna ʿanhum sayyiʾātihim wa la-udkhilannahum jannātin tajrī min taḥtihal-anhār, thawāban min ʿindillāh, wallāhu ʿindahū ḥusnuth-thawāb (195). Lā yaghurrannaka taqallubul-ladhīna kafarū fil-bilād (196). Matāʿun qalīlun thumma maʾwāhum jahannamu wa biʾsal-mihād (197). Lākinil-ladhīnat-taqaw Rabbahum lahum jannātun tajrī min taḥtihal-anhāru khālidīna fīhā nuzulan min ʿindillāh, wa mā ʿindillāhi khayrun lil-abrār (198). Wa inna min ahlil-kitābi laman yuʾminu billāhi wa mā unzila ilaykum wa mā unzila ilayhim khāshiʿīna lillāhi lā yashtarūna bi-āyātillāhi thamanan qalīlā, ulāʾika lahum ajruhum ʿinda Rabbihim, innallāha sarīʿul-ḥisāb (199). Yā ayyuhal-ladhīna āmanūṣ-birū wa ṣābirū wa rābiṭū wat-taqullāha laʿallakum tufliḥūn (200).",
-                    "explanationEs": "En la creación de los cielos y de la Tierra, y en la sucesión de la noche y el día, hay signos para los dotados de intelecto, que invocan a Allah de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra, y dicen: «¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, porque los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: “Crean en su Señor”, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa». Su Señor les respondió sus súplicas diciendo: «No dejaré de recompensar ninguna de sus obras, sean hombres o mujeres, descienden el uno del otro. A los que emigraron, fueron expulsados de sus hogares, padecieron dificultades por Mi causa, lucharon y cayeron, les perdonaré sus faltas y los introduciré en jardines por donde corren ríos». Ésta es la recompensa que Allah les concederá. Allah posee la más hermosa recompensa. No te dejes engañar por la opulencia y los viajes de negocios de los que niegan la verdad, porque es solo un disfrute temporal. Pero finalmente su destino será el Infierno. ¡Qué pésima morada! En cambio, quienes hayan tenido temor de su Señor vivirán eternamente en jardines por donde corren ríos, es la acogida que Allah les ha preparado. Lo que Allah tiene reservado para los virtuosos es superior al éxito de los incrédulos en esta vida. Entre la Gente del Libro hay quienes creen en Allah y en lo que ha sido revelado a ustedes y a ellos. Son humildes ante Allah, y no venden la palabra de Allah a vil precio. Ellos serán recompensados por su Señor. Allah es rápido en ajustar cuentas. ¡Oh, creyentes! Tengan paciencia, perseverancia, defiéndanse y tengan temor de Allah, que así tendrán éxito. (Sura Ali 'Imran 3:190-200; traducción de Isa García)",
+                    "latin": "Inna fī khalqis-samāwāti wal-arḍi wakhtilāfil-layli wan-nahāri la-āyātin li-ulī l-albāb (190). Alladhīna yadhkurūnallāha qiyāman wa quʿūdan wa ʿalā junūbihim wa yatafakkarūna fī khalqis-samāwāti wal-arḍ, Rabbanā mā khalaqta hādhā bāṭilan subḥānaka fa-qinā ʿadhāban-nār (191). Rabbanā innaka man tudkhilin-nāra faqad akhzaytah, wa mā liẓ-ẓālimīna min anṣār (192). Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū bi-Rabbikum fa-āmannā, Rabbanā faghfir lanā dhunūbanā wa kaffir ʿannā sayyiʾātinā wa tawaffanā maʿal-abrār (193). Rabbanā wa ātinā mā waʿadtanā ʿalā rusulika wa lā tukhzinā yawmal-qiyāmah, innaka lā tukhliful-mīʿād (194). Fastajāba lahum Rabbuhum annī lā uḍīʿu ʿamala ʿāmilin minkum min dhakarin aw unthā baʿḍukum min baʿḍ, fal-ladhīna hājarū wa ukhrijū min diyārihim wa ūdhū fī sabīlī wa qātalū wa qutilū la-ukaffiranna ʿanhum sayyiʾātihim wa la-udkhilannahum jannātin tajrī min taḥtihal-anhār, thawāban min ʿindillāh, wallāhu ʿindahū ḥusnuth-thawāb (195). Lā yaghurrannaka taqallubul-ladhīna kafarū fil-bilād (196). Matāʿun qalīlun thumma maʾwāhum jahannamu wa biʾsal-mihād (197). Lākinil-ladhīnat-taqaw Rabbahum lahum jannātun tajrī min taḥtihal-anhāru khālidīna fīhā nuzulan min ʿindillāh, wa mā ʿindillāhi khayrun lil-abrār (198). Wa inna min ahlil-kitābi laman yuʾminu billāhi wa mā unzila ilaykum wa mā unzila ilayhim khāshiʿīna lillāhi lā yashtarūna bi-āyātillāhi thamanan qalīlā, ulāʾika lahum ajruhum ʿinda Rabbihim, innallāha sarīʿul-ḥisāb (199). Yā ayyuhal-ladhīna āmanūṣ-birū wa ṣābirū wa rābiṭū wat-taqullāha laʿallakum tufliḥūn (200).",
+                    "explanationEs": "En la creación de los cielos y de la Tierra, y en la sucesión de la noche y el día, hay signos para los dotados de intelecto, que invocan a Allah de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra, y dicen: «¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego. ¡Señor nuestro! A quien condenes al Fuego lo habrás deshonrado, porque los opresores no tendrán quién los auxilie. ¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos. ¡Señor nuestro! Concédenos lo que has prometido a través de Tus Mensajeros y no nos humilles el Día de la Resurrección. Tú no faltas a Tu promesa». Su Señor les respondió sus súplicas diciendo: «No dejaré de recompensar ninguna de sus obras, sean hombres o mujeres, descienden el uno del otro. A los que emigraron, fueron expulsados de sus hogares, padecieron dificultades por Mi causa, lucharon y cayeron, les perdonaré sus faltas y los introduciré en jardines por donde corren ríos». Ésta es la recompensa que Allah les concederá. Allah posee la más hermosa recompensa. No te dejes engañar por la opulencia y los viajes de negocios de los que niegan la verdad, porque es solo un disfrute temporal. Pero finalmente su destino será el Infierno. ¡Qué pésima morada! En cambio, quienes hayan tenido temor de su Señor vivirán eternamente en jardines por donde corren ríos, es la acogida que Allah les ha preparado. Lo que Allah tiene reservado para los virtuosos es superior al éxito de los incrédulos en esta vida. Entre la Gente del Libro hay quienes creen en Allah y en lo que ha sido revelado a ustedes y a ellos. Son humildes ante Allah, y no venden la palabra de Allah a vil precio. Ellos serán recompensados por su Señor. Allah es rápido en ajustar cuentas. ¡Oh, creyentes! Tengan paciencia, perseverancia, defiéndanse y tengan temor de Allah, que así tendrán éxito. (Sura Āli ʿImrān 3:190-200; traducción de Isa García)",
                     "count": 1,
                     "maxCount": 1,
                     "note": "سورة آل عمران الآيات 190-200",
@@ -1220,8 +1210,6 @@ const azkarData = [
                     "noCounter": true,
                     "noteAfter": "ثَلَاثَ مَرَّاتٍ أَوْ أَكْثَرَ",
                     "noteAfterEs": "Tres veces o más",
-                    "note": "",
-                    "audioUrl": "",
                     "noteBefore": "",
                     "noteBeforeEs": ""
                   },
@@ -1878,8 +1866,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
                     ],
-                    "note": "",
-                    "audioUrl": "",
                     "noteBefore": "",
                     "noteBeforeEs": "",
                     "noteAfter": "",
@@ -2598,8 +2584,6 @@ const azkarData = [
                     "noteBeforeEs": "A quien Allah le proporcione comida, que diga: '¡Oh Allah! Bendícenosla y danos de comer algo mejor que ella'.",
                     "noteAfter": "وَمَنْ سَقَاهُ اللَّهُ لَبَناً فَلْيَقُلْ: اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ.",
                     "noteAfterEs": "Y a quien Allah le dé de beber leche, que diga: '¡Oh Allah! Bendícenosla y auméntanosla'.",
-                    "note": "",
-                    "audioUrl": ""
                   },
                   {
                         "itemNumber": 180,
@@ -3048,8 +3032,6 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "noCounter": true,
-                    "note": "",
-                    "audioUrl": "",
                     "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20208.opus"],
                     "noteBefore": "",
                     "noteBeforeEs": "",
@@ -3244,8 +3226,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20220.opus"
                     ],
-                    "note": "",
-                    "audioUrl": "",
                     "noteBefore": "",
                     "noteBeforeEs": "",
                     "noteAfter": "",
