@@ -1140,7 +1140,7 @@ const azkarData = [
                     "subtitleAr": "دعاء استفتاح الصلاة",
                     "subtitleEs": "Súplicas de apertura de la oración",
                     "text": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفاً، وَمَا أَنَا مِنَ الْمُشْرِكِينَ. إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ، وَبِذَٰلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ. اللَّهُمَّ أَنْتَ الْمَلِكُ لَا إِلَٰهَ إِلَّا أَنْتَ، أَنْتَ رَبِّي وَأَنَا عَبْدُكَ. ظَلَمْتُ نَفْسِي وَاعْتَرَفْتُ بِذَنْبِي، فَاغْفِرْ لِي ذُنُوبِي جَمِيعاً، إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ. وَاهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ، لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا، لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ. لَبَّيْكَ وَسَعْدَيْكَ، وَالْخَيْرُ كُلُّهُ فِي يَدَيْكَ، وَالشَّرُّ لَيْسَ إِلَيْكَ. أَنَا بِكَ وَإِلَيْكَ. تَبَارَكْتَ وَتَعَالَيْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ.",
-                    "latin": "Wajjahtu wajhiya lilladhī faṭara as-samāwāti wa-l-arḍa ḥanīfan, wa-mā anā mina-l-mushrikīn. Inna ṣalātī wa-nusukī wa-maḥyāya wa-mamātī lillāhi rabbi-l-ʿālamīn, lā sharīka lah, wa-bidhālika umirtu wa-anā mina-l-muslimīn. Allāhumma anta-l-maliku lā ilāha illā anta, anta rabbī wa-anā ʿabduka. Ẓalamtu nafsī wa-ʿtaraftu bidhambī, faghfir lī dhunūbī jamīʿan, innahu lā yaghfiru-dh-dhunūba illā anta. Wa-hdinī li-aḥsani-l-akhlāq, lā yahdī li-aḥsanihā illā anta, waṣrif ʿannī sayyiʾahā, lā yaṣrifu ʿannī sayyiʾahā illā anta. Labbayka wa-saʿdayk, wa-l-khayru kulluhu fī yadayk, wa-sh-sharru laysa ilayk. Anā bika wa-ilayk. Tabārakta wa-taʿālayt, astaghfiruka wa-atūbu ilayk.",
+                    "latin": "Wajjahtu wajhiya lilladhī faṭara as-samāwāti wa-l-arḍa ḥanīfan, wa-mā anā mina-l-mushrikīn. Inna ṣalātī wa-nusukī wa-maḥyāya wa-mamātī lillāhi rabbi-l-ʿālamīn, lā sharīka lah, wa-bidhālika umirtu wa-anā mina-l-muslimīn. Allāhumma anta-l-maliku lā ilāha illā anta, anta rabbī wa-anā ʿabduka. Ẓalamtu nafsī wa-ʿtaraftu bidhanbī, faghfir lī dhunūbī jamīʿan, innahu lā yaghfiru-dh-dhunūba illā anta. Wa-hdinī li-aḥsani-l-akhlāq, lā yahdī li-aḥsanihā illā anta, waṣrif ʿannī sayyiʾahā, lā yaṣrifu ʿannī sayyiʾahā illā anta. Labbayka wa-saʿdayk, wa-l-khayru kulluhu fī yadayk, wa-sh-sharru laysa ilayk. Anā bika wa-ilayk. Tabārakta wa-taʿālayt, astaghfiruka wa-atūbu ilayk.",
                     "explanationEs": "He vuelto mi rostro hacia Aquel que creó los cielos y la tierra, inclinado hacia la verdad, y no soy de quienes asocian divinidades con Allah. Mi oración, mis actos de devoción, mi vida y mi muerte pertenecen a Allah, Señor de los mundos. Él no tiene asociados. Eso es lo que se me ha ordenado, y soy de quienes se someten a Él.\n\nOh Allah, Tú eres el Rey; no hay divinidad excepto Tú. Tú eres mi Señor y yo soy Tu siervo. He sido injusto conmigo mismo y reconozco mi pecado. Perdóname todos mis pecados, pues nadie perdona los pecados excepto Tú. Guíame hacia los mejores modales; nadie guía hacia ellos excepto Tú. Aparta de mí los malos modales; nadie puede apartarlos de mí excepto Tú.\n\nAquí estoy, respondiendo a Tu llamada una y otra vez. Todo bien está en Tus manos y el mal no se atribuye a Ti. Por Ti y hacia Ti. Bendito y Altísimo eres. Te pido perdón y me arrepiento ante Ti.",
                     "count": 1,
                     "maxCount": 1,
@@ -1184,7 +1184,7 @@ const azkarData = [
                     "subtitleAr": "دعاء استفتاح الصلاة",
                     "subtitleEs": "Súplicas de apertura de la oración",
                     "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ.\nوَلَكَ الْحَمْدُ، لَكَ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ.\nوَلَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ.\nوَلَكَ الْحَمْدُ، أَنْتَ مَلِكُ السَّمَاوَاتِ وَالْأَرْضِ.\nوَلَكَ الْحَمْدُ، أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ، وَقَوْلُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالنَّبِيُّونَ حَقٌّ، وَمُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَقٌّ، وَالسَّاعَةُ حَقٌّ.\nاللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ.\nفَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ.\nأَنْتَ الْمُقَدِّمُ، وَأَنْتَ الْمُؤَخِّرُ، لَا إِلَهَ إِلَّا أَنْتَ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
-                    "latin": "Allāhumma laka al-ḥamdu, anta qayyimu as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, laka mulku as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, anta nūru as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, anta maliku as-samāwāti wa-l-arḍi.\nWa-laka al-ḥamdu, anta al-ḥaqqu, wa-waʿduka al-ḥaqqu, wa-liqāʾuka ḥaqqun, wa-qawluka ḥaqqun, wa-l-jannatu ḥaqqun, wa-n-nāru ḥaqqun, wa-nabiyyūna ḥaqqun, wa-Muḥammadun ṣallā Allāhu ʿalayhi wa-sallama ḥaqqun, wa-s-sāʿatu ḥaqqun.\nAllāhumma laka aslamtu, wa-bika āmantu, wa-ʿalayka tawakkaltu, wa-ilayka anabtu, wa-bika khāṣamtu, wa-ilayka ḥākamtu.\nFa-ghfir lī mā qaddamtu wa-mā akhkhartu, wa-mā asrartu wa-mā aʿlantu.\nAnta al-muqaddimu wa-anta al-muʾakhkhiru, lā ilāha illā anta, wa-lā ḥawla wa-lā quwwata illā bi-llāh.",
+                    "latin": "Allāhumma laka al-ḥamdu, anta qayyimu as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, laka mulku as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, anta nūru as-samāwāti wa-l-arḍi wa-man fīhinna.\nWa-laka al-ḥamdu, anta maliku as-samāwāti wa-l-arḍi.\nWa-laka al-ḥamdu, anta al-ḥaqqu, wa-waʿduka al-ḥaqqu, wa-liqāʾuka ḥaqqun, wa-qawluka ḥaqqun, wa-l-jannatu ḥaqqun, wa-n-nāru ḥaqqun, wa-n-nabiyyūna ḥaqqun, wa-Muḥammadun ṣallā Allāhu ʿalayhi wa-sallama ḥaqqun, wa-s-sāʿatu ḥaqqun.\nAllāhumma laka aslamtu, wa-bika āmantu, wa-ʿalayka tawakkaltu, wa-ilayka anabtu, wa-bika khāṣamtu, wa-ilayka ḥākamtu.\nFa-ghfir lī mā qaddamtu wa-mā akhkhartu, wa-mā asrartu wa-mā aʿlantu.\nAnta al-muqaddimu wa-anta al-muʾakhkhiru, lā ilāha illā anta, wa-lā ḥawla wa-lā quwwata illā bi-llāh.",
                     "explanationEs": "Oh Allah, Tuya es la alabanza. Tú sostienes los cielos y la tierra y a quienes hay en ellos.\nTuya es la alabanza. Tuyo es el dominio de los cielos y la tierra y de quienes hay en ellos.\nTuya es la alabanza. Tú eres la luz de los cielos y la tierra y de quienes hay en ellos.\nTuya es la alabanza. Tú eres el Rey de los cielos y de la tierra.\nTuya es la alabanza. Tú eres la Verdad; Tu promesa es verdad; el encuentro contigo es verdad; Tu palabra es verdad; el Paraíso es verdad; el Fuego es verdad; los profetas son verdad; Muhammad ﷺ es verdad; y la Hora es verdad.\nOh Allah, me someto a Ti, creo en Ti, confío en Ti, vuelvo arrepentido a Ti; con Tu ayuda argumento y a Ti recurro para juzgar.\nPerdóname lo que hice antes y lo que hice después, lo que oculté y lo que manifesté.\nTú eres Quien adelanta y Quien retrasa. No hay divinidad excepto Tú, y no hay poder ni fuerza sino por Allah.",
                     "count": 1,
                     "maxCount": 1,
@@ -1210,8 +1210,6 @@ const azkarData = [
                     "noCounter": true,
                     "noteAfter": "ثَلَاثَ مَرَّاتٍ أَوْ أَكْثَرَ",
                     "noteAfterEs": "Tres veces o más",
-                    "noteBefore": "",
-                    "noteBeforeEs": ""
                   },
                   {
                     "itemNumber": 93,
@@ -1866,10 +1864,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20251.opus"
                     ],
-                    "noteBefore": "",
-                    "noteBeforeEs": "",
-                    "noteAfter": "",
-                    "noteAfterEs": "",
                     "audioConfirmed": true
                   },
                   {
@@ -3033,10 +3027,6 @@ const azkarData = [
                     "maxCount": 1,
                     "noCounter": true,
                     "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20208.opus"],
-                    "noteBefore": "",
-                    "noteBeforeEs": "",
-                    "noteAfter": "",
-                    "noteAfterEs": ""
                   }
             ]
       },
@@ -3226,10 +3216,6 @@ const azkarData = [
                     "audioUrls": [
                       "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20220.opus"
                     ],
-                    "noteBefore": "",
-                    "noteBeforeEs": "",
-                    "noteAfter": "",
-                    "noteAfterEs": ""
                   },
                   {
                     "itemNumber": 221,
