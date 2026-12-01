@@ -298,17 +298,6 @@
       var arEl = mk('div', 'adab-ar custom-text-size'); linkedText(arEl, c.ar, c.links); card.appendChild(arEl);
       if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style', c.latin));
       if (es) { var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, c.es, c.linksEs); card.appendChild(esEl); }
-      var srcs = (c.src || []).concat(c.srcExtra || []);
-      if (srcs.length) {
-        var box = mk('div', 'adab-src');
-        box.appendChild(mk('span', '', es ? 'Fuente: ' : 'المصدر: '));
-        srcs.forEach(function (s) {
-          var a = mk('a', '', es ? s.e : s.n);
-          a.href = s.u; a.target = '_blank'; a.rel = 'noopener';
-          box.appendChild(a);
-        });
-        card.appendChild(box);
-      }
       if (c.link === 'thanaa') {
         var go = mk('button', 'adab-go', es ? 'Ver las fórmulas de alabanza (الثناء) ←' : 'عَرْضُ صِيَغِ الثَّنَاءِ ←');
         go.type = 'button';
