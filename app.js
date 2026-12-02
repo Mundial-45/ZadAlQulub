@@ -751,7 +751,7 @@ function renderSharedTextNotice(item, isEs) {
   const me = Number(item.itemNumber) || 0;
   const others = (_sharedIdx.map.get(key) || []).filter(o => !(o.sec === currentSection && o.num === me));
   if (!others.length) return '';
-  const names = { azkar: ['ذكر', 'Zikr'], adya: ['دعاء', 'Dua'], munajat: ['مناجاة', 'Munajat'], ruqyah: ['رقية', 'Ruqya'] };
+  const names = { azkar: ['ذكر', 'Zikr'], adya: ['دعاء', 'Dua'], munajat: ['مناجاة', 'Munajat'], ruqyah: ['رقية', 'Ruqya'], ahwal: ['دعاء', 'Súplica'] };
   const links = others.slice(0, 12).map(o => { const nm = (names[o.sec] || ['رقم', 'N.º'])[isEs ? 1 : 0]; return `<a href="#" class="zad-xref zad-chip-sm" data-xs="${o.sec}" data-xg="${o.gid}" data-xn="${o.num}">${nm} ${isEs ? 'n.º ' : ''}${o.num}</a>`; }).join('');
   return `<div data-no-share class="zad-shared-note" dir="${isEs ? 'ltr' : 'rtl'}"><span>⚠ ${isEs ? 'Admin: este elemento comparte el mismo texto con' : 'للمشرف: يشترك هذا النص مع'}</span> ${links}${others.length > 12 ? ' …' : ''}</div>`;
 }
@@ -759,7 +759,7 @@ function renderSharedTextNotice(item, isEs) {
 function renderItemLinks(item, isEs) {
   const ls = item && item.links;
   if (!Array.isArray(ls) || !ls.length) return '';
-  const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], asma: ['الأسماء الحسنى', 'Nombres de Allah'] };
+  const names = { azkar: ['الأذكار', 'Adhkar'], adya: ['الأدعية', 'Súplicas'], ruqyah: ['الرقية', 'Ruqya'], munajat: ['المناجاة', 'Munayat'], ahwal: ['أدعية حسب حالتي', 'Súplicas según mi situación'], asma: ['الأسماء الحسنى', 'Nombres de Allah'] };
   const pre = isEs ? 'Ver en' : 'انظر في';
   return `<div class="zad-links" dir="${isEs ? 'ltr' : 'rtl'}">` + ls.map(l => {
     const sn = (names[l.section] || ['', ''])[isEs ? 1 : 0];
@@ -1164,7 +1164,7 @@ function goHome(skipPushState = false) {
 
 // Carga de secciones bajo demanda: cada archivo de datos se carga con un <script> dinámico
 // (no con fetch(), que falla en file:///android_asset) la primera vez que se necesita.
-const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', rosario: 'rosario.js' };
+const SECTION_FILES = { azkar: 'azkar.js', adya: 'adya.js', munajat: 'munajat.js', ruqyah: 'ruqya.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', ahwal: 'ahwal.js', rosario: 'rosario.js' };
 const sectionLoadPromises = {};
 
 function isSectionLoaded(sec) {
@@ -1291,6 +1291,7 @@ function openFolder(folderId) {
 function showSection(sec, skipPushState = false, folderId = null) {
   if (!sec) sec = 'azkar';
   if (sec === 'ramadan' && !isRamadanVisible()) sec = 'azkar';
+  if (sec === 'ahwal' && !isAdminMode()) sec = 'azkar';
   if (SECTION_FILES[sec] && !isSectionLoaded(sec)) {
     loadSection(sec).then(function () { if (isSectionLoaded(sec)) showSection(sec, skipPushState, folderId); });
     return;
@@ -1730,7 +1731,7 @@ function resetAllInGroup() {
 
 const EDITOR_REPO = 'Mundial-45/ZadALQulub';
 const EDITOR_BRANCH = 'main';
-const EDITOR_FILES = { azkar: 'azkar.js', adya: 'adya.js', ruqyah: 'ruqya.js', munajat: 'munajat.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', rosario: 'rosario.js' };
+const EDITOR_FILES = { azkar: 'azkar.js', adya: 'adya.js', ruqyah: 'ruqya.js', munajat: 'munajat.js', asma: 'asma.js', glosario: 'glosario.js', qalb: 'qalb.js', ramadan: 'ramadan.js', ahwal: 'ahwal.js', rosario: 'rosario.js' };
 let itemEditorState = null;
 let pendingItemEdits = loadPendingItemEdits();
 const PENDING_EDITS_KEY = 'zadAlQulubPendingEdits_v1';
@@ -2345,7 +2346,7 @@ function renderGroupItems() {
         <button type="button" onclick="toggleFavorite('${escapeJsStr(itemId)}')" class="p-2.5 rounded-xl ${isFav ? 'bg-rose-100 dark:bg-rose-950 text-rose-600' : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} hover:bg-rose-100 dark:hover:bg-rose-900 transition cursor-pointer" title="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}" aria-label="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}">
           ${isFav ? '★' : '☆'}
         </button>
-        ${!item.__sec && isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan', 'rosario'].includes(currentSection) ? `
+        ${!item.__sec && isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan', 'ahwal', 'rosario'].includes(currentSection) ? `
           <button type="button" onclick="openItemEditor(${index})" class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-950 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-800 dark:text-amber-200 transition cursor-pointer" title="${isEs ? 'Editar elemento' : 'تعديل الذكر'}">
             ✏️ ${isEs ? 'Editar' : 'تعديل'}
           </button>

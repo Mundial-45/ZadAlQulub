@@ -335,13 +335,33 @@
     sp[0].textContent = es ? 'Súplicas según la situación' : 'أَدْعِيَةٌ حَسَبَ الْحَالَةِ';
     sp[1].textContent = es ? 'Elige cómo te sientes' : 'اختر حالتك';
   }
+  // Sección «أدعية حسب حالتي» (solo modo admin mientras se construye): tarjeta propia en la pantalla de inicio.
+  function ensureAhwalCard() {
+    var base = document.querySelector('#homeView button[onclick="showFavorites()"]');
+    var card = document.getElementById('ahHomeCard');
+    var on = typeof isAdminMode === 'function' && isAdminMode();
+    if (!on) { if (card) card.remove(); return; }
+    if (!base || !base.parentNode) return;
+    if (!card) {
+      card = mk('button', base.className.replace(/bg-gradient-to-br|from-rose-600|to-rose-800|hover:from-rose-700/g, '').trim());
+      card.id = 'ahHomeCard'; card.type = 'button';
+      card.style.cssText = 'background: linear-gradient(135deg, #0f766e, #064e3b) !important;';
+      card.onclick = function () { showSection('ahwal'); };
+      base.parentNode.insertBefore(card, document.getElementById('zxHomeCard') || base);
+    }
+    var es = isEs();
+    card.innerHTML = '<span class="home-icon-wrap"><img src="Iconos/Situaciones.webp" alt="أدعية حسب حالتي" class="home-category-icon" loading="lazy" decoding="async"></span>' +
+      '<span class="block"><span class="block text-lg sm:text-xl font-bold" id="btnAhTitle"></span><span class="block text-teal-100 text-[10px] sm:text-xs mt-0.5 line-clamp-1" id="btnAhSub"></span></span>';
+    card.querySelector('#btnAhTitle').textContent = es ? 'Súplicas según mi situación' : 'أَدْعِيَةٌ حَسَبَ حَالَتِي';
+    card.querySelector('#btnAhSub').textContent = es ? 'Elige lo que ocupa tu corazón y acerca tu súplica a ti' : 'اخْتَرْ مَا يَشْغَلُ قَلْبَكَ، وَاجْعَلْ دُعَاءَكَ قَرِيبًا مِنْكَ';
+  }
   var origLang = window.applyLanguageUI;
   window.applyLanguageUI = function () {
     var r = origLang.apply(this, arguments);
-    try { ensureHomeCard(); fitHome(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
+    try { ensureHomeCard(); ensureAhwalCard(); fitHome(); updateStar(); renderFavGroups(); if (view && !view.classList.contains('hidden')) { var st = window.history.state || {}; renderSituation(st.sit ? SITUATIONS.filter(function (s) { return s.id === st.sit; })[0] : null); } } catch (e) {}
     return r;
   };
-  window.addEventListener('zad-admin', function () { try { ensureHomeCard(); fitHome(); setTimeout(fitHome, 60); } catch (e) {} });
-  function init() { ensureHomeCard(); fitHome(); setTimeout(fitHome, 300); }
+  window.addEventListener('zad-admin', function () { try { ensureHomeCard(); ensureAhwalCard(); fitHome(); setTimeout(fitHome, 60); } catch (e) {} });
+  function init() { ensureHomeCard(); ensureAhwalCard(); fitHome(); setTimeout(fitHome, 300); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

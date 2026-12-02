@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v273';
+const CACHE_VERSION = 'zad-v274';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -14,6 +14,7 @@ const CORE_FILES = [
   'qalb.js',
   'rosario.js',
   'ramadan.js',
+  'ahwal.js',
   'Iconos/Ramadan.webp',
   'daily-routine.js',
   'daily-routine-storage.js',
