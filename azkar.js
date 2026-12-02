@@ -1357,13 +1357,13 @@ const azkarData = [
                     "itemNumber": 103,
                     "subtitleAr": "دُعَاءُ السُّجُودِ",
                     "subtitleEs": "Súplica durante la prosternación (Suyūd)",
-                    "text": "اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ.",
-                    "latin": "Allāhumma laka sajadtu wa bika āmantu, wa laka aslamtu, sajada wajhiya lilladhī khalaqahu, wa ṣawwarahu, wa shaqqa samʿahu wa baṣarahu, tabāraka Allāhu aḥsanu al-khāliqīn.",
-                    "explanationEs": "¡Oh Allah! Ante Ti me he prosternado, en Ti he creído y a Ti me he sometido. Se ha prosternado mi rostro ante Aquel que lo creó, le dio forma y abrió su oído y su vista. Bendito sea Allah, el mejor de los creadores.",
+                    "text": "اللَّهُمَّ لَكَ سَجَدْتُ، وَبِكَ آمَنْتُ، وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ.",
+                    "latin": "Allāhumma laka sajadtu, wa bika āmantu, wa laka aslamtu. Sajada wajhiya lilladhī khalaqahu wa ṣawwarahu, wa shaqqa samʿahu wa baṣarahu. Tabāraka Allāhu aḥsanu al-khāliqīn.",
+                    "explanationEs": "¡Oh, Allah! Ante Ti me he postrado, en Ti he creído y a Ti me he sometido. Mi rostro se ha postrado ante Aquel que lo creó y le dio forma, y le concedió el oído y la vista. ¡Bendito sea Allah, el mejor de los creadores!",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20103.opus"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20129.opus"
                     ],
                     "noCounter": true
                   },
@@ -1497,9 +1497,9 @@ const azkarData = [
                     "itemNumber": 113,
                     "subtitleAr": "الدُّعَاءُ بَعْدَ التَّشَهُّدِ الأَخِيرِ قَبْلَ السَّلَامِ",
                     "subtitleEs": "Súplicas tras el último Tashahhud antes del saludo final",
-                    "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْماً كَثِيراً، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
-                    "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adhdhunūba illā ant, faghfir lī maghfiratan min ʿindika warḥamnī, innaka anta al-ghafūru ar-raḥīm.",
-                    "explanationEs": "¡Oh Allah! Ciertamente me he oprimido a mí mismo en gran manera y nadie perdona los pecados excepto Tú, concédeme pues un perdón de Tu parte y ten misericordia de mí, ciertamente Tú eres el Absolvedor, el Misericordioso.",
+                    "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
+                    "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
+                    "explanationEs": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
@@ -1929,7 +1929,7 @@ const azkarData = [
                     "itemNumber": 141,
                     "subtitleAr": "دُعَاءُ الكَرْبِ",
                     "subtitleEs": "Súplica ante la aflicción o angustia severa",
-                    "text": "اللَّهُ اللَّهُ رَبِّي لَا أُشْرِكُ بِهِ شَيْئاً.",
+                    "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
                     "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
                     "explanationEs": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
                     "count": 1,
@@ -2185,15 +2185,15 @@ const azkarData = [
                         "itemNumber": 156,
                         "subtitleAr": "دُعَاءُ قَضَاءِ الدَّيْنِ",
                         "subtitleEs": "Súplica para el pago de las deudas",
-                        "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-                        "latin": "Allāhumma ikfinī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-                        "explanationEs": "¡Oh Allah! Haz que lo lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
+                        "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+                        "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+                        "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
                         "count": 1,
                         "maxCount": 1,
                         "noCounter": true,
                         "audioUrls": [
-                          "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20156.opus"
-                        ]
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
+      ]
                   },
                   {
                         "itemNumber": 157,

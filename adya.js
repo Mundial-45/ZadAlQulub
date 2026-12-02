@@ -318,14 +318,14 @@ const adyaData = [
     },
     {
       "itemNumber": 33,
-      "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.",
-      "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīran, wa lā yaghfirudh-dhunūba illā ant, faghfir lī maghfiratan min ʿindika war-ḥamnī innaka antal-Ghafūrur-Raḥīm",
-      "explanationEs": "¡Oh, Allah! Ciertamente, he sido muy injusto conmigo mismo, y nadie puede perdonar los pecados excepto Tú. Así que concédeme un perdón que provenga de Ti y ten misericordia de mí. En verdad, Tú eres el Indulgente, el Misericordioso.",
+      "text": "اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيمُ.",
+      "latin": "Allāhumma innī ẓalamtu nafsī ẓulman kathīrā, wa lā yaghfiru adh-dhunūba illā Anta, fagh-fir lī maghfiratan min ʿindik, war-ḥamnī, innaka Antal-Ghafūrur-Raḥīm.",
+      "explanationEs": "Oh Allah, he sido muy injusto conmigo mismo, y nadie perdona los pecados sino Tú, así que perdóname con un perdón de Tu parte y ten misericordia de mí, pues Tú eres el Indulgente, el Misericordioso.",
       "note": "رواه البخاري ومسلم",
       "noteEs": "Bujari y Muslim",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
-      ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
+                    ]
     },
     {
       "itemNumber": 34,
@@ -340,14 +340,14 @@ const adyaData = [
     },
     {
       "itemNumber": 35,
-      "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ، وَجِلَّهُ، وَأَوَّلَهُ، وَآخِرَهُ، وَعَلَانِيَتَهُ، وَسِرَّهُ.",
-      "latin": "Allāhummagh-fir lī dhanbī kullahu: diqqahū wa jillahū, wa awwalahū wa ākhirahū, wa ʿalāniyatahū wa sirrah.",
-      "explanationEs": "¡Oh, Allah! Perdona todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los cometidos públicamente y los cometidos en secreto.",
+      "text": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ: دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَّتَهُ وَسِرَّهُ.",
+      "latin": "Allāhumma ighfir lī dhanbī kullah: diqqahu wa jillahu, wa awwalahu wa ākhirahu, wa ʿalāniyatahu wa sirrah.",
+      "explanationEs": "¡Oh Allah! Perdóname todos mis pecados: los pequeños y los grandes, los primeros y los últimos, los públicos y los secretos.",
       "note": "رواه مسلم",
       "noteEs": "Muslim",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2035.opus"
-      ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20105.opus"
+                    ]
     },
     {
       "itemNumber": 36,
@@ -1329,13 +1329,13 @@ const adyaData = [
     },
     {
       "itemNumber": 110,
-      "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-      "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-      "explanationEs": "Oh Allah, haz que me baste con lo lícito frente a lo prohibido, y enriquéceme con Tu gracia para no necesitar de nadie más.",
+      "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+      "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+      "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
       "note": "سنن الترمذي",
       "noteEs": "Sunan at-Tirmidhi",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20110.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
     },
     {
@@ -1785,8 +1785,8 @@ const adyaData = [
       "note": "صحيح البخاري ومسلم (دعاء أبي بكر الصديق)",
       "noteEs": "Sahih al-Bujari y Sahih Muslim (súplica de Abu Bakr as-Siddiq)",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2033.opus"
-      ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%20113.opus"
+                    ]
     },
     {
       "itemNumber": 151,
@@ -2962,14 +2962,14 @@ const adyaData = [
     },
     {
       "itemNumber": 256,
-      "text": "اللَّهُ؛ اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
-      "latin": "Allāhu, Allāhu Rabbī, lā ushriku bihī shayʾā.",
-      "explanationEs": "Allah, Allah es mi Señor; no Le asocio nada en absoluto.",
+      "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
+      "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
+      "explanationEs": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
       "note": "دعاء لتفريج الضيق",
       "noteEs": "Súplica para aliviar la angustia",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
-      ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
+                    ]
     },
     {
       "itemNumber": 257,
@@ -2995,13 +2995,13 @@ const adyaData = [
     },
     {
       "itemNumber": 259,
-      "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
-      "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk.",
-      "explanationEs": "¡Oh Allah! Haz que lo que es lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor para que no tenga necesidad de nadie más que de Ti.",
+      "text": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.",
+      "latin": "Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk.",
+      "explanationEs": "¡Oh Allah! Haz que Tu sustento lícito me sea suficiente frente a lo ilícito, y enriquéceme con Tu favor prescindiendo de cualquier otro fuera de Ti.",
       "note": "سنن الترمذي",
       "noteEs": "Sunan at-Tirmidhi",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20259.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%2056.opus"
       ]
     },
     {
@@ -3189,14 +3189,14 @@ const adyaData = [
     },
     {
       "itemNumber": 276,
-      "text": "اللَّهُ اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
-      "latin": "Allāhu Allāhu Rabbī, lā ushriku bihī shayʾan.",
-      "explanationEs": "Allah, Allah es mi Señor; no Le asocio nada.",
+      "text": "اللَّهُ، اللَّهُ رَبِّي، لَا أُشْرِكُ بِهِ شَيْئًا.",
+      "latin": "Allāhu Allāhu rabbī lā ushriku bihi shayʾā.",
+      "explanationEs": "Allah, Allah es mi Señor, no le asocio absolutamente nada.",
       "note": "أحمد وأبو داود وابن ماجه",
       "noteEs": "Ahmad, Abu Dawud e Ibn Maya",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
-      ]
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20256.opus"
+                    ]
     },
     {
       "itemNumber": 277,
