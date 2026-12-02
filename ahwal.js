@@ -1202,119 +1202,6 @@ const ahwalData = [
   ]
  },
  {
-  "id": "ah_peace",
-  "titleAr": "أريد راحة البال والطمأنينة",
-  "titleEs": "Quiero paz interior y sosiego",
-  "descAr": "",
-  "descEs": "",
-  "duas": [],
-  "items": [
-   {
-    "itemNumber": 1,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ فَٱدۡخُلِي فِي عِبَٰدِي وَٱدۡخُلِي جَنَّتِي ٣٠﴾",
-    "explanationEs": "[Le será dicho al creyente:] “¡Oh, alma que estás en paz con tu Señor! Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo, y únete a Mis siervos piadosos entrando a Mi Paraíso”.",
-    "note": "الفجر ٢٧-٣٠",
-    "noteEs": "Corán 89:27-30",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 2,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا ٤﴾",
-    "explanationEs": "Él es Quien hizo descender el sosiego en los corazones de los creyentes para aumentarles fe a la fe que ya tenían. A Dios pertenecen los ejércitos de los cielos y de la Tierra; y Dios lo sabe todo, es Sabio.",
-    "note": "الفتح ٤",
-    "noteEs": "Corán 48:4",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 3,
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "text": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا",
-    "explanationEs": "«Me conformo con Dios como Señor, con el Islam como religión y con Muhámmad como Mensajero».",
-    "note": "أبو داود ١٥٢٩ · صحيح",
-    "noteEs": "Abu Dawud 1529 · auténtico",
-    "latin": "Raḍītu billāhi rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin rasūlā.",
-    "noteBefore": "مَنْ قَالَهَا وَجَبَتْ لَهُ الْجَنَّةُ، وَكَانَ يَقُولُهَا صَبَاحًا وَمَسَاءً:",
-    "noteBeforeEs": "Quien la diga obtiene el Paraíso; se dice por la mañana y por la tarde:",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 4,
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "text": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
-    "explanationEs": "«¡Oh Dios! Tú eres la Paz y de Ti proviene la paz. Bendito seas, oh Dueño de la Majestad y la Generosidad».",
-    "note": "مسلم ٥٩١",
-    "noteEs": "Muslim 591",
-    "latin": "Allāhumma anta s-salām, wa minka s-salām, tabārakta yā dhā l-jalāli wal-ikrām.",
-    "noteBefore": "بَعْدَ السَّلَامِ مِنَ الصَّلَاةِ:",
-    "noteBeforeEs": "Tras terminar la oración:",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 5,
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "text": "وَأَسْأَلُكَ الرِّضَا بَعْدَ الْقَضَاءِ، وَبَرْدَ الْعَيْشِ بَعْدَ الْمَوْتِ",
-    "explanationEs": "«Te pido la conformidad tras el decreto y la frescura de la vida tras la muerte».",
-    "note": "النسائي ١٣٠٥ · صحيح",
-    "noteEs": "Nasai 1305 · auténtico",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 6,
-    "text": "اللَّهُمَّ اجْعَلْ لِي فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ بَيْنِ يَدَيَّ نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا.",
-    "explanationEs": "«Oh Allah, pon en mi corazón luz, en mi lengua luz, en mi oído luz, en mi vista luz, por encima de mí luz, por debajo de mí luz, a mi derecha luz, a mi izquierda luz, delante de mí luz, detrás de mí luz, pon en mi alma luz, y aumenta mi luz».",
-    "latin": "Allāhummaj-ʿal fī qalbī nūran, wa fī lisānī nūran, wa fī samʿī nūran, wa fī baṣarī nūran, wa min fawqī nūran, wa min taḥtī nūran, wa ʿan yamīnī nūran, wa ʿan shimālī nūran, wa min bayni yadayya nūran, wa min khalfī nūran, waj-ʿal fī nafsī nūran, wa aʿẓim lī nūran.",
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "note": "البخاري ومسلم",
-    "noteEs": "Bujari y Muslim",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 7,
-    "text": "إِلَهِي، أَسْأَلُكَ قَلْبًا يَسْكُنُ إِلَى ذِكْرِكَ، وَلِسَانًا يَصْدُقُ فِي شُكْرِكَ، وَعَمَلًا تَقْبَلُهُ بِفَضْلِكَ. إِلَهِي، إِذَا تَزَاحَمَتْ فِي صَدْرِي الْهُمُومُ فَافْتَحْ لِي بَابَ الرَّجَاءِ، وَإِذَا أَثْقَلَتْنِي الذُّنُوبُ فَذَكِّرْنِي بِسَعَةِ عَفْوِكَ. لَا تَجْعَلْنِي أَنْظُرُ إِلَى قِلَّةِ عَمَلِي فَأَيْأَسَ، وَلَا إِلَى سَعَةِ رَحْمَتِكَ فَأَغْتَرَّ، بَلِ اجْمَعْ لِي بَيْنَ خَوْفٍ يُصْلِحُنِي وَرَجَاءٍ يُقَرِّبُنِي مِنْكَ. يَا رَبِّ، بَارِكْ لِي فِي وَقْتِي، وَأَصْلِحْ لِي نِيَّتِي، وَأَعِنِّي عَلَى أَدَاءِ الْحُقُوقِ وَتَرْكِ مَا لَا يُرْضِيكَ. إِنْ مَرِضْتُ فَكُنْ لِي شَافِيًا، وَإِنْ حَزِنْتُ فَكُنْ لِي مُؤْنِسًا، وَإِنْ تَحَيَّرْتُ فَاهْدِنِي إِلَى أَرْشَدِ أَمْرِي. وَاجْعَلْنِي رَحِيمًا بِعِبَادِكَ، صَادِقًا فِي وَعْدِي، مُتَوَاضِعًا عِنْدَ الْخَيْرِ، صَابِرًا عِنْدَ الْبَلَاءِ. اللَّهُمَّ لَا تَحْرِمْنِي لَذَّةَ مُنَاجَاتِكَ، وَلَا تَقْطَعْ عَنِّي أُنْسَ قُرْبِكَ، وَاخْتِمْ لِي بِرِضَاكَ وَحُسْنِ لِقَائِكَ.",
-    "explanationEs": "¡Oh Dios mío! Te pido un corazón que encuentre sosiego en Tu recuerdo, una lengua sincera en Tu agradecimiento y obras que aceptes por Tu generosidad. Cuando las preocupaciones se agolpen en mi pecho, ábreme la puerta de la esperanza; y cuando los pecados me pesen, recuérdame la inmensidad de Tu perdón. No permitas que la escasez de mis obras me lleve a la desesperación ni que la amplitud de Tu misericordia me haga presumir. Reúne en mí un temor que me corrija y una esperanza que me acerque a Ti. Bendice mi tiempo, rectifica mi intención y ayúdame a cumplir los derechos y abandonar lo que no Te complace. Si enfermo, sé mi sanador; si me entristezco, sé mi compañía; y si me confundo, guíame hacia lo más recto. Hazme misericordioso con Tus siervos, fiel a mi palabra, humilde en el bien y paciente ante las pruebas. No me prives del deleite de invocarte ni de la cercanía que da consuelo. Concluye mi vida con Tu complacencia y un buen encuentro Contigo.",
-    "latin": "Ilāhī, asʾaluka qalban yaskunu ilā dhikrik, wa lisānan yaṣduqu fī shukrik, wa ʿamalan taqbaluhu bi-faḍlik. Ilāhī, idhā tazāḥamat fī ṣadrī al-humūmu faftaḥ lī bāba al-rajāʾ, wa idhā athqalatnī al-dhunūbu fa-dhakkirnī bi-saʿati ʿafwik. Lā tajʿalnī anẓuru ilā qillati ʿamalī fa-ayʾas, wa lā ilā saʿati raḥmatika fa-aghtar, bal ijmaʿ lī bayna khawfin yuṣliḥunī wa rajāʾin yuqarribunī mink. Yā Rabbi, bārik lī fī waqtī, wa aṣliḥ lī niyyatī, wa aʿinnī ʿalā adāʾi al-ḥuqūqi wa tarki mā lā yurḍīk. In mariḍtu fa-kun lī shāfiyā, wa in ḥazintu fa-kun lī muʾnisā, wa in taḥayyartu fahdinī ilā arshadi amrī. Wajʿalnī raḥīman bi-ʿibādik, ṣādiqan fī waʿdī, mutawāḍiʿan ʿinda al-khayr, ṣābiran ʿinda al-balāʾ. Allāhumma lā taḥrimnī ladhdhata munājātik, wa lā taqṭaʿ ʿannī unsa qurbik, wa-khtim lī bi-riḍāka wa ḥusni liqāʾik.",
-    "subtitleAr": "دُعَاءٌ عَامٌّ",
-    "subtitleEs": "Súplica general",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 8,
-    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ سَلَامًا لَا كَدَرَ بَعْدَهُ، وَرِضًى لَا سَخَطَ بَعْدَهُ، وَفَرَحًا لَا حُزْنَ بَعْدَهُ. اللَّهُمَّ امْلَأْ قَلْبِي بِكُلِّ مَا فِيهِ الْخَيْرُ لِي. اللَّهُمَّ اجْعَلْ طَرِيقِي مُيَسَّرًا، وَأَيَّامِي الْقَادِمَةَ أَفْضَلَ مِنْ سَابِقَاتِهَا.",
-    "explanationEs": "¡Oh Allah! Te pido una paz sin turbación después de ella, una satisfacción sin descontento después de ella y una alegría sin tristeza después de ella.\n\n¡Oh Allah! Llena mi corazón de todo aquello que sea bueno para mí.\n\n¡Oh Allah! Haz que mi camino sea fácil y que mis próximos días sean mejores que los anteriores.",
-    "latin": "Allāhumma innī asʾaluka salāman lā kadar baʿdahu, wa-riḍan lā sakhaṭa baʿdahu, wa-faraḥan lā ḥuzna baʿdahu. Allāhumma-imlaʾ qalbī bi-kulli mā fīhi al-khayru lī. Allāhumma-jʿal ṭarīqī muyassaran, wa-ayyāmī al-qādimata afḍala min sābiqātihā.",
-    "subtitleAr": "دُعَاءٌ عَامٌّ",
-    "subtitleEs": "Súplica general",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 9,
-    "text": "اللَّهُمَّ أَنْتَ رَبِّي، لَا يَخْفَى عَلَيْكَ مَا فِي قَلْبِي، فَاللَّهُمَّ ارْزُقْنِي طُمَأْنِينَةً مِنْكَ، وَغِنًى بِكَ. يَا رَبِّ، أَعُوذُ بِكَ مِنْ ضِيقِ الصَّدْرِ، وَمِنْ شُعُورٍ لَا أَسْتَطِيعُ الشَّكْوَى مِنْهُ، وَلَا يَفْهَمُهُ أَحَدٌ إِلَّا أَنْتَ. اللَّهُمَّ أَرِحْ قَلْبِي بِمَا أَنْتَ بِهِ أَعْلَمُ، وَلَا تَجْعَلْنِي أَشْكُو لِمَنْ لَا يَخْشَى عَلَيَّ مِنْ حُزْنِي. اللَّهُمَّ إِنِّي أُفَوِّضُ دُنْيَايَ كُلَّهَا إِلَيْكَ.",
-    "explanationEs": "¡Oh Allah! Tú eres mi Señor; nada de lo que hay en mi corazón está oculto para Ti. ¡Oh Allah! Concédeme tranquilidad procedente de Ti y haz que encuentre en Ti toda suficiencia.\n\nSeñor mío, me refugio en Ti del estrechamiento del pecho y de ese sentimiento del que no consigo hablar y que nadie comprende, excepto Tú.\n\n¡Oh Allah! Da descanso a mi corazón de una manera que solo Tú conoces. No permitas que tenga que expresar mi tristeza ante quien no se preocupa por mí ni siente temor por mi dolor.\n\n¡Oh Allah! Te confío todos los asuntos de mi vida terrenal.",
-    "latin": "Allāhumma anta rabbī, lā yakhfā ʿalayka mā fī qalbī, fa-Allāhumma-rzuqnī ṭumaʾnīnatan minka, wa-ghinan bika. Yā Rabbi, aʿūdhu bika min ḍīqi aṣ-ṣadri, wa-min shuʿūrin lā astaṭīʿu ash-shakwā minhu, wa-lā yafhamuhu aḥadun illā anta. Allāhumma ariḥ qalbī bimā anta bihi aʿlam, wa-lā tajʿalnī ashkū liman lā yakhshā ʿalayya min ḥuznī. Allāhumma innī ufawwiḍu dunyāya kullahā ilayka.",
-    "subtitleAr": "دُعَاءٌ عَامٌّ",
-    "subtitleEs": "Súplica general",
-    "noCounter": true
-   },
-   {
-    "itemNumber": 10,
-    "text": "اللَّهُمَّ أَبْدِلْ قَلَقِي سَكِينَةً، وَحَيْرَتِي هِدَايَةً، وَضَعْفِي قُوَّةً فِي طَاعَتِكَ، وَشَتَاتِي اجْتِمَاعًا عَلَى الْخَيْرِ. وَارْزُقْنِي مِنَ الصَّبْرِ مَا يُعِينُنِي عَلَى مَا لَا أَسْتَطِيعُ تَغْيِيرَهُ، وَمِنَ الْحِكْمَةِ مَا يُرْشِدُنِي إِلَى مَا يَنْبَغِي أَنْ أَفْعَلَهُ، وَمِنَ الشَّجَاعَةِ مَا يَحْمِلُنِي عَلَى اتِّخَاذِ الْقَرَارِ الصَّالِحِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ تَشَتُّتِ الْقَلْبِ، وَمِنْ ضِيقِ الصَّدْرِ، وَمِنْ وَسَاوِسِ النَّفْسِ. رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي. وَاجْعَلْ سَكِينَتَكَ فِي قَلْبِي، وَنُورَ الْهُدَى فِي بَصِيرَتِي، وَتَوْفِيقَكَ رَفِيقِي فِي كُلِّ أَمْرٍ. وَأَلْهِمْنِي رُشْدِي فِي كُلِّ قَرَارٍ أَتَّخِذُهُ، وَبَارِكْ لِي فِيهِ. وَاجْعَلْ عَاقِبَةَ أَمْرِي رَشَدًا، وَأَلْهِمْنِي ذِكْرَكَ فِي كُلِّ حِينٍ، يَا أَرْحَمَ الرَّاحِمِينَ.",
-    "explanationEs": "¡Oh Allah! Cambia mi ansiedad por serenidad, mi perplejidad por guía, mi debilidad por fortaleza en Tu obediencia, y mi dispersión por unión en el bien. Concédeme la paciencia que me ayude sobre lo que no puedo cambiar, la sabiduría que me guíe a lo que debo hacer y el valor que me lleve a tomar la decisión correcta. Oh Allah, me refugio en Ti de la dispersión del corazón, de la estrechez del pecho y de los susurros del alma. «¡Señor! Ensancha mi pecho, facilítame mi asunto y desata el nudo de mi lengua para que entiendan mis palabras». Pon Tu sosiego en mi corazón, la luz de la guía en mi entendimiento y haz que Tu ayuda me acompañe en todo asunto. Inspírame la rectitud en cada decisión que tome y bendícela para mí. Haz que el desenlace de mi asunto sea la rectitud e inspírame Tu recuerdo en todo momento, oh el más Misericordioso de los misericordiosos.",
-    "latin": "Allāhumma abdil qalaqī sakīnah, wa ḥayratī hidāyah, wa ḍaʿfī quwwatan fī ṭāʿatik, wa shatātī ijtimāʿan ʿalāl-khayr. Warzuqnī minaṣ-ṣabri mā yuʿīnunī ʿalā mā lā astaṭīʿu taghyīrah, wa minal-ḥikmati mā yurshidunī ilā mā yanbaghī an afʿalah, wa minaṣ-ṣajāʿati mā yaḥmilunī ʿalāt-tikhādhil-qarāriṣ-ṣāliḥ. Allāhumma innī aʿūdhu bika min tashattuti al-qalb, wa min ḍīqi aṣ-ṣadr, wa min wasāwisi an-nafs. Rabbi ishraḥ lī ṣadrī, wa yassir lī amrī, waḥlul ʿuqdatan min lisānī, yafqahū qawlī. Wajʿal sakīnataka fī qalbī, wa nūra al-hudā fī baṣīratī, wa tawfīqaka rafīqī fī kulli amr. Wa alhimnī rushdī fī kulli qarārin attakhidhuh, wa bārik lī fīh. Wajʿal ʿāqibata amrī rashadā, wa alhimnī dhikraka fī kulli ḥīn, yā Arḥama ar-rāḥimīn.",
-    "subtitleAr": "دُعَاءٌ عَامٌّ",
-    "subtitleEs": "Súplica general",
-    "noCounter": true
-   }
-  ]
- },
- {
   "id": "ah_seek_rizq",
   "titleAr": "أطلب الرزق وأخرج من الفقر",
   "titleEs": "Busco sustento y salir de la pobreza",
@@ -2242,7 +2129,7 @@ const ahwalData = [
   const groups = ahwalData;
   const sectionModule = {
     id: 'ahwal',
-    folders: [{"id":"ahcat_health","titleAr":"الصحة والشفاء","titleEs":"Salud","children":["ah_sick","ah_insomnia","ah_waswas","ah_fear_illness","ah_evil_eye"]},{"id":"ahcat_emotional","titleAr":"الحالة النفسية","titleEs":"Estado emocional","children":["ah_sad","ah_worried","ah_anxious_afraid","ah_lonely","ah_frustrated","ah_patience","ah_peace"]},{"id":"ahcat_rizq","titleAr":"الرزق والمال والعمل","titleEs":"Sustento y trabajo","children":["ah_seek_rizq","ah_job","ah_lose_job","ah_business","ah_barakah_money","ah_debt"]},{"id":"ahcat_home","titleAr":"السكن والاستقرار","titleEs":"Vivienda y estabilidad","children":["ah_house","ah_new_country","ah_blessed_home"]},{"id":"ahcat_family","titleAr":"الأسرة والأبناء","titleEs":"Familia","children":["ah_righteous_offspring","ah_guide_children","ah_marriage","ah_family_problems"]},{"id":"ahcat_faith","titleAr":"الدين والإيمان","titleEs":"Fe y espiritualidad","children":["ah_tawba","ah_prayer_steadfast","ah_guidance","ah_strong_iman","ah_good_ending","ah_memorize_quran","ah_gratitude"]},{"id":"ahcat_trials","titleAr":"المشاكل والابتلاءات","titleEs":"Problemas y dificultades","children":["ah_oppressed","ah_hard_trial","ah_no_solution","ah_need_fulfilled","ah_awaiting_news","ah_relief","ah_protect_people"]},{"id":"ahcat_study","titleAr":"الدراسة والمستقبل","titleEs":"Estudios y futuro","children":["ah_exam","ah_success","ah_right_decision","ah_project","ah_travel","ah_ease_affairs"]},{"id":"ahcat_other","titleAr":"الزواج وحالات أخرى","titleEs":"Matrimonio y otras situaciones","children":["ah_marry","ah_miss_deceased"]}],
+    folders: [{"id":"ahcat_health","titleAr":"الصحة والشفاء","titleEs":"Salud","children":["ah_sick","ah_insomnia","ah_waswas","ah_fear_illness","ah_evil_eye"]},{"id":"ahcat_emotional","titleAr":"الحالة النفسية","titleEs":"Estado emocional","children":["ah_sad","ah_worried","ah_anxious_afraid","ah_lonely","ah_frustrated","ah_patience"]},{"id":"ahcat_rizq","titleAr":"الرزق والمال والعمل","titleEs":"Sustento y trabajo","children":["ah_seek_rizq","ah_job","ah_lose_job","ah_business","ah_barakah_money","ah_debt"]},{"id":"ahcat_home","titleAr":"السكن والاستقرار","titleEs":"Vivienda y estabilidad","children":["ah_house","ah_new_country","ah_blessed_home"]},{"id":"ahcat_family","titleAr":"الأسرة والأبناء","titleEs":"Familia","children":["ah_righteous_offspring","ah_guide_children","ah_marriage","ah_family_problems"]},{"id":"ahcat_faith","titleAr":"الدين والإيمان","titleEs":"Fe y espiritualidad","children":["ah_tawba","ah_prayer_steadfast","ah_guidance","ah_strong_iman","ah_good_ending","ah_memorize_quran","ah_gratitude"]},{"id":"ahcat_trials","titleAr":"المشاكل والابتلاءات","titleEs":"Problemas y dificultades","children":["ah_oppressed","ah_hard_trial","ah_no_solution","ah_need_fulfilled","ah_awaiting_news","ah_relief","ah_protect_people"]},{"id":"ahcat_study","titleAr":"الدراسة والمستقبل","titleEs":"Estudios y futuro","children":["ah_exam","ah_success","ah_right_decision","ah_project","ah_travel","ah_ease_affairs"]},{"id":"ahcat_other","titleAr":"الزواج وحالات أخرى","titleEs":"Matrimonio y otras situaciones","children":["ah_marry","ah_miss_deceased"]}],
     getGroups: function () { return groups; },
     findGroup: function (groupId) { return groups.find(function (g) { return g.id === groupId; }) || null; },
     getTitle: function () { return (typeof currentLang !== 'undefined' && currentLang === 'es') ? 'Súplicas según mi situación' : 'أَدْعِيَةٌ حَسَبَ حَالَتِي'; },
