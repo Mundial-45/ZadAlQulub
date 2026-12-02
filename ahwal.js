@@ -1869,7 +1869,110 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ ٨٠﴾",
+    "explanationEs": "Dios hizo que sus viviendas sean para ustedes un lugar de sosiego. Puso a su disposición el cuero de los rebaños para que hagan con él sus tiendas, las cuales son fáciles de transportar los días que viajan o acampan. También de su lana, pelo y crin hacen utensilios y alfombras con las que hacen confortable esta vida.",
+    "note": "النحل ٨٠",
+    "noteEs": "Corán 16:80",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَقُل رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ ٢٩﴾",
+    "explanationEs": "Y di: “¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino”.",
+    "note": "المؤمنون ٢٩",
+    "noteEs": "Corán 23:29",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنَ النَّارِ وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا.",
+    "explanationEs": "¡Oh Allah! Te pido todo el bien, el presente y el futuro, lo que conozco y lo que ignoro. Me refugio en Ti de todo el mal, el presente y el futuro, lo que conozco y lo que ignoro. Te pido lo mejor de lo que Te pidió Tu siervo y Profeta, y me refugio en Ti del mal del que se refugió Tu siervo y Profeta. Te pido el Paraíso y lo que acerque a él de palabras o acciones, y me refugio en Ti del Fuego y lo que acerque a él. Y Te pido que hagas que cada decreto que hayas decretado para mí sea un bien.",
+    "latin": "Allāhumma innī asʾaluka minal-khayri kullih ʿājilihī wa ājilih, mā ʿalimtu minhu wa mā lam aʿlam, wa aʿūdhu bika minash-sharri kullih ʿājilihī wa ājilih, mā ʿalimtu minhu wa mā lam aʿlam. Allāhumma innī asʾaluka min khayri mā saʾalaka ʿabduka wa nabiyyuk, wa aʿūdhu bika min sharri mā ʿādha bihī ʿabduka wa nabiyyuk. Allāhumma innī asʾalukal-jannata wa mā qarraba ilayhā min qawlin aw ʿamal, wa aʿūdhu bika minan-nāri wa mā qarraba ilayhā min qawlin aw ʿamal, wa asʾaluka an tajʿala kulla qaḍāʾin qaḍaytahū lī khayrā.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "ابن ماجه ٣٨٤٦ · صحيح",
+    "noteEs": "Ibn Mayah 3846 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "text": "اللَّهُمَّ اهْدِنِي وَسَدِّدْنِي",
+    "explanationEs": "¡Oh Allah! Guíame y dame acierto.",
+    "latin": "Allāhumma-hdinī wa saddidnī.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "مسلم",
+    "noteEs": "Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "text": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.",
+    "explanationEs": "En el nombre de Allah, me encomiendo a Allah; no hay fuerza ni poder sino en Allah.",
+    "latin": "Bismillāhi, tawakkaltu ʿalā Allāh, wa lā ḥawla wa lā quwwata illā billāh.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "أبو داود ٥٠٩٥ · صحيح",
+    "noteEs": "Abu Dawud 5095 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ، أَوْ أُضَلَّ، أَوْ أَزِلَّ، أَوْ أُزَلَّ، أَوْ أَظْلِمَ، أَوْ أُظْلَمَ، أَوْ أَجْهَلَ، أَوْ يُجْهَلَ عَلَيَّ.",
+    "explanationEs": "¡Oh Allah! Me refugio en Ti para no extraviarme ni ser extraviado, no resbalar (cometer falta) ni ser hecho resbalar, no oprimir ni ser oprimido, y no actuar con ignorancia ni ser tratado con ignorancia.",
+    "latin": "Allāhumma innī aʿūdhu bika an aḍilla, aw uḍalla, aw azilla, aw uzalla, aw aẓlima, aw uẓlama, aw ajhala, aw yujhala ʿalayy.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "أبو داود ٥٠٩٤ · صحيح",
+    "noteEs": "Abu Dawud 5094 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "﴿رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا ١٠﴾",
+    "explanationEs": "«¡Señor nuestro! Concédenos una misericordia de Tu parte y facilita nuestro asunto con rectitud». — Isa García",
+    "latin": "Rabbanā ātinā min ladunka raḥmatan wa hayyiʾ lanā min amrinā rashadā.",
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "note": "سورة الكهف من الآية 10",
+    "noteEs": "Corán 18:10 (fragmento)",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "text": "اللَّهُمَّ أَلْهِمْنَا فِي أَمْرِنَا الصَّوَابَ، وَيَسِّرْ لَنَا فِي كُلِّ مَسْأَلَةٍ جَوَابًا، وَنَجِّنَا مِنْ كُلِّ أَلْوَانِ العَذَابِ، وَبَيِّضْ وُجُوهَنَا يَوْمَ يَشْتَدُّ الحِسَابُ، وَزَيِّنْ مَجْلِسَنَا بِخَيْرِ الأَصْحَابِ، وَاجْعَلْ دُعَاءَنَا دُعَاءً مُسْتَجَابًا.",
+    "explanationEs": "¡Oh Allah! Inspíranos lo correcto en nuestros asuntos, facilítanos encontrar una respuesta en cada cuestión, sálvanos de todas las formas de castigo, ilumina nuestros rostros el día en que el Juicio sea difícil, adorna nuestras reuniones con los mejores compañeros y haz que nuestras súplicas sean respondidas.",
+    "latin": "Allāhumma alhimnā fī amrināṣ-ṣawāb, wa yassir lanā fī kulli masʾalatin jawābā, wa najjinā min kulli alwānil-ʿadhāb, wa bayyiḍ wujūhanā yawma yashtaddul-ḥisāb, wa zayyin majlisanā bi-khayril-aṣḥāb, waj-ʿal duʿāʾanā duʿāʾan mustajābā.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "text": "اللَّهُمَّ إِلَيْكَ أُفَوِّضُ أُمُورِي، وَعَلَيْكَ أَعْتَمِدُ فِي طَلَبِ الْخَيْرِ وَدَفْعِ الشَّرِّ. اللَّهُمَّ اخْتَرْ لِي مَا فِيهِ صَلَاحُ دِينِي وَدُنْيَايَ، وَاصْرِفْ عَنِّي مَا فِيهِ ضَرَرٌ لِي. إِنِّي لَا أَعْلَمُ عَوَاقِبَ الْأُمُورِ، وَأَنْتَ تَعْلَمُهَا. فَاهْدِنِي إِلَى الْقَرَارِ الصَّائِبِ، وَأَعِنِّي عَلَى الرِّضَا بِمَا تَقْدُرُهُ لِي، وَاجْعَلْ عَاقِبَةَ أَمْرِي خَيْرًا. اللَّهُمَّ مَا قَضَيْتَ لِي مِنْ أَمْرٍ فَاجْعَلْ عَاقِبَتَهُ رُشْدًا، وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا. اللَّهُمَّ خِرْ لِي وَاخْتَرْ لِي، وَلَا تَكِلْنِي إِلَى اخْتِيَارِي، فَقَدْ أَحْبَبْتُ أَشْيَاءَ كَانَ فِيهَا ضَرَرِي، وَكَرِهْتُ أَشْيَاءَ كَانَ فِيهَا خَيْرِي، وَأَنْتَ الْقَائِلُ: ﴿وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ﴾. فَارْزُقْنِي الرِّضَا بِاخْتِيَارِكَ، وَالطُّمَأْنِينَةَ إِلَى تَدْبِيرِكَ.",
+    "explanationEs": "¡Oh Allah! Te encomiendo mis asuntos y confío en Ti para buscar el bien y apartarme del mal. Elige para mí aquello que sea beneficioso para mi religión y mi vida, y aleja de mí lo que pueda perjudicarme. Yo desconozco las consecuencias de los asuntos, mientras que Tú las conoces. Guíame hacia las decisiones acertadas, ayúdame a aceptar lo que decretes para mí y haz que el desenlace de mis asuntos sea bueno. Oh Allah, haz que el desenlace de todo lo que decretes para mí sea la rectitud, y Te pido que todo decreto que dispongas para mí sea un bien. Oh Allah, elige Tú por mí y no me dejes a mi propia elección, pues he amado cosas en las que estaba mi daño y he detestado cosas en las que estaba mi bien; y Tú eres Quien dijo: «Puede que detestéis algo y sea un bien para vosotros». Concédeme, pues, la aceptación de lo que eliges y la serenidad ante cómo dispones los asuntos.",
+    "latin": "Allāhumma ilayka ufawwiḍu umūrī, wa-ʿalayka aʿtamidu fī ṭalabi al-khayri wa-dafʿi ash-sharr. Allāhumma ikhtar lī mā fīhi ṣalāḥu dīnī wa-dunyāya, waṣrif ʿannī mā fīhi ḍararun lī. Innī lā aʿlamu ʿawāqiba al-umūr, wa-Anta taʿlamuhā. Fahdinī ilā al-qarāri aṣ-ṣāʾib, wa-aʿinnī ʿalā ar-riḍā bimā taqduruhu lī, wajʿal ʿāqibata amrī khayran. Allāhumma mā qaḍayta lī min amrin fa-jʿal ʿāqibatahu rushdā, wa asʾaluka an tajʿala kulla qaḍāʾin qaḍaytahu lī khayrā. Allāhumma khir lī wakhtar lī, wa lā takilnī ilā ikhtiyārī, fa-qad aḥbabtu ashyāʾa kāna fīhā ḍararī, wa karihtu ashyāʾa kāna fīhā khayrī, wa Anta al-qāʾil: wa ʿasā an takrahū shayʾan wa huwa khayrun lakum. Fa-rzuqnī ar-riḍā bi-khtiyārik, waṭ-ṭumaʾnīnata ilā tadbīrik.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "text": "اللَّهُمَّ إِنِّي أَحْتَاجُ إِلَى هِدَايَتِكَ فِي كُلِّ وَقْتٍ، فَلَا تَحْرِمْنِي نُورَ الْعِلْمِ وَصَوَابَ الْعَمَلِ. اللَّهُمَّ عَلِّمْنِي مَا يَنْفَعُنِي، وَانْفَعْنِي بِمَا عَلَّمْتَنِي، وَزِدْنِي عِلْمًا نَافِعًا. لَا تَجْعَلْنِي أَغْتَرُّ بِمَعْرِفَتِي، وَذَكِّرْنِي بِحُدُودِ عِلْمِي وَضَعْفِ فَهْمِي. وَارْزُقْنِي التَّوَاضُعَ لِلْحَقِّ، وَالْعَمَلَ بِمَا أَعْلَمُ، وَالْإِخْلَاصَ فِي طَلَبِ رِضَاكَ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا. اللَّهُمَّ فَقِّهْنِي فِي الدِّينِ، وَاجْعَلْ عِلْمِي حُجَّةً لِي لَا عَلَيَّ، وَاجْعَلْهُ سَبَبًا لِخَشْيَتِكَ وَالْقُرْبِ مِنْكَ، فَإِنَّمَا يَخْشَاكَ مِنْ عِبَادِكَ الْعُلَمَاءُ. وَاجْعَلْنِي مِمَّنْ يَسْتَمِعُونَ الْقَوْلَ فَيَتَّبِعُونَ أَحْسَنَهُ، وَعَلِّمْنِي مَا جَهِلْتُ، وَذَكِّرْنِي مِنْهُ مَا نَسِيتُ.",
+    "explanationEs": "¡Oh Allah! Necesito Tu guía en todo momento; no me prives de la luz del conocimiento ni de la rectitud en mis obras. Enséñame aquello que me beneficia, hazme beneficiarme de lo que me has enseñado y aumenta mi conocimiento beneficioso. No permitas que me envanezca por lo que sé; hazme consciente de los límites de mi conocimiento y de las limitaciones de mi comprensión. Concédeme humildad ante la verdad, capacidad para actuar según lo que conozco y sinceridad al buscar Tu complacencia. Oh Allah, me refugio en Ti de un conocimiento que no beneficia, de un corazón que no se humilla, de un alma que no se sacia y de una súplica que no es respondida. Oh Allah, dame comprensión profunda de la religión, haz que mi conocimiento sea un argumento a mi favor y no en mi contra, y que sea causa de temerte y acercarme a Ti, pues de entre Tus siervos solo Te temen de verdad los que tienen conocimiento. Hazme de quienes escuchan la palabra y siguen lo mejor de ella, y enséñame lo que ignoro y recuérdame lo que he olvidado.",
+    "latin": "Allāhumma innī aḥtāju ilā hidāyatika fī kulli waqt, fa-lā taḥrimnī nūra al-ʿilmi wa-ṣawāba al-ʿamal. Allāhumma ʿallimnī mā yanfaʿunī, wanfaʿnī bimā ʿallamtanī, wa-zidnī ʿilman nāfiʿan. Lā tajʿalnī aghtarru bi-maʿrifatī, wa-dhakkirnī bi-ḥudūdi ʿilmī wa-ḍaʿfi fahmī. Warzuqnī at-tawāḍuʿa lil-ḥaqq, wal-ʿamala bimā aʿlam, wal-ikhlāṣa fī ṭalabi riḍāk. Allāhumma innī aʿūdhu bika min ʿilmin lā yanfaʿ, wa min qalbin lā yakhshaʿ, wa min nafsin lā tashbaʿ, wa min daʿwatin lā yustajābu lahā. Allāhumma faqqihnī fī ad-dīn, wajʿal ʿilmī ḥujjatan lī lā ʿalayya, wajʿalhu sababan li-khashyatika wal-qurbi mink, fa-innamā yakhshāka min ʿibādika al-ʿulamāʾ. Wajʿalnī mimman yastamiʿūna al-qawla fa-yattabiʿūna aḥsanah, wa ʿallimnī mā jahilt, wa dhakkirnī minhu mā nasīt.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_new_country",
@@ -1878,7 +1981,110 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلٗا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ ١٢٦﴾",
+    "explanationEs": "Y [recuerden] cuando Abraham dijo: “¡Señor mío! Haz de esta ciudad [La Meca] un lugar seguro, y beneficia con frutos a los pobladores que creen en Dios y en el Día del Juicio Final”. Dijo [Dios]: “[Pero] al que rechace la verdad lo dejaré disfrutar por un tiempo, y después lo conduciré al castigo del Fuego. ¡Qué pésimo destino!”",
+    "note": "البقرة ١٢٦",
+    "noteEs": "Corán 2:126",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
+    "explanationEs": "Di: “¡Señor mío! Concédeme una entrada y una salida dignas [en todos los asuntos de mi vida], y concédeme los medios para lograr el éxito”.",
+    "note": "الإسراء ٨٠",
+    "noteEs": "Corán 17:80",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "text": "أَسْتَوْدِعُ اللَّهَ دِينَكَ، وَأَمَانَتَكَ، وَخَوَاتِيمَ عَمَلِكَ.",
+    "explanationEs": "Encomiendo a Allah tu religión, tu fidelidad y las últimas de tus obras.",
+    "latin": "Astawdiʿu Allāha dīnaka, wa amānataka, wa khawātīma ʿamalik.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "أبو داود ٢٦٠٠ · صحيح",
+    "noteEs": "Abu Dawud 2600 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "text": "زَوَّدَكَ اللَّهُ التَّقْوَى، وَغَفَرَ ذَنْبَكَ، وَيَسَّرَ لَكَ الخَيْرَ حَيْثُ مَا كُنْتَ.",
+    "explanationEs": "Que Allah te provea de piedad, perdone tu pecado y te facilite el bien dondequiera que estés.",
+    "latin": "Zawwadaka Allāhu at-taqwā, wa ghafara dhanbaka, wa yassara laka al-khayra ḥaythu mā kunt.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "الترمذي ٣٤٤٤ · حسن صحيح",
+    "noteEs": "Tirmidhi 3444 · hasan sahih",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "text": "أَسْتَوْدِعُكُمُ اللَّهَ الَّذِي لَا تَضِيعُ وَدَائِعُهُ.",
+    "explanationEs": "Os encomiendo a Allah, Aquel ante Quien los depósitos encomendados nunca se pierden.",
+    "latin": "Astawdiʿukumu Allāha alladhī lā taḍīʿu wadāʾiʿuh.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "ابن ماجه ٢٨٢٥ · صحيح",
+    "noteEs": "Ibn Mayah 2825 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "text": "اللَّهُمَّ اجْعَلْ لِي فِي قَلْبِي نُورًا، وَفِي لِسَانِي نُورًا، وَفِي سَمْعِي نُورًا، وَفِي بَصَرِي نُورًا، وَمِنْ فَوْقِي نُورًا، وَمِنْ تَحْتِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ شِمَالِي نُورًا، وَمِنْ بَيْنِ يَدَيَّ نُورًا، وَمِنْ خَلْفِي نُورًا، وَاجْعَلْ فِي نَفْسِي نُورًا، وَأَعْظِمْ لِي نُورًا.",
+    "explanationEs": "«Oh Allah, pon en mi corazón luz, en mi lengua luz, en mi oído luz, en mi vista luz, por encima de mí luz, por debajo de mí luz, a mi derecha luz, a mi izquierda luz, delante de mí luz, detrás de mí luz, pon en mi alma luz, y aumenta mi luz».",
+    "latin": "Allāhummaj-ʿal fī qalbī nūran, wa fī lisānī nūran, wa fī samʿī nūran, wa fī baṣarī nūran, wa min fawqī nūran, wa min taḥtī nūran, wa ʿan yamīnī nūran, wa ʿan shimālī nūran, wa min bayni yadayya nūran, wa min khalfī nūran, waj-ʿal fī nafsī nūran, wa aʿẓim lī nūran.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "البخاري ومسلم",
+    "noteEs": "Bujari y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "﴿رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنٗا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ ٣٥﴾",
+    "explanationEs": "«¡Señor mío! Haz que esta ciudad sea un lugar seguro, y protégeme junto a mi descendencia de caer en la adoración de ídolos». — Isa García",
+    "latin": "Rabbi-jʿal hādhal-balada āminan wa-jnubnī wa baniyya an naʿbudal-aṣnām.",
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "note": "سورة إبراهيم 35",
+    "noteEs": "Corán 14:35",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ وَلَا أَعْلَمُ، وَتَقْدِرُ وَلَا أَقْدِرُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، فَاخْتَرْ لِي مَا فِيهِ صَلَاحُ دِينِي وَدُنْيَايَ وَعَاقِبَةُ أَمْرِي، وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَاصْرِفْنِي عَمَّا فِيهِ شَرٌّ لِي وَاصْرِفْهُ عَنِّي، وَأَرْضِنِي بِمَا قَدَّرْتَ. اللَّهُمَّ إِنِّي أَعْتَصِمُ بِكَ وَأَتَوَكَّلُ عَلَيْكَ وَأُفَوِّضُ أَمْرِي إِلَيْكَ، فَلَا تَكِلْنِي إِلَى نَفْسِي وَلَا إِلَى أَحَدٍ مِنْ خَلْقِكَ. وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، وَاشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَافْتَحْ لِي أَبْوَابَ رَحْمَتِكَ، وَارْزُقْنِي الْفَهْمَ وَالسَّدَادَ وَالتَّوْفِيقَ، وَاهْدِنِي إِلَى مَا تُحِبُّ وَتَرْضَى مِنَ الْأَقْوَالِ وَالْأَعْمَالِ، وَاجْعَلْ عَاقِبَةَ أَمْرِي إِلَى خَيْرٍ. اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا. وَلَا تَجْعَلْ عَجْزِي أَوْ كَسَلِي سَبَبًا لِحِرْمَانِي مِنْ فَضْلِكَ، وَأَعِنِّي عَلَى اسْتِشَارَةِ أَهْلِ الْعِلْمِ وَالنُّصْحِ، وَاحْفَظْنِي مِنَ الْعُجْبِ بِرَأْيِي، وَقِنِي النَّدَمَ عَلَى مَا فَاتَ. وَاجْعَلْ قَضَاءَكَ فِيَّ خَيْرًا، وَارْزُقْنِي بَعْدَ الْقَضَاءِ بَرْدَ الْعَيْشِ، وَلَذَّةَ النَّظَرِ إِلَى وَجْهِكَ الْكَرِيمِ، وَشَوْقًا إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلَا فِتْنَةٍ مُضِلَّةٍ.",
+    "explanationEs": "¡Oh Allah! Tú sabes y yo no sé, Tú puedes y yo no puedo, y Tú eres el Conocedor de lo oculto. Elige para mí lo que contenga el bien de mi religión, de mi mundo y el desenlace de mi asunto; facilítamelo y bendícemelo; aparta de mí lo que sea un mal para mí y aparta ese mal de mí, y hazme quedar complacido con lo que has decretado. ¡Oh Allah! Me aferro a Ti, confío en Ti y Te encomiendo mi asunto; no me encomiendes a mí mismo ni a ninguna de Tus criaturas. Rectifica toda mi condición, expande mi pecho, facilita mi asunto, ábreme las puertas de Tu misericordia, concédeme comprensión, acierto y éxito, y guíame hacia lo que amas y Te complace en palabras y obras; haz que el desenlace de mi asunto sea bueno. ¡Oh Allah! Nada es fácil salvo lo que Tú haces fácil, y Tú, si quieres, haces llano lo áspero. No hagas que mi incapacidad o mi pereza sean causa de que me prives de Tu favor; ayúdame a consultar a la gente de ciencia y buen consejo, presérvame de la vanidad de mi propia opinión y del pesar por lo que ya pasó. Haz que Tu decreto sobre mí sea un bien, concédeme tras el decreto una vida serena, el deleite de contemplar Tu noble Rostro y el anhelo de encontrarte, sin un daño que dañe ni una tentación que extravíe.",
+    "latin": "Allāhumma innaka taʿlamu wa lā aʿlamu, wa taqdiru wa lā aqdiru, wa Anta ʿAllāmul-ghuyūb, fakhtar lī mā fīhi ṣalāḥu dīnī wa dunyāya wa ʿāqibatu amrī, wa yassirhu lī thumma bārik lī fīh, waṣrifnī ʿammā fīhi sharrun lī waṣrifhu ʿannī, wa arḍinī bi-mā qaddart. Allāhumma innī aʿtaṣimu bika wa atawakkalu ʿalayka wa ufawwiḍu amrī ilayk, fa-lā takilnī ilā nafsī wa lā ilā aḥadin min khalqik. Wa aṣliḥ lī shaʾnī kullah, washraḥ lī ṣadrī, wa yassir lī amrī, waftaḥ lī abwāba raḥmatik, warzuqnil-fahma was-sadāda wat-tawfīq, wahdinī ilā mā tuḥibbu wa tarḍā minal-aqwāli wal-aʿmāl, wajʿal ʿāqibata amrī ilā khayr. Allāhumma lā sahla illā mā jaʿaltahū sahlan, wa Anta tajʿalul-ḥazna idhā shiʾta sahlan. Wa lā tajʿal ʿajzī aw kasalī sababan li-ḥirmānī min faḍlik, wa aʿinnī ʿalā istishārati ahlil-ʿilmi wan-nuṣḥ, waḥfaẓnī minal-ʿujbi bi-raʾyī, wa qinin-nadama ʿalā mā fāt. Wajʿal qaḍāʾaka fiyya khayran, warzuqnī baʿdal-qaḍāʾi bardal-ʿaysh, wa ladhdhatan-naẓari ilā wajhikal-karīm, wa shawqan ilā liqāʾika fī ghayri ḍarrāʾa muḍirrah wa lā fitnatin muḍillah.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "text": "إِلَهِي، إِلَيْكَ أَلْجَأُ إِذَا ضَاقَتْ بِيَ الْأَرْضُ بِمَا رَحُبَتْ، وَبِكَ أَعْتَصِمُ إِذَا اشْتَدَّتْ عَلَيَّ الْفِتَنُ، فَإِنَّهُ لَا مَلْجَأَ وَلَا مَنْجَى مِنْكَ إِلَّا إِلَيْكَ. أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِيَ الْأَمَّارَةِ بِالسُّوءِ، وَمِنْ شَرِّ الشَّيْطَانِ وَهَمَزَاتِهِ، وَمِنْ شَرِّ كُلِّ ذِي شَرٍّ أَنْتَ آخِذٌ بِنَاصِيَتِهِ. وَأَعُوذُ بِكَ مِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ عَيْنٍ لَا تَدْمَعُ، وَمِنْ دُعَاءٍ لَا يُسْمَعُ، وَمِنْ عِلْمٍ لَا يَنْفَعُ. اللَّهُمَّ احْفَظْنِي بِالْإِسْلَامِ قَائِمًا، وَاحْفَظْنِي بِالْإِسْلَامِ قَاعِدًا، وَاحْفَظْنِي بِالْإِسْلَامِ رَاقِدًا، وَلَا تُشْمِتْ بِي عَدُوًّا وَلَا حَاسِدًا، وَكُنْ لِي حَافِظًا وَنَاصِرًا وَمُعِينًا، فَإِنَّكَ نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ، يَا رَبَّ الْعَالَمِينَ.",
+    "explanationEs": "¡Dios mío! A Ti me acojo cuando la tierra, con toda su amplitud, se me hace estrecha, y a Ti me aferro cuando las pruebas se vuelven duras, pues no hay refugio ni salvación frente a Ti sino en Ti. Me refugio en Ti del mal de mi alma, que incita al mal; del mal del Shaytán y de sus incitaciones, y del mal de todo ser dañino al que Tú tienes asido por el copete. Me refugio en Ti de un corazón que no se humilla, de un ojo que no llora, de una súplica que no es escuchada y de un conocimiento que no beneficia. ¡Oh Allah! Protégeme con el Islam de pie, protégeme con el Islam sentado y protégeme con el Islam acostado; no permitas que enemigo ni envidioso se alegren de mi desgracia, y sé para mí Protector, Auxiliador y Ayuda, pues Tú eres el mejor Protector y el mejor Auxiliador. ¡Oh Allah! Me refugio en Ti de las pruebas agotadoras, de caer en la desdicha, del mal decreto y de la alegría de los enemigos ante mi desgracia, ¡oh Señor de los mundos!",
+    "latin": "Ilāhī, ilayka aljaʾu idhā ḍāqat biyal-arḍu bimā raḥubat, wa bika aʿtaṣimu idhash-taddat ʿalayyal-fitan, fa-innahu lā maljaʾa wa lā manjā minka illā ilayk. Aʿūdhu bika min sharri nafsiyal-ammārati bis-sūʾ, wa min sharrish-shayṭāni wa hamazātih, wa min sharri kulli dhī sharrin anta ākhidhun bi-nāṣiyatih. Wa aʿūdhu bika min qalbin lā yakhshaʿ, wa min ʿaynin lā tadmaʿ, wa min duʿāʾin lā yusmaʿ, wa min ʿilmin lā yanfaʿ. Allāhumma-ḥfaẓnī bil-islāmi qāʾimā, waḥfaẓnī bil-islāmi qāʿidā, waḥfaẓnī bil-islāmi rāqidā, wa lā tushmit bī ʿaduwwan wa lā ḥāsidā, wa kun lī ḥāfiẓan wa nāṣiran wa muʿīnā, fa-innaka niʿmal-mawlā wa niʿman-naṣīr. Allāhumma innī aʿūdhu bika min jahdil-balāʾ, wa darakish-shaqāʾ, wa sūʾil-qaḍāʾ, wa shamātatil-aʿdāʾ, yā Rabbal-ʿālamīn.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "text": "اللَّهُمَّ اجْعَلْنَا مِمَّنْ تَوَكَّلَ عَلَيْكَ فَكَفَيْتَهُ، وَاسْتَهْدَاكَ فَهَدَيْتَهُ، وَاسْتَغْفَرَكَ فَغَفَرْتَ لَهُ، وَاسْتَنْصَرَكَ فَنَصَرْتَهُ، وَدَعَاكَ فَأَجَبْتَهُ.",
+    "explanationEs": "Oh Allah, haznos de quienes confían en Ti y les eres suficiente, Te piden guía y los guías, Te piden perdón y los perdonas, Te piden auxilio y los auxilias, y Te invocan y les respondes.",
+    "latin": "Allāhumma-jʿalnā mimman tawakkala ʿalayka fa-kafaytahu, wa-stahdāka fa-hadaytahu, wa-staghfaraka fa-ghafarta lahu, wa-stanṣaraka fa-naṣartahu, wa daʿāka fa-ajabtahu.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_blessed_home",
@@ -1887,7 +2093,104 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ ٣٦﴾",
+    "explanationEs": "[Esas hornacinas están] en las casas [de oración] que Dios permitió que fueran erigidas y honradas para que se invoque Su nombre. En ellas Lo glorifican por la mañana y por la tarde.",
+    "note": "النور ٣٦",
+    "noteEs": "Corán 24:36",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰ وَأَخِيهِ أَن تَبَوَّءَا لِقَوۡمِكُمَا بِمِصۡرَ بُيُوتٗا وَٱجۡعَلُواْ بُيُوتَكُمۡ قِبۡلَةٗ وَأَقِيمُواْ ٱلصَّلَوٰةَۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ ٨٧﴾",
+    "explanationEs": "Le inspiré a Moisés y a su hermano: “Reserven algunas casas en la ciudad para su pueblo. Conviertan sus casas en lugares de culto, y sean constantes en la oración. [Oh, Moisés]: Albricia [con el auxilio de Dios] a todos los creyentes”.",
+    "note": "يونس ٨٧",
+    "noteEs": "Corán 10:87",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ",
+    "explanationEs": "«Shaitán huye de la casa donde se recita la sura de La Vaca».",
+    "note": "مسلم ٧٨٠",
+    "noteEs": "Muslim 780",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "اجْعَلُوا مِنْ صَلَاتِكُمْ فِي بُيُوتِكُمْ، وَلَا تَتَّخِذُوهَا قُبُورًا",
+    "explanationEs": "«Haced parte de vuestras oraciones en vuestras casas y no las convirtáis en tumbas».",
+    "note": "البخاري ٤٣٢ ومسلم",
+    "noteEs": "Bujari 432 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "إِذَا دَخَلَ الرَّجُلُ بَيْتَهُ فَذَكَرَ اللَّهَ عِنْدَ دُخُولِهِ وَعِنْدَ طَعَامِهِ قَالَ الشَّيْطَانُ: لَا مَبِيتَ لَكُمْ وَلَا عَشَاءَ",
+    "explanationEs": "«Cuando alguien entra en su casa y menciona a Dios al entrar y al comer, Shaitán dice: “No tenéis aquí dónde pasar la noche ni cenar”».",
+    "note": "مسلم ٢٠١٨",
+    "noteEs": "Muslim 2018",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ، فَإِنَّهُ لَنْ يَزَالَ عَلَيْكَ مِنَ اللَّهِ حَافِظٌ، وَلَا يَقْرَبَنَّكَ شَيْطَانٌ حَتَّى تُصْبِحَ",
+    "explanationEs": "«Cuando te acuestes, recita Ayat al-Kursi: tendrás un protector de Dios hasta la mañana y ningún demonio se te acercará».",
+    "note": "البخاري ٢٣١١",
+    "noteEs": "Bujari 2311",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "اللَّهُمَّ يَا رَحْمَنُ يَا رَحِيمُ، يَا حَفِيظُ يَا وَكِيلُ، أَسْتَوْدِعُكَ أَهْلِي وَأَبْنَائِي وَمَنْ أُحِبُّ، وَأَسْتَوْدِعُكَ دِينَهُمْ وَأَمَانَتَهُمْ وَخَوَاتِيمَ أَعْمَالِهِمْ، فَأَنْتَ خَيْرُ الْحَافِظِينَ وَأَرْحَمُ الرَّاحِمِينَ. أَنْتَ أَرْحَمُ بِهِمْ مِنِّي، وَأَعْلَمُ بِمَا يُصْلِحُ قُلُوبَهُمْ وَأَحْوَالَهُمْ وَمُسْتَقْبَلَهُمْ، وَلَا تَضِيعُ وَدِيعَةٌ اسْتُودِعَتْ عِنْدَكَ. وَإِنِّي أَعْلَمُ أَنَّ حِرْصِي عَلَيْهِمْ لَا يَنْفَعُهُمْ إِلَّا بِتَوْفِيقِكَ، وَأَنَّ حِفْظِي لَهُمْ لَا يُغْنِي عَنْ حِفْظِكَ، فَأَعِنِّي عَلَى أَدَاءِ مَا حَمَّلْتَنِي مِنْ حُقُوقِهِمْ، وَلَا تَكِلْهُمْ إِلَى أَنْفُسِهِمْ وَلَا إِلَى أَحَدٍ مِنْ خَلْقِكَ. اللَّهُمَّ احْفَظْهُمْ بِحِفْظِكَ، وَاكْلَأْهُمْ بِرِعَايَتِكَ، وَاجْعَلْ لَهُمْ مِنْ لَدُنْكَ وَلِيًّا وَنَصِيرًا. اللَّهُمَّ اسْتُرْ عُيُوبَهُمْ وَعُيُوبِي، وَأَصْلِحْ نِيَّاتِنَا وَأَعْمَالَنَا، وَاجْعَلْنَا جَمِيعًا مِمَّنْ يَخَافُكَ وَيَرْجُوكَ، وَيَتَوَكَّلُ عَلَيْكَ وَيُحْسِنُ الظَّنَّ بِكَ، وَلَا تُفَرِّقْ بَيْنَنَا إِلَّا عَلَى خَيْرٍ. اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ سَلَامَتَهُمْ وَصِحَّتَهُمْ، وَأَسْتَوْدِعُكَ غَيْبَتِي عَنْهُمْ وَغَيْبَتَهُمْ عَنِّي، وَمَا لَا تَبْلُغُهُ عَيْنِي وَلَا يَدِي مِنْ شَأْنِهِمْ. وَاجْعَلْنِي أَمِينًا عَلَى مَا اسْتَوْدَعْتَنِي مِنْهُمْ، لَا أُفَرِّطُ وَلَا أَتَعَدَّى.",
+    "explanationEs": "¡Oh Allah! Oh Clemente, oh Misericordioso, oh Guardián, oh Garante: encomiendo a Tu custodia a mi familia, a mis hijos y a quienes amo; encomiendo a Ti su religión, su integridad y el final de sus obras, pues Tú eres el Mejor de los guardianes y el Más Misericordioso de los misericordiosos. Tú eres más misericordioso con ellos que yo y conoces mejor lo que rectifica sus corazones, sus estados y su futuro, y no se pierde un depósito confiado a Ti. Sé que mi empeño por ellos no los beneficia sino con Tu éxito y que mi protección no sustituye a la Tuya; ayúdame a cumplir los derechos que me has encomendado hacia ellos, y no los dejes a merced de sí mismos ni de ninguna de Tus criaturas. ¡Oh Allah! Protégelos con Tu custodia, ampáralos con Tu cuidado y pon para ellos, de Tu parte, un protector y un auxiliador. ¡Oh Allah! Cubre sus faltas y las mías, rectifica nuestras intenciones y nuestras obras, y haznos a todos de quienes Te temen y esperan en Ti, confían en Ti y piensan bien de Ti; y no nos separes sino para un bien. ¡Oh Allah! Encomiendo a Ti su seguridad y su salud, encomiendo a Ti mi ausencia de ellos y la suya de mí, y todo aquello de su asunto que mis ojos y mis manos no alcanzan. Hazme digno de confianza respecto a lo que me has confiado de ellos, sin descuidar ni excederme.",
+    "latin": "Allāhumma yā Raḥmānu yā Raḥīm, yā Ḥafīẓu yā Wakīl, astawdiʿuka ahlī wa abnāʾī wa man uḥibb, wa astawdiʿuka dīnahum wa amānatahum wa khawātīma aʿmālihim, fa-anta khayrul-ḥāfiẓīna wa arḥamur-rāḥimīn. Anta arḥamu bihim minnī, wa aʿlamu bimā yuṣliḥu qulūbahum wa aḥwālahum wa mustaqbalahum, wa lā taḍīʿu wadīʿatun ustūdiʿat ʿindak. Wa innī aʿlamu anna ḥirṣī ʿalayhim lā yanfaʿuhum illā bi-tawfīqik, wa anna ḥifẓī lahum lā yughnī ʿan ḥifẓik, fa-aʿinnī ʿalā adāʾi mā ḥammaltanī min ḥuqūqihim, wa lā takilhum ilā anfusihim wa lā ilā aḥadin min khalqik. Allāhummaḥfaẓhum bi-ḥifẓik, wak-laʾhum bi-riʿāyatik, wajʿal lahum min ladunka waliyyan wa naṣīrā. Allāhummastur ʿuyūbahum wa ʿuyūbī, wa aṣliḥ niyyātinā wa aʿmālanā, wajʿalnā jamīʿan mimman yakhāfuka wa yarjūk, wa yatawakkalu ʿalayka wa yuḥsinuẓ-ẓanna bik, wa lā tufarriq baynanā illā ʿalā khayr. Allāhumma innī astawdiʿuka salāmatahum wa ṣiḥḥatahum, wa astawdiʿuka ghaybatī ʿanhum wa ghaybatahum ʿannī, wa mā lā tablughuhu ʿaynī wa lā yadī min shaʾnihim. Wajʿalnī amīnan ʿalā mā istawdaʿtanī minhum, lā ufarriṭu wa lā ataʿaddā.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "text": "اللَّهُمَّ احْفَظْهُمْ مِنْ كُلِّ سُوءٍ وَمَكْرُوهٍ، وَمِنْ شَرِّ مَا خَلَقْتَ، وَمِنْ شَرِّ شَيَاطِينِ الْإِنْسِ وَالْجِنِّ، وَاصْرِفْ عَنْهُمْ رُفَقَاءَ السُّوءِ وَمَنْ يُزَيِّنُ لَهُمُ الْبَاطِلَ، وَيَسِّرْ لَهُمْ صُحْبَةَ الصَّالِحِينَ. وَاهْدِهِمْ إِلَى الصِّرَاطِ الْمُسْتَقِيمِ، فَإِنَّ الْهِدَايَةَ هِدَايَتُكَ، وَالتَّوْفِيقَ تَوْفِيقُكَ، وَمَا أَنَا إِلَّا سَبَبٌ ضَعِيفٌ لَا يَمْلِكُ لَهُمْ هُدًى وَلَا ضَلَالًا. وَحَبِّبْ إِلَيْهِمُ الْإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِهِمْ، وَكَرِّهْ إِلَيْهِمُ الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ، وَاجْعَلْهُمْ مِنَ الرَّاشِدِينَ. وَزَيِّنْ نُفُوسَهُمْ بِالصِّدْقِ وَالْأَمَانَةِ وَالْحَيَاءِ وَالرَّحْمَةِ وَالْعِفَّةِ وَالشَّجَاعَةِ فِي قَوْلِ الْحَقِّ. وَعَلِّمْهُمْ كِتَابَكَ وَسُنَّةَ نَبِيِّكَ، وَحَبِّبْ إِلَيْهِمُ الصَّلَاةَ وَالذِّكْرَ، وَاجْعَلْهُمْ مِمَّنْ يُقِيمُ الصَّلَاةَ وَيُؤْتِي الزَّكَاةَ. وَأَعِذْهُمْ مِنْ فِتْنَةِ الشَّهَوَاتِ وَفِتْنَةِ الشُّبُهَاتِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ. وَاجْعَلْهُمْ دُعَاةَ خَيْرٍ بِحِكْمَتِهِمْ وَأَخْلَاقِهِمْ، يُقَرِّبُونَ النَّاسَ مِنْكَ وَيَدُلُّونَهُمْ عَلَيْكَ، وَلَا يَكُونُونَ سَبَبًا فِي نُفُورِ أَحَدٍ عَنْ دِينِكَ.",
+    "explanationEs": "¡Oh Allah! Protégelos de todo mal y de todo lo detestable, del daño de lo que has creado y de los demonios de los humanos y de los genios; aparta de ellos a las malas compañías y a quien les embellece la falsedad, y facilítales la compañía de los justos. Guíalos al Camino Recto, pues la guía es Tu guía y el éxito es Tu éxito; yo no soy sino un medio débil que no posee para ellos ni guía ni extravío. Haz que amen la fe y embellécela en sus corazones, hazles aborrecer la incredulidad, la perversión y la desobediencia, y hazlos de los bien encaminados. Embellece sus almas con la veracidad, la honestidad, el pudor, la misericordia, la castidad y el valor de decir la verdad. Enséñales Tu Libro y la Sunna de Tu Profeta, haz que amen la oración y el recuerdo de Ti, y hazlos de quienes establecen la oración y pagan el zakat. Y presérvalos de la prueba de los deseos y de la prueba de las dudas, y de la prueba de la vida y de la muerte. Haz que sean invitadores al bien con su sabiduría y su conducta, que acerquen a la gente a Ti y la guíen hacia Ti, y que no sean causa de que nadie se aleje de Tu religión.",
+    "latin": "Allāhummaḥfaẓhum min kulli sūʾin wa makrūh, wa min sharri mā khalaqta, wa min sharri shayāṭīnil-insi wal-jinn, waṣrif ʿanhum rufaqāʾas-sūʾi wa man yuzayyinu lahumul-bāṭil, wa yassir lahum ṣuḥbataṣ-ṣāliḥīn. Wahdihim ilāṣ-ṣirāṭil-mustaqīm, fa-innal-hidāyata hidāyatuk, wat-tawfīqa tawfīquk, wa mā ana illā sababun ḍaʿīfun lā yamliku lahum hudan wa lā ḍalāl. Wa ḥabbib ilayhimul-īmāna wa zayyinhu fī qulūbihim, wa karrih ilayhimul-kufra wal-fusūqa wal-ʿiṣyān, wajʿalhum minar-rāshidīn. Wa zayyin nufūsahum biṣ-ṣidqi wal-amānati wal-ḥayāʾi war-raḥmati wal-ʿiffati wash-shajāʿati fī qawlil-ḥaqq. Wa ʿallimhum kitābaka wa sunnata nabiyyik, wa ḥabbib ilayhimuṣ-ṣalāta wadh-dhikr, wajʿalhum mimman yuqīmuṣ-ṣalāta wa yuʾtiz-zakāh. Wa aʿidhhum min fitnatish-shahawāti wa fitnatish-shubuhāt, wa min fitnatil-maḥyā wal-mamāt. Wajʿalhum duʿāta khayrin bi-ḥikmatihim wa akhlāqihim, yuqarribūnan-nāsa minka wa yadullūnahum ʿalayk, wa lā yakūnūna sababan fī nufūri aḥadin ʿan dīnik.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "text": "اللَّهُمَّ يَا مَنْ لَا يُرَدُّ أَمْرُهُ، وَلَا يُهْزَمُ جُنْدُهُ، أَسْتَجِيرُ بِكَ مِنْ كُلِّ مَا أَخَافُ وَأَحْذَرُ، فِي دِينِي وَنَفْسِي وَأَهْلِي وَمَالِي. أَعُوذُ بِكَلِمَاتِكَ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقْتَ، وَمِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ وَمَا يَعْرُجُ فِيهَا، وَمِنْ شَرِّ مَا ذَرَأْتَ فِي الْأَرْضِ وَمَا يَخْرُجُ مِنْهَا، وَمِنْ شَرِّ فِتَنِ اللَّيْلِ وَالنَّهَارِ. إِلَهِي، أَنْتَ الْحَفِيظُ فَلَا يَضِيعُ مَنْ حَفِظْتَ، وَأَنْتَ الْعَزِيزُ فَلَا يَذِلُّ مَنْ أَعْزَزْتَ، وَأَنْتَ الْقَوِيُّ فَلَا يُغْلَبُ مَنْ نَصَرْتَ. فَاجْعَلْنِي فِي حِفْظِكَ وَكَنَفِكَ وَجِوَارِكَ، وَاكْفِنِي مَا أَهَمَّنِي وَمَا لَا أَهْتَمُّ بِهِ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَلَا إِلَى أَحَدٍ مِنْ خَلْقِكَ، فَإِنَّكَ حَسْبِي وَنِعْمَ الْوَكِيلُ. وَصَلِّ اللَّهُمَّ عَلَى نَبِيِّنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ تَسْلِيمًا كَثِيرًا.",
+    "explanationEs": "¡Oh Allah, Aquel cuya orden no puede ser rechazada y cuyo ejército no puede ser derrotado! Busco Tu amparo frente a todo lo que temo y de lo que me guardo, en mi religión, en mi persona, en mi familia y en mis bienes. Me refugio en Tus palabras perfectas del mal de lo que has creado, del mal de lo que desciende del cielo y de lo que asciende a él, del mal de lo que has esparcido en la tierra y de lo que sale de ella, y del mal de las pruebas de la noche y del día. ¡Dios mío! Tú eres el Custodio: no se pierde aquel a quien Tú proteges; Tú eres el Poderoso: no es humillado aquel a quien Tú honras; Tú eres el Fuerte: no es vencido aquel a quien Tú auxilias. Ponme bajo Tu custodia, Tu amparo y Tu protección; bástame en lo que me preocupa y en lo que no me preocupa, y no me abandones a mí mismo ni un abrir y cerrar de ojos, ni a ninguna de Tus criaturas, pues Tú me bastas y eres el mejor Garante. ¡Oh Allah! Exalta la mención de nuestro Profeta Muhammad, de su familia y de sus compañeros, y concédeles abundante paz.",
+    "latin": "Allāhumma yā man lā yuraddu amruh, wa lā yuhzamu junduh, astajīru bika min kulli mā akhāfu wa aḥdhar, fī dīnī wa nafsī wa ahlī wa mālī. Aʿūdhu bi-kalimātikat-tāmmāti min sharri mā khalaqt, wa min sharri mā yanzilu minas-samāʾi wa mā yaʿruju fīhā, wa min sharri mā dharaʾta fil-arḍi wa mā yakhruju minhā, wa min sharri fitanil-layli wan-nahār. Ilāhī, antal-Ḥafīẓu fa-lā yaḍīʿu man ḥafiẓt, wa antal-ʿAzīzu fa-lā yadhillu man aʿzazt, wa antal-Qawiyyu fa-lā yughlabu man naṣart. Fa-jʿalnī fī ḥifẓika wa kanafika wa jiwārik, wakfinī mā ahammanī wa mā lā ahtammu bih, wa lā takilnī ilā nafsī ṭarfata ʿayn, wa lā ilā aḥadin min khalqik, fa-innaka ḥasbī wa niʿmal-wakīl. Wa ṣalli-llāhumma ʿalā nabiyyinā Muḥammadin wa ʿalā ālihi wa ṣaḥbihi wa sallim taslīman kathīrā.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "text": "اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ قَيِّمُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالْأَرْضِ وَمَنْ فِيهِنَّ. أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ حَقٌّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ. اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ. فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، أَنْتَ إِلَهِي لَا إِلَهَ إِلَّا أَنْتَ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ. اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ. اللَّهُمَّ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ. الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ.",
+    "explanationEs": "¡Oh Allah! Tuya es la alabanza: Tú eres Quien sostiene los cielos y la tierra y cuanto hay en ellos; y Tuya es la alabanza: Tú eres la Luz de los cielos y de la tierra y de cuanto hay en ellos. Tú eres la Verdad, Tu promesa es verdad, el encuentro Contigo es verdad, el Paraíso es verdad, el Fuego es verdad y la Hora es verdad. ¡Oh Allah! A Ti me he sometido, en Ti he creído, en Ti he puesto mi confianza y hacia Ti me he vuelto arrepentido. Perdóname lo que hice antes y lo que hice después, lo que he ocultado y lo que he manifestado, y lo que Tú conoces mejor que yo. Tú eres Quien adelanta y Quien retrasa; Tú eres mi Dios, no hay dios sino Tú, y no hay fuerza ni poder sino en Allah. ¡Oh Allah, Señor de Yibril, Mikail e Israfil, Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto! Tú juzgas entre Tus siervos sobre aquello en lo que discrepaban. Guíame, con Tu permiso, hacia la verdad en aquello en lo que se ha discrepado; ciertamente Tú guías a quien quieres hacia un camino recto. Alabado sea Allah, Quien nos devolvió la vida tras habernos hecho morir, y a Él será la resurrección.",
+    "latin": "Allāhumma lakal-ḥamd, Anta Qayyimus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamd, Anta Nūrus-samāwāti wal-arḍi wa man fīhinn. Antal-Ḥaqq, wa waʿdukal-ḥaqq, wa liqāʾuka ḥaqq, wal-jannatu ḥaqq, wan-nāru ḥaqq, was-sāʿatu ḥaqq. Allāhumma laka aslamt, wa bika āmant, wa ʿalayka tawakkalt, wa ilayka anabt. Faghfir lī mā qaddamtu wa mā akhkhart, wa mā asrartu wa mā aʿlant, wa mā Anta aʿlamu bihī minnī, Antal-Muqaddimu wa Antal-Muʾakhkhir, Anta Ilāhī lā ilāha illā Ant, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma Rabba Jibrāʾīla wa Mīkāʾīla wa Isrāfīl, Fāṭiras-samāwāti wal-arḍ, ʿĀlimal-ghaybi wash-shahādah, Anta taḥkumu bayna ʿibādika fīmā kānū fīhi yakhtalifūn. Allāhumma-hdinī limā-khtulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashāʾu ilā ṣirāṭin mustaqīm. Alḥamdu lillāhil-ladhī aḥyānā baʿda mā amātanā wa ilayhin-nushūr.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_righteous_offspring",
@@ -1896,7 +2199,105 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
+    "explanationEs": "En el templo, Zacarías invocó a su Señor diciendo: “¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos”.",
+    "note": "آل عمران ٣٨",
+    "noteEs": "Corán 3:38",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا ٧٤﴾",
+    "explanationEs": "Aquellos que piden: “¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor [de Dios]”.",
+    "note": "الفرقان ٧٤",
+    "noteEs": "Corán 25:74",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "text": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ، وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا.",
+    "explanationEs": "En el nombre de Allah. ¡Oh Allah! Aleja de nosotros a Shaitán y aleja a Shaitán de la descendencia que nos concedas.",
+    "latin": "Bismillāh, Allāhumma jannibnā ash-shayṭān, wa jannibi ash-shayṭāna mā razaqtanā.",
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "note": "البخاري ١٤١ ومسلم",
+    "noteEs": "Bujari 141 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+    "explanationEs": "«Cuando muere el ser humano se corta su obra salvo en tres casos: una limosna continua, un conocimiento del que se beneficien o un hijo piadoso que suplique por él».",
+    "note": "مسلم ١٦٣١",
+    "noteEs": "Muslim 1631",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ",
+    "explanationEs": "«Todo recién nacido nace en la fitra [la naturaleza original]; son sus padres quienes lo hacen judío, cristiano o mago».",
+    "note": "البخاري ١٣٥٨",
+    "noteEs": "Bujari 1358",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "لَيْسَ مِنَّا مَنْ لَمْ يَرْحَمْ صَغِيرَنَا وَيَعْرِفْ حَقَّ كَبِيرِنَا",
+    "explanationEs": "«No es de los nuestros quien no tiene compasión de nuestros pequeños ni conoce el derecho de nuestros mayores».",
+    "note": "الترمذي ١٩١٩ · صحيح",
+    "noteEs": "Tirmidhi 1919 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "اللَّهُمَّ إِنِّي أَدْعُوكَ بِاسْمِكَ الوَاحِدِ الأَحَدِ الفَرْدِ الصَّمَدِ، وَأَدْعُوكَ بِاسْمِكَ الأَعْظَمِ الَّذِي إِذَا دُعِيتَ بِهِ أَجَبْتَ، وَإِذَا سُئِلْتَ بِهِ أَعْطَيْتَ، أَنْ تَمُنَّ عَلَيَّ بِصَلَاحِ أَحْوَالِ أَهْلِي وَذُرِّيَّتِي.",
+    "explanationEs": "¡Oh Allah! Te invoco por Tu nombre, el Uno, el Único, el Singular, el Autosuficiente, y Te invoco por Tu Nombre Supremo, por el cual, cuando se Te invoca, respondes y, cuando se Te pide, concedes. Te pido que me favorezcas concediendo rectitud y bienestar a mi familia y a mi descendencia.",
+    "latin": "Allāhumma innī adʿūka bis-mikal-Wāḥidil-Aḥadil-Fardis-Ṣamad, wa adʿūka bis-mikal-Aʿẓamil-ladhī idhā duʿīta bihī ajabt, wa idhā suʾilta bihī aʿṭayt, an tamunna ʿalayya bi-ṣalāḥi aḥwāli ahlī wa dhurriyyatī.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "text": "اللَّهُمَّ اجْعَلْهُمْ مِنَ السُّعَدَاءِ الأَتْقِيَاءِ الأَنْقِيَاءِ الأَغْنِيَاءِ الأَسْخِيَاءِ الحُلَمَاءِ الرُّحَمَاءِ العُلَمَاءِ الأَصِحَّاءِ، اللَّهُمَّ اجْعَلْ مَخَافَتَكَ فِي قُلُوبِهِمْ، وَاجْعَلْ مُرَاقَبَةَ سَمْعِكَ وَبَصَرِكَ أَمَامَ أَعْيُنِهِمْ وَفِي أَقْوَالِهِمْ وَأَفْعَالِهِمْ وَحَرَكَاتِهِمْ وَسَكَنَاتِهِمْ، رَبِّ آتِ كُلًّا مِنْهُمْ مَا يَتَمَنَّاهُ وَمَا يَشْتَهِيهِ مِمَّا تُحِبُّهُ وَتَرْضَاهُ.",
+    "explanationEs": "¡Oh Allah! Haz que sean felices, piadosos, puros, ricos, generosos, indulgentes, misericordiosos, sabios y sanos. Pon el temor de Ti en sus corazones y haz que tengan siempre presente que Tú los oyes y los ves, en sus palabras, acciones, movimientos y reposo. Señor mío, concede a cada uno de ellos aquello que desea y anhela, siempre que sea de lo que amas y Te complace.",
+    "latin": "Allāhumma-jʿalhum mina as-suʿadāʾil-atqiyāʾil-anqiyāʾil-aghniyāʾil-askhiyāʾil-ḥulamāʾir-ruḥamāʾil-ʿulamāʾil-aṣiḥḥāʾ. Allāhumma-jʿal makhāfataka fī qulūbihim, wajʿal murāqabata samʿika wa baṣarika amāma aʿyunihim wa fī aqwālihim wa afʿālihim wa ḥarakātihim wa sakanātihim. Rabbi āti kullan minhum mā yatamannāhu wa mā yashtahīhi mimmā tuḥibbuhu wa tarḍāh.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "text": "اللَّهُمَّ حَبِّبْ إِلَيْهِمُ الإِيمَانَ وَزَيِّنْهُ فِي قُلُوبِهِمْ، وَكَرِّهْ إِلَيْهِمُ الكُفْرَ وَالفُسُوقَ وَالعِصْيَانَ، وَاجْعَلْهُمْ مِنَ الرَّاشِدِينَ، فَضْلًا مِنْكَ وَنِعْمَةً وَأَنْتَ خَيْرُ الرَّازِقِينَ.",
+    "explanationEs": "¡Oh Allah! Haz que amen la fe y embellécela en sus corazones; haz que detesten la incredulidad, la inmoralidad y la desobediencia, y haz que se encuentren entre los bien guiados. Todo ello como favor y bendición de Tu parte, pues Tú eres el mejor de los proveedores.",
+    "latin": "Allāhumma ḥabbib ilayhimul-īmāna wa zayyinhu fī qulūbihim, wa karrih ilayhimul-kufra wal-fusūqa wal-ʿiṣyān, waj-ʿalhum minar-rāshidīn, faḍlan minka wa niʿmatan wa Anta Khayrur-rāziqīn.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "text": "اللَّهُمَّ اجْعَلْهُمْ قُرَّةَ عَيْنٍ لَنَا فِي الدُّنْيَا، وَسَبَبًا فِي الْخَيْرِ بَعْدَ مَوْتِنَا، وَاجْعَلْهُمْ مِنَ الَّذِينَ يَدْعُونَ لَنَا وَيَتَصَدَّقُونَ عَنَّا، وَارْزُقْنَا وَإِيَّاهُمْ عِلْمًا يُنْتَفَعُ بِهِ وَصَدَقَةً جَارِيَةً. رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا. وَوَفِّقْنَا جَمِيعًا لِمَا تُحِبُّ وَتَرْضَى، وَثَبِّتْنَا عَلَى الْإِيمَانِ فِي الْحَيَاةِ وَعِنْدَ الْمَوْتِ وَيَوْمَ الْقِيَامَةِ، وَاجْعَلْ خَيْرَ أَيَّامِنَا يَوْمَ نَلْقَاكَ. وَاجْعَلْنَا مِنَ الَّذِينَ يُؤْتَوْنَ كُتُبَهُمْ بِأَيْمَانِهِمْ، وَيَمُرُّونَ عَلَى الصِّرَاطِ بِسَلَامٍ، وَيَدْخُلُونَ الْجَنَّةَ بِلَا حِسَابٍ وَلَا عَذَابٍ. اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَ هَذَا الدُّعَاءِ، وَلَا تَفْتِنَّا بَعْدَ إِذْ هَدَيْتَنَا، وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ. وَاجْعَلْ فِي أُسَرِنَا مَنْ يَأْخُذُ بِأَيْدِينَا إِلَيْكَ إِذَا غَفَلْنَا، وَاجْعَلْنَا لَهُمْ كَذَلِكَ. اللَّهُمَّ اغْفِرْ لَنَا وَلِآبَائِنَا وَأُمَّهَاتِنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا وَلِجَمِيعِ الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، وَصَلِّ اللَّهُمَّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ وَآلِهِ وَصَحْبِهِ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+    "explanationEs": "¡Oh Allah! Haz que sean el consuelo de nuestros ojos en este mundo y una causa de bien después de nuestra muerte; hazlos de quienes ruegan por nosotros y dan limosna en nuestro nombre, y concédenos, a nosotros y a ellos, un conocimiento del que se saque provecho y una limosna continua. Señor nuestro, concédenos en nuestros cónyuges y descendientes el consuelo de los ojos y haznos guía de los piadosos. Guíanos a todos hacia lo que amas y Te complace, afiánzanos en la fe en la vida, a la hora de la muerte y el Día de la Resurrección, y haz que el mejor de nuestros días sea el día en que Te encontremos. Haznos de quienes reciben su registro en la mano derecha, cruzan el Sirat en paz y entran en el Paraíso sin cuenta ni castigo. ¡Oh Allah! No nos prives del premio de esta súplica, no nos pruebes después de habernos guiado y concédenos, de Tu parte, una misericordia; Tú eres el Donador. Pon en nuestras familias a quien nos tome de la mano hacia Ti cuando nos descuidemos, y haznos así para ellos. ¡Oh Allah! Perdónanos a nosotros, a nuestros padres y madres, a nuestros cónyuges y descendientes y a todos los creyentes y las creyentes; bendice, oh Allah, y concede la paz a nuestro Profeta Muhammad, a su familia y a sus compañeros. Y la alabanza es para Allah, Señor de los mundos.",
+    "latin": "Allāhumma ijʿalhum qurrata ʿaynin lanā fīd-dunyā, wa sababan fīl-khayri baʿda mawtinā, wajʿalhum minal-ladhīna yadʿūna lanā wa yataṣaddaqūna ʿannā, warzuqnā wa iyyāhum ʿilman yuntafaʿu bihi wa ṣadaqatan jāriyah. Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin wajʿalnā lil-muttaqīna imāmā. Wa waffiqnā jamīʿan limā tuḥibbu wa tarḍā, wa thabbitnā ʿalal-īmāni fīl-ḥayāti wa ʿindal-mawti wa yawmal-qiyāmah, wajʿal khayra ayyāminā yawma nalqāk. Wajʿalnā minal-ladhīna yuʾtawna kutubahum bi-aymānihim, wa yamurrūna ʿalaṣ-ṣirāṭi bi-salām, wa yadkhulūnal-jannata bilā ḥisābin wa lā ʿadhāb. Allāhumma lā taḥrimnā ajra hādhad-duʿāʾ, wa lā taftinnā baʿda idh hadaytanā, wa hab lanā min ladunka raḥmatan innaka antal-Wahhāb. Wajʿal fī usarinā man yaʾkhudhu bi-aydīnā ilayka idhā ghafalnā, wajʿalnā lahum kadhālik. Allāhummagh-fir lanā wa li-ābāʾinā wa ummahātinā wa azwājinā wa dhurriyyātinā wa li-jamīʿil-muʾminīna wal-muʾmināt, wa ṣalli Allāhumma wa sallim ʿalā nabiyyinā Muḥammadin wa ālihi wa ṣaḥbih, wal-ḥamdu lillāhi Rabbil-ʿālamīn.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_guide_children",
@@ -1905,7 +2306,106 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
+    "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica.",
+    "note": "إبراهيم ٤٠",
+    "noteEs": "Corán 14:40",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ إِحۡسَٰنًاۖ حَمَلَتۡهُ أُمُّهُۥ كُرۡهٗا وَوَضَعَتۡهُ كُرۡهٗاۖ وَحَمۡلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهۡرًاۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرۡبَعِينَ سَنَةٗ قَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ ١٥﴾",
+    "explanationEs": "Le he ordenado al ser humano hacer el bien a sus padres. Su madre lo ha llevado [en el vientre] con esfuerzo, y con dolor lo dio a luz. El período del embarazo y la lactancia dura treinta meses. Cuando alcance la madurez, al llegar a los cuarenta años, debe decir [en súplica]: “¡Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes”.",
+    "note": "الأحقاف ١٥",
+    "noteEs": "Corán 46:15",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ… وَالرَّجُلُ رَاعٍ فِي أَهْلِهِ وَهُوَ مَسْؤُولٌ عَنْ رَعِيَّتِهِ",
+    "explanationEs": "«Todos sois pastores y todos seréis preguntados por vuestro rebaño… El hombre es pastor en su familia y responsable de ella».",
+    "note": "البخاري ٨٩٣ ومسلم",
+    "noteEs": "Bujari 893 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "مُرُوا أَوْلَادَكُمْ بِالصَّلَاةِ وَهُمْ أَبْنَاءُ سَبْعِ سِنِينَ، وَاضْرِبُوهُمْ عَلَيْهَا وَهُمْ أَبْنَاءُ عَشْرٍ، وَفَرِّقُوا بَيْنَهُمْ فِي الْمَضَاجِعِ",
+    "explanationEs": "«Ordenad a vuestros hijos la oración a los siete años y corregidlos por ella a los diez, y separadlos en las camas».",
+    "note": "أبو داود ٤٩٥ · حسن صحيح",
+    "noteEs": "Abu Dawud 495 · hasan sahih",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "ثَلَاثُ دَعَوَاتٍ مُسْتَجَابَاتٌ لَا شَكَّ فِيهِنَّ: دَعْوَةُ الْوَالِدِ، وَدَعْوَةُ الْمُسَافِرِ، وَدَعْوَةُ الْمَظْلُومِ",
+    "explanationEs": "«Tres súplicas son respondidas sin duda: la del padre, la del viajero y la del oprimido».",
+    "note": "الترمذي ١٩٠٥ · حسن",
+    "noteEs": "Tirmidhi 1905 · hasan",
+    "noteAfter": "فَاحْرِصْ أَنْ تَدْعُوَ لِأَبْنَائِكَ وَلَا تَدْعُ عَلَيْهِمْ.",
+    "noteAfterEs": "Procura suplicar por tus hijos y nunca contra ellos.",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "فَاتَّقُوا اللَّهَ وَاعْدِلُوا بَيْنَ أَوْلَادِكُمْ",
+    "explanationEs": "«Temed a Dios y sed justos con vuestros hijos».",
+    "note": "البخاري ٢٥٨٧ ومسلم",
+    "noteEs": "Bujari 2587 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "رَبِّ اصْرِفْ عَنْهُمُ السُّوءَ وَالفَحْشَاءَ، وَاجْعَلْهُمْ مِنْ عِبَادِكَ المُخْلَصِينَ.",
+    "explanationEs": "Señor mío, aleja de ellos el mal y la inmoralidad, y hazlos de Tus siervos sinceros.",
+    "latin": "Rabbiṣ-rif ʿanhumus-sūʾa wal-faḥshāʾ, waj-ʿalhum min ʿibādikal-mukhlaṣīn.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "text": "اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ ذُرِّيَّتِي وَأَهْلِي يَا مَنْ لَا تَضِيعُ عِنْدَهُ الوَدَائِعُ، فَاحْفَظْهُمْ وَعَافِهِمْ مِنْ كُلِّ آفَةٍ وَعَاهَةٍ، وَمِنْ سُوءِ الأَسْقَامِ وَالأَمْرَاضِ، وَمِنْ شَرِّ طَوَارِقِ اللَّيْلِ وَالنَّهَارِ، وَمِنْ شَرِّ عَيْنِ كُلِّ حَاسِدٍ وَغِلِّ كُلِّ حَاقِدٍ وَمِنْ أَصْدِقَاءِ السُّوءِ، اللَّهُمَّ احْفَظْهُمْ مِنْ بَيْنِ أَيْدِيهِمْ وَمِنْ خَلْفِهِمْ وَعَنْ أَيْمَانِهِمْ وَعَنْ شَمَائِلِهِمْ وَمِنْ فَوْقِهِمْ وَمِنْ تَحْتِهِمْ.",
+    "explanationEs": "¡Oh Allah! Te encomiendo a mi descendencia y a mi familia, ¡oh Aquel junto a Quien nunca se pierden los depósitos confiados! Protégelos y concédeles bienestar frente a toda calamidad y dolencia, frente a las enfermedades y sus males, frente a los peligros que sobrevienen durante la noche y el día, frente al mal de ojo de todo envidioso, al rencor de todo resentido y a las malas compañías. ¡Oh Allah! Protégelos por delante y por detrás, por la derecha y por la izquierda, por encima y por debajo.",
+    "latin": "Allāhumma innī astawdiʿuka dhurriyyatī wa ahlī, yā man lā taḍīʿu ʿindahul-wadāʾiʿ. Faḥfaẓhum wa ʿāfihim min kulli āfatin wa ʿāhah, wa min sūʾil-asqāmi wal-amrāḍ, wa min sharri ṭawāriqil-layli wan-nahār, wa min sharri ʿayni kulli ḥāsidin wa ghilli kulli ḥāqid, wa min aṣdiqāʾis-sūʾ. Allāhummaḥfaẓhum min bayni aydīhim wa min khalfihim wa ʿan aymānihim wa ʿan shamāʾilihim wa min fawqihim wa min taḥtihim.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "text": "اللَّهُمَّ ارْزُقْنِي الْحِكْمَةَ فِي تَرْبِيَتِهِمْ، وَالرِّفْقَ فِي مُعَامَلَتِهِمْ، وَالْعَدْلَ بَيْنَهُمْ فِي الْعَطَاءِ وَالْمَحَبَّةِ وَالْكَلَامِ، وَالْقُدْرَةَ عَلَى فَهْمِ حَاجَاتِهِمْ. وَلَا تَجْعَلْنِي أَقْسُو عَلَيْهِمْ حَيْثُ يَحْتَاجُونَ إِلَى الرَّحْمَةِ، وَلَا أَتَهَاوَنُ فِيمَا يَحْتَاجُونَ فِيهِ إِلَى التَّوْجِيهِ وَالنُّصْحِ. اللَّهُمَّ اجْعَلْنِي قُدْوَةً صَالِحَةً لَهُمْ بِأَفْعَالِي قَبْلَ أَقْوَالِي، وَلَا تَجْعَلْنِي أَنْهَاهُمْ عَنْ شَيْءٍ وَأَنَا آتِيهِ، وَلَا أَدْعُوَهُمْ إِلَى خَيْرٍ وَأَنَا غَافِلٌ عَنْهُ. وَارْزُقْنِي الصَّبْرَ إِذَا أَخْطَؤُوا، وَالْحِلْمَ إِذَا غَضِبْتُ، وَالْإِنْصَافَ إِذَا اخْتَلَفُوا، وَأَعِنِّي عَلَى أَنْ أَسْتَمِعَ إِلَيْهِمْ كَمَا أُحِبُّ أَنْ يَسْتَمِعُوا إِلَيَّ. اللَّهُمَّ أَلْهِمْنِي أَنْ أَدْعُوَ لَهُمْ فِي سُجُودِي وَخَلَوَاتِي، وَأَنْ أَذْكُرَهُمْ بِالْخَيْرِ وَأَشْكُرَ لَهُمْ صَغِيرَ إِحْسَانِهِمْ قَبْلَ كَبِيرِهِ. وَاجْعَلْ بَيْتَنَا مَوْضِعَ أَمَانٍ لَا يُخْشَى فِيهِ ظُلْمٌ وَلَا إِهَانَةٌ. وَلَا تَجْعَلْ تَقْصِيرِي أَوْ شِدَّتِي سَبَبًا فِي عُقُوقِهِمْ أَوْ بُعْدِهِمْ عَنْكَ، وَاغْفِرْ لِي مَا فَرَّطْتُ فِيهِ مِنْ حُقُوقِهِمْ، وَأَعِنْهُمْ عَلَى بِرِّي وَأَعِنِّي عَلَى بِرِّهِمْ، وَأَصْلِحْ لِي فِي ذُرِّيَّتِي، إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ.",
+    "explanationEs": "¡Oh Allah! Concédeme sabiduría en su educación, amabilidad en mi trato con ellos, justicia entre ellos en el dar, en el afecto y en la palabra, y capacidad para comprender sus necesidades. No dejes que sea duro con ellos cuando necesitan misericordia, ni negligente en lo que requieren orientación y consejo. ¡Oh Allah! Haz que sea para ellos un buen ejemplo con mis actos antes que con mis palabras; no me hagas de quien les prohíbe algo y lo hace él mismo, ni de quien los invita a un bien del que él está descuidado. Concédeme paciencia cuando se equivoquen, mansedumbre cuando me enfade, equidad cuando discrepen, y ayúdame a escucharlos como quiero que me escuchen a mí. ¡Oh Allah! Inspírame a rogar por ellos en mis postraciones y en mi intimidad, a mencionarlos con bien y a agradecer su pequeño favor antes que el grande. Haz de nuestra casa un lugar de seguridad donde no se tema la injusticia ni la humillación. Que mi negligencia o mi dureza no sean causa de su desobediencia hacia mí ni de su alejamiento de Ti; perdóname lo que descuidé de sus derechos, ayúdalos a ser buenos conmigo y ayúdame a ser bueno con ellos, y arregla para mí mi descendencia; me arrepiento ante Ti y soy de los que se someten.",
+    "latin": "Allāhumma arzuqniyal-ḥikmata fī tarbiyatihim, war-rifqa fī muʿāmalatihim, wal-ʿadla baynahum fīl-ʿaṭāʾi wal-maḥabbati wal-kalām, wal-qudrata ʿalā fahmi ḥājātihim. Wa lā tajʿalnī aqsū ʿalayhim ḥaythu yaḥtājūna ilār-raḥmah, wa lā atahāwanu fīmā yaḥtājūna fīhi ilāt-tawjīhi wan-nuṣḥ. Allāhumma ijʿalnī qudwatan ṣāliḥatan lahum bi-afʿālī qabla aqwālī, wa lā tajʿalnī anhāhum ʿan shayʾin wa ana ātīh, wa lā adʿuwahum ilā khayrin wa ana ghāfilun ʿanh. Warzuqniṣ-ṣabra idhā akhṭaʾū, wal-ḥilma idhā ghaḍibtu, wal-inṣāfa idhākh-talafū, wa aʿinnī ʿalā an astamiʿa ilayhim kamā uḥibbu an yastamiʿū ilayy. Allāhumma alhimnī an adʿuwa lahum fī sujūdī wa khalawātī, wa an adhkurahum bil-khayri wa ashkura lahum ṣaghīra iḥsānihim qabla kabīrih. Wajʿal baytanā mawḍiʿa amānin lā yukhshā fīhi ẓulmun wa lā ihānah. Wa lā tajʿal taqṣīrī aw shiddatī sababan fī ʿuqūqihim aw buʿdihim ʿank, wagh-fir lī mā farraṭtu fīhi min ḥuqūqihim, wa aʿinhum ʿalā birrī wa aʿinnī ʿalā birrihim, wa aṣliḥ lī fī dhurriyyatī, innī tubtu ilayka wa innī minal-muslimīn.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "text": "اللَّهُمَّ لَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّهِمْ وَلَا مَبْلَغَ عِلْمِهِمْ، وَلَا تَجْعَلِ النَّجَاحَ الْمَادِّيَّ غَايَتَهُمُ الْوَحِيدَةَ، بَلِ ارْزُقْهُمْ صَلَاحَ الدِّينِ وَالدُّنْيَا، وَحُسْنَ الْخُلُقِ، وَنَفْعَ النَّاسِ، وَبِرَّ الْوَالِدَيْنِ، وَالرَّحْمَةَ بِالضُّعَفَاءِ. وَاجْعَلْهُمْ يَرَوْنَ الْقِيمَةَ فِي التَّقْوَى وَالْعِلْمِ وَالْأَمَانَةِ لَا فِي الْمَظَاهِرِ وَالْأَرْقَامِ، وَلَا يَقِيسُونَ أَنْفُسَهُمْ بِمَا يَمْلِكُونَ، وَلَا يَقِيسُونَ غَيْرَهُمْ بِمَا يَمْلِكُ غَيْرُهُمْ. وَإِنْ فَتَحْتَ عَلَيْهِمْ بَابَ الرِّزْقِ فَاجْعَلْهُمْ شَاكِرِينَ مُنْفِقِينَ مُتَوَاضِعِينَ، وَإِنْ ضَيَّقْتَ عَلَيْهِمْ فَاجْعَلْهُمْ صَابِرِينَ قَانِعِينَ لَا يُذِلُّونَ أَنْفُسَهُمْ لِمَخْلُوقٍ. وَأَعِذْهُمْ مِنَ الْكِبْرِ وَالْعُجْبِ وَالْحَسَدِ وَحُبِّ الشُّهْرَةِ وَالرِّيَاءِ، وَاجْعَلْ نِيَّاتِهِمْ خَالِصَةً لَكَ وَحْدَكَ. وَاجْعَلْهُمْ أَعْوَانًا عَلَى الْخَيْرِ، رُحَمَاءَ بِالْمُؤْمِنِينَ، ثَابِتِينَ عَلَى الْحَقِّ، يَنْفَعُونَ مُجْتَمَعَهُمْ وَأُمَّتَهُمْ وَالْإِنْسَانِيَّةَ. وَاجْعَلْ فِيهِمْ مِنَ الْعِزَّةِ مَا يَمْنَعُهُمْ مِنَ التَّبَعِيَّةِ الْعَمْيَاءِ، وَمِنَ التَّوَاضُعِ مَا يَحْمِيهِمْ مِنَ الْغُرُورِ، وَاجْعَلْهُمْ لَا تَأْخُذُهُمْ فِيكَ لَوْمَةُ لَائِمٍ.",
+    "explanationEs": "¡Oh Allah! No hagas que este mundo sea su mayor preocupación ni el límite de su conocimiento, ni que el éxito material sea su único objetivo; por el contrario, concédeles la rectitud en la religión y en la vida terrenal, el buen carácter, el beneficio para la gente, la piedad hacia los padres y la compasión con los débiles. Haz que vean el valor en la piedad, el conocimiento y la honestidad, y no en las apariencias ni en las cifras; que no se midan a sí mismos por lo que poseen ni midan a los demás por lo que poseen. Si les abres la puerta del sustento, hazlos agradecidos, generosos y humildes; y si se la estrechas, hazlos pacientes y conformes, sin humillarse ante criatura alguna. Presérvalos de la soberbia, la vanagloria, la envidia, el afán de fama y la ostentación, y haz que sus intenciones sean sinceras solo para Ti. Haz que sean ayuda en el bien, compasivos con los creyentes, firmes en la verdad, y que beneficien a su sociedad, a su comunidad y a la humanidad. Pon en ellos la dignidad que les impida el seguidismo ciego y la humildad que los proteja de la vanidad, y haz que en Tu camino no los intimide el reproche de ningún reprochador.",
+    "latin": "Allāhumma lā tajʿalid-dunyā akbara hammihim wa lā mablagha ʿilmihim, wa lā tajʿalin-najāḥal-māddiyya ghāyatahumul-waḥīdah, balir-zuqhum ṣalāḥad-dīni wad-dunyā, wa ḥusnal-khuluq, wa nafʿan-nās, wa birral-wālidayn, war-raḥmata biḍ-ḍuʿafāʾ. Wajʿalhum yarawnal-qīmata fīt-taqwā wal-ʿilmi wal-amānati lā fīl-maẓāhiri wal-arqām, wa lā yaqīsūna anfusahum bimā yamlikūn, wa lā yaqīsūna ghayrahum bimā yamliku ghayruhum. Wa in fataḥta ʿalayhim bābar-rizq, fajʿalhum shākirīna munfiqīna mutawāḍiʿīn, wa in ḍayyaqta ʿalayhim fajʿalhum ṣābirīna qāniʿīna lā yudhillūna anfusahum li-makhlūq. Wa aʿidhhum minal-kibri wal-ʿujbi wal-ḥasadi wa ḥubbish-shuhrati war-riyāʾ, wajʿal niyyātihim khāliṣatan laka waḥdak. Wajʿalhum aʿwānan ʿalal-khayr, ruḥamāʾa bil-muʾminīn, thābitīna ʿalal-ḥaqq, yanfaʿūna mujtamaʿahum wa ummatahum wal-insāniyyah. Wajʿal fīhim minal-ʿizzati mā yamnaʿuhum minat-tabaʿiyyatil-ʿamyāʾ, wa minat-tawāḍuʿi mā yaḥmīhim minal-ghurūr, wajʿalhum lā taʾkhudhuhum fīka lawmatu lāʾim.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_marriage",
@@ -1914,7 +2414,101 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ ٢١﴾",
+    "explanationEs": "Entre Sus signos está haber creado cónyuges de entre ustedes para que encuentren sosiego, y dispuso entre ustedes amor y misericordia. En ello hay signos para quienes reflexionan.",
+    "note": "الروم ٢١",
+    "noteEs": "Corán 30:21",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَحِلُّ لَكُمۡ أَن تَرِثُواْ ٱلنِّسَآءَ كَرۡهٗاۖ وَلَا تَعۡضُلُوهُنَّ لِتَذۡهَبُواْ بِبَعۡضِ مَآ ءَاتَيۡتُمُوهُنَّ إِلَّآ أَن يَأۡتِينَ بِفَٰحِشَةٖ مُّبَيِّنَةٖۚ وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا ١٩﴾",
+    "explanationEs": "¡Oh, creyentes! Quedan abolidas las costumbres [paganas preislámicas] de heredar a las mujeres como un objeto y de obligarlas a casarse y retenerlas por la fuerza para recuperar parte de lo que les habían dado, a menos que ellas cometan un acto de inmoralidad. En lugar de eso, traten amablemente a las mujeres en la convivencia. Y si algo de ellas les llegara a disgustar [sean tolerantes], puede ser que les desagrade algo en lo que Dios ha puesto un bien para ustedes.",
+    "note": "النساء ١٩",
+    "noteEs": "Corán 4:19",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُكُمْ لِأَهْلِي",
+    "explanationEs": "«El mejor de vosotros es el mejor con su familia, y yo soy el mejor de vosotros con la mía».",
+    "note": "الترمذي ٣٨٩٥ · صحيح",
+    "noteEs": "Tirmidhi 3895 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "اسْتَوْصُوا بِالنِّسَاءِ خَيْرًا",
+    "explanationEs": "«Recomendaos mutuamente buen trato hacia las mujeres».",
+    "note": "البخاري ٥١٨٥ ومسلم",
+    "noteEs": "Bujari 5185 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا، وَخِيَارُكُمْ خِيَارُكُمْ لِنِسَائِهِمْ",
+    "explanationEs": "«Los creyentes de fe más completa son los de mejor carácter, y los mejores de vosotros son los mejores con sus esposas».",
+    "note": "الترمذي ١١٦٢ · حسن صحيح",
+    "noteEs": "Tirmidhi 1162 · hasan sahih",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "لَا يَفْرَكْ مُؤْمِنٌ مُؤْمِنَةً، إِنْ كَرِهَ مِنْهَا خُلُقًا رَضِيَ مِنْهَا آخَرَ",
+    "explanationEs": "«Que un creyente no aborrezca a una creyente: si le disgusta un rasgo suyo, estará satisfecho con otro».",
+    "note": "مسلم ١٤٦٩",
+    "noteEs": "Muslim 1469",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "اللَّهُمَّ بَارِكْ لِي فِي زَوْجِي، وَبَارِكْ لَهُ فِيَّ، وَاجْمَعْ بَيْنَنَا فِي خَيْرٍ، وَاجْعَلْ بَيْنَنَا مَوَدَّةً وَرَحْمَةً كَمَا وَعَدْتَ فِي كِتَابِكَ. اللَّهُمَّ اجْعَلْ كُلًّا مِنَّا سَكَنًا لِصَاحِبِهِ، يَسْتُرُ عَيْبَهُ، وَيَحْفَظُ غَيْبَهُ، وَيُعِينُهُ عَلَى طَاعَتِكَ، وَيَصْبِرُ عَلَى تَقْصِيرِهِ. وَإِذَا وَقَعَ بَيْنَنَا خِلَافٌ فَأَلْهِمْنَا الْحِلْمَ وَالْإِنْصَافَ، وَالْكَلِمَةَ الطَّيِّبَةَ، وَلَا تَجْعَلْ لِلشَّيْطَانِ بَيْنَنَا سَبِيلًا. اللَّهُمَّ ارْزُقْنَا الْقَنَاعَةَ بِمَا قَسَمْتَ، وَالشُّكْرَ عَلَى مَا أَعْطَيْتَ، وَاجْعَلْ بَيْتَنَا بَيْتَ ذِكْرٍ وَصَلَاةٍ، وَاجْعَلْنَا قُدْوَةً صَالِحَةً لِأَوْلَادِنَا، وَاجْمَعْنَا فِي الْجَنَّةِ كَمَا جَمَعْتَنَا فِي الدُّنْيَا عَلَى طَاعَتِكَ. اللَّهُمَّ ارْزُقْنَا ذُرِّيَّةً صَالِحَةً تَعْبُدُكَ، وَتَبَرُّنَا، وَتَدْعُو لَنَا بَعْدَ مَوْتِنَا، وَاجْعَلْ كُلَّ مَا نَتَعَاوَنُ عَلَيْهِ فِي بَيْتِنَا خَالِصًا لِوَجْهِكَ، مَقْبُولًا عِنْدَكَ.",
+    "explanationEs": "Oh Allah, bendíceme en mi cónyuge y bendice a mi cónyuge en mí; reúnenos en el bien y pon entre nosotros afecto y misericordia, como prometiste en Tu Libro. Oh Allah, haz que cada uno de nosotros sea un sosiego para el otro: que cubra sus defectos, guarde su honra en su ausencia, le ayude a obedecerte y tenga paciencia con sus faltas. Cuando surja un desacuerdo entre nosotros, inspíranos la mansedumbre, la equidad y la palabra buena, y no des a Satanás camino alguno entre nosotros. Oh Allah, concédenos conformidad con lo que has repartido y gratitud por lo que has dado; haz de nuestra casa una casa de recuerdo y de oración, haznos un buen ejemplo para nuestros hijos y reúnenos en el Paraíso como nos reuniste en este mundo en Tu obediencia. Oh Allah, concédenos una descendencia recta que Te adore, nos trate con bondad y suplique por nosotros tras nuestra muerte, y haz que todo aquello en lo que nos ayudamos en nuestro hogar sea sincero por Tu Rostro y aceptado por Ti.",
+    "latin": "Allāhumma bārik lī fī zawjī, wa bārik lahu fiyya, wajmaʿ baynanā fī khayr, wajʿal baynanā mawaddatan wa raḥmatan kamā waʿadta fī kitābik. Allāhumma ijʿal kullan minnā sakanan li-ṣāḥibih, yasturu ʿaybah, wa yaḥfaẓu ghaybah, wa yuʿīnuhu ʿalā ṭāʿatik, wa yaṣbiru ʿalā taqṣīrih. Wa idhā waqaʿa baynanā khilāfun fa-alhimnā al-ḥilma wal-inṣāf, wal-kalimata aṭ-ṭayyibah, wa lā tajʿal lish-shayṭāni baynanā sabīlā. Allāhumma urzuqnā al-qanāʿata bimā qasamt, wash-shukra ʿalā mā aʿṭayt, wajʿal baytanā bayta dhikrin wa ṣalāh, wajʿalnā qudwatan ṣāliḥatan li-awlādinā, wajmaʿnā fī al-jannati kamā jamaʿtanā fī ad-dunyā ʿalā ṭāʿatik. Allāhumma urzuqnā dhurriyyatan ṣāliḥatan taʿbuduk, wa tabarrunā, wa tadʿū lanā baʿda mawtinā, wajʿal kulla mā nataʿāwanu ʿalayhi fī baytinā khāliṣan li-wajhik, maqbūlan ʿindak.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "اللَّهُمَّ أَلِّفْ بَيْنَ قَلْبِي وَقَلْبِ زَوْجِي، وَأَصْلِحْ مَا بَيْنَنَا، وَاجْعَلْ بَيْنَنَا مَوَدَّةً وَرَحْمَةً، وَأَذْهِبْ عَنَّا الْجَفَاءَ وَالْخِصَامَ، وَارْزُقْنَا حُسْنَ الْإِصْغَاءِ وَلِينَ الْكَلَامِ، وَاجْعَلْ بَيْتَنَا سَكَنًا يَسُرُّنَا وَيُرْضِيكَ عَنَّا.",
+    "explanationEs": "«¡Oh Dios! Une mi corazón y el de mi pareja, arregla lo que hay entre nosotros, pon entre nosotros cariño y misericordia, aparta de nosotros la frialdad y la disputa, concédenos saber escucharnos y suavidad al hablar, y haz de nuestro hogar un lugar de sosiego que nos alegre y que Te complazca».",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "رَبِّ إِنَّ بَيْنَنَا مَا لَا يَعْلَمُهُ إِلَّا أَنْتَ، فَأَعِنِّي عَلَى الصَّبْرِ وَالْعَفْوِ وَالتَّغَافُلِ، وَافْتَحْ لِي بَابَ الْحِوَارِ الْهَادِئِ مَعَ شَرِيكِ حَيَاتِي، وَاحْفَظْ بَيْتَنَا مِنْ كَيْدِ الشَّيْطَانِ الَّذِي يَسْعَى لِلتَّفْرِيقِ بَيْنَ الْمَرْءِ وَزَوْجِهِ.",
+    "explanationEs": "«Señor mío, entre nosotros hay cosas que solo Tú conoces: ayúdame a tener paciencia, a perdonar y a pasar por alto, ábreme la puerta de un diálogo sereno con mi pareja y protege nuestro hogar de la artimaña de Shaitán, que procura separar al hombre de su esposa».",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "اللَّهُمَّ أَصْلِحْنِي لِزَوْجِي وَأَصْلِحْهُ لِي، وَأَلْهِمْنَا أَدَاءَ حُقُوقِ بَعْضِنَا بِإِحْسَانٍ، وَارْزُقْنَا الرِّضَا بِمَا قَسَمْتَ، وَاجْعَلْنَا لِبَعْضِنَا سَنَدًا فِي الشِّدَّةِ وَأُنْسًا فِي الرَّخَاءِ، وَاجْمَعْنَا عَلَى الْخَيْرِ فِي الدُّنْيَا وَالْآخِرَةِ.",
+    "explanationEs": "«¡Oh Dios! Hazme apto para mi pareja y hazla apta para mí, inspíranos a cumplir con excelencia nuestros derechos mutuos, concédenos conformidad con lo que has repartido, haznos apoyo el uno del otro en la dificultad y compañía en la bonanza, y reúnenos en el bien en esta vida y en la otra».",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_family_problems",
@@ -1923,7 +2517,101 @@ const ahwalData = [
   "descAr": "",
   "descEs": "",
   "duas": [],
-  "items": []
+  "items": [
+   {
+    "itemNumber": 1,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ ١٠﴾",
+    "explanationEs": "Los creyentes son hermanos entre sí; reconcilien a sus hermanos y tengan temor de Dios para que Él les tenga misericordia.",
+    "note": "الحجرات ١٠",
+    "noteEs": "Corán 49:10",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 2,
+    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+    "subtitleEs": "Del Corán",
+    "text": "﴿وَإِنِ ٱمۡرَأَةٌ خَافَتۡ مِنۢ بَعۡلِهَا نُشُوزًا أَوۡ إِعۡرَاضٗا فَلَا جُنَاحَ عَلَيۡهِمَآ أَن يُصۡلِحَا بَيۡنَهُمَا صُلۡحٗاۚ وَٱلصُّلۡحُ خَيۡرٞۗ وَأُحۡضِرَتِ ٱلۡأَنفُسُ ٱلشُّحَّۚ وَإِن تُحۡسِنُواْ وَتَتَّقُواْ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعۡمَلُونَ خَبِيرٗا ١٢٨﴾",
+    "explanationEs": "Si una mujer teme de su marido maltrato o rechazo, no incurrirán en falta si ambos llegan a un acuerdo, pues un acuerdo [justo] es lo mejor. El alma es propensa a la avaricia, pero si hacen el bien y tienen temor de Dios, sepan que Dios sabe bien cuanto hacen.",
+    "note": "النساء ١٢٨",
+    "noteEs": "Corán 4:128",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 3,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "أَلَا أُخْبِرُكُمْ بِأَفْضَلَ مِنْ دَرَجَةِ الصِّيَامِ وَالصَّلَاةِ وَالصَّدَقَةِ؟ قَالُوا: بَلَى. قَالَ: إِصْلَاحُ ذَاتِ الْبَيْنِ",
+    "explanationEs": "«¿Os informo de algo mejor que el ayuno, la oración y la limosna? —Sí. —Reconciliar a la gente».",
+    "note": "أبو داود ٤٩١٩ · صحيح",
+    "noteEs": "Abu Dawud 4919 · auténtico",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 4,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ، وَلَكِنَّ الْوَاصِلَ الَّذِي إِذَا قُطِعَتْ رَحِمُهُ وَصَلَهَا",
+    "explanationEs": "«No es quien mantiene los lazos aquel que corresponde, sino quien, cuando le cortan los suyos, los une».",
+    "note": "البخاري ٥٩٩١",
+    "noteEs": "Bujari 5991",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 5,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "لَا يَدْخُلُ الْجَنَّةَ قَاطِعٌ",
+    "explanationEs": "«No entrará en el Paraíso quien corta los lazos de parentesco».",
+    "note": "البخاري ٥٩٨٤ ومسلم",
+    "noteEs": "Bujari 5984 y Muslim",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 6,
+    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+    "subtitleEs": "De la Sunna del Profeta ﷺ",
+    "text": "وَلَا تَحَاسَدُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا",
+    "explanationEs": "«No os envidiéis, no os odiéis, no os deis la espalda y sed siervos de Dios, hermanos».",
+    "note": "مسلم ٢٥٦٣",
+    "noteEs": "Muslim 2563",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 7,
+    "text": "اللَّهُمَّ اجْمَعْ قُلُوبَنَا عَلَى الْمَحَبَّةِ وَالْخَيْرِ، وَأَلِّفْ بَيْنَنَا كَمَا أَلَّفْتَ بَيْنَ قُلُوبِ عِبَادِكَ الصَّالِحِينَ، وَأَصْلِحْ مَا بَيْنَنَا إِذَا اخْتَلَفْنَا، وَأَزِلْ مِنْ بُيُوتِنَا أَسْبَابَ النِّزَاعِ وَالْخِصَامِ، وَأَلْهِمْنَا كَلِمَةً طَيِّبَةً تُطْفِئُ الْغَضَبَ، وَقَلْبًا يَعْفُو وَيَصْفَحُ. وَارْزُقْنِي مَوَدَّةً وَرَحْمَةً مَعَ رَفِيقِ دَرْبِي، وَأَعِنَّا عَلَى أَنْ نَكُونَ سَكَنًا لِبَعْضِنَا، نَسْتُرُ عُيُوبَ بَعْضِنَا وَنُعِينُ عَلَى طَاعَتِكَ. رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي، رَبَّنَا وَتَقَبَّلْ دُعَاءِ. وَاجْعَلْ مَجَالِسَنَا مَجَالِسَ خَيْرٍ وَذِكْرٍ، وَنَقِّ أَلْسِنَتَنَا مِنَ الْغِيبَةِ وَالنَّمِيمَةِ، وَطَهِّرْ صُدُورَنَا مِنَ الشَّحْنَاءِ. وَاجْعَلْنَا أَهْلَ بَيْتٍ يَجْتَمِعُونَ عَلَى الصَّلَاةِ وَعَلَى الطَّعَامِ وَعَلَى الْحَدِيثِ الطَّيِّبِ. وَاجْعَلْ فِي بُيُوتِنَا سُنَنًا مُبَارَكَةً: سَلَامًا إِذَا دَخَلْنَا، وَبَسْمَلَةً عِنْدَ الطَّعَامِ، وَشُكْرًا عَلَى النِّعْمَةِ، وَصَلَاةً فِي جَمَاعَةٍ، وَذِكْرًا عِنْدَ الصَّبَاحِ وَالْمَسَاءِ. اللَّهُمَّ ارْحَمْ وَالِدَيَّ كَمَا رَبَّيَانِي صَغِيرًا، وَاغْفِرْ لَهُمَا وَأَكْرِمْ نُزُلَهُمَا، وَأَعِنِّي عَلَى بِرِّهِمَا وَهُمَا حَيَّانِ وَبَعْدَ الْمَمَاتِ، وَاجْعَلْ بِرِّي بِهِمَا سَبَبًا لِرِضَاكَ عَنِّي.",
+    "explanationEs": "¡Oh Allah! Reúne nuestros corazones en el amor y el bien, une nuestros afectos como uniste los de Tus siervos justos, reconcilia lo que hay entre nosotros cuando discrepemos y elimina de nuestros hogares las causas de disputa y de conflicto; inspíranos una palabra buena que apague la ira y un corazón que perdone y pase por alto. Concédeme afecto y misericordia con quien comparte mi vida, y ayúdanos a ser un sosiego el uno para el otro, cubriendo las faltas mutuas y ayudándonos en Tu obediencia. Señor mío, haz que yo establezca la oración, y también mi descendencia; Señor nuestro, acepta mi súplica. Haz que nuestras reuniones sean reuniones de bien y de recuerdo, limpia nuestras lenguas de la maledicencia y la calumnia, y purifica nuestros pechos del rencor. Haznos gente de casa que se reúne para la oración, para la comida y para la buena conversación. Haz que haya en nuestros hogares costumbres bendecidas: saludar al entrar, decir «en el nombre de Allah» antes de comer, agradecer la bendición, rezar en comunidad y recordar a Allah por la mañana y por la tarde. ¡Oh Allah! Ten misericordia de mis padres como me criaron de pequeño, perdónalos, honra su morada, ayúdame a ser bueno con ellos en vida y tras su muerte, y haz que mi buen trato hacia ellos sea causa de Tu complacencia conmigo.",
+    "latin": "Allāhummaj-maʿ qulūbanā ʿalal-maḥabbati wal-khayr, wa allif baynanā kamā allafta bayna qulūbi ʿibādikaṣ-ṣāliḥīn, wa aṣliḥ mā baynanā idhākh-talafnā, wa azil min buyūtinā asbāban-nizāʿi wal-khiṣām, wa alhimnā kalimatan ṭayyibatan tuṭfiʾul-ghaḍab, wa qalban yaʿfū wa yaṣfaḥ. Warzuqnī mawaddatan wa raḥmatan maʿa rafīqi darbī, wa aʿinnā ʿalā an nakūna sakanan li-baʿḍinā, nasturu ʿuyūba baʿḍinā wa nuʿīnu ʿalā ṭāʿatik. Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ. Wajʿal majālisanā majālisa khayrin wa dhikr, wa naqqi alsinatanā minal-ghībati wan-namīmah, wa ṭahhir ṣudūranā minash-shaḥnāʾ. Wajʿalnā ahla baytin yajtamiʿūna ʿalaṣ-ṣalāti wa ʿalaṭ-ṭaʿāmi wa ʿalal-ḥadīthiṭ-ṭayyib. Wajʿal fī buyūtinā sunanan mubārakah: salāman idhā dakhalnā, wa basmalatan ʿindaṭ-ṭaʿām, wa shukran ʿalan-niʿmah, wa ṣalātan fī jamāʿah, wa dhikran ʿindaṣ-ṣabāḥi wal-masāʾ. Allāhummarḥam wālidayya kamā rabbayānī ṣaghīrā, wagh-fir lahumā wa akrim nuzulahumā, wa aʿinnī ʿalā birrihimā wa humā ḥayyāni wa baʿdal-mamāt, wajʿal birrī bihimā sababan li-riḍāka ʿannī.",
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 8,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "اللَّهُمَّ يَا مُصْلِحَ الْقُلُوبِ، أَصْلِحْ ذَاتَ بَيْنِنَا فِي أُسْرَتِنَا، وَاجْمَعْ شَمْلَنَا بَعْدَ الْفُرْقَةِ، وَانْزِعْ مِنْ صُدُورِنَا كُلَّ غِلٍّ وَحِقْدٍ، وَاجْعَلْنَا إِخْوَةً مُتَحَابِّينَ نَتَسَامَحُ وَنَتَعَاوَنُ وَلَا يَنْقَطِعُ بَيْنَنَا الْوُدُّ.",
+    "explanationEs": "«¡Oh Dios, que reconcilias los corazones! Arregla lo que hay entre nosotros en nuestra familia, reúne lo que se dispersó, arranca de nuestros pechos todo rencor y resentimiento y haznos hermanos que se quieren, se perdonan, se ayudan y no pierden nunca el afecto».",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 9,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "رَبِّ هَوِّنْ عَلَيَّ مَا أَلْقَاهُ مِنْ أَهْلِي، وَأَعِنِّي عَلَى أَنْ أَصِلَ مَنْ قَطَعَنِي وَأُعْطِيَ مَنْ حَرَمَنِي وَأَعْفُوَ عَمَّنْ ظَلَمَنِي، وَلَا تَجْعَلْ خِلَافَاتِنَا تَهْدِمُ مَا بَنَيْنَاهُ، وَاحْفَظْ لِسَانِي مِنْ كَلِمَةٍ تُؤْذِي وَقَلْبِي مِنْ قَسْوَةٍ.",
+    "explanationEs": "«Señor mío, alivia lo que me toca vivir con mi familia; ayúdame a unir a quien me corta, a dar a quien me priva y a perdonar a quien me perjudica; que nuestras diferencias no destruyan lo que hemos construido, y guarda mi lengua de la palabra que hiere y mi corazón de la dureza».",
+    "noCounter": true
+   },
+   {
+    "itemNumber": 10,
+    "subtitleAr": "دُعَاءٌ عَامٌّ",
+    "subtitleEs": "Súplica general",
+    "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْحِكْمَةَ فِي التَّعَامُلِ مَعَ أَهْلِي، وَالصَّبْرَ عَلَى طِبَاعِهِمْ، وَالْعَدْلَ فِيمَا بَيْنَنَا، فَاهْدِهِمْ إِلَى الْحَقِّ وَاهْدِنِي، وَاجْعَلْ مَا بَيْنَنَا مُصَالَحَةً تُرْضِيكَ، وَاحْفَظْ أُسْرَتَنَا مِنْ نَزَغَاتِ الشَّيْطَانِ وَوَسَاوِسِهِ.",
+    "explanationEs": "«¡Oh Dios! Te pido sabiduría para tratar con mi familia, paciencia con sus temperamentos y justicia entre nosotros; guíalos hacia la verdad y guíame a mí, haz que lo que hay entre nosotros sea una reconciliación que Te complazca y protege a nuestra familia de los incitamientos y susurros de Shaitán».",
+    "noCounter": true
+   }
+  ]
  },
  {
   "id": "ah_tawba",
