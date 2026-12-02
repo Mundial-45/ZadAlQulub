@@ -364,7 +364,7 @@ const azkarData = [
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2031.opus"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%207.opus"
                     ]
                   },
                   {
@@ -408,7 +408,7 @@ const azkarData = [
                     "count": 7,
                     "maxCount": 7,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2035.opus"
+                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2011.opus"
                     ]
                   },
                   {
@@ -940,14 +940,14 @@ const azkarData = [
                     "itemNumber": 76,
                     "subtitleAr": "الذِّكْرُ بَعْدَ الفَرَاغِ مِنَ الوُضُوءِ",
                     "subtitleEs": "Súplica al terminar las abluciones (Wudu)",
-                    "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ.",
-                    "latin": "Allāhumma ijʿalnī minat-tawwābīna wa ijʿalnī minal-mutaṭahhirīn.",
-                    "explanationEs": "¡Oh Allah! Hazme de los que se arrepienten y hazme de los que se purifican.",
+                    "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ المُتَطَهِّرِينَ.",
+                    "latin": "Allāhummaj-ʿalnī minat-tawwābīn, waj-ʿalnī minal-muṭahharīn.",
+                    "explanationEs": "Oh Allah, hazme de los que se arrepienten con frecuencia y hazme de los purificados.",
                     "count": 1,
                     "maxCount": 1,
                     "audioUrls": [
-                      "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Zikr/zikr%2076.opus"
-                    ],
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20163.opus"
+      ],
                     "noCounter": true
                   },
                   {
