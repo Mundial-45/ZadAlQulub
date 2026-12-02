@@ -1234,6 +1234,7 @@ function getItemShareText(item, isEs) {
 }
 
 function getGroupItemCount(group) {
+  if (group && Array.isArray(group.refs)) return expandSituationRefs(group.refs).length;
   if (!group || !Array.isArray(group.items)) return 0;
   return group.items.filter(it => !it.isInfo).length || group.items.length;
 }
@@ -1277,7 +1278,7 @@ function getSectionEntries(module) {
     added[f.id] = true;
     out.push({
       id: f.id, titleAr: f.titleAr, titleEs: f.titleEs, isFolder: true,
-      items: [].concat.apply([], f.children.map(function (id) { const c = groups.find(function (x) { return x.id === id; }); return c ? c.items : []; }))
+      items: [].concat.apply([], f.children.map(function (id) { const c = groups.find(function (x) { return x.id === id; }); return c ? (Array.isArray(c.refs) ? expandSituationRefs(c.refs).map(function () { return {}; }) : c.items) : []; }))
     });
   });
   return out;
@@ -1540,7 +1541,34 @@ function renderButtonsGrid() {
   });
 }
 
-function openGroup(groupId, skipPushState = false, sectionHint = null) {
+// Súplicas según la situación: un grupo con `refs` (['sección|grupo|n.º', 'sección|grupo|a-b']) muestra
+// tarjetas que ya existen en otras secciones (se leen al abrir, no se copian).
+function expandSituationRefs(refs) {
+  const out = [];
+  (refs || []).forEach(function (r) {
+    const p = String(r).split('|');
+    const m = /^(\d+)-(\d+)$/.exec(p[2] || '');
+    if (m) { for (let n = Number(m[1]); n <= Number(m[2]); n++) out.push(p[0] + '|' + p[1] + '|' + n); }
+    else out.push(String(r));
+  });
+  return out;
+}
+
+function resolveSituationGroup(group) {
+  const items = [];
+  expandSituationRefs(group.refs).forEach(function (ref) {
+    const found = findItemById(ref);
+    if (!found) return;
+    items.push(Object.assign({}, found.item, {
+      itemNumber: items.length + 1,
+      __sec: found.section,
+      __favId: getItemId(found.section, found.group, found.index)
+    }));
+  });
+  return Object.assign({}, group, { items: items });
+}
+
+function openGroup(groupId, skipPushState = false, sectionHint = null, situationRetried = false) {
   if (!groupId) return;
   if (!findSectionGroup(groupId) && !allSectionsLoaded()) {
     const loading = sectionHint && SECTION_FILES[sectionHint] ? loadSection(sectionHint) : loadAllSections();
@@ -1559,7 +1587,14 @@ function openGroup(groupId, skipPushState = false, sectionHint = null) {
     ? { group: activeGroup, section: activeModule.id }
     : findSectionGroup(groupId);
   if (!match || !match.group || !Array.isArray(match.group.items)) return;
-  currentGroup = match.group;
+  if (Array.isArray(match.group.refs) && !situationRetried) {
+    const need = Array.from(new Set(expandSituationRefs(match.group.refs).map(function (r) { return r.split('|')[0]; })));
+    if (need.some(function (sec) { return !isSectionLoaded(sec); })) {
+      Promise.all(need.map(loadSection)).then(function () { openGroup(groupId, skipPushState, sectionHint, true); });
+      return;
+    }
+  }
+  currentGroup = Array.isArray(match.group.refs) ? resolveSituationGroup(match.group) : match.group;
   currentSection = match.section;
   applyPendingEditsToGroup(currentGroup, currentSection);
 
@@ -2198,16 +2233,17 @@ function renderGroupItems() {
     const currentCount = getSavedCount(currentGroup.id, index, item.count);
     const initialMax = item.maxCount || item.count;
     const stageInfo = getStageInfo(item, currentCount);
-    const itemSectionModule = getSectionModule(currentSection);
+    const itemSec = item.__sec || currentSection;
+    const itemSectionModule = getSectionModule(itemSec);
     const isQuranItem = !!(itemSectionModule && itemSectionModule.isQuranItem(item));
     const quranFontClass = isQuranItem ? ' quran-font' : '';
-    const itemId = getItemId(currentSection, currentGroup, index);
+    const itemId = item.__favId || getItemId(currentSection, currentGroup, index);
     const isFav = favorites.includes(itemId);
     const isDone = currentCount === 0;
-    const isRuqyahSection = currentSection === 'ruqyah';
-    const isMunajatSection = currentSection === 'munajat';
-    const isAzkarSection = currentSection === 'azkar';
-    const isAdyaSection = currentSection === 'adya';
+    const isRuqyahSection = itemSec === 'ruqyah';
+    const isMunajatSection = itemSec === 'munajat';
+    const isAzkarSection = itemSec === 'azkar';
+    const isAdyaSection = itemSec === 'adya';
     const isInfoItem = !!item.isInfo;
     const noCounter = !!item.noCounter;
     // Público: posición en la lista abierta (1…n, sin contar avisos). Administrador: itemNumber global (= nombre del audio).
@@ -2215,8 +2251,8 @@ function renderGroupItems() {
     const displayedItemNumber = (typeof isAdminMode === 'function' && isAdminMode())
       ? (Number(item.itemNumber) || (index + 1))
       : positionInList;
-    const labelModule = getSectionModule(currentSection);
-    const itemProgressStr = (labelModule && typeof labelModule.getItemLabel === 'function')
+    const labelModule = getSectionModule(itemSec);
+    const itemProgressStr = item.__sec ? t.itemProgress.replace('{current}', displayedItemNumber).replace('{total}', totalItems) : (labelModule && typeof labelModule.getItemLabel === 'function')
       ? labelModule.getItemLabel(isEs, displayedItemNumber)
       : isRuqyahSection
       ? (isEs ? `Ruqya n.º ${displayedItemNumber}` : `رقية رقم ${displayedItemNumber}`)
@@ -2230,7 +2266,7 @@ function renderGroupItems() {
 
     const card = document.createElement('div');
     card.id = `zikr-card-${index}`;
-    card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 space-y-5 transition-all duration-300' + (['asma', 'glosario'].includes(currentSection) ? ' guide-center' : '') + (['azkar', 'adya', 'ruqyah'].includes(currentSection) && !isQuranItem && !isInfoItem ? ' hadith-card' : '');
+    card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 space-y-5 transition-all duration-300' + (['asma', 'glosario'].includes(currentSection) ? ' guide-center' : '') + (['azkar', 'adya', 'ruqyah'].includes(itemSec) && !isQuranItem && !isInfoItem ? ' hadith-card' : '');
 
     const hideNumberChip = false;
     card.innerHTML = `
@@ -2309,7 +2345,7 @@ function renderGroupItems() {
         <button type="button" onclick="toggleFavorite('${escapeJsStr(itemId)}')" class="p-2.5 rounded-xl ${isFav ? 'bg-rose-100 dark:bg-rose-950 text-rose-600' : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} hover:bg-rose-100 dark:hover:bg-rose-900 transition cursor-pointer" title="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}" aria-label="${isEs ? (isFav ? 'Quitar de favoritos' : 'Añadir a favoritos') : (isFav ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة')}">
           ${isFav ? '★' : '☆'}
         </button>
-        ${isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan', 'rosario'].includes(currentSection) ? `
+        ${!item.__sec && isAdminMode() && ['azkar', 'adya', 'ruqyah', 'munajat', 'asma', 'glosario', 'qalb', 'ramadan', 'rosario'].includes(currentSection) ? `
           <button type="button" onclick="openItemEditor(${index})" class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-950 hover:bg-amber-200 dark:hover:bg-amber-900 text-amber-800 dark:text-amber-200 transition cursor-pointer" title="${isEs ? 'Editar elemento' : 'تعديل الذكر'}">
             ✏️ ${isEs ? 'Editar' : 'تعديل'}
           </button>
