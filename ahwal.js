@@ -12,121 +12,97 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
-      "note": "سورة الأنبياء · الآية ٨٣",
-      "noteEs": "Corán 21:83 (Los Profetas)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”."
+      "text": "﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ ٨٠﴾",
+      "explanationEs": "Cuando enfermo, Él es Quien me cura.",
+      "note": "الشعراء ٨٠",
+      "noteEs": "Corán 26:80",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ ٨٠﴾",
-      "note": "سورة الشعراء · الآية ٨٠",
-      "noteEs": "Corán 26:80 (Los Poetas)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Cuando enfermo, Él es Quien me cura."
+      "text": "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢﴾",
+      "explanationEs": "Revelo en el Corán lo que es sanación y misericordia para los creyentes, pero al mismo tiempo no hace sino aumentar la perdición de los idólatras.",
+      "note": "الإسراء ٨٢",
+      "noteEs": "Corán 17:82",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢﴾",
-      "note": "سورة الإسراء · الآية ٨٢",
-      "noteEs": "Corán 17:82 (El Viaje Nocturno)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Revelo en el Corán lo que es sanación y misericordia para los creyentes, pero al mismo tiempo no hace sino aumentar la perdición de los idólatras."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad».",
+      "note": "البخاري ٥٦٧٥",
+      "noteEs": "Bujari 5675",
+      "noteAfter": "يَقُولُهَا الْمَرْءُ لِلْمَرِيضِ وَيَمْسَحُ بِيَدِهِ الْيُمْنَى.",
+      "noteAfterEs": "Se dice sobre el enfermo pasando la mano derecha.",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
-      "note": "سورة البقرة · الآية ٢٨٦",
-      "noteEs": "Corán 2:286 (La Vaca)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Dios no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. “¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "explanationEs": "«No hay más dios que Tú, glorificado seas. En verdad, he sido de los injustos».",
+      "note": "الترمذي ٣٥٠٥ · صحيح",
+      "noteEs": "Tirmidhi 3505 · auténtico",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "note": "رواه البخاري (٥٦٧٥ و٥٧٤٣) من حديث عائشة رضي الله عنها: كان النبي ﷺ يقولها للمريض، وكان يعوّذ بها بعض أهله ويمسح بيده اليمنى.",
-      "noteEs": "Bujari (5675 y 5743), de Aisha (que Dios esté complacido con ella): el Profeta ﷺ la decía al enfermo y con ella protegía a algunos de los suyos pasándoles la mano derecha.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad»."
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra».",
+      "note": "ابن ماجه ٣٨٧١ · صحيح",
+      "noteEs": "Ibn Mayah 3871 · auténtico",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
-      "note": "رواه مسلم (٢١٨٦) من حديث أبي سعيد رضي الله عنه: رقية جبريل عليه السلام للنبي ﷺ.",
-      "noteEs": "Muslim (2186), de Abu Said (que Dios esté complacido con él): la ruqya que Yibril (la paz sea con él) recitó al Profeta ﷺ.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya»."
+      "text": "سَلُوا اللَّهَ الْعَفْوَ وَالْعَافِيَةَ، فَإِنَّ أَحَدًا لَمْ يُعْطَ بَعْدَ الْيَقِينِ خَيْرًا مِنَ الْعَافِيَةِ",
+      "explanationEs": "«Pedid a Dios el perdón y el bienestar, pues a nadie se le ha dado, después de la certeza, nada mejor que el bienestar».",
+      "note": "الترمذي ٣٥٥٨",
+      "noteEs": "Tirmidhi 3558",
+      "noCounter": true
     },
     {
       "itemNumber": 7,
-      "text": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
-      "note": "رواه مسلم (٢٢٠٢): يضع يده على موضع الألم من جسده ويقول «بسم الله» ثلاثاً، ثم يقول هذا الدعاء سبع مرات.",
-      "noteEs": "Muslim (2202): se pone la mano sobre el lugar del dolor, se dice «Bismil·lah» tres veces y luego esta súplica siete veces.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 7,
-      "maxCount": 7,
-      "explanationEs": "«Me refugio en la fuerza de Dios y en Su poder del mal que siento y del que temo»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ يَا شَافِيَ الْمَرْضَى وَمُعَافِيَ الْمُبْتَلَيْنَ، قَدْ نَزَلَ بِي الْمَرَضُ وَأَنْتَ أَرْحَمُ بِي مِنْ نَفْسِي، فَاكْتُبْ لِي شِفَاءً عَاجِلًا لَا يُغَادِرُ سَقَمًا، وَاجْعَلْ فِي مَرَضِي تَكْفِيرًا لِسَيِّئَاتِي وَرِفْعَةً لِدَرَجَاتِي، وَأَعِنِّي عَلَى الصَّبْرِ وَالشُّكْرِ.",
+      "explanationEs": "«¡Oh Dios, Sanador de los enfermos y Quien da bienestar a los probados! La enfermedad ha caído sobre mí y Tú eres más compasivo conmigo que yo mismo: escríbeme una curación pronta que no deje rastro de enfermedad, haz de mi enfermedad una expiación de mis faltas y una elevación de mis grados, y ayúdame a ser paciente y agradecido».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
-      "note": "رواه أبو داود (٣١٠٦) والترمذي (٢٠٨٣) من حديث ابن عباس رضي الله عنهما، وصححه الألباني: «ما من عبد مسلم يعود مريضاً لم يحضر أجله فيقول عنده سبع مرات… إلا عافاه الله من ذلك المرض».",
-      "noteEs": "Abu Dawud (3106) y Tirmidhi (2083), de Ibn Abbas; Albani lo declaró auténtico: quien visite a un enfermo cuyo plazo no ha llegado y lo diga siete veces, Dios lo cura de esa enfermedad.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 7,
-      "maxCount": 7,
-      "explanationEs": "«Pido a Dios, el Grandioso, Señor del Trono Majestuoso, que te cure»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَسْمَائِكَ الْحُسْنَى وَصِفَاتِكَ الْعُلَى أَنْ تُعَافِيَ جَسَدِي وَتَشْفِيَ صَدْرِي، وَتَرُدَّ إِلَيَّ قُوَّتِي وَنَشَاطِي، وَلَا تَحْرِمْنِي أَجْرَ الصَّابِرِينَ، وَاجْعَلْ ضَعْفِي سَبَبًا لِقُرْبِي مِنْكَ وَلِجُوئِي إِلَيْكَ وَحْدَكَ، فَلَا شَافِيَ إِلَّا أَنْتَ.",
+      "explanationEs": "«¡Oh Dios! Te pido por Tus nombres más bellos y Tus atributos sublimes que sanes mi cuerpo y cures mi pecho, me devuelvas la fuerza y el ánimo y no me prives de la recompensa de los pacientes. Haz de mi debilidad un motivo para acercarme a Ti y refugiarme solo en Ti: no hay sanador sino Tú».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
-      "note": "رواه البخاري (٣٦١٦) من حديث ابن عباس رضي الله عنهما: كان النبي ﷺ إذا دخل على مريض يعوده قال ذلك.",
-      "noteEs": "Bujari (3616), de Ibn Abbas: cuando el Profeta ﷺ visitaba a un enfermo, decía estas palabras.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No pasa nada: será una purificación, si Dios quiere»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ إِنِّي مَرِيضٌ بَيْنَ يَدَيْكَ وَلَيْسَ لِي بَابٌ غَيْرُ بَابِكَ، فَيَسِّرْ لِي طَبِيبًا نَاصِحًا وَدَوَاءً نَافِعًا، وَبَارِكْ فِي الْعِلَاجِ، وَاجْعَلْ شِفَائِي عَلَى يَدَيْهِ بِإِذْنِكَ، وَلَا تَكِلْنِي إِلَى حَوْلِي وَلَا إِلَى قُوَّتِي، وَثَبِّتْ قَلْبِي عَلَى الرِّضَا بِقَضَائِكَ.",
+      "explanationEs": "«Señor mío, estoy enfermo ante Ti y no tengo otra puerta que la Tuya. Facilítame un médico sincero y un remedio útil, bendice el tratamiento, haz que mi curación llegue por sus manos con Tu permiso, no me dejes a mi propia fuerza y afianza mi corazón en la conformidad con Tu decreto».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
-      "note": "رواه الترمذي (٣٥٠٥) وصححه الألباني: «دعوة ذي النون إذ دعا وهو في بطن الحوت… لم يدع بها رجل مسلم في شيء قط إلا استجاب الله له».",
-      "noteEs": "Tirmidhi (3505), autenticado por Albani: la súplica de Dhun-Nun (Yunus) en el vientre del pez; ningún musulmán la dice por cualquier asunto sin que Dios le responda.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay más dios que Tú, glorificado seas. En verdad, he sido de los injustos»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "سَلُوا اللَّهَ الْعَفْوَ وَالْعَافِيَةَ، فَإِنَّ أَحَدًا لَمْ يُعْطَ بَعْدَ الْيَقِينِ خَيْرًا مِنَ الْعَافِيَةِ",
-      "note": "رواه الترمذي (٣٥٥٨) من حديث أبي بكر رضي الله عنه، وصححه الألباني. توجيه نبوي بسؤال العافية.",
-      "noteEs": "Tirmidhi (3558), de Abu Bakr (que Dios esté complacido con él), autenticado por Albani. Es una enseñanza profética para pedir el bienestar.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Pedid a Dios el perdón y el bienestar, pues a nadie se le ha dado, después de la certeza, nada mejor que el bienestar»."
-    },
-    {
-      "itemNumber": 12,
-      "text": "اللَّهُمَّ إِنِّي ضَعِيفٌ وَأَنْتَ الْقَوِيُّ، وَسَقِيمٌ وَأَنْتَ الشَّافِي، فَاشْفِنِي شِفَاءً تَامًّا لَا يُغَادِرُ سَقَمًا، وَاجْعَلْ مَرَضِي طَهُورًا لِذُنُوبِي وَرِفْعَةً لِدَرَجَاتِي، وَارْزُقْنِي الصَّبْرَ وَالرِّضَا، وَأَلْبِسْنِي لِبَاسَ الصِّحَّةِ وَالْعَافِيَةِ، وَلَا تَجْعَلْ مُصِيبَتِي فِي دِينِي، يَا أَرْحَمَ الرَّاحِمِينَ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Yo soy débil y Tú eres el Fuerte; estoy enfermo y Tú eres el Sanador. Cúrame con una curación completa que no deje rastro de enfermedad, haz de mi enfermedad una purificación de mis pecados y una elevación de mis grados, concédeme paciencia y conformidad, vísteme con el manto de la salud y el bienestar, y no hagas que mi desgracia afecte a mi religión, oh el más Misericordioso de los misericordiosos»."
+      "text": "اللَّهُمَّ اجْعَلْ مَرَضِي طَهُورًا وَسَقَمِي مَغْفِرَةً، وَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَامْلَأْ قَلْبِي يَقِينًا بِأَنَّ مَا أَصَابَنِي لَمْ يَكُنْ لِيُخْطِئَنِي، ثُمَّ اشْفِنِي وَعَافِنِي فِي بَدَنِي وَدِينِي وَأَهْلِي، يَا رَحْمَنُ يَا رَحِيمُ.",
+      "explanationEs": "«¡Oh Dios! Haz de mi enfermedad una purificación y de mi dolencia un perdón, perdona lo que hice y lo que dejé de hacer, llena mi corazón de certeza de que lo que me alcanzó no podía errarme, y luego cúrame y dame bienestar en mi cuerpo, mi religión y mi familia, oh Clemente, oh Misericordioso».",
+      "noCounter": true
     }
   ]
  },
@@ -140,110 +116,98 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
-      "note": "سورة الأنبياء · الآية ٨٣",
-      "noteEs": "Corán 21:83 (Los Profetas)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”."
+      "text": "﴿وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
+      "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”.",
+      "note": "الأنبياء ٨٣",
+      "noteEs": "Corán 21:83",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢﴾",
-      "note": "سورة الإسراء · الآية ٨٢",
-      "noteEs": "Corán 17:82 (El Viaje Nocturno)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Revelo en el Corán lo que es sanación y misericordia para los creyentes, pero al mismo tiempo no hace sino aumentar la perdición de los idólatras."
+      "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
+      "explanationEs": "Dios no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. “¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad”.",
+      "note": "البقرة ٢٨٦",
+      "noteEs": "Corán 2:286",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
-      "note": "سورة البقرة · الآية ٢٨٦",
-      "noteEs": "Corán 2:286 (La Vaca)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Dios no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. “¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "explanationEs": "«Me refugio en la fuerza de Dios y en Su poder del mal que siento y del que temo».",
+      "note": "مسلم ٢٢٠٢",
+      "noteEs": "Muslim 2202",
+      "noteBefore": "ضَعْ يَدَكَ عَلَى مَوْضِعِ الْأَلَمِ وَقُلْ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ قُلْ سَبْعَ مَرَّاتٍ:",
+      "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismil·lah» tres veces y luego esto siete veces:",
+      "count": 7,
+      "maxCount": 7
     },
     {
       "itemNumber": 4,
-      "text": "﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
-      "note": "سورة الفاتحة · الآيات ١-٧",
-      "noteEs": "Corán 1:1-7 (La Apertura)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes. Todas las alabanzas son para Dios, Señor de todo cuanto existe, el Compasivo, el Misericordioso. Soberano absoluto del Día del Juicio Final, solo a Ti te adoramos y solo de Ti imploramos ayuda. ¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "explanationEs": "«No hay fuerza ni poder sino en Dios».",
+      "note": "البخاري ٦٣٨٤",
+      "noteEs": "Bujari 6384",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
-      "note": "رواه مسلم (٢٢٠٢): يضع يده على موضع الألم من جسده ويقول «بسم الله» ثلاثاً، ثم يقول هذا الدعاء سبع مرات.",
-      "noteEs": "Muslim (2202): se pone la mano sobre el lugar del dolor, se dice «Bismil·lah» tres veces y luego esta súplica siete veces.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 7,
-      "maxCount": 7,
-      "explanationEs": "«Me refugio en la fuerza de Dios y en Su poder del mal que siento y del que temo»."
+      "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "explanationEs": "«Nos basta Dios; ¡qué excelente Protector!».",
+      "note": "البخاري ٤٥٦٣",
+      "noteEs": "Bujari 4563",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "note": "رواه البخاري (٥٦٧٥ و٥٧٤٣) من حديث عائشة رضي الله عنها: كان النبي ﷺ يقولها للمريض، وكان يعوّذ بها بعض أهله ويمسح بيده اليمنى.",
-      "noteEs": "Bujari (5675 y 5743), de Aisha (que Dios esté complacido con ella): el Profeta ﷺ la decía al enfermo y con ella protegía a algunos de los suyos pasándoles la mano derecha.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad»."
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra».",
+      "note": "ابن ماجه ٣٨٧١ · صحيح",
+      "noteEs": "Ibn Mayah 3871 · auténtico",
+      "noCounter": true
     },
     {
       "itemNumber": 7,
-      "text": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
-      "note": "رواه مسلم (٩١٨) من حديث أم سلمة رضي الله عنها: «ما من عبد تصيبه مصيبة فيقول…» إلا أجره الله وأخلف له خيراً منها.",
-      "noteEs": "Muslim (918), de Umm Salama: a quien le sobrevenga una desgracia y diga esto, Dios lo recompensa y le da algo mejor.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Somos de Dios y a Él regresaremos. ¡Oh Dios! Recompénsame en mi desgracia y dame algo mejor a cambio»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنَّ الْأَلَمَ قَدِ اشْتَدَّ وَالْقَلْبَ قَدْ ضَاقَ، وَأَنْتَ الَّذِي لَا يُعْجِزُكَ شَيْءٌ، فَاكْشِفْ عَنِّي هَذَا الْوَجَعَ، وَهَوِّنْ عَلَيَّ لَحَظَاتِهِ، وَأَلْهِمْنِي صَبْرًا يَحْمِلُنِي حَتَّى يَزُولَ، وَلَا تَجْعَلْ شِدَّتَهُ سَبَبًا لِسَخَطٍ أَوْ جَزَعٍ.",
+      "explanationEs": "«¡Oh Dios! El dolor se ha intensificado y el corazón se ha estrechado; Tú eres Aquel a quien nada se le resiste. Aparta de mí este dolor, hazme más llevaderos sus momentos, inspírame una paciencia que me sostenga hasta que desaparezca y no permitas que su dureza me lleve al enojo o a la desesperación».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
-      "note": "رواه ابن ماجه (٣٨٧١) وأبو داود (٥٠٧٤) من حديث ابن عمر رضي الله عنهما، وصححه الألباني.",
-      "noteEs": "Ibn Mayah (3871) y Abu Dawud (5074), de Ibn Umar, autenticado por Albani.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "يَا رَبِّ، أَنْتَ أَعْلَمُ بِمَوْضِعِ وَجَعِي وَمِقْدَارِ تَعَبِي، فَارْحَمْ ضَعْفِي وَخَفِّفْ عَنِّي، وَاجْعَلْ مَا أَجِدُهُ مِنَ الْأَلَمِ كَفَّارَةً لِذُنُوبِي وَرِفْعَةً لِي عِنْدَكَ، وَأَبْدِلْنِي بِهِ رَاحَةً وَعَافِيَةً تَامَّةً تُنْسِينِي مَا مَرَّ بِي.",
+      "explanationEs": "«Señor mío, Tú sabes mejor que nadie dónde me duele y cuánto me agota. Ten misericordia de mi debilidad y alívianos; haz del dolor que siento una expiación de mis faltas y una elevación junto a Ti, y cámbialo por un descanso y un bienestar completos que me hagan olvidar lo que pasé».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
-      "note": "رواه البخاري (٦٣٤٥-٦٣٤٦) ومسلم من حديث ابن عباس رضي الله عنهما: كان النبي ﷺ يقولها عند الكرب.",
-      "noteEs": "Bujari (6345-6346) y Muslim, de Ibn Abbas: el Profeta ﷺ la decía en la angustia.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay más dios que Dios, el Grandioso, el Clemente. No hay más dios que Dios, Señor del Trono Majestuoso. No hay más dios que Dios, Señor de los cielos, Señor de la tierra y Señor del Trono Generoso»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ أَنْزِلْ عَلَى جَسَدِي دَوَاءً مِنْ دَوَائِكَ وَعَلَى قَلْبِي سَكِينَةً مِنْ عِنْدِكَ، وَسَلِّطْ عَلَى أَلَمِي رَحْمَتَكَ، وَاجْعَلْنِي مِنَ الَّذِينَ إِذَا أَصَابَتْهُمْ مُصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، رَاضِينَ بِقَدَرِكَ، مُوقِنِينَ بِحِكْمَتِكَ.",
+      "explanationEs": "«¡Oh Dios! Haz descender sobre mi cuerpo un remedio de Tus remedios y sobre mi corazón una serenidad de Tu parte; deja que Tu misericordia domine mi dolor y hazme de quienes, cuando les alcanza una desgracia, dicen “somos de Dios y a Él regresamos”, conformes con Tu decreto y seguros de Tu sabiduría».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      "note": "رواه البخاري (٦٣٨٤) ومسلم من حديث أبي موسى الأشعري رضي الله عنه: «ألا أدلك على كلمة هي كنز من كنوز الجنة».",
-      "noteEs": "Bujari (6384) y Muslim, de Abu Musa al-Ashari: «¿Te indico unas palabras que son un tesoro del Paraíso?».",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay fuerza ni poder sino en Dios»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ يَا مَنْ بِيَدِهِ الشِّفَاءُ وَالدَّوَاءُ، قَدِ اشْتَدَّ بِيَ الْأَلَمُ وَضَاقَتْ بِيَ الْحِيلَةُ، فَلَا مَلْجَأَ لِي إِلَّا إِلَيْكَ، فَخَفِّفْ عَنِّي وَجَعِي، وَأَنْزِلْ عَلَى قَلْبِي السَّكِينَةَ، وَارْزُقْنِي صَبْرًا جَمِيلًا يُرْضِيكَ عَنِّي، وَاجْعَلْ مَا أُصِيبُ بِهِ كَفَّارَةً لِخَطَايَايَ وَرِفْعَةً لِي عِنْدَكَ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Oh Aquel en cuya mano están la curación y el remedio: el dolor se ha vuelto intenso y se me acaban los recursos; no tengo más refugio que Tú. Alivia mi dolor, haz descender serenidad sobre mi corazón, concédeme una paciencia hermosa que Te complazca, y haz de lo que me ocurre una expiación de mis faltas y una elevación para mí junto a Ti»."
+      "text": "اللَّهُمَّ لَا تَجْعَلْ هَذَا الْأَلَمَ يَشْغَلُنِي عَنْ ذِكْرِكَ، وَاجْعَلْ لِسَانِي رَطْبًا بِحَمْدِكَ وَهُوَ يَتَوَجَّعُ، وَارْزُقْنِي نَوْمًا يُرِيحُ جَسَدِي، وَيَوْمًا يُخَفِّفُ مَا بِي، وَاشْفِنِي شِفَاءً لَا يُبْقِي وَجَعًا وَلَا يُخَلِّفُ أَثَرًا.",
+      "explanationEs": "«¡Oh Dios! Que este dolor no me distraiga de Tu recuerdo; mantén mi lengua húmeda de alabarte aun cuando sufra, concédeme un sueño que descanse mi cuerpo y un día que alivie lo que tengo, y cúrame con una curación que no deje dolor ni huella».",
+      "noCounter": true
     }
   ]
  },
@@ -257,109 +221,97 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
-      "note": "سورة البقرة · الآية ٢٨٦",
-      "noteEs": "Corán 2:286 (La Vaca)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Dios no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. “¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad”."
+      "text": "﴿فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
+      "explanationEs": "Entonces [Moisés] abrevó al rebaño por ellas, y al terminar se retiró a la sombra y exclamó: “¡Señor mío! Realmente necesito cualquier gracia que me concedas”.",
+      "note": "القصص ٢٤",
+      "noteEs": "Corán 28:24",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
-      "note": "سورة القصص · الآية ٢٤",
-      "noteEs": "Corán 28:24 (El Relato)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Entonces [Moisés] abrevó al rebaño por ellas, y al terminar se retiró a la sombra y exclamó: “¡Señor mío! Realmente necesito cualquier gracia que me concedas”."
+      "text": "﴿قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي وَيَسِّرۡ لِيٓ أَمۡرِي وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
+      "explanationEs": "Dijo [Moisés]: “¡Señor mío! Abre mi corazón [y dame valor], facilita mi misión, suelta el nudo que hay en mi lengua para que comprendan mis palabras,",
+      "note": "طه ٢٥-٢٨",
+      "noteEs": "Corán 20:25-28",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿فَسَتَذۡكُرُونَ مَآ أَقُولُ لَكُمۡۚ وَأُفَوِّضُ أَمۡرِيٓ إِلَى ٱللَّهِۚ إِنَّ ٱللَّهَ بَصِيرُۢ بِٱلۡعِبَادِ ٤٤﴾",
-      "note": "سورة غافر · الآية ٤٤",
-      "noteEs": "Corán 40:44 (El Perdonador)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Ya se acordarán de esto que les digo, pero [me refugio en Dios y] confío mis asuntos a Él. Dios ve bien lo que hacen Sus siervos”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+      "explanationEs": "«¡Oh Dios! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la desgana, de la avaricia y la cobardía, de la carga de las deudas y del dominio de los hombres».",
+      "note": "البخاري ٦٣٦٩",
+      "noteEs": "Bujari 6369",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي وَيَسِّرۡ لِيٓ أَمۡرِي وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
-      "note": "سورة طه · الآيات ٢٥-٢٨",
-      "noteEs": "Corán 20:25-28 (Taha)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Dijo [Moisés]: “¡Señor mío! Abre mi corazón [y dame valor], facilita mi misión, suelta el nudo que hay en mi lengua para que comprendan mis palabras,"
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ",
+      "explanationEs": "«Glorificado sea Dios (33), alabado sea Dios (33), Dios es el más grande (34)».",
+      "note": "البخاري ٣١١٣",
+      "noteEs": "Bujari 3113",
+      "noteBefore": "عِنْدَ النَّوْمِ: سُبْحَانَ اللَّهِ ٣٣، الْحَمْدُ لِلَّهِ ٣٣، اللَّهُ أَكْبَرُ ٣٤.",
+      "noteBeforeEs": "Al dormir: «Subhanal·lah» 33, «Alhamdulil·lah» 33, «Allahu akbar» 34.",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
-      "note": "رواه الترمذي (٣٥٢٤) من حديث أنس رضي الله عنه: كان النبي ﷺ إذا كَرَبَه أمر قال ذلك. وحسّنه الألباني.",
-      "noteEs": "Tirmidhi (3524), de Anas: cuando algo angustiaba al Profeta ﷺ, decía esto. Albani lo consideró bueno (hasan).",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Viviente, oh Sustentador! Por Tu misericordia pido auxilio»."
+      "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "explanationEs": "«No hay fuerza ni poder sino en Dios».",
+      "note": "البخاري ٦٣٨٤",
+      "noteEs": "Bujari 6384",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
-      "note": "رواه البخاري (٦٣٦٩) من حديث أنس رضي الله عنه.",
-      "noteEs": "Bujari (6369), de Anas (que Dios esté complacido con él).",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la desgana, de la avaricia y la cobardía, de la carga de las deudas y del dominio de los hombres»."
+      "text": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ",
+      "explanationEs": "«¡Oh Viviente, oh Sustentador! Por Tu misericordia pido auxilio».",
+      "note": "الترمذي ٣٥٢٤ · حسن",
+      "noteEs": "Tirmidhi 3524 · hasan",
+      "noCounter": true
     },
     {
       "itemNumber": 7,
-      "text": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ",
-      "note": "رواه البخاري (٣١١٣) ومسلم من حديث علي رضي الله عنه: أوصى النبي ﷺ فاطمة رضي الله عنها حين اشتكت تعب الطحن بهذا الذكر عند النوم وقال إنه «خير لكما من خادم».",
-      "noteEs": "Bujari (3113) y Muslim, de Ali: el Profeta ﷺ aconsejó a Fátima (que Dios esté complacido con ella), que se quejaba del cansancio de la molienda, este dhikr al acostarse: «es mejor para vosotros que un sirviente». Se dice 33 + 33 + 34 veces.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Glorificado sea Dios (33), alabado sea Dios (33), Dios es el más grande (34)»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أُصْبِحُ مُتْعَبًا وَأُمْسِي مُثْقَلًا، وَلَا قُوَّةَ لِي إِلَّا بِكَ، فَجَدِّدْ نَشَاطِي وَاشْرَحْ صَدْرِي، وَبَارِكْ لِي فِي قَلِيلِ جُهْدِي حَتَّى يَكْفِيَنِي، وَاجْعَلْ تَعَبِي فِي الْخَيْرِ مَرْفُوعًا عِنْدَكَ وَمَأْجُورًا، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
+      "explanationEs": "«¡Oh Dios! Amanezco cansado y anochezco agobiado y no tengo fuerza sino en Ti. Renueva mi ánimo, abre mi pecho, bendice mi poco esfuerzo hasta que me baste, haz que mi fatiga en el bien sea elevada y recompensada junto a Ti y no me dejes a mi suerte ni un instante».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      "note": "رواه البخاري (٦٣٨٤) ومسلم من حديث أبي موسى الأشعري رضي الله عنه: «ألا أدلك على كلمة هي كنز من كنوز الجنة».",
-      "noteEs": "Bujari (6384) y Muslim, de Abu Musa al-Ashari: «¿Te indico unas palabras que son un tesoro del Paraíso?».",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay fuerza ni poder sino en Dios»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ إِنَّ جَسَدِي يَشْكُو الْإِرْهَاقَ وَقَلْبِي يَشْكُو الثِّقَلَ، فَامْنُنْ عَلَيَّ بِرَاحَةٍ تُعِيدُ إِلَيَّ نَفْسِي، وَقُوَّةٍ تُعِينُنِي عَلَى أَدَاءِ وَاجِبَاتِي، وَاجْعَلْ رَاحَتِي بَعْدَ التَّعَبِ مِنْ فَضْلِكَ، وَاصْرِفْ عَنِّي الْكَسَلَ وَالْفُتُورَ.",
+      "explanationEs": "«Señor mío, mi cuerpo se queja de agotamiento y mi corazón de pesadez. Concédeme un descanso que me devuelva a mí mismo, una fuerza que me ayude a cumplir mis obligaciones, haz que mi reposo tras el cansancio sea un favor Tuyo y aparta de mí la pereza y el desánimo».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
-      "note": "رواه البخاري (٤٥٦٣) من حديث ابن عباس رضي الله عنهما: قالها إبراهيم عليه السلام حين أُلقي في النار، وقالها محمد ﷺ حين قيل له: إن الناس قد جمعوا لكم.",
-      "noteEs": "Bujari (4563), de Ibn Abbas: la dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego y Muhámmad ﷺ cuando le dijeron que la gente se había reunido contra ellos.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Nos basta Dios; ¡qué excelente Protector!»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ يَسِّرْ لِي أَمْرِي وَخَفِّفْ عَنِّي حِمْلِي، وَلَا تُحَمِّلْنِي مِنَ الْأَعْمَالِ وَالْهُمُومِ مَا لَا أُطِيقُ، وَاجْعَلْ لِي فِي كُلِّ جُهْدٍ بَرَكَةً وَفِي كُلِّ يَوْمٍ سَعَةً، وَأَعِدْ إِلَى جَسَدِي عَافِيَتَهُ وَإِلَى رُوحِي صَفَاءَهَا، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Facilita mi asunto y alivia mi carga; no me impongas de trabajos y preocupaciones lo que no pueda soportar, pon bendición en cada esfuerzo y holgura en cada día, y devuelve a mi cuerpo su bienestar y a mi espíritu su claridad; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
-      "note": "رواه ابن ماجه (٣٨٧١) وأبو داود (٥٠٧٤) من حديث ابن عمر رضي الله عنهما، وصححه الألباني.",
-      "noteEs": "Ibn Mayah (3871) y Abu Dawud (5074), de Ibn Umar, autenticado por Albani.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ إِنِّي أَشْكُو إِلَيْكَ تَعَبَ جَسَدِي وَإِرْهَاقَ نَفْسِي وَضَعْفَ حِيلَتِي، فَجَدِّدْ لِي قُوَّتِي وَنَشَاطِي، وَبَارِكْ لِي فِي وَقْتِي وَجُهْدِي، وَاجْعَلْ رَاحَتِي فِي طَاعَتِكَ وَتَعَبِي فِي مَرْضَاتِكَ، وَأَعِنِّي عَلَى أَدَاءِ مَا افْتَرَضْتَ عَلَيَّ، وَلَا تُحَمِّلْنِي مَا لَا طَاقَةَ لِي بِهِ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Me quejo ante Ti del cansancio de mi cuerpo, del agotamiento de mi alma y de la debilidad de mis recursos. Renueva mis fuerzas y mi ánimo, bendice mi tiempo y mi esfuerzo, haz que mi descanso esté en obedecerte y mi fatiga en lo que Te complace, ayúdame a cumplir lo que me has impuesto y no me cargues con lo que no puedo soportar»."
+      "text": "اللَّهُمَّ رَبَّ الرَّاحَةِ وَالسَّكِينَةِ، ارْزُقْنِي نَوْمًا عَمِيقًا وَاسْتِيقَاظًا نَشِيطًا، وَاجْعَلْ تَعَبِي سَبَبًا لِحُسْنِ الشُّكْرِ لَا لِلشَّكْوَى، وَاكْتُبْ لِي بِكُلِّ خُطْوَةٍ أَجْرًا وَبِكُلِّ كَدٍّ بَرَكَةً وَرِضًا مِنْكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios, Señor del descanso y la serenidad! Concédeme un sueño profundo y un despertar lleno de energía, haz que mi cansancio me lleve a agradecer mejor y no a quejarme, y escríbeme recompensa por cada paso, bendición por cada esfuerzo y Tu complacencia; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     }
   ]
  },
@@ -373,120 +325,102 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتٗا وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسٗا وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشٗا ١١﴾",
-      "note": "سورة النبأ · الآيات ٩-١١",
-      "noteEs": "Corán 78:9-11 (La Noticia)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "hice que el sueño sea descanso, que la noche lo cubra, que el día sea para procurar el sustento,"
+      "text": "﴿وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتٗا وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسٗا وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشٗا ١١﴾",
+      "explanationEs": "hice que el sueño sea descanso, que la noche lo cubra, que el día sea para procurar el sustento,",
+      "note": "النبأ ٩-١١",
+      "noteEs": "Corán 78:9-11",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ٢٨﴾",
-      "note": "سورة الرعد · الآية ٢٨",
-      "noteEs": "Corán 13:28 (El Trueno)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?"
+      "text": "﴿ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ٢٨﴾",
+      "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?",
+      "note": "الرعد ٢٨",
+      "noteEs": "Corán 13:28",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿هُوَ ٱلَّذِيٓ أَنزَلَ ٱلسَّكِينَةَ فِي قُلُوبِ ٱلۡمُؤۡمِنِينَ لِيَزۡدَادُوٓاْ إِيمَٰنٗا مَّعَ إِيمَٰنِهِمۡۗ وَلِلَّهِ جُنُودُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَكَانَ ٱللَّهُ عَلِيمًا حَكِيمٗا ٤﴾",
-      "note": "سورة الفتح · الآية ٤",
-      "noteEs": "Corán 48:4 (La Victoria)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Él es Quien hizo descender el sosiego en los corazones de los creyentes para aumentarles fe a la fe que ya tenían. A Dios pertenecen los ejércitos de los cielos y de la Tierra; y Dios lo sabe todo, es Sabio."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "explanationEs": "«En Tu nombre, oh Dios, muero y vivo».",
+      "note": "البخاري ٦٣٢٤",
+      "noteEs": "Bujari 6324",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥﴾",
-      "note": "سورة البقرة · الآية ٢٥٥",
-      "noteEs": "Corán 2:255 (La Vaca)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "¡Dios! No existe nada ni nadie con derecho a ser adorado excepto Él, el Viviente [Eterno], el Sustentador [y Gobernador de toda la creación]. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Conoce el pasado y el futuro [lo manifiesto y lo oculto] y nadie abarca de Su conocimiento salvo lo que Él quiere. El escabel de Su Trono abarca los cielos y la Tierra, y la custodia [y mantenimiento] de ambos no Lo agobia. Y Él es el Sublime, el Grandioso."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+      "explanationEs": "«En Tu nombre, Señor mío, apoyo mi costado y con Tu ayuda lo levanto. Si retienes mi alma, ten misericordia de ella; y si la devuelves, protégela como proteges a Tus siervos justos».",
+      "note": "البخاري ٦٣٢٠",
+      "noteEs": "Bujari 6320",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-      "note": "سور الإخلاص والفلق والناس (المعوّذات). كان النبي ﷺ يقرؤها ثلاثاً وينفث في كفّيه ويمسح بهما جسده: رواه البخاري (٥٠١٧) من حديث عائشة رضي الله عنها.",
-      "noteEs": "Corán 112, 113 y 114 (las tres suras de refugio). El Profeta ﷺ las recitaba tres veces, soplaba suavemente en las palmas y se las pasaba por el cuerpo: Bujari (5017), de Aisha.",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Di: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
+      "explanationEs": "«¡Oh Dios! Presérvame de Tu castigo el día en que resucites a Tus siervos».",
+      "note": "أبو داود ٥٠٤٥",
+      "noteEs": "Abu Dawud 5045",
+      "noteBefore": "ضَعْ يَدَكَ الْيُمْنَى تَحْتَ خَدِّكَ عِنْدَ النَّوْمِ وَقُلْ ثَلَاثًا:",
+      "noteBeforeEs": "Al acostarte, pon la mano derecha bajo la mejilla y di tres veces:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 6,
-      "text": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
-      "note": "رواه البخاري (٦٣٢٤) من حديث حذيفة رضي الله عنه: كان النبي ﷺ إذا أخذ مضجعه من الليل قال ذلك.",
-      "noteEs": "Bujari (6324), de Hudhaifa: al acostarse por la noche, el Profeta ﷺ lo decía.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En Tu nombre, oh Dios, muero y vivo»."
+      "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلَّهِ، وَسُبْحَانَ اللَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "explanationEs": "«No hay más dios que Dios, único, sin asociado. Suyo es el reino y Suya la alabanza, y Él tiene poder sobre todas las cosas. Alabado sea Dios, glorificado sea Dios, no hay más dios que Dios, Dios es el más grande y no hay fuerza ni poder sino en Dios».",
+      "note": "البخاري ١١٥٤",
+      "noteEs": "Bujari 1154",
+      "noteBefore": "لِمَنِ اسْتَيْقَظَ مِنَ اللَّيْلِ:",
+      "noteBeforeEs": "Para quien se despierta de noche:",
+      "noteAfter": "ثُمَّ يَدْعُو، فَيُسْتَجَابُ لَهُ بِإِذْنِ اللَّهِ.",
+      "noteAfterEs": "Luego puede suplicar y se le responderá, si Dios quiere.",
+      "noCounter": true
     },
     {
       "itemNumber": 7,
-      "text": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
-      "note": "رواه البخاري (٦٣٢٠) ومسلم (٢٧١٤) من حديث أبي هريرة رضي الله عنه.",
-      "noteEs": "Bujari (6320) y Muslim (2714), de Abu Huraira.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En Tu nombre, Señor mío, apoyo mi costado y con Tu ayuda lo levanto. Si retienes mi alma, ten misericordia de ella; y si la devuelves, protégela como proteges a Tus siervos justos»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنَّ عَيْنَيَّ تَسْهَرَانِ وَقَلْبِي مُتَعَلِّقٌ بِمَا يُقْلِقُهُ، فَأَنْزِلْ عَلَيَّ سَكِينَتَكَ وَأَلْقِ عَلَيَّ نُعَاسًا أَمَنَةً مِنْكَ، وَاصْرِفْ عَنْ فِكْرِي كُلَّ هَمٍّ وَظَنٍّ، وَاجْعَلْ نَوْمِي رَاحَةً لِجَسَدِي وَعَوْنًا لِي عَلَى طَاعَتِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Mis ojos se desvelan y mi corazón está pendiente de lo que lo inquieta. Haz descender sobre mí Tu serenidad, envíame un sopor tranquilizador de Tu parte, aparta de mi mente toda preocupación y conjetura y haz de mi sueño un descanso para mi cuerpo y una ayuda para obedecerte; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ",
-      "note": "رواه أبو داود (٥٠٤٥) من حديث حفصة رضي الله عنها: كان النبي ﷺ إذا أراد أن يرقد وضع يده اليمنى تحت خده ثم قال ذلك ثلاث مرات.",
-      "noteEs": "Abu Dawud (5045), de Hafsa: al acostarse, el Profeta ﷺ ponía la mano derecha bajo la mejilla y lo decía tres veces.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«¡Oh Dios! Presérvame de Tu castigo el día en que resucites a Tus siervos»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "يَا مَنْ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ، أَنْتَ تَرَى سَهَرِي وَتَسْمَعُ أَنِينِي، فَاكْفِنِي مَا أَهَمَّنِي مِنْ أَمْرِ الدُّنْيَا وَالْآخِرَةِ، وَأُسْلِمُ لَكَ أَمْرِي فَلَا تَكِلْنِي لِغَيْرِكَ، وَارْزُقْنِي نَوْمًا هَنِيئًا يُجَدِّدُ قُوَّتِي وَيُصْلِحُ حَالِي.",
+      "explanationEs": "«Oh Tú, a quien no vence ni el sopor ni el sueño: Tú ves mi desvelo y oyes mi lamento. Líbrame de lo que me preocupa de esta vida y de la otra; te encomiendo mi asunto, no me dejes en manos de otro y concédeme un sueño placentero que renueve mis fuerzas y arregle mi estado».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، الْحَمْدُ لِلَّهِ، وَسُبْحَانَ اللَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      "note": "رواه البخاري (١١٥٤) من حديث عبادة بن الصامت رضي الله عنه: من تعارّ من الليل فقال ذلك ثم قال «اللهم اغفر لي» أو دعا استُجيب له، فإن توضأ وصلى قُبلت صلاته.",
-      "noteEs": "Bujari (1154), de Ubada ibn as-Samit: quien se despierte de noche y diga esto, luego pida perdón o suplique, se le responderá; y si hace la ablución y reza, se le acepta la oración.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay más dios que Dios, único, sin asociado. Suyo es el reino y Suya la alabanza, y Él tiene poder sobre todas las cosas. Alabado sea Dios, glorificado sea Dios, no hay más dios que Dios, Dios es el más grande y no hay fuerza ni poder sino en Dios»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أُسْلِمُ إِلَيْكَ كُلَّ مَا مَضَى مِنْ يَوْمِي، وَأُفَوِّضُ إِلَيْكَ كُلَّ مَا يَأْتِي فِي غَدِي، فَاغْفِرْ لِي زَلَّاتِي، وَأَذْهِبْ عَنِّي وَسَاوِسَ اللَّيْلِ وَأَفْكَارَهُ، وَاحْفَظْنِي بِحِفْظِكَ مِنْ كُلِّ شَيْطَانٍ وَكَابُوسٍ وَفَزَعٍ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Te entrego todo lo que pasó de mi día y Te encomiendo todo lo que traiga mi mañana. Perdona mis tropiezos, aparta de mí los susurros y pensamientos de la noche y protégeme con Tu protección de todo demonio, pesadilla y sobresalto; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ",
-      "note": "رواه مسلم (٢٧١٥) من حديث أنس رضي الله عنه: كان النبي ﷺ إذا أوى إلى فراشه قال ذلك.",
-      "noteEs": "Muslim (2715), de Anas: al acostarse, el Profeta ﷺ lo decía.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Alabado sea Dios, que nos dio de comer y de beber, nos bastó y nos dio cobijo; ¡cuántos hay que no tienen quien les baste ni quien les dé cobijo!»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "note": "رواه مسلم (٢٧٠٨) من حديث أبي هريرة رضي الله عنه: «من قالها ثلاث مرات حين يمسي لم تضره حُمَّة تلك الليلة».",
-      "noteEs": "Muslim (2708), de Abu Huraira: quien la diga tres veces al atardecer, no le dañará ese anochecer ningún veneno ni picadura.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado»."
-    },
-    {
-      "itemNumber": 12,
-      "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ سَهَرِي وَقَلَقِي وَمَا يَشْغَلُ قَلْبِي، فَأَنْزِلْ عَلَيَّ سَكِينَتَكَ، وَاصْرِفْ عَنْ قَلْبِي كُلَّ هَمٍّ وَوَسْوَاسٍ، وَارْزُقْنِي نَوْمًا هَادِئًا مُرِيحًا أَسْتَعِينُ بِهِ عَلَى طَاعَتِكَ، وَاحْفَظْنِي بِحِفْظِكَ مِنْ كُلِّ شَيْطَانٍ وَفَزَعٍ وَضِيقٍ، فَأَنْتَ الْحَيُّ الْقَيُّومُ الَّذِي لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Tú conoces mis desvelos, mi inquietud y lo que ocupa mi corazón. Haz descender sobre mí Tu serenidad, aparta de mi corazón toda preocupación y susurro, concédeme un sueño tranquilo y reparador con el que me ayude a obedecerte, y protégeme con Tu protección de todo demonio, sobresalto y angustia. Tú eres el Viviente, el Sustentador, a quien no vence ni el sopor ni el sueño»."
+      "text": "اللَّهُمَّ اجْعَلْ لَيْلِي سَكَنًا وَنَوْمِي سُبَاتًا وَرَاحَةً، وَاجْعَلْ آخِرَ مَا أَقُولُهُ ذِكْرَكَ وَحَمْدَكَ، وَإِنْ قُمْتُ فِي جَوْفِ اللَّيْلِ فَاجْعَلْهُ قِيَامًا خَاشِعًا وَدُعَاءً مُجَابًا، ثُمَّ رُدَّ إِلَيَّ نُعَاسِي بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Haz de mi noche un sosiego y de mi sueño un descanso; que lo último que diga sea Tu recuerdo y Tu alabanza. Si me levanto a medianoche, que sea para una oración recogida y una súplica aceptada, y luego devuélveme el sueño por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     }
   ]
  },
@@ -500,111 +434,105 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
-      "note": "سورة المؤمنون · الآيات ٩٧-٩٨",
-      "noteEs": "Corán 23:97-98 (Los Creyentes)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Di: “¡Señor mío! Me refugio en Ti de los susurros de los demonios, y me refugio en Ti, oh, Señor, de su presencia maligna”."
+      "text": "﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
+      "explanationEs": "Di: “¡Señor mío! Me refugio en Ti de los susurros de los demonios, y me refugio en Ti, oh, Señor, de su presencia maligna”.",
+      "note": "المؤمنون ٩٧-٩٨",
+      "noteEs": "Corán 23:97-98",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ٢٨﴾",
-      "note": "سورة الرعد · الآية ٢٨",
-      "noteEs": "Corán 13:28 (El Trueno)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?"
+      "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
+      "explanationEs": "Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”.",
+      "note": "الناس ١-٦",
+      "noteEs": "Corán 114:1-6",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-      "note": "سور الإخلاص والفلق والناس (المعوّذات). كان النبي ﷺ يقرؤها ثلاثاً وينفث في كفّيه ويمسح بهما جسده: رواه البخاري (٥٠١٧) من حديث عائشة رضي الله عنها.",
-      "noteEs": "Corán 112, 113 y 114 (las tres suras de refugio). El Profeta ﷺ las recitaba tres veces, soplaba suavemente en las palmas y se las pasaba por el cuerpo: Bujari (5017), de Aisha.",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Di: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "الْحَمْدُ لِلَّهِ الَّذِي رَدَّ كَيْدَهُ إِلَى الْوَسْوَسَةِ",
+      "explanationEs": "«Alabado sea Dios, que ha devuelto la artimaña de Shaitán a un simple susurro».",
+      "note": "أبو داود ٥١١٢ · صحيح",
+      "noteEs": "Abu Dawud 5112 · auténtico",
+      "noteAfter": "قَالَهُ النَّبِيُّ ﷺ لِمَنْ شَكَا الْوَسْوَسَةَ.",
+      "noteAfterEs": "Se lo dijo el Profeta ﷺ a quien se quejó de susurros.",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي وَيَسِّرۡ لِيٓ أَمۡرِي وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
-      "note": "سورة طه · الآيات ٢٥-٢٨",
-      "noteEs": "Corán 20:25-28 (Taha)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Dijo [Moisés]: “¡Señor mío! Abre mi corazón [y dame valor], facilita mi misión, suelta el nudo que hay en mi lengua para que comprendan mis palabras,"
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
+      "explanationEs": "«Creo en Dios y en Sus mensajeros».",
+      "note": "مسلم ١٣٤",
+      "noteEs": "Muslim 134",
+      "noteBefore": "إِذَا جَاءَتْكَ الْوَسْوَسَةُ، قُلْ ذَلِكَ وَاسْتَعِذْ بِاللَّهِ وَانْتَهِ.",
+      "noteBeforeEs": "Cuando llegue el susurro, di esto, busca refugio en Dios y déjalo.",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "الْحَمْدُ لِلَّهِ الَّذِي رَدَّ كَيْدَهُ إِلَى الْوَسْوَسَةِ",
-      "note": "رواه أبو داود (٥١١٢) من حديث ابن عباس رضي الله عنهما، وصححه الألباني: قاله النبي ﷺ لمن شكا إليه وسوسة في صدره.",
-      "noteEs": "Abu Dawud (5112), de Ibn Abbas, autenticado por Albani: se lo dijo el Profeta ﷺ a quien se quejó de susurros en el pecho.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Alabado sea Dios, que ha devuelto la artimaña de Shaitán a un simple susurro»."
+      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe».",
+      "note": "أبو داود ٥٠٨٨ · صحيح",
+      "noteEs": "Abu Dawud 5088 · auténtico",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ صَبَاحًا وَمَسَاءً:",
+      "noteBeforeEs": "Tres veces por la mañana y por la tarde:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 6,
-      "text": "آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
-      "note": "رواه مسلم (١٣٤) من حديث أبي هريرة رضي الله عنه: إذا بلغ الوسواس أن يقول «من خلق الله؟» فليقل ذلك وليستعذ بالله وينتهِ.",
-      "noteEs": "Muslim (134), de Abu Huraira: cuando el susurro llegue a preguntar «¿quién creó a Dios?», que diga esto, busque refugio en Dios y lo deje.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Creo en Dios y en Sus mensajeros»."
+      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado».",
+      "note": "مسلم ٢٧٠٨",
+      "noteEs": "Muslim 2708",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ عِنْدَ الْمَسَاءِ:",
+      "noteBeforeEs": "Tres veces al atardecer:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 7,
-      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "note": "رواه مسلم (٢٧٠٨) من حديث أبي هريرة رضي الله عنه: «من قالها ثلاث مرات حين يمسي لم تضره حُمَّة تلك الليلة».",
-      "noteEs": "Muslim (2708), de Abu Huraira: quien la diga tres veces al atardecer, no le dañará ese anochecer ningún veneno ni picadura.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ وَوَسَاوِسِ الصُّدُورِ، فَأَغْلِقْ دُونِي أَبْوَابَ الشَّكِّ وَالْوَهْمِ، وَامْلَأْ قَلْبِي إِيمَانًا وَيَقِينًا، وَاجْعَلْنِي إِذَا خَطَرَ لِي خَاطِرُ السُّوءِ أَعْرَضْتُ عَنْهُ وَاسْتَعَذْتُ بِكَ.",
+      "explanationEs": "«¡Oh Dios! Me refugio en Ti de los incitamientos de los demonios y de los susurros de los pechos. Cierra ante mí las puertas de la duda y la ilusión, llena mi corazón de fe y certeza y haz que, cuando me venga un mal pensamiento, me aparte de él y me refugie en Ti».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
-      "note": "رواه البخاري (٤٥٦٣) من حديث ابن عباس رضي الله عنهما: قالها إبراهيم عليه السلام حين أُلقي في النار، وقالها محمد ﷺ حين قيل له: إن الناس قد جمعوا لكم.",
-      "noteEs": "Bujari (4563), de Ibn Abbas: la dijo Ibrahim (la paz sea con él) cuando fue arrojado al fuego y Muhámmad ﷺ cuando le dijeron que la gente se había reunido contra ellos.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Nos basta Dios; ¡qué excelente Protector!»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ ثَبِّتْ قَلْبِي عَلَى دِينِكَ، وَطَهِّرْ فِكْرِي مِنْ كُلِّ خَاطِرٍ يُؤْذِينِي، وَلَا تَجْعَلْ لِلشَّيْطَانِ عَلَيَّ سَبِيلًا، وَأَبْدِلْ خَوْفِي طُمَأْنِينَةً وَشَكِّي يَقِينًا، وَأَعِنِّي عَلَى أَنْ أَتْرُكَ مُجَادَلَةَ الْوَسْوَاسِ فَلَا أُطِيلَ النَّظَرَ فِيمَا يُلْقِيهِ.",
+      "explanationEs": "«Señor mío, afianza mi corazón en Tu religión, purifica mi mente de todo pensamiento que me dañe, no des a Shaitán camino alguno sobre mí, cambia mi miedo por calma y mi duda por certeza, y ayúdame a no discutir con el susurro ni a detenerme en lo que me arroja».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
-      "note": "رواه البخاري (٦٣٨٤) ومسلم من حديث أبي موسى الأشعري رضي الله عنه: «ألا أدلك على كلمة هي كنز من كنوز الجنة».",
-      "noteEs": "Bujari (6384) y Muslim, de Abu Musa al-Ashari: «¿Te indico unas palabras que son un tesoro del Paraíso?».",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No hay fuerza ni poder sino en Dios»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ اشْرَحْ لِي صَدْرِي، وَاجْعَلْ طُمَأْنِينَتِي بِذِكْرِكَ، وَاعْصِمْنِي مِنْ كَيْدِ الشَّيْطَانِ وَمَكْرِهِ، وَارْزُقْنِي سَلَامَةَ الْقَلْبِ وَصِحَّةَ الْفَهْمِ وَحُسْنَ الظَّنِّ بِكَ، وَلَا تَجْعَلْ شَيْئًا مِنْ هَذِهِ الْخَوَاطِرِ حُجَّةً عَلَيَّ وَلَا سَبَبًا لِعَذَابِي.",
+      "explanationEs": "«¡Oh Dios! Abre mi pecho, haz que mi calma esté en Tu recuerdo y presérvame de la artimaña y el engaño de Shaitán. Concédeme un corazón sano, buen entendimiento y buena opinión de Ti, y que ninguno de estos pensamientos sea una prueba contra mí ni causa de mi castigo».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
-      "note": "رواه أبو داود (٥٠٨٨) والترمذي (٣٣٨٨) وابن ماجه من حديث عثمان بن عفان رضي الله عنه: من قالها ثلاثاً صباحاً ومساءً لم يضره شيء.",
-      "noteEs": "Abu Dawud (5088), Tirmidhi (3388) e Ibn Mayah, de Uzmán ibn Affán: quien la diga tres veces por la mañana y por la tarde, nada le dañará.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَسَاوِسِ الشَّيْطَانِ وَخَطَرَاتِ السُّوءِ، فَثَبِّتْ قَلْبِي عَلَى الْيَقِينِ وَحُسْنِ الظَّنِّ بِكَ، وَاشْرَحْ صَدْرِي لِلتَّوْحِيدِ وَالطُّمَأْنِينَةِ، وَاصْرِفْ عَنِّي الشُّكُوكَ وَالْأَوْهَامَ، وَأَعِنِّي عَلَى الْإِعْرَاضِ عَمَّا يُلْقِيهِ الشَّيْطَانُ، وَاجْعَلْنِي مِنْ عِبَادِكَ الَّذِينَ لَيْسَ لِلشَّيْطَانِ عَلَيْهِمْ سُلْطَانٌ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Me refugio en Ti de los susurros de Shaitán y de los pensamientos malos. Afianza mi corazón en la certeza y en pensar bien de Ti, abre mi pecho a la unicidad y a la calma, aparta de mí las dudas y las ilusiones, ayúdame a ignorar lo que Shaitán me arroja y haz que sea de Tus siervos sobre quienes Shaitán no tiene autoridad»."
+      "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ أَنَّ هَذِهِ الْأَفْكَارَ تُؤْلِمُنِي وَأَنَّنِي أَكْرَهُهَا، فَاجْعَلْ كَرَاهِيَتِي لَهَا صَرِيحَ الْإِيمَانِ، وَاكْفِنِي شَرَّهَا، وَأَرِحْ قَلْبِي مِنْهَا، وَأَعِنِّي عَلَى الِانْشِغَالِ بِمَا يَنْفَعُنِي مِنْ ذِكْرِكَ وَطَاعَتِكَ وَعَمَلِي.",
+      "explanationEs": "«¡Oh Dios! Tú sabes que estos pensamientos me hacen daño y que los aborrezco. Haz que ese rechazo sea fe pura, líbrame de su mal, da reposo a mi corazón y ayúdame a ocuparme en lo que me beneficia: Tu recuerdo, Tu obediencia y mi trabajo».",
+      "noCounter": true
     }
   ]
  },
@@ -618,111 +546,98 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ ٥١﴾",
-      "note": "سورة التوبة · الآية ٥١",
-      "noteEs": "Corán 9:51 (El Arrepentimiento)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Diles [¡Oh, Mujámmad!]: “Solo nos sucede lo que Dios decretó para nosotros. Él es nuestro Guardián, y a Dios se encomiendan los creyentes”."
+      "text": "﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ ٥١﴾",
+      "explanationEs": "Diles [¡Oh, Mujámmad!]: “Solo nos sucede lo que Dios decretó para nosotros. Él es nuestro Guardián, y a Dios se encomiendan los creyentes”.",
+      "note": "التوبة ٥١",
+      "noteEs": "Corán 9:51",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ١٧٣﴾",
-      "note": "سورة آل عمران · الآية ١٧٣",
-      "noteEs": "Corán 3:173 (La Familia de Imran)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "A ellos les fue dicho: “Los enemigos se han agrupado contra ustedes, no podrán con ellos”. Pero esto solo les aumentó la fe y dijeron: “Dios es suficiente para nosotros, porque Él es el mejor protector”,"
+      "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
+      "explanationEs": "Si Dios te azota con una desgracia, nadie excepto Él podrá librarte de ella. Y si te concede un bien, nadie podrá impedir que te alcance. Dios concede Su gracia a quien quiere de Sus siervos. Él es el Absolvedor, el Misericordioso.",
+      "note": "يونس ١٠٧",
+      "noteEs": "Corán 10:107",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿فَإِن تَوَلَّوۡاْ فَقُلۡ حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ ١٢٩﴾",
-      "note": "سورة التوبة · الآية ١٢٩",
-      "noteEs": "Corán 9:129 (El Arrepentimiento)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "[¡Oh, Mujámmad!] Si rechazan [el Mensaje] diles: “Me es suficiente con Dios, no hay otra divinidad salvo Él, a Él me encomiendo y Él es el Señor del Trono grandioso”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ وَالْجُذَامِ وَمِنْ سَيِّئِ الْأَسْقَامِ",
+      "explanationEs": "«¡Oh Dios! Me refugio en Ti de la lepra blanca, de la locura, de la lepra y de las peores enfermedades».",
+      "note": "أبو داود ١٥٥٤ · صحيح",
+      "noteEs": "Abu Dawud 1554 · auténtico",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
-      "note": "سورة يونس · الآية ١٠٧",
-      "noteEs": "Corán 10:107 (Jonás)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Si Dios te azota con una desgracia, nadie excepto Él podrá librarte de ella. Y si te concede un bien, nadie podrá impedir que te alcance. Dios concede Su gracia a quien quiere de Sus siervos. Él es el Absolvedor, el Misericordioso."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+      "explanationEs": "«¡Oh Dios! Me refugio en Ti de que desaparezca Tu bendición, de que cambie el bienestar que me diste, de Tu castigo repentino y de todo Tu enojo».",
+      "note": "مسلم ٢٧٣٩",
+      "noteEs": "Muslim 2739",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ وَالْجُذَامِ وَمِنْ سَيِّئِ الْأَسْقَامِ",
-      "note": "رواه أبو داود (١٥٥٤) والنسائي من حديث أنس رضي الله عنه، وصححه الألباني.",
-      "noteEs": "Abu Dawud (1554) y Nasai, de Anas; Albani lo declaró auténtico.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Me refugio en Ti de la lepra blanca, de la locura, de la lepra y de las peores enfermedades»."
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra».",
+      "note": "ابن ماجه ٣٨٧١ · صحيح",
+      "noteEs": "Ibn Mayah 3871 · auténtico",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
-      "note": "رواه مسلم (٢٧٣٩) من حديث عبد الله بن عمر رضي الله عنهما.",
-      "noteEs": "Muslim (2739), de Abdullah ibn Umar.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Me refugio en Ti de que desaparezca Tu bendición, de que cambie el bienestar que me diste, de Tu castigo repentino y de todo Tu enojo»."
+      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe».",
+      "note": "أبو داود ٥٠٨٨ · صحيح",
+      "noteEs": "Abu Dawud 5088 · auténtico",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ صَبَاحًا وَمَسَاءً:",
+      "noteBeforeEs": "Tres veces por la mañana y por la tarde:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 7,
-      "text": "سَلُوا اللَّهَ الْعَفْوَ وَالْعَافِيَةَ، فَإِنَّ أَحَدًا لَمْ يُعْطَ بَعْدَ الْيَقِينِ خَيْرًا مِنَ الْعَافِيَةِ",
-      "note": "رواه الترمذي (٣٥٥٨) من حديث أبي بكر رضي الله عنه، وصححه الألباني. توجيه نبوي بسؤال العافية.",
-      "noteEs": "Tirmidhi (3558), de Abu Bakr (que Dios esté complacido con él), autenticado por Albani. Es una enseñanza profética para pedir el bienestar.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Pedid a Dios el perdón y el bienestar, pues a nadie se le ha dado, después de la certeza, nada mejor que el bienestar»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَخَافُ الْمَرَضَ وَأَنْتَ الْحَافِظُ الْمُعَافِي، فَاحْفَظْ لِي صِحَّتِي وَعَافِيَتِي، وَلَا تُرِنِي فِي نَفْسِي وَلَا فِيمَنْ أُحِبُّ مَكْرُوهًا، وَاجْعَلْ خَوْفِي دَافِعًا لِلْأَخْذِ بِالْأَسْبَابِ لَا بَابًا لِلْقَلَقِ وَالْوَسْوَاسِ.",
+      "explanationEs": "«¡Oh Dios! Temo la enfermedad y Tú eres el Protector que da bienestar: guarda mi salud y mi bienestar, no me hagas ver nada desagradable en mí ni en quienes amo, y haz que mi miedo me empuje a tomar las medidas necesarias y no sea una puerta a la inquietud y al susurro».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
-      "note": "رواه ابن ماجه (٣٨٧١) وأبو داود (٥٠٧٤) من حديث ابن عمر رضي الله عنهما، وصححه الألباني.",
-      "noteEs": "Ibn Mayah (3871) y Abu Dawud (5074), de Ibn Umar, autenticado por Albani.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ إِنِّي أَتَوَكَّلُ عَلَيْكَ فِي صِحَّتِي وَأَهْلِي، فَاكْتُبْ لَنَا السَّلَامَةَ وَالْعَافِيَةَ، وَإِنْ قَدَّرْتَ ابْتِلَاءً فَأَلْهِمْنَا الصَّبْرَ وَالرِّضَا، وَاجْعَلْ قَلْبِي مُطْمَئِنًّا بِأَنَّ مَا كَتَبْتَهُ لِي هُوَ الْخَيْرُ، وَأَنَّ الْأَمْرَ كُلَّهُ بِيَدِكَ.",
+      "explanationEs": "«Señor mío, confío en Ti por mi salud y mi familia: escríbenos la salvación y el bienestar. Si decretas una prueba, inspíranos paciencia y conformidad, y haz que mi corazón se tranquilice sabiendo que lo que has escrito para mí es lo mejor y que todo el asunto está en Tu mano».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
-      "note": "رواه أبو داود (٥٠٨٨) والترمذي (٣٣٨٨) وابن ماجه من حديث عثمان بن عفان رضي الله عنه: من قالها ثلاثاً صباحاً ومساءً لم يضره شيء.",
-      "noteEs": "Abu Dawud (5088), Tirmidhi (3388) e Ibn Mayah, de Uzmán ibn Affán: quien la diga tres veces por la mañana y por la tarde, nada le dañará.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ أَذْهِبْ عَنِّي الْأَوْهَامَ الَّتِي تُخَوِّفُنِي مِنْ كُلِّ عَارِضٍ فِي جَسَدِي، وَاشْرَحْ صَدْرِي بِالتَّوَكُّلِ عَلَيْكَ، وَاجْعَلْنِي أَطْلُبُ الْعِلَاجَ إِنْ لَزِمَ بِلَا ذُعْرٍ، وَأُسَلِّمُ لَكَ بَعْدَ ذَلِكَ، فَأَنْتَ الْحَكِيمُ الْخَبِيرُ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Aparta de mí las ilusiones que me asustan ante cada molestia de mi cuerpo, abre mi pecho a la confianza en Ti y haz que busque tratamiento, si hace falta, sin pánico, y que después me abandone a Ti: Tú eres el Sabio, el Bien Informado; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "note": "رواه مسلم (٢٧٠٨) من حديث أبي هريرة رضي الله عنه: «من قالها ثلاث مرات حين يمسي لم تضره حُمَّة تلك الليلة».",
-      "noteEs": "Muslim (2708), de Abu Huraira: quien la diga tres veces al atardecer, no le dañará ese anochecer ningún veneno ni picadura.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ إِنِّي أَخَافُ زَوَالَ عَافِيَتِكَ فَاحْفَظْ عَلَيَّ صِحَّتِي، وَاجْعَلْ خَوْفِي مِنَ الْمَرَضِ تَوَكُّلًا عَلَيْكَ لَا قَلَقًا يُرْهِقُ قَلْبِي، وَاصْرِفْ عَنِّي وَعَنْ أَحِبَّتِي كُلَّ سُوءٍ وَبَلَاءٍ، وَاكْتُبْ لَنَا الْعَافِيَةَ فِي الدِّينِ وَالدُّنْيَا وَالْآخِرَةِ، وَارْزُقْنِي الرِّضَا بِمَا قَدَّرْتَ، فَلَا يُصِيبُنَا إِلَّا مَا كَتَبْتَ لَنَا.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Temo que desaparezca el bienestar que me diste: protege mi salud. Haz que mi miedo a la enfermedad sea confianza en Ti y no una inquietud que agote mi corazón, aparta de mí y de mis seres queridos todo mal y toda prueba, escríbenos el bienestar en la religión, en esta vida y en la otra, y concédeme la conformidad con lo que has decretado, pues nada nos alcanzará salvo lo que Tú nos has escrito»."
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ وَتَمَامَ الصِّحَّةِ، وَأَعُوذُ بِكَ مِنْ أَوْجَاعِ الْجَسَدِ وَأَسْقَامِهِ وَمِنْ قَلَقِ النَّفْسِ وَاضْطِرَابِهَا، وَاجْعَلْ عَافِيَتِي عَوْنًا لِي عَلَى طَاعَتِكَ، وَاجْعَلْ أَيَّامِي كُلَّهَا فِي حِفْظِكَ وَسَتْرِكَ.",
+      "explanationEs": "«¡Oh Dios! Te pido un buen final y una salud completa, y me refugio en Ti de los dolores y enfermedades del cuerpo y de la inquietud y agitación del alma. Haz que mi bienestar sea ayuda para obedecerte y que todos mis días transcurran bajo Tu protección y Tu velo».",
+      "noCounter": true
     }
   ]
  },
@@ -736,110 +651,104 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
-      "note": "سورة الأنبياء · الآية ٨٣",
-      "noteEs": "Corán 21:83 (Los Profetas)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”."
+      "text": "﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
+      "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes. Todas las alabanzas son para Dios, Señor de todo cuanto existe, el Compasivo, el Misericordioso. Soberano absoluto del Día del Juicio Final, solo a Ti te adoramos y solo de Ti imploramos ayuda. ¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron.",
+      "note": "الفاتحة ١-٧",
+      "noteEs": "Corán 1:1-7",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ ٨٠﴾",
-      "note": "سورة الشعراء · الآية ٨٠",
-      "noteEs": "Corán 26:80 (Los Poetas)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Cuando enfermo, Él es Quien me cura."
+      "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
+      "explanationEs": "Si Dios te azota con una desgracia, nadie excepto Él podrá librarte de ella. Y si te concede un bien, nadie podrá impedir que te alcance. Dios concede Su gracia a quien quiere de Sus siervos. Él es el Absolvedor, el Misericordioso.",
+      "note": "يونس ١٠٧",
+      "noteEs": "Corán 10:107",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢﴾",
-      "note": "سورة الإسراء · الآية ٨٢",
-      "noteEs": "Corán 17:82 (El Viaje Nocturno)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Revelo en el Corán lo que es sanación y misericordia para los creyentes, pero al mismo tiempo no hace sino aumentar la perdición de los idólatras."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "explanationEs": "«No pasa nada: será una purificación, si Dios quiere».",
+      "note": "البخاري ٣٦١٦",
+      "noteEs": "Bujari 3616",
+      "noteBefore": "عِنْدَ دُخُولِكَ عَلَى الْمَرِيضِ:",
+      "noteBeforeEs": "Al entrar a ver al enfermo:",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
-      "note": "سورة الفاتحة · الآيات ١-٧",
-      "noteEs": "Corán 1:1-7 (La Apertura)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes. Todas las alabanzas son para Dios, Señor de todo cuanto existe, el Compasivo, el Misericordioso. Soberano absoluto del Día del Juicio Final, solo a Ti te adoramos y solo de Ti imploramos ayuda. ¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+      "explanationEs": "«Pido a Dios, el Grandioso, Señor del Trono Majestuoso, que te cure».",
+      "note": "أبو داود ٣١٠٦ · صحيح",
+      "noteEs": "Abu Dawud 3106 · auténtico",
+      "noteBefore": "عِنْدَ عِيَادَةِ مَرِيضٍ لَمْ يَحْضُرْ أَجَلُهُ، سَبْعَ مَرَّاتٍ:",
+      "noteBeforeEs": "Al visitar a un enfermo cuyo plazo no ha llegado, siete veces:",
+      "count": 7,
+      "maxCount": 7
     },
     {
       "itemNumber": 5,
-      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "note": "رواه البخاري (٥٦٧٥ و٥٧٤٣) من حديث عائشة رضي الله عنها: كان النبي ﷺ يقولها للمريض، وكان يعوّذ بها بعض أهله ويمسح بيده اليمنى.",
-      "noteEs": "Bujari (5675 y 5743), de Aisha (que Dios esté complacido con ella): el Profeta ﷺ la decía al enfermo y con ella protegía a algunos de los suyos pasándoles la mano derecha.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad»."
+      "text": "اللَّهُمَّ اشْفِ عَبْدَكَ، يَنْكَأُ لَكَ عَدُوًّا، أَوْ يَمْشِي لَكَ إِلَى صَلَاةٍ",
+      "explanationEs": "«¡Oh Dios! Cura a Tu siervo, para que sea útil a Tu causa o camine hacia la oración».",
+      "note": "أبو داود ٣١٠٧ · صحيح",
+      "noteEs": "Abu Dawud 3107 · auténtico",
+      "noteBefore": "يَقُولُهَا عَائِدُ الْمَرِيضِ:",
+      "noteBeforeEs": "Lo dice quien visita al enfermo:",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "اللَّهُمَّ اشْفِ عَبْدَكَ، يَنْكَأُ لَكَ عَدُوًّا، أَوْ يَمْشِي لَكَ إِلَى صَلَاةٍ",
-      "note": "رواه أبو داود (٣١٠٧) من حديث عبد الله بن عمرو رضي الله عنهما: يقولها عائد المريض. وصححه الألباني.",
-      "noteEs": "Abu Dawud (3107), de Abdullah ibn Amr: lo dice quien visita al enfermo. Albani lo declaró auténtico. Una variante dice «caminar hacia el funeral» en lugar de «hacia la oración».",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Cura a Tu siervo, para que sea útil a Tu causa o camine hacia la oración»."
+      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad».",
+      "note": "البخاري ٥٦٧٥",
+      "noteEs": "Bujari 5675",
+      "noteAfter": "يَقُولُهَا الْمَرْءُ لِلْمَرِيضِ وَيَمْسَحُ بِيَدِهِ الْيُمْنَى.",
+      "noteAfterEs": "Se dice sobre el enfermo pasando la mano derecha.",
+      "noCounter": true
     },
     {
       "itemNumber": 7,
-      "text": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
-      "note": "رواه أبو داود (٣١٠٦) والترمذي (٢٠٨٣) من حديث ابن عباس رضي الله عنهما، وصححه الألباني: «ما من عبد مسلم يعود مريضاً لم يحضر أجله فيقول عنده سبع مرات… إلا عافاه الله من ذلك المرض».",
-      "noteEs": "Abu Dawud (3106) y Tirmidhi (2083), de Ibn Abbas; Albani lo declaró auténtico: quien visite a un enfermo cuyo plazo no ha llegado y lo diga siete veces, Dios lo cura de esa enfermedad.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 7,
-      "maxCount": 7,
-      "explanationEs": "«Pido a Dios, el Grandioso, Señor del Trono Majestuoso, que te cure»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنَّ مَنْ أُحِبُّ مَرِيضٌ وَأَنْتَ الشَّافِي، فَاكْتُبْ لَهُ شِفَاءً عَاجِلًا كَامِلًا، وَخَفِّفْ عَنْهُ أَلَمَهُ، وَاجْعَلْ مَا أَصَابَهُ تَكْفِيرًا وَرِفْعَةً، وَأَنْزِلْ عَلَى قَلْبِهِ السَّكِينَةَ وَعَلَى قَلْبِي الصَّبْرَ، وَلَا تُرِنِي فِيهِ مَا يُحْزِنُنِي.",
+      "explanationEs": "«¡Oh Dios! Quien amo está enfermo y Tú eres el Sanador: escríbele una curación pronta y completa, alivia su dolor, haz de lo que le alcanzó una expiación y una elevación, haz descender serenidad sobre su corazón y paciencia sobre el mío, y no me hagas ver en él nada que me entristezca».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
-      "note": "رواه مسلم (٢١٨٦) من حديث أبي سعيد رضي الله عنه: رقية جبريل عليه السلام للنبي ﷺ.",
-      "noteEs": "Muslim (2186), de Abu Said (que Dios esté complacido con él): la ruqya que Yibril (la paz sea con él) recitó al Profeta ﷺ.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ إِنِّي أَرْفَعُ إِلَيْكَ دُعَائِي لِعَزِيزِي، فَبِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ عَافِهِ، وَيَسِّرْ لَهُ الْأَطِبَّاءَ النَّاصِحِينَ وَالدَّوَاءَ النَّافِعَ، وَبَارِكْ فِي عِلَاجِهِ، وَرُدَّهُ إِلَيْنَا سَالِمًا مُعَافًى، وَاجْعَلْنَا نَشْكُرُ نِعْمَتَكَ عَلَيْنَا وَعَلَيْهِ.",
+      "explanationEs": "«Señor mío, elevo hacia Ti mi súplica por mi ser querido: por Tu misericordia, que abarca todas las cosas, dale bienestar, facilítale médicos sinceros y un remedio útil, bendice su tratamiento, devuélvenoslo sano y restablecido y haz que agradezcamos Tu favor sobre nosotros y sobre él».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ",
-      "note": "رواه البخاري (٣٦١٦) من حديث ابن عباس رضي الله عنهما: كان النبي ﷺ إذا دخل على مريض يعوده قال ذلك.",
-      "noteEs": "Bujari (3616), de Ibn Abbas: cuando el Profeta ﷺ visitaba a un enfermo, decía estas palabras.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«No pasa nada: será una purificación, si Dios quiere»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ أَلْبِسْهُ ثَوْبَ الصِّحَّةِ وَالْعَافِيَةِ، وَاصْرِفْ عَنْهُ كُلَّ سُوءٍ، وَارْزُقْهُ رِضًا بِقَضَائِكَ وَيَقِينًا بِرَحْمَتِكَ، وَاغْفِرْ لَهُ ذُنُوبَهُ وَارْفَعْ دَرَجَاتِهِ، وَاجْعَلْ لَهُ مِنْ كُلِّ ضِيقٍ مَخْرَجًا وَمِنْ كُلِّ بَلَاءٍ عَافِيَةً.",
+      "explanationEs": "«¡Oh Dios! Vístelo con el manto de la salud y el bienestar, aparta de él todo mal, concédele conformidad con Tu decreto y certeza en Tu misericordia, perdona sus pecados, eleva sus grados y dale una salida de toda estrechez y un bienestar tras toda prueba».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "سَلُوا اللَّهَ الْعَفْوَ وَالْعَافِيَةَ، فَإِنَّ أَحَدًا لَمْ يُعْطَ بَعْدَ الْيَقِينِ خَيْرًا مِنَ الْعَافِيَةِ",
-      "note": "رواه الترمذي (٣٥٥٨) من حديث أبي بكر رضي الله عنه، وصححه الألباني. توجيه نبوي بسؤال العافية.",
-      "noteEs": "Tirmidhi (3558), de Abu Bakr (que Dios esté complacido con él), autenticado por Albani. Es una enseñanza profética para pedir el bienestar.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Pedid a Dios el perdón y el bienestar, pues a nadie se le ha dado, después de la certeza, nada mejor que el bienestar»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ إِنَّ مَنْ أُحِبُّ مُبْتَلًى بِمَرَضِهِ بَيْنَ يَدَيْكَ، وَقَلْبِي مُعَلَّقٌ بِرَحْمَتِكَ، فَاشْفِهِ شِفَاءً لَا يُغَادِرُ سَقَمًا، وَخَفِّفْ عَنْهُ أَلَمَهُ، وَأَنْزِلْ عَلَيْهِ السَّكِينَةَ وَالصَّبْرَ، وَارْزُقْنَا وَإِيَّاهُ الرِّضَا بِقَضَائِكَ، وَاجْعَلْ مَا أَصَابَهُ رِفْعَةً لَهُ وَكَفَّارَةً، وَرُدَّهُ إِلَى أَهْلِهِ سَالِمًا مُعَافًى بِفَضْلِكَ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Quien amo está probado con su enfermedad ante Ti y mi corazón está colgado de Tu misericordia. Cúralo con una curación que no deje rastro de enfermedad, alivia su dolor, haz descender sobre él la serenidad y la paciencia, concédenos a él y a mí la conformidad con Tu decreto, haz de lo que le ha ocurrido una elevación y una expiación para él, y devuélvelo a su familia sano y restablecido por Tu favor»."
+      "text": "اللَّهُمَّ لَا تَجْعَلْ مَرَضَهُ يَفُتُّ فِي عَضُدِي، وَقَوِّ قَلْبِي لِأَقِفَ إِلَى جَانِبِهِ بِصَبْرٍ وَرِفْقٍ، وَأَعِنِّي عَلَى خِدْمَتِهِ وَالدُّعَاءِ لَهُ فِي كُلِّ حِينٍ، وَاجْمَعْنَا بِهِ فِي عَافِيَةٍ وَسَلَامَةٍ وَدِينٍ، وَلَا تُفَرِّقْ بَيْنَنَا إِلَّا عَلَى خَيْرٍ.",
+      "explanationEs": "«¡Oh Dios! Que su enfermedad no me quebrante; fortalece mi corazón para estar a su lado con paciencia y delicadeza, ayúdame a cuidarlo y a suplicar por él en todo momento, reúnenos con él en bienestar, salud y fe, y no nos separes sino para un bien».",
+      "noCounter": true
     }
   ]
  },
@@ -853,112 +762,106 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
-      "note": "سورة الفاتحة · الآيات ١-٧",
-      "noteEs": "Corán 1:1-7 (La Apertura)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes. Todas las alabanzas son para Dios, Señor de todo cuanto existe, el Compasivo, el Misericordioso. Soberano absoluto del Día del Juicio Final, solo a Ti te adoramos y solo de Ti imploramos ayuda. ¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron."
+      "text": "﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
+      "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes. Todas las alabanzas son para Dios, Señor de todo cuanto existe, el Compasivo, el Misericordioso. Soberano absoluto del Día del Juicio Final, solo a Ti te adoramos y solo de Ti imploramos ayuda. ¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron.",
+      "note": "الفاتحة ١-٧",
+      "noteEs": "Corán 1:1-7",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥﴾",
-      "note": "سورة البقرة · الآية ٢٥٥",
-      "noteEs": "Corán 2:255 (La Vaca)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "¡Dios! No existe nada ni nadie con derecho a ser adorado excepto Él, el Viviente [Eterno], el Sustentador [y Gobernador de toda la creación]. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Conoce el pasado y el futuro [lo manifiesto y lo oculto] y nadie abarca de Su conocimiento salvo lo que Él quiere. El escabel de Su Trono abarca los cielos y la Tierra, y la custodia [y mantenimiento] de ambos no Lo agobia. Y Él es el Sublime, el Grandioso."
+      "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥﴾",
+      "explanationEs": "¡Dios! No existe nada ni nadie con derecho a ser adorado excepto Él, el Viviente [Eterno], el Sustentador [y Gobernador de toda la creación]. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Conoce el pasado y el futuro [lo manifiesto y lo oculto] y nadie abarca de Su conocimiento salvo lo que Él quiere. El escabel de Su Trono abarca los cielos y la Tierra, y la custodia [y mantenimiento] de ambos no Lo agobia. Y Él es el Sublime, el Grandioso.",
+      "note": "البقرة ٢٥٥",
+      "noteEs": "Corán 2:255",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-      "note": "سور الإخلاص والفلق والناس (المعوّذات). كان النبي ﷺ يقرؤها ثلاثاً وينفث في كفّيه ويمسح بهما جسده: رواه البخاري (٥٠١٧) من حديث عائشة رضي الله عنها.",
-      "noteEs": "Corán 112, 113 y 114 (las tres suras de refugio). El Profeta ﷺ las recitaba tres veces, soplaba suavemente en las palmas y se las pasaba por el cuerpo: Bujari (5017), de Aisha.",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Di: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
+      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya».",
+      "note": "مسلم ٢١٨٦",
+      "noteEs": "Muslim 2186",
+      "noteAfter": "رُقْيَةُ جِبْرِيلَ لِلنَّبِيِّ ﷺ.",
+      "noteAfterEs": "La ruqya de Yibril al Profeta ﷺ.",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿وَنُنَزِّلُ مِنَ ٱلۡقُرۡءَانِ مَا هُوَ شِفَآءٞ وَرَحۡمَةٞ لِّلۡمُؤۡمِنِينَ وَلَا يَزِيدُ ٱلظَّٰلِمِينَ إِلَّا خَسَارٗا ٨٢﴾",
-      "note": "سورة الإسراء · الآية ٨٢",
-      "noteEs": "Corán 17:82 (El Viaje Nocturno)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Revelo en el Corán lo que es sanación y misericordia para los creyentes, pero al mismo tiempo no hace sino aumentar la perdición de los idólatras."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado».",
+      "note": "مسلم ٢٧٠٨",
+      "noteEs": "Muslim 2708",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ عِنْدَ الْمَسَاءِ:",
+      "noteBeforeEs": "Tres veces al atardecer:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 5,
-      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
-      "note": "رواه مسلم (٢١٨٦) من حديث أبي سعيد رضي الله عنه: رقية جبريل عليه السلام للنبي ﷺ.",
-      "noteEs": "Muslim (2186), de Abu Said (que Dios esté complacido con él): la ruqya que Yibril (la paz sea con él) recitó al Profeta ﷺ.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya»."
+      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe».",
+      "note": "أبو داود ٥٠٨٨ · صحيح",
+      "noteEs": "Abu Dawud 5088 · auténtico",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ صَبَاحًا وَمَسَاءً:",
+      "noteBeforeEs": "Tres veces por la mañana y por la tarde:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 6,
-      "text": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
-      "note": "رواه مسلم (٢٢٠٢): يضع يده على موضع الألم من جسده ويقول «بسم الله» ثلاثاً، ثم يقول هذا الدعاء سبع مرات.",
-      "noteEs": "Muslim (2202): se pone la mano sobre el lugar del dolor, se dice «Bismil·lah» tres veces y luego esta súplica siete veces.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أَعُوذُ بِعِزَّةِ اللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "explanationEs": "«Me refugio en la fuerza de Dios y en Su poder del mal que siento y del que temo».",
+      "note": "مسلم ٢٢٠٢",
+      "noteEs": "Muslim 2202",
+      "noteBefore": "ضَعْ يَدَكَ عَلَى مَوْضِعِ الْأَلَمِ وَقُلْ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ قُلْ سَبْعَ مَرَّاتٍ:",
+      "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismil·lah» tres veces y luego esto siete veces:",
       "count": 7,
-      "maxCount": 7,
-      "explanationEs": "«Me refugio en la fuerza de Dios y en Su poder del mal que siento y del que temo»."
+      "maxCount": 7
     },
     {
       "itemNumber": 7,
-      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "note": "رواه مسلم (٢٧٠٨) من حديث أبي هريرة رضي الله عنه: «من قالها ثلاث مرات حين يمسي لم تضره حُمَّة تلك الليلة».",
-      "noteEs": "Muslim (2708), de Abu Huraira: quien la diga tres veces al atardecer, no le dañará ese anochecer ningún veneno ni picadura.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَسْتَشْفِي بِكِتَابِكَ وَأَتَحَصَّنُ بِذِكْرِكَ، فَاجْعَلِ الْقُرْآنَ شِفَاءً لِمَا فِي صَدْرِي وَجَسَدِي، وَاحْفَظْنِي مِنْ شَرِّ كُلِّ مَا يُؤْذِينِي مِنْ إِنْسٍ وَجِنٍّ، وَاجْعَلْ رُقْيَتِي خَالِصَةً لِوَجْهِكَ مُوَافِقَةً لِلسُّنَّةِ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Busco la curación en Tu Libro y me protejo con Tu recuerdo. Haz del Corán una curación para lo que hay en mi pecho y en mi cuerpo, protégeme del mal de todo cuanto me dañe, de humanos y genios, y haz que mi ruqya sea sincera por Ti y conforme a la Sunna; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
-      "note": "رواه البخاري (٣٣٧١) من حديث ابن عباس رضي الله عنهما: كان النبي ﷺ يعوّذ بها الحسن والحسين. ويقولها المرء لأبنائه ولمن يخاف عليه.",
-      "noteEs": "Bujari (3371), de Ibn Abbas: el Profeta ﷺ protegía con ella a Hasan y Husain. Para una sola persona se dice «Uidhuka» (أُعِيذُكَ) en lugar de «Uidhukuma».",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Os pongo bajo la protección de las palabras perfectas de Dios, contra todo demonio, todo animal dañino y todo mal de ojo»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَبْرَأُ مِنْ كُلِّ حَوْلٍ وَقُوَّةٍ إِلَّا بِكَ، وَأَعْلَمُ أَنَّ الرُّقْيَةَ سَبَبٌ وَأَنَّ الشِّفَاءَ مِنْكَ، فَاشْفِنِي بِفَضْلِكَ، وَاصْرِفْ عَنِّي كُلَّ ضُرٍّ وَسِحْرٍ وَعَيْنٍ وَحَسَدٍ، وَاجْعَلْ قَلْبِي مُعَلَّقًا بِكَ وَحْدَكَ لَا بِرَاقٍ وَلَا بِرُقْيَةٍ.",
+      "explanationEs": "«¡Oh Dios! Renuncio a toda fuerza y poder salvo los Tuyos; sé que la ruqya es un medio y que la curación viene de Ti. Cúrame por Tu favor, aparta de mí todo daño, magia, mal de ojo y envidia, y haz que mi corazón dependa solo de Ti y no de quien recita ni de la recitación».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "note": "رواه البخاري (٥٦٧٥ و٥٧٤٣) من حديث عائشة رضي الله عنها: كان النبي ﷺ يقولها للمريض، وكان يعوّذ بها بعض أهله ويمسح بيده اليمنى.",
-      "noteEs": "Bujari (5675 y 5743), de Aisha (que Dios esté complacido con ella): el Profeta ﷺ la decía al enfermo y con ella protegía a algunos de los suyos pasándoles la mano derecha.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ أَعُوذُ بِكَ مِنْ شَرِّ مَا خَلَقْتَ وَمِنْ شَرِّ كُلِّ ذِي شَرٍّ، وَأَسْأَلُكَ أَنْ تَكُونَ فِي حِفْظِكَ وَأَمَانِكَ نَفْسِي وَأَهْلِي وَبَيْتِي، وَأَنْ تُبْطِلَ كَيْدَ مَنْ كَادَ لِي، وَتَرُدَّ كَيْدَهُ فِي نَحْرِهِ، وَتُعَافِيَنِي مِنْهُ بِقُدْرَتِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«Señor mío, me refugio en Ti del mal de lo que has creado y del mal de todo malhechor. Te pido que mi persona, mi familia y mi casa estén bajo Tu protección y seguridad, que anules la maquinación de quien trame contra mí, hagas volver su trampa contra él y me des bienestar frente a ello con Tu poder; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
-      "note": "رواه أبو داود (٥٠٨٨) والترمذي (٣٣٨٨) وابن ماجه من حديث عثمان بن عفان رضي الله عنه: من قالها ثلاثاً صباحاً ومساءً لم يضره شيء.",
-      "noteEs": "Abu Dawud (5088), Tirmidhi (3388) e Ibn Mayah, de Uzmán ibn Affán: quien la diga tres veces por la mañana y por la tarde, nada le dañará.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ إِنِّي أَسْتَشْفِي بِكَلَامِكَ وَأَتَوَكَّلُ عَلَيْكَ، فَاجْعَلِ الْقُرْآنَ شِفَاءً لِي وَرَحْمَةً، وَأَذْهِبْ بِهِ كُلَّ ضُرٍّ وَسُوءٍ وَأَذًى، وَاحْفَظْنِي بِأَسْمَائِكَ الْحُسْنَى وَكَلِمَاتِكَ التَّامَّاتِ مِنْ شَرِّ كُلِّ ذِي شَرٍّ، وَاجْعَلْ رُقْيَتِي خَالِصَةً لِوَجْهِكَ، لَا أَرَى النَّفْعَ إِلَّا مِنْكَ وَلَا الضُّرَّ إِلَّا بِإِذْنِكَ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Busco la curación en Tu palabra y confío en Ti. Haz del Corán una curación y una misericordia para mí, aleja con él todo daño, mal y perjuicio, protégeme con Tus nombres más bellos y Tus palabras perfectas del mal de todo malhechor, y haz que mi ruqya sea sincera solo por Ti: no veo el beneficio sino en Ti, ni el daño sino con Tu permiso»."
+      "text": "اللَّهُمَّ ثَبِّتْنِي عَلَى الْمُحَافَظَةِ عَلَى أَذْكَارِ الصَّبَاحِ وَالْمَسَاءِ وَالْقِرَاءَةِ وَالصَّلَاةِ، فَهِيَ حِصْنِي بَعْدَ حِفْظِكَ، وَاغْفِرْ لِي ذُنُوبِي الَّتِي قَدْ تَكُونُ سَبَبًا لِمَا أَنَا فِيهِ، وَاكْتُبْ لِي الْعَافِيَةَ وَالطُّمَأْنِينَةَ وَسَلَامَةَ الصَّدْرِ.",
+      "explanationEs": "«¡Oh Dios! Hazme constante en los dhikr de la mañana y la tarde, en la lectura y en la oración, que son mi fortaleza tras Tu protección; perdona mis pecados, que quizá sean causa de lo que vivo, y escríbeme el bienestar, la calma y un pecho sano».",
+      "noCounter": true
     }
   ]
  },
@@ -972,111 +875,104 @@ const ahwalData = [
   "items": [
     {
       "itemNumber": 1,
-      "text": "﴿وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا ٣٩﴾",
-      "note": "سورة الكهف · الآية ٣٩",
-      "noteEs": "Corán 18:39 (La Caverna)",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Deberías haber dicho cuando ingresaste a tus viñedos: ‘Esto es lo que Dios ha querido, todo el poder proviene de Dios’. Ya ves que poseo menos riqueza e hijos que tú."
+      "text": "﴿وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا ٣٩﴾",
+      "explanationEs": "Deberías haber dicho cuando ingresaste a tus viñedos: ‘Esto es lo que Dios ha querido, todo el poder proviene de Dios’. Ya ves que poseo menos riqueza e hijos que tú.",
+      "note": "الكهف ٣٩",
+      "noteEs": "Corán 18:39",
+      "noCounter": true
     },
     {
       "itemNumber": 2,
-      "text": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾ ﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ مَلِكِ ٱلنَّاسِ إِلَٰهِ ٱلنَّاسِ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-      "note": "سور الإخلاص والفلق والناس (المعوّذات). كان النبي ﷺ يقرؤها ثلاثاً وينفث في كفّيه ويمسح بهما جسده: رواه البخاري (٥٠١٧) من حديث عائشة رضي الله عنها.",
-      "noteEs": "Corán 112, 113 y 114 (las tres suras de refugio). El Profeta ﷺ las recitaba tres veces, soplaba suavemente en las palmas y se las pasaba por el cuerpo: Bujari (5017), de Aisha.",
       "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
       "subtitleEs": "Del Corán",
-      "explanationEs": "Di: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”."
+      "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
+      "explanationEs": "Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”.",
+      "note": "الفلق ١-٥",
+      "noteEs": "Corán 113:1-5",
+      "noCounter": true
     },
     {
       "itemNumber": 3,
-      "text": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥﴾",
-      "note": "سورة البقرة · الآية ٢٥٥",
-      "noteEs": "Corán 2:255 (La Vaca)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "¡Dios! No existe nada ni nadie con derecho a ser adorado excepto Él, el Viviente [Eterno], el Sustentador [y Gobernador de toda la creación]. No Lo afectan somnolencia ni sueño. Suyo es cuanto hay en los cielos y la Tierra. ¿Quién podrá interceder ante Él si no es con Su permiso? Conoce el pasado y el futuro [lo manifiesto y lo oculto] y nadie abarca de Su conocimiento salvo lo que Él quiere. El escabel de Su Trono abarca los cielos y la Tierra, y la custodia [y mantenimiento] de ambos no Lo agobia. Y Él es el Sublime, el Grandioso."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "إِذَا رَأَى أَحَدُكُمْ مِنْ أَخِيهِ مَا يُعْجِبُهُ فَلْيَدْعُ لَهُ بِالْبَرَكَةِ",
+      "explanationEs": "«Cuando alguno de vosotros vea en su hermano algo que le agrade, que pida para él la bendición». Por ejemplo: «Ma sha Allah, ¡que Dios te bendiga en ello!».",
+      "note": "ابن ماجه ٣٥٠٩ · صحيح",
+      "noteEs": "Ibn Mayah 3509 · auténtico",
+      "noteAfter": "مِثَالُهُ: «مَا شَاءَ اللَّهُ، اللَّهُمَّ بَارِكْ فِيهِ».",
+      "noteAfterEs": "Por ejemplo: «Ma sha Allah, ¡que Dios lo bendiga!».",
+      "noCounter": true
     },
     {
       "itemNumber": 4,
-      "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
-      "note": "سورة يونس · الآية ١٠٧",
-      "noteEs": "Corán 10:107 (Jonás)",
-      "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-      "subtitleEs": "Del Corán",
-      "explanationEs": "Si Dios te azota con una desgracia, nadie excepto Él podrá librarte de ella. Y si te concede un bien, nadie podrá impedir que te alcance. Dios concede Su gracia a quien quiere de Sus siervos. Él es el Absolvedor, el Misericordioso."
+      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
+      "subtitleEs": "De la Sunna del Profeta ﷺ",
+      "text": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+      "explanationEs": "«Os pongo bajo la protección de las palabras perfectas de Dios, contra todo demonio, todo animal dañino y todo mal de ojo».",
+      "note": "البخاري ٣٣٧١",
+      "noteEs": "Bujari 3371",
+      "noteAfter": "لِوَاحِدٍ: «أُعِيذُكَ…». كَانَ النَّبِيُّ ﷺ يُعَوِّذُ بِهَا الْحَسَنَ وَالْحُسَيْنَ.",
+      "noteAfterEs": "Para una persona: «Uidhuka…». El Profeta ﷺ protegía con ella a Hasan y Husain.",
+      "noCounter": true
     },
     {
       "itemNumber": 5,
-      "text": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
-      "note": "رواه البخاري (٣٣٧١) من حديث ابن عباس رضي الله عنهما: كان النبي ﷺ يعوّذ بها الحسن والحسين. ويقولها المرء لأبنائه ولمن يخاف عليه.",
-      "noteEs": "Bujari (3371), de Ibn Abbas: el Profeta ﷺ protegía con ella a Hasan y Husain. Para una sola persona se dice «Uidhuka» (أُعِيذُكَ) en lugar de «Uidhukuma».",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Os pongo bajo la protección de las palabras perfectas de Dios, contra todo demonio, todo animal dañino y todo mal de ojo»."
+      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
+      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya».",
+      "note": "مسلم ٢١٨٦",
+      "noteEs": "Muslim 2186",
+      "noteAfter": "رُقْيَةُ جِبْرِيلَ لِلنَّبِيِّ ﷺ.",
+      "noteAfterEs": "La ruqya de Yibril al Profeta ﷺ.",
+      "noCounter": true
     },
     {
       "itemNumber": 6,
-      "text": "إِذَا رَأَى أَحَدُكُمْ مِنْ أَخِيهِ مَا يُعْجِبُهُ فَلْيَدْعُ لَهُ بِالْبَرَكَةِ",
-      "note": "رواه ابن ماجه (٣٥٠٩) من حديث عامر بن ربيعة رضي الله عنه، وصححه الألباني. وهو من أعظم ما يدفع العين.",
-      "noteEs": "Ibn Mayah (3509), de Amir ibn Rabía; autenticado por Albani. Es una de las mejores defensas contra el mal de ojo. La fórmula concreta no está fijada en el hadiz; es una aplicación de la enseñanza.",
       "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
       "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«Cuando alguno de vosotros vea en su hermano algo que le agrade, que pida para él la bendición». Por ejemplo: «Ma sha Allah, ¡que Dios te bendiga en ello!»."
+      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe».",
+      "note": "أبو داود ٥٠٨٨ · صحيح",
+      "noteEs": "Abu Dawud 5088 · auténtico",
+      "noteBefore": "ثَلَاثَ مَرَّاتٍ صَبَاحًا وَمَسَاءً:",
+      "noteBeforeEs": "Tres veces por la mañana y por la tarde:",
+      "count": 3,
+      "maxCount": 3
     },
     {
       "itemNumber": 7,
-      "text": "بِاسْمِ اللَّهِ أَرْقِيكَ، مِنْ كُلِّ شَيْءٍ يُؤْذِيكَ، مِنْ شَرِّ كُلِّ نَفْسٍ أَوْ عَيْنِ حَاسِدٍ، اللَّهُ يَشْفِيكَ، بِاسْمِ اللَّهِ أَرْقِيكَ",
-      "note": "رواه مسلم (٢١٨٦) من حديث أبي سعيد رضي الله عنه: رقية جبريل عليه السلام للنبي ﷺ.",
-      "noteEs": "Muslim (2186), de Abu Said (que Dios esté complacido con él): la ruqya que Yibril (la paz sea con él) recitó al Profeta ﷺ.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«En el nombre de Dios te recito la ruqya, contra todo lo que te dañe, contra el mal de toda alma y de todo ojo envidioso. Que Dios te sane. En el nombre de Dios te recito la ruqya»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ احْفَظْنِي وَأَهْلِي وَمَالِي وَوَلَدِي مِنْ كُلِّ عَيْنٍ لَامَّةٍ وَنَفْسٍ حَاسِدَةٍ، وَبَارِكْ لَنَا فِيمَا رَزَقْتَنَا، وَاكْفِنَا شَرَّ مَنْ يَحْسُدُ، وَاجْعَلْنَا فِي كَنَفِكَ وَرِعَايَتِكَ لَا يَصِلُ إِلَيْنَا مَكْرُوهٌ إِلَّا بِإِذْنِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Protégeme a mí, a mi familia, mis bienes y mis hijos de todo mal de ojo y de toda alma envidiosa; bendícenos en lo que nos has dado, líbranos del mal del envidioso y ponnos bajo Tu amparo y cuidado, de modo que nada desagradable nos alcance sino con Tu permiso; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 8,
-      "text": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
-      "note": "رواه مسلم (٢٧٠٨) من حديث أبي هريرة رضي الله عنه: «من قالها ثلاث مرات حين يمسي لم تضره حُمَّة تلك الليلة».",
-      "noteEs": "Muslim (2708), de Abu Huraira: quien la diga tres veces al atardecer, no le dañará ese anochecer ningún veneno ni picadura.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«Me refugio en las palabras perfectas de Dios del mal de lo que ha creado»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "رَبِّ إِنْ أَصَابَتْنِي عَيْنٌ أَوْ حَسَدٌ فَاشْفِنِي مِنْهُ شِفَاءً عَاجِلًا، وَارْدُدْ عَنِّي أَثَرَهُ، وَأَبْدِلْنِي بِهِ خَيْرًا، وَطَهِّرْ قَلْبِي مِنَ الْحَسَدِ وَالْغِلِّ تُجَاهَ إِخْوَانِي، وَاجْعَلْنِي مِمَّنْ إِذَا رَأَى مَا يُعْجِبُهُ بَارَكَ وَلَمْ يَحْسُدْ.",
+      "explanationEs": "«Señor mío, si me alcanzó mal de ojo o envidia, cúrame pronto de ello, aparta su efecto y cámbialo por un bien; purifica mi corazón de envidia y rencor hacia mis hermanos y hazme de quienes, al ver algo que les gusta, piden la bendición y no envidian».",
+      "noCounter": true
     },
     {
       "itemNumber": 9,
-      "text": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
-      "note": "رواه أبو داود (٥٠٨٨) والترمذي (٣٣٨٨) وابن ماجه من حديث عثمان بن عفان رضي الله عنه: من قالها ثلاثاً صباحاً ومساءً لم يضره شيء.",
-      "noteEs": "Abu Dawud (5088), Tirmidhi (3388) e Ibn Mayah, de Uzmán ibn Affán: quien la diga tres veces por la mañana y por la tarde, nada le dañará.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "count": 3,
-      "maxCount": 3,
-      "explanationEs": "«En el nombre de Dios, con cuyo nombre nada daña en la tierra ni en el cielo; Él es el que todo lo oye, el que todo lo sabe»."
+      "subtitleAr": "دُعَاءٌ عَامٌّ",
+      "subtitleEs": "Súplica general",
+      "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ أَنْ تَجْعَلَ نِعَمَكَ عَلَيَّ مَحْفُوظَةً بِحِفْظِكَ، وَأَنْ تُلْهِمَنِي الْقَوْلَ بِمَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ عِنْدَ كُلِّ نِعْمَةٍ، وَتَصْرِفَ عَنِّي أَعْيُنَ الْحَاسِدِينَ، وَتَسْتُرَنِي بِسِتْرِكَ الْجَمِيلِ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Te pido que mantengas Tus bendiciones sobre mí bajo Tu protección, que me inspires decir “Ma sha Allah, la qüwwata illa bil·lah” ante cada bendición, que apartes de mí los ojos de los envidiosos y que me cubras con Tu hermoso velo; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     },
     {
       "itemNumber": 10,
-      "text": "أَذْهِبِ الْبَأْسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "note": "رواه البخاري (٥٦٧٥ و٥٧٤٣) من حديث عائشة رضي الله عنها: كان النبي ﷺ يقولها للمريض، وكان يعوّذ بها بعض أهله ويمسح بيده اليمنى.",
-      "noteEs": "Bujari (5675 y 5743), de Aisha (que Dios esté complacido con ella): el Profeta ﷺ la decía al enfermo y con ella protegía a algunos de los suyos pasándoles la mano derecha.",
-      "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-      "subtitleEs": "De la Sunna del Profeta ﷺ",
-      "noCounter": true,
-      "explanationEs": "«¡Quita el mal, Señor de los hombres! Cura, pues Tú eres el Sanador; no hay curación sino Tu curación, una curación que no deje rastro de enfermedad»."
-    },
-    {
-      "itemNumber": 11,
-      "text": "اللَّهُمَّ احْفَظْنِي وَأَهْلِي وَمَالِي مِنْ كُلِّ عَيْنٍ لَامَّةٍ وَحَاسِدٍ وَذِي شَرٍّ، وَبَارِكْ لَنَا فِيمَا رَزَقْتَنَا، وَاجْعَلْنَا فِي حِفْظِكَ وَرِعَايَتِكَ، وَاكْفِنَا شَرَّ مَنْ يَكِيدُ لَنَا، وَطَهِّرْ قُلُوبَنَا مِنَ الْحَسَدِ وَالْغِلِّ، وَاجْعَلْنَا نَقُولُ مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ كُلَّمَا رَأَيْنَا مَا يُعْجِبُنَا، إِنَّكَ سَمِيعٌ قَرِيبٌ مُجِيبٌ.",
-      "note": "دعاء عام صِيغ بألفاظ سهلة ومعانٍ مأخوذة من القرآن والسنة (ليس نصاً مرفوعاً).",
-      "noteEs": "Súplica general redactada en palabras sencillas con ideas tomadas del Corán y la Sunna (no es un texto transmitido del Profeta).",
       "subtitleAr": "دُعَاءٌ عَامٌّ",
       "subtitleEs": "Súplica general",
-      "noCounter": true,
-      "explanationEs": "«¡Oh Dios! Protégeme a mí, a mi familia y a mis bienes de todo mal de ojo, de todo envidioso y de todo malhechor. Bendícenos en lo que nos has dado, ponnos bajo Tu protección y cuidado, líbranos del mal de quien maquina contra nosotros, purifica nuestros corazones de la envidia y el rencor, y haznos decir “Ma sha Allah, la qüwwata illa bil·lah” cada vez que veamos algo que nos guste. Tú eres Quien oye, está cerca y responde»."
+      "text": "اللَّهُمَّ احْفَظْ أَوْلَادِي مِنَ الْعَيْنِ وَالْحَسَدِ وَالسُّوءِ، وَأَعِذْهُمْ بِكَلِمَاتِكَ التَّامَّاتِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَعَيْنٍ لَامَّةٍ، وَبَارِكْ فِيهِمْ وَفِي صِحَّتِهِمْ وَأَخْلَاقِهِمْ، وَاجْعَلْهُمْ مِنْ عِبَادِكَ الصَّالِحِينَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
+      "explanationEs": "«¡Oh Dios! Protege a mis hijos del mal de ojo, de la envidia y del mal; ponlos bajo la protección de Tus palabras perfectas contra todo demonio, animal dañino y mal de ojo, bendícelos en su salud y su carácter y hazlos de Tus siervos justos; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
+      "noCounter": true
     }
   ]
  },
