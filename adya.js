@@ -3006,13 +3006,13 @@ const adyaData = [
     },
     {
       "itemNumber": 260,
-      "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَحْمَنَ الدُّنْيَا وَالآخِرَةِ وَرَحِيمَهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
-      "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānad-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
-      "explanationEs": "¡Oh Allah, Soberano de toda autoridad! Concedes el poder a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien y Tú tienes poder sobre todas las cosas. ¡Misericordioso de esta vida y de la otra, y Compasivo en ambas! Las concedes a quien quieres y se las niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga no necesitar la misericordia de nadie más que la Tuya.",
+      "text": "اللَّهُمَّ مَالِكَ المُلْكِ تُؤْتِي المُلْكَ مَنْ تَشَاءُ، وَتَنْزِعُ المُلْكَ مِمَّنْ تَشَاءُ، وَتُعِزُّ مَنْ تَشَاءُ، وَتُذِلُّ مَنْ تَشَاءُ، بِيَدِكَ الخَيْرُ إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. رَحْمَنُ الدُّنْيَا وَالآخِرَةِ وَرَحِيمُهُمَا، تُعْطِيهِمَا مَنْ تَشَاءُ، وَتَمْنَعُ مِنْهُمَا مَنْ تَشَاءُ، ارْحَمْنِي رَحْمَةً تُغْنِينِي بِهَا عَنْ رَحْمَةِ مَنْ سِوَاكَ.",
+      "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾ, wa tanziʿul-mulka mimman tashāʾ, wa tuʿizzu man tashāʾ, wa tudhillu man tashāʾ, biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānud-dunyā wal-ākhirati wa raḥīmahumā, tuʿṭīhimā man tashāʾ, wa tamnaʿu minhumā man tashāʾ, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
+      "explanationEs": "¡Oh Allah, Dueño de todo el dominio! Concedes el dominio a quien quieres y se lo retiras a quien quieres; honras a quien quieres y humillas a quien quieres. En Tu mano está todo bien. Ciertamente, Tú tienes poder sobre todas las cosas.\n\n¡Oh Misericordioso de este mundo y del Más Allá, y Compasivo con ambos! Concedes sus bienes a quien quieres y se los niegas a quien quieres. Ten misericordia de mí con una misericordia que me haga prescindir de la misericordia de cualquiera fuera de Ti.",
       "note": "دعاء قضاء الدين والهم",
       "noteEs": "Súplica para saldar la deuda y aliviar la preocupación",
       "audioUrls": [
-        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20260.opus"
+        "https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Dua/dua%20111.opus"
       ]
     },
     {
