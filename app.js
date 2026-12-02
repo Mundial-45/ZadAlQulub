@@ -1260,7 +1260,7 @@ function getFolder(module, folderId) {
 }
 
 function getSectionEntries(module) {
-  const groups = module ? module.getGroups() : [];
+  const groups = module ? module.getGroups().filter(function (g) { return !g.isSituation; }) : [];
   const folders = (module && module.folders) || [];
   if (currentFolderId) {
     const folder = getFolder(module, currentFolderId);

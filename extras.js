@@ -263,7 +263,7 @@
         b.type = 'button';
         b.appendChild(mk('span', 'zx-emo', s.emo));
         b.appendChild(mk('span', '', es ? s.es : s.ar));
-        b.onclick = function () { showSituation(s.id, true); };
+        b.onclick = function () { var go = function () { openGroup('sit_' + s.id, false, 'adya'); }; if (typeof allSectionsLoaded === 'function' && !allSectionsLoaded()) loadAllSections().then(go); else go(); };
         list.appendChild(b);
       });
     } else {
