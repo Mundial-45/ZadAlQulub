@@ -1483,6 +1483,8 @@ function renderButtonsGrid() {
   const grid = document.getElementById('buttonsGrid');
   if (!grid) return;
   grid.innerHTML = '';
+  const twoCols = currentSection === 'ahwal' && !currentFolderId;
+  grid.className = twoCols ? 'grid grid-cols-2 gap-3' : 'grid grid-cols-1 gap-3.5 sm:gap-4';
   const sectionModule = getSectionModule(currentSection);
   const data = getSectionEntries(sectionModule);
   const isEs = currentLang === 'es';
@@ -1552,6 +1554,15 @@ function renderButtonsGrid() {
     if (currentSection === 'ahwal' && window.AHWAL_ICONS && window.AHWAL_ICONS[group.id]) {
       const ibox = btn.querySelector('.flex-shrink-0');
       if (ibox) ibox.innerHTML = '<span class="ah-ic">' + window.AHWAL_ICONS[group.id] + '</span>';
+    }
+    if (twoCols) {
+      btn.style.flexDirection = 'column';
+      btn.style.justifyContent = 'center';
+      btn.style.textAlign = 'center';
+      btn.style.gap = '0.5rem';
+      btn.style.padding = '1rem 0.5rem';
+      const inner = btn.firstElementChild; if (inner) { inner.style.flexDirection = 'column'; inner.style.flex = 'none'; inner.style.gap = '0.5rem'; inner.style.width = '100%'; inner.classList.remove('space-x-reverse'); }
+      const arr = btn.lastElementChild; if (arr && arr.tagName === 'SPAN') arr.style.display = 'none';
     }
     grid.appendChild(btn);
   });
