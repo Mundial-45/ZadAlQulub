@@ -1546,7 +1546,7 @@ function renderButtonsGrid() {
         </div>
         <div class="min-w-0 flex-1">
           <h3 class="font-bold text-white text-sm sm:text-base leading-snug">${title}</h3>
-          <p class="text-xs ${style.textSec} mt-1">${(group.isFolder && (isEs ? group.subtitleEs : group.subtitleAr)) || (count + ' ' + getCountUnit(isEs))}</p>
+          <p class="text-xs ${style.textSec} mt-1"${(!group.isFolder && sectionModule && sectionModule.subtitles && sectionModule.subtitles[group.id]) ? ' style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis"' : ''}>${(group.isFolder && (isEs ? group.subtitleEs : group.subtitleAr)) || ((sectionModule && sectionModule.subtitles && sectionModule.subtitles[group.id]) ? sectionModule.subtitles[group.id][isEs ? 1 : 0] : (count + ' ' + getCountUnit(isEs)))}</p>
         </div>
       </div>
       <span class="${style.arrow} font-bold text-sm sm:text-lg pointer-events-none mr-1 flex-shrink-0">${isEs ? '→' : '←'}</span>
