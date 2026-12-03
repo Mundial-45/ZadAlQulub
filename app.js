@@ -1484,7 +1484,7 @@ function renderButtonsGrid() {
   if (!grid) return;
   grid.innerHTML = '';
   const twoCols = currentSection === 'ahwal' && !currentFolderId;
-  grid.className = twoCols ? 'grid grid-cols-2 gap-3' : 'grid grid-cols-1 gap-3.5 sm:gap-4';
+  grid.className = twoCols ? 'grid grid-cols-2 gap-2.5' : 'grid grid-cols-1 gap-3.5 sm:gap-4';
   const sectionModule = getSectionModule(currentSection);
   const data = getSectionEntries(sectionModule);
   const isEs = currentLang === 'es';
@@ -1553,15 +1553,15 @@ function renderButtonsGrid() {
     `;
     if (currentSection === 'ahwal' && window.AHWAL_ICONS && window.AHWAL_ICONS[group.id]) {
       const ibox = btn.querySelector('.flex-shrink-0');
-      if (ibox) ibox.innerHTML = '<span class="ah-ic">' + window.AHWAL_ICONS[group.id] + '</span>';
+      if (ibox) { if (twoCols) { ibox.style.padding = '0.15rem'; ibox.style.background = 'transparent'; } ibox.innerHTML = '<span class="ah-ic">' + window.AHWAL_ICONS[group.id] + '</span>'; }
     }
     if (twoCols) {
       btn.style.flexDirection = 'column';
       btn.style.justifyContent = 'center';
       btn.style.textAlign = 'center';
-      btn.style.gap = '0.5rem';
-      btn.style.padding = '1rem 0.5rem';
-      const inner = btn.firstElementChild; if (inner) { inner.style.flexDirection = 'column'; inner.style.flex = 'none'; inner.style.gap = '0.5rem'; inner.style.width = '100%'; inner.classList.remove('space-x-reverse'); }
+      btn.style.gap = '0.2rem';
+      btn.style.padding = '0.55rem 0.4rem';
+      const inner = btn.firstElementChild; if (inner) { inner.style.flexDirection = 'column'; inner.style.flex = 'none'; inner.style.gap = '0.15rem'; inner.style.width = '100%'; inner.classList.remove('space-x-reverse'); }
       const arr = btn.lastElementChild; if (arr && arr.tagName === 'SPAN') arr.style.display = 'none';
     }
     grid.appendChild(btn);
