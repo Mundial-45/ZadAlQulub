@@ -1486,6 +1486,17 @@ function renderButtonsGrid() {
   const sectionModule = getSectionModule(currentSection);
   const data = getSectionEntries(sectionModule);
   const isEs = currentLang === 'es';
+  if (currentSection === 'ahwal' && !window.AHWAL_ICONS && !window._ahIconsLoading) {
+    window._ahIconsLoading = true;
+    const sc = document.createElement('script'); sc.src = 'ahwal_icons.js';
+    sc.onload = function () { if (currentSection === 'ahwal') renderButtonsGrid(); };
+    document.head.appendChild(sc);
+  }
+  if (!document.getElementById('ahIconStyle')) {
+    const st = document.createElement('style'); st.id = 'ahIconStyle';
+    st.textContent = '.ah-ic svg{width:2rem;height:2rem;display:block;fill:none!important;stroke:currentColor;stroke-width:1.6}.ah-ic svg *{fill:none}.ah-ic .ac{stroke:#fde68a}.ah-ic svg .af{fill:#fde68a!important;stroke:none}.ah-ic .fr{stroke-width:1}';
+    document.head.appendChild(st);
+  }
 
   const categoryGradients = [
     { bg: 'bg-gradient-to-br from-emerald-600 to-teal-800 text-white', iconBg: 'bg-white/20 text-white', textSec: 'text-emerald-100', arrow: 'text-emerald-200' },
@@ -1538,6 +1549,10 @@ function renderButtonsGrid() {
       </div>
       <span class="${style.arrow} font-bold text-sm sm:text-lg pointer-events-none mr-1 flex-shrink-0">${isEs ? '→' : '←'}</span>
     `;
+    if (currentSection === 'ahwal' && window.AHWAL_ICONS && window.AHWAL_ICONS[group.id]) {
+      const ibox = btn.querySelector('.flex-shrink-0');
+      if (ibox) ibox.innerHTML = '<span class="ah-ic">' + window.AHWAL_ICONS[group.id] + '</span>';
+    }
     grid.appendChild(btn);
   });
 }
