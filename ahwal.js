@@ -21,14 +21,14 @@ const ahwalData = [
     "noCounter": true
    },
    {
-    "itemNumber": 2,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
-    "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”.",
-    "note": "الأنبياء ٨٣",
-    "noteEs": "Corán 21:83",
-    "noCounter": true
+     "itemNumber": 2,
+     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+     "subtitleEs": "Del Corán",
+     "text": "﴿أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ ٨٣﴾",
+     "explanationEs": "[El Profeta] Job invocó a su Señor: “[¡Oh, Dios! Tú bien sabes que] he sido probado con enfermedades, pero Tú eres el más Misericordioso”.",
+     "note": "الأنبياء ٨٣",
+     "noteEs": "Corán 21:83",
+     "noCounter": true
    },
    {
     "itemNumber": 3,
@@ -56,24 +56,24 @@ const ahwalData = [
     "maxCount": 7
    },
    {
-    "itemNumber": 5,
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "text": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
-    "explanationEs": "«No hay más dios que Tú, glorificado seas. En verdad, he sido de los injustos».",
-    "note": "الترمذي ٣٥٠٥ · صحيح",
-    "noteEs": "Tirmidhi 3505 · auténtico",
-    "noCounter": true
+     "itemNumber": 5,
+     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+     "subtitleEs": "De la Sunna del Profeta ﷺ",
+     "text": "﴿لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ﴾",
+     "explanationEs": "«No hay más dios que Tú, glorificado seas. En verdad, he sido de los injustos».",
+     "noteEs": "Tirmidhi 3505 · auténtico",
+     "noCounter": true
    },
    {
-    "itemNumber": 6,
-    "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
-    "subtitleEs": "De la Sunna del Profeta ﷺ",
-    "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
-    "explanationEs": "«¡Oh Dios! Me refugio en Ti de la preocupación y la tristeza, de la incapacidad y la desgana, de la avaricia y la cobardía, de la carga de las deudas y del dominio de los hombres».",
-    "note": "البخاري ٦٣٦٩",
-    "noteEs": "Bujari 6369",
-    "noCounter": true
+     "itemNumber": 6,
+     "subtitleAr": "الرقية",
+     "subtitleEs": "De la Sunna del Profeta ﷺ",
+     "text": "أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ، مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ\n\nتقرا 7 مرات:\n﴿بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ١ ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ ٢ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ ٣ مَٰلِكِ يَوۡمِ ٱلدِّينِ إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ ٥ ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ ٦ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾\n\nمرة واحدة:\n﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُۚ لَا تَأۡخُذُهُۥ سِنَةٞ وَلَا نَوۡمٞۚ لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۗ مَن ذَا ٱلَّذِي يَشۡفَعُ عِندَهُۥٓ إِلَّا بِإِذۡنِهِۦۚ يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۖ وَلَا يُحِيطُونَ بِشَيۡءٖ مِّنۡ عِلۡمِهِۦٓ إِلَّا بِمَا شَآءَۚ وَسِعَ كُرۡسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَۖ وَلَا يَـُٔودُهُۥ حِفۡظُهُمَاۚ وَهُوَ ٱلۡعَلِيُّ ٱلۡعَظِيمُ ٢٥٥﴾\n\nمرة واحدة:\n﴿ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٢٨٥ لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾\n\n3 مرات:\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾\n\n3 مرات:\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾\n\n3 مرات:\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
+     "explanationEs": "",
+     "noteEs": "Bujari 6369",
+     "noCounter": true,
+     "noteBefore": "يَجْمَعُ كَفَّيْهِ ثُمَّ يَنْفُثُ فِيهِمَا فَيَقْرَأُ فِيهِمَا:",
+     "noteAfter": "ثُمَّ يَمْسَحُ بِهِمَا موضع الالم او مَا اسْتَطَاعَ مِنْ جَسَدِهِ"
    },
    {
     "itemNumber": 7,
@@ -118,24 +118,24 @@ const ahwalData = [
   "duas": [],
   "items": [
    {
-    "itemNumber": 1,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿وَجَعَلۡنَا نَوۡمَكُمۡ سُبَاتٗا وَجَعَلۡنَا ٱلَّيۡلَ لِبَاسٗا وَجَعَلۡنَا ٱلنَّهَارَ مَعَاشٗا ١١﴾",
-    "explanationEs": "hice que el sueño sea descanso, que la noche lo cubra, que el día sea para procurar el sustento,",
-    "note": "النبأ ٩-١١",
-    "noteEs": "Corán 78:9-11",
-    "noCounter": true
+     "itemNumber": 1,
+     "subtitleAr": "مِنَ أذكار النوم",
+     "subtitleEs": "Del Corán",
+     "text": "3 مرات:\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾\n\n3 مرات:\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾\n\n3 مرات:\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
+     "explanationEs": "",
+     "noteEs": "",
+     "noCounter": true,
+     "noteBefore": "يَجْمَعُ كَفَّيْهِ ثُمَّ يَنْفُثُ فِيهِمَا فَيَقْرَأُ فِيهِمَا:",
+     "noteAfter": "ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ."
    },
    {
-    "itemNumber": 2,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ ٢٨﴾",
-    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones?",
-    "note": "الرعد ٢٨",
-    "noteEs": "Corán 13:28",
-    "noCounter": true
+     "itemNumber": 2,
+     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+     "subtitleEs": "Del Corán",
+     "text": "قِرَاءَةُ سُورَةِ الْمُلْكِ كَامِلَةً\n\nقِرَاءَةُ سُورَةِ السَّجْدَةِ كَامِلَةً",
+     "explanationEs": "",
+     "noteEs": "",
+     "noCounter": true
    },
    {
     "itemNumber": 3,
@@ -4603,14 +4603,14 @@ const ahwalData = [
   "duas": [],
   "items": [
    {
-    "itemNumber": 1,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
-    "explanationEs": "Cuando [el Profeta] Zacarías invocó a su Señor: “¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí”.",
-    "note": "الأنبياء ٨٩",
-    "noteEs": "Corán 21:89",
-    "noCounter": true
+     "itemNumber": 1,
+     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+     "subtitleEs": "Del Corán",
+     "text": "﴿رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ ٨٩﴾",
+     "explanationEs": "Cuando [el Profeta] Zacarías invocó a su Señor: “¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí”.",
+     "note": "الأنبياء ٨٩",
+     "noteEs": "Corán 21:89",
+     "noCounter": true
    },
    {
     "itemNumber": 2,
@@ -4699,14 +4699,14 @@ const ahwalData = [
   "duas": [],
   "items": [
    {
-    "itemNumber": 1,
-    "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
-    "subtitleEs": "Del Corán",
-    "text": "﴿وَٱلَّذِينَ جَآءُو مِنۢ بَعۡدِهِمۡ يَقُولُونَ رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
-    "explanationEs": "Quienes vienen después de ellos imploran: “¡Oh Señor nuestro! Perdónanos, a nosotros y a nuestros hermanos que nos han precedido en la fe. No infundas en nuestros corazones rencor hacia los creyentes ¡Señor nuestro!, Tú eres Compasivo, Misericordioso”.",
-    "note": "الحشر ١٠",
-    "noteEs": "Corán 59:10",
-    "noCounter": true
+     "itemNumber": 1,
+     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
+     "subtitleEs": "Del Corán",
+     "text": "﴿رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ ١٠﴾",
+     "explanationEs": "Quienes vienen después de ellos imploran: “¡Oh Señor nuestro! Perdónanos, a nosotros y a nuestros hermanos que nos han precedido en la fe. No infundas en nuestros corazones rencor hacia los creyentes ¡Señor nuestro!, Tú eres Compasivo, Misericordioso”.",
+     "note": "الحشر ١٠",
+     "noteEs": "Corán 59:10",
+     "noCounter": true
    },
    {
     "itemNumber": 2,
