@@ -1277,7 +1277,7 @@ function getSectionEntries(module) {
     if (added[f.id]) return;
     added[f.id] = true;
     out.push({
-      id: f.id, titleAr: f.titleAr, titleEs: f.titleEs, isFolder: true,
+      id: f.id, titleAr: f.titleAr, titleEs: f.titleEs, subtitleAr: f.subtitleAr, subtitleEs: f.subtitleEs, isFolder: true,
       items: [].concat.apply([], f.children.map(function (id) { const c = groups.find(function (x) { return x.id === id; }); return c ? (Array.isArray(c.refs) ? expandSituationRefs(c.refs).map(function () { return {}; }) : c.items) : []; }))
     });
   });
@@ -1546,7 +1546,7 @@ function renderButtonsGrid() {
         </div>
         <div class="min-w-0 flex-1">
           <h3 class="font-bold text-white text-sm sm:text-base leading-snug">${title}</h3>
-          <p class="text-xs ${style.textSec} mt-1">${count} ${getCountUnit(isEs)}</p>
+          <p class="text-xs ${style.textSec} mt-1">${(group.isFolder && (isEs ? group.subtitleEs : group.subtitleAr)) || (count + ' ' + getCountUnit(isEs))}</p>
         </div>
       </div>
       <span class="${style.arrow} font-bold text-sm sm:text-lg pointer-events-none mr-1 flex-shrink-0">${isEs ? '→' : '←'}</span>
