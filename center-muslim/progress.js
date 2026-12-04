@@ -46,6 +46,19 @@
       else { m.box = 0; m.level = 'review'; }
       m.next = Date.now() + INTERVALS[m.box] * 864e5; d.memo[id] = m; save();
     },
+    resetMemo: function (id) { var d = load(); delete d.memo[id]; save(); },
+    unitDone: function (id, i) { var m = load().memo[id]; return !!(m && m.units && m.units[i]); },
+    unitsCount: function (id) { var m = load().memo[id]; return m && m.units ? Object.keys(m.units).length : 0; },
+    setUnit: function (id, i, on, total) {
+      var d = load(), m = d.memo[id] || { level: 'new', box: 0, next: 0, reviews: 0 };
+      m.units = m.units || {}; if (on) m.units[i] = 1; else delete m.units[i];
+      var n = Object.keys(m.units).length;
+      if (total && n >= total) { m.level = 'memorized'; m.box = Math.max(m.box || 0, 1); m.next = Date.now() + INTERVALS[m.box] * 864e5; }
+      else if (n > 0 && m.level !== 'memorized') m.level = 'learning';
+      else if (n === 0 && m.level !== 'review') m.level = 'new';
+      else if (total && n < total && m.level === 'memorized') m.level = 'learning';
+      d.memo[id] = m; save();
+    },
     dueMemo: function () { var d = load(), now = Date.now(); return Object.keys(d.memo).filter(function (k) { var m = d.memo[k]; return m.level !== 'new' && m.next && m.next <= now; }); },
     quiz: function (id) { return load().quizzes[id] || { best: 0, attempts: [] }; },
     addQuizAttempt: function (id, score, total) {

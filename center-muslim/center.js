@@ -116,7 +116,7 @@
       else if (r === 'progress') progress(v);
       else if (r === 'paths') paths(v);
       else if (r === 'learn' || r === 'subject' || r === 'lesson') C.Lessons.render(v, r, a);
-      else if (r === 'memo' || r === 'memoitem') C.Memo.render(v, r, a);
+      else if (r === 'memo' || r === 'memoitem' || r === 'memounit') C.Memo.render(v, r, a);
       else if (r === 'quizzes' || r === 'quiz') C.Quizzes.render(v, r, a);
       else if (r === 'challenges') C.Challenges.render(v, a);
       else home(v);
