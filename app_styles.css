@@ -1015,3 +1015,14 @@ h1, h2, h3, #headerTitle,
 
 /* Situaciones: latín y traducción centrados y del mismo tamaño que el árabe */
 .latin-text-style.ah-center,.es-text-style.ah-center{text-align:center!important;font-size:var(--app-font-size,1.125rem)!important;line-height:1.9!important}
+
+/* Situaciones: traducción y árabe en desplegables */
+details.ah-dd{border:1px solid rgba(5,150,105,.35);border-radius:1rem;background:rgba(236,253,245,.6);padding:.2rem .6rem}
+.dark details.ah-dd{background:rgba(6,78,59,.25);border-color:rgba(52,211,153,.3)}
+details.ah-dd>summary{cursor:pointer;font-weight:800;font-size:.95rem;color:#065f46;padding:.55rem .2rem;text-align:center;list-style:none}
+.dark details.ah-dd>summary{color:#6ee7b7}
+details.ah-dd>summary::-webkit-details-marker{display:none}
+details.ah-dd>summary::after{content:' ▾'}
+details.ah-dd[open]>summary::after{content:' ▴'}
+details.ah-dd[open]{padding-bottom:.6rem}
+details.ah-dd>*:not(summary){margin-top:.4rem}

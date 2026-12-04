@@ -2200,6 +2200,13 @@ function renderProof(item, isEs) {
     '</div></details>';
 }
 
+// Campo según el idioma de la interfaz: Fr / En si existe, y si no el español (o el árabe aparte).
+function langField(item, base) {
+  let L = 'Es';
+  try { if (typeof appLang !== 'undefined') L = appLang === 'fr' ? 'Fr' : appLang === 'en' ? 'En' : 'Es'; } catch (e) {}
+  return item[base + L] || item[base + 'Es'] || '';
+}
+
 function renderZikrNote(arText, esText, isEs, kind) {
   const useEs = !!(isEs && esText);
   const txt = useEs ? esText : arText;
@@ -2296,6 +2303,11 @@ function renderGroupItems() {
     card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 space-y-5 transition-all duration-300' + (['asma', 'glosario'].includes(currentSection) ? ' guide-center' : '') + (['azkar', 'adya', 'ruqyah'].includes(itemSec) && !isQuranItem && !isInfoItem ? ' hadith-card' : '');
 
     const hideNumberChip = false;
+    const isAhwEs = isEs && currentSection === 'ahwal';
+    const ahDD = (label, html) => (isAhwEs && html) ? `<details class="ah-dd"><summary>${label}</summary>${html}</details>` : html;
+    const _al = (typeof appLang !== 'undefined') ? appLang : 'es';
+    const ahLbl = _al === 'fr' ? ['Traduction', 'Texte arabe'] : _al === 'en' ? ['Translation', 'Arabic text'] : ['Traducción', 'Texto árabe'];
+    const explanationTxt = langField(item, 'explanation');
     card.innerHTML = `
       ${(isInfoItem || hideNumberChip) && !item.note ? '' : `<div class="flex items-center justify-between text-xs font-bold border-b border-amber-200/60 dark:border-slate-700/60 pb-3">
         ${isInfoItem || hideNumberChip ? '' : `<span class="text-emerald-800 dark:text-emerald-400 bg-emerald-100/80 dark:bg-emerald-950/60 px-3 py-1 rounded-full border border-emerald-300 dark:border-emerald-800">
@@ -2305,15 +2317,16 @@ function renderGroupItems() {
       </div>`}
 
       ${renderSharedTextNotice(item, isEs)}
-      ${renderZikrNote(item.noteBefore, item.noteBeforeEs, isEs, 'before')}
+      ${renderZikrNote(item.noteBefore, langField(item, 'noteBefore'), isEs, 'before')}
             ${isEs ? `
         <div class="space-y-4">
           ${item.latin ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(item.latin, item, stageInfo, false)}</div>` : ''}
-          ${item.explanationEs ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXrefs(applyXref(formatStagedText(item.explanationEs, item, stageInfo, false), item), item, 'explanationEs')}</div>` : ''}
+          ${isAhwEs ? renderZikrNote(item.noteAfter, langField(item, 'noteAfter'), isEs, 'after') : ''}
+          ${ahDD(ahLbl[0], explanationTxt ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXrefs(applyXref(formatStagedText(explanationTxt, item, stageInfo, false), item), item, 'explanationEs')}</div>` : '')}
           ${renderItemTable(item, true)}
-          <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-emerald-950 dark:text-emerald-300 text-center tracking-wide pt-3 border-t border-amber-200/60 dark:border-slate-700/60 dir-rtl whitespace-pre-line">
+          ${ahDD(ahLbl[1], `<div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-emerald-950 dark:text-emerald-300 text-center tracking-wide pt-3 border-t border-amber-200/60 dark:border-slate-700/60 dir-rtl whitespace-pre-line">
             ${applyXrefs(formatStagedText(item.text, item, stageInfo, true), item, 'text')}
-          </div>
+          </div>`)}
         </div>
       ` : `
         <div class="leading-relaxed custom-text-size${quranFontClass} font-bold text-slate-950 dark:text-slate-50 text-center tracking-wide py-2 whitespace-pre-line">
@@ -2323,7 +2336,7 @@ function renderGroupItems() {
         ${renderItemTable(item, false)}
       `}
       ${renderProof(item, isEs)}
-      ${renderZikrNote(item.noteAfter, item.noteAfterEs, isEs, 'after')}
+      ${isAhwEs ? '' : renderZikrNote(item.noteAfter, langField(item, 'noteAfter'), isEs, 'after')}
       ${renderTasbeehLinks(item, isEs)}
       ${item.sourceUrl && currentSection !== 'glosario' ? `<div class="glos-source text-xs text-center text-slate-500 dark:text-slate-400" dir="${isEs ? 'ltr' : 'rtl'}">${isEs ? 'Fuente' : 'المصدر'}: <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" class="underline text-emerald-700 dark:text-emerald-400">${isEs ? (item.sourceNameEs || item.sourceName || item.sourceUrl) : (item.sourceName || item.sourceUrl)}</a></div>` : ''}
 

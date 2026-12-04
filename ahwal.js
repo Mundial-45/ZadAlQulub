@@ -34,7 +34,9 @@ const ahwalData = [
     "noteEs": "Corán 21:83",
     "noCounter": true,
     "noteBefore": "دَعَا أَيُّوبُ عَلَيْهِ السَّلَامُ رَبَّهُ:",
-    "noteBeforeEs": "El Profeta Job invocó a su Señor:"
+    "noteBeforeEs": "El Profeta Job invocó a su Señor:",
+    "noteBeforeFr": "Le prophète Job (Ayyoub) invoqua son Seigneur :",
+    "noteBeforeEn": "The Prophet Job (Ayyub) called upon his Lord:"
    },
    {
     "itemNumber": 3,
@@ -47,7 +49,9 @@ const ahwalData = [
     "noCounter": true,
     "note": "الأنبياء ٨٧ · الترمذي ٣٥٠٥ · صحيح",
     "noteBefore": "دُعَاءُ يُونُسَ عَلَيْهِ السَّلَامُ فِي بَطْنِ الْحُوتِ:",
-    "noteBeforeEs": "Súplica del Profeta Jonás en el vientre de la ballena:"
+    "noteBeforeEs": "Súplica del Profeta Jonás en el vientre de la ballena:",
+    "noteBeforeFr": "Invocation du prophète Jonas (Yunus) dans le ventre de la baleine :",
+    "noteBeforeEn": "The supplication of the Prophet Jonah (Yunus) in the belly of the whale:"
    },
    {
     "itemNumber": 4,
@@ -60,7 +64,9 @@ const ahwalData = [
     "noteEs": "Bujari 5675",
     "noteAfter": "يَقُولُهَا الْمَرْءُ لِلْمَرِيضِ وَيَمْسَحُ بِيَدِهِ الْيُمْنَى.",
     "noteAfterEs": "Se dice sobre el enfermo pasando la mano derecha.",
-    "noCounter": true
+    "noCounter": true,
+    "noteAfterFr": "On la dit sur le malade en passant la main droite sur lui.",
+    "noteAfterEn": "It is said over the sick person while passing the right hand over them."
    },
    {
     "itemNumber": 5,
@@ -74,7 +80,9 @@ const ahwalData = [
     "noteBefore": "ضَعْ يَدَكَ عَلَى مَوْضِعِ الْأَلَمِ وَقُلْ «بِسْمِ اللَّهِ» ثَلَاثًا، ثُمَّ قُلْ سَبْعَ مَرَّاتٍ:",
     "noteBeforeEs": "Pon la mano sobre el lugar del dolor, di «Bismil·lah» tres veces y luego esto siete veces:",
     "count": 7,
-    "maxCount": 7
+    "maxCount": 7,
+    "noteBeforeFr": "Pose la main sur l’endroit douloureux, dis trois fois « Bismillah », puis dis ceci sept fois :",
+    "noteBeforeEn": "Place your hand on the place of pain, say “Bismillah” three times, then say this seven times:"
    },
    {
     "itemNumber": 6,
@@ -89,7 +97,11 @@ const ahwalData = [
     "noteAfter": "ثُمَّ يَمْسَحُ بِهِمَا مَوْضِعَ الْأَلَمِ أَوْ مَا اسْتَطَاعَ مِنْ جَسَدِهِ",
     "note": "البخاري ٥٠١٦ و٥٠١٧",
     "noteBeforeEs": "El Profeta ﷺ juntaba las palmas, soplaba suavemente en ellas y recitaba:",
-    "noteAfterEs": "Luego se pasa las manos por la zona dolorida o por cuanto alcance del cuerpo."
+    "noteAfterEs": "Luego se pasa las manos por la zona dolorida o por cuanto alcance del cuerpo.",
+    "noteBeforeFr": "Le Prophète ﷺ joignait les paumes, soufflait doucement dedans et récitait :",
+    "noteBeforeEn": "The Prophet ﷺ would join his palms, blow gently into them and recite:",
+    "noteAfterFr": "Ensuite on passe les mains sur la zone douloureuse ou sur tout ce que l’on peut atteindre du corps.",
+    "noteAfterEn": "Then one passes the hands over the painful area or over as much of the body as one can reach."
    },
    {
     "itemNumber": 7,
@@ -162,7 +174,9 @@ const ahwalData = [
       "ar": "سُورَةُ السَّجْدَةِ",
       "es": "Sura As-Sajdah"
      }
-    ]
+    ],
+    "noteBeforeFr": "Le Prophète ﷺ ne dormait pas sans avoir d’abord récité :",
+    "noteBeforeEn": "The Prophet ﷺ would not sleep without first reciting:"
    },
    {
     "itemNumber": 2,
@@ -177,7 +191,11 @@ const ahwalData = [
     "noteAfter": "ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ، يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ، يَفْعَلُ ذَلِكَ ثَلَاثَ مَرَّاتٍ.",
     "note": "البخاري ٥٠١٧",
     "noteBeforeEs": "El Profeta ﷺ juntaba las palmas, soplaba suavemente en ellas y recitaba:",
-    "noteAfterEs": "Luego se pasaba las manos por cuanto alcanzaba de su cuerpo, empezando por la cabeza, el rostro y la parte delantera del cuerpo. Lo hacía tres veces."
+    "noteAfterEs": "Luego se pasaba las manos por cuanto alcanzaba de su cuerpo, empezando por la cabeza, el rostro y la parte delantera del cuerpo. Lo hacía tres veces.",
+    "noteBeforeFr": "Le Prophète ﷺ joignait les paumes, soufflait doucement dedans et récitait :",
+    "noteBeforeEn": "The Prophet ﷺ would join his palms, blow gently into them and recite:",
+    "noteAfterFr": "Ensuite il passait les mains sur tout ce qu’il pouvait atteindre de son corps, en commençant par la tête, le visage et l’avant du corps. Il le faisait trois fois.",
+    "noteAfterEn": "Then he would pass his hands over as much of his body as he could reach, starting with the head, the face and the front of the body. He did this three times."
    },
    {
     "itemNumber": 3,
@@ -213,7 +231,9 @@ const ahwalData = [
     "noteBefore": "ضَعْ يَدَكَ الْيُمْنَى تَحْتَ خَدِّكَ عِنْدَ النَّوْمِ وَقُلْ ثَلَاثًا:",
     "noteBeforeEs": "Al acostarte, pon la mano derecha bajo la mejilla y di tres veces:",
     "count": 3,
-    "maxCount": 3
+    "maxCount": 3,
+    "noteBeforeFr": "En te couchant, place la main droite sous la joue et dis trois fois :",
+    "noteBeforeEn": "When you lie down, place your right hand under your cheek and say three times:"
    },
    {
     "itemNumber": 6,
@@ -228,7 +248,11 @@ const ahwalData = [
     "noteBeforeEs": "Para quien se despierta de noche:",
     "noteAfter": "ثُمَّ يَدْعُو، فَيُسْتَجَابُ لَهُ بِإِذْنِ اللَّهِ.",
     "noteAfterEs": "Luego puede suplicar y se le responderá, si Dios quiere.",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Pour celui qui se réveille la nuit :",
+    "noteBeforeEn": "For whoever wakes up during the night:",
+    "noteAfterFr": "Ensuite il peut invoquer et il sera exaucé, si Dieu le veut.",
+    "noteAfterEn": "Then he may supplicate and he will be answered, God willing."
    },
    {
     "itemNumber": 7,
@@ -313,7 +337,9 @@ const ahwalData = [
     "noteEs": "Abu Dawud 5112 · auténtico",
     "noteAfter": "قَالَهُ النَّبِيُّ ﷺ لِمَنْ شَكَا الْوَسْوَسَةَ.",
     "noteAfterEs": "Se lo dijo el Profeta ﷺ a quien se quejó de susurros.",
-    "noCounter": true
+    "noCounter": true,
+    "noteAfterFr": "Le Prophète ﷺ l’a dit à celui qui se plaignait des insinuations.",
+    "noteAfterEn": "The Prophet ﷺ said this to someone who complained of whispers."
    },
    {
     "itemNumber": 4,
@@ -326,7 +352,9 @@ const ahwalData = [
     "noteEs": "Muslim 134",
     "noteBefore": "إِذَا جَاءَتْكَ الْوَسْوَسَةُ، قُلْ ذَلِكَ وَاسْتَعِذْ بِاللَّهِ وَانْتَهِ.",
     "noteBeforeEs": "Cuando llegue el susurro, di esto, busca refugio en Dios y déjalo.",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Quand vient l’insinuation, dis ceci, cherche refuge auprès de Dieu et laisse-la.",
+    "noteBeforeEn": "When the whisper comes, say this, seek refuge in God and let it go."
    },
    {
     "itemNumber": 5,
@@ -340,7 +368,9 @@ const ahwalData = [
     "noteBefore": "ثَلَاثَ مَرَّاتٍ صَبَاحًا وَمَسَاءً:",
     "noteBeforeEs": "Tres veces por la mañana y por la tarde:",
     "count": 3,
-    "maxCount": 3
+    "maxCount": 3,
+    "noteBeforeFr": "Trois fois le matin et le soir :",
+    "noteBeforeEn": "Three times in the morning and in the evening:"
    },
    {
     "itemNumber": 6,
@@ -554,7 +584,11 @@ const ahwalData = [
     "noteBefore": "يَجْمَعُ كَفَّيْهِ ثُمَّ يَنْفُثُ فِيهِمَا فَيَقْرَأُ:",
     "noteBeforeEs": "Se juntan las palmas, se sopla suavemente en ellas y se recita:",
     "noteAfter": "ثُمَّ يَمْسَحُ بِهِمَا مَوْضِعَ الْأَلَمِ أَوْ مَا اسْتَطَاعَ مِنْ جَسَدِهِ",
-    "noteAfterEs": "Luego se pasa las manos por la zona afectada o por cuanto alcance del cuerpo."
+    "noteAfterEs": "Luego se pasa las manos por la zona afectada o por cuanto alcance del cuerpo.",
+    "noteBeforeFr": "On joint les paumes, on souffle doucement dedans et on récite :",
+    "noteBeforeEn": "One joins the palms, blows gently into them and recites:",
+    "noteAfterFr": "Ensuite on passe les mains sur la zone touchée ou sur tout ce que l’on peut atteindre du corps.",
+    "noteAfterEn": "Then one passes the hands over the affected area or over as much of the body as one can reach."
    },
    {
     "itemNumber": 4,
@@ -568,7 +602,9 @@ const ahwalData = [
     "noteBefore": "ثَلَاثَ مَرَّاتٍ عِنْدَ الْمَسَاءِ:",
     "noteBeforeEs": "Tres veces al atardecer:",
     "count": 3,
-    "maxCount": 3
+    "maxCount": 3,
+    "noteBeforeFr": "Trois fois au crépuscule du soir :",
+    "noteBeforeEn": "Three times in the evening:"
    },
    {
     "itemNumber": 5,
@@ -581,7 +617,9 @@ const ahwalData = [
     "noteEs": "Muslim 2186",
     "noteAfter": "رُقْيَةُ جِبْرِيلَ لِلنَّبِيِّ ﷺ.",
     "noteAfterEs": "La ruqya de Yibril al Profeta ﷺ.",
-    "noCounter": true
+    "noCounter": true,
+    "noteAfterFr": "La roqya de Jibril pour le Prophète ﷺ.",
+    "noteAfterEn": "Jibril’s ruqya for the Prophet ﷺ."
    },
    {
     "itemNumber": 6,
@@ -594,7 +632,9 @@ const ahwalData = [
     "noteAfterEs": "El Profeta ﷺ protegía con ella a Hasan y Husain diciendo «Uidhukuma…»; para uno mismo se dice «Audhu…».",
     "noCounter": true,
     "note": "البخاري ٣٣٧١",
-    "noteAfter": "كَانَ النَّبِيُّ ﷺ يُعَوِّذُ بِهَا الْحَسَنَ وَالْحُسَيْنَ: «أُعِيذُكُمَا…»، وَيَقُولُهَا الْمَرْءُ لِنَفْسِهِ: «أَعُوذُ…»."
+    "noteAfter": "كَانَ النَّبِيُّ ﷺ يُعَوِّذُ بِهَا الْحَسَنَ وَالْحُسَيْنَ: «أُعِيذُكُمَا…»، وَيَقُولُهَا الْمَرْءُ لِنَفْسِهِ: «أَعُوذُ…».",
+    "noteAfterFr": "Le Prophète ﷺ en protégeait Hasan et Husayn en disant « U‘îdhukumâ… » ; pour soi-même on dit « A‘ûdhu… ».",
+    "noteAfterEn": "The Prophet ﷺ would protect Hasan and Husayn with it, saying “U‘īdhukumā…”; for oneself one says “A‘ūdhu…”."
    },
    {
     "itemNumber": 7,
@@ -1115,7 +1155,9 @@ const ahwalData = [
     "noteEs": "Corán 12:87",
     "noCounter": true,
     "noteBefore": "قَالَ يَعْقُوبُ عَلَيْهِ السَّلَامُ لِبَنِيهِ:",
-    "noteBeforeEs": "Jacob dijo a sus hijos:"
+    "noteBeforeEs": "Jacob dijo a sus hijos:",
+    "noteBeforeFr": "Jacob dit à ses fils :",
+    "noteBeforeEn": "Jacob said to his sons:"
    },
    {
     "itemNumber": 2,
@@ -1141,7 +1183,9 @@ const ahwalData = [
     "noteEs": "Bujari 6340",
     "noteBefore": "لَا تَيْأَسْ مِنَ الدُّعَاءِ:",
     "noteBeforeEs": "No te desesperes de suplicar:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Ne désespère pas d’invoquer :",
+    "noteBeforeEn": "Do not despair of supplicating:"
    },
    {
     "itemNumber": 4,
@@ -1395,7 +1439,9 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka ʿilman nāfiʿā, wa rizqan ṭayyibā, wa ʿamalan mutaqabbalā.",
     "noteBefore": "بَعْدَ السَّلَامِ مِنْ صَلَاةِ الصُّبْحِ:",
     "noteBeforeEs": "Tras terminar la oración del alba:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Après avoir terminé la prière de l’aube :",
+    "noteBeforeEn": "After finishing the dawn prayer:"
    },
    {
     "itemNumber": 6,
@@ -1491,7 +1537,9 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka min faḍlik.",
     "noteBefore": "عِنْدَ الْخُرُوجِ مِنَ الْمَسْجِدِ لِطَلَبِ الرِّزْقِ:",
     "noteBeforeEs": "Al salir de la mezquita para ir en busca del sustento:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "En sortant de la mosquée pour aller chercher sa subsistance :",
+    "noteBeforeEn": "When leaving the mosque to go out in search of provision:"
    },
    {
     "itemNumber": 4,
@@ -1504,7 +1552,9 @@ const ahwalData = [
     "latin": "Allāhumma bārik li-ummatī fī bukūrihā.",
     "noteBefore": "الْبُكُورُ إِلَى الْعَمَلِ مِنْ أَسْبَابِ الْبَرَكَةِ:",
     "noteBeforeEs": "Madrugar al trabajo es causa de bendición:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Partir tôt au travail est cause de bénédiction :",
+    "noteBeforeEn": "Setting out early for work is a cause of blessing:"
    },
    {
     "itemNumber": 5,
@@ -1747,7 +1797,9 @@ const ahwalData = [
     "noteEs": "Tirmidhi 3428 · hasan",
     "noteBefore": "عِنْدَ دُخُولِ السُّوقِ:",
     "noteBeforeEs": "Al entrar en el mercado:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "En entrant au marché :",
+    "noteBeforeEn": "When entering the market:"
    },
    {
     "itemNumber": 6,
@@ -1843,7 +1895,9 @@ const ahwalData = [
     "latin": "Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum warḥamhum.",
     "noteBefore": "يُدْعَى بِهِ لِمَنْ أَضَافَكَ، وَتَنَالُ مِثْلَهُ:",
     "noteBeforeEs": "Se dice por quien te invita a comer:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "On le dit pour celui qui t’invite à manger :",
+    "noteBeforeEn": "Said for the one who invites you to eat:"
    },
    {
     "itemNumber": 4,
@@ -2563,7 +2617,9 @@ const ahwalData = [
     "noteEs": "Tirmidhi 1905 · hasan",
     "noteAfter": "فَاحْرِصْ أَنْ تَدْعُوَ لِأَبْنَائِكَ وَلَا تَدْعُ عَلَيْهِمْ.",
     "noteAfterEs": "Procura suplicar por tus hijos y nunca contra ellos.",
-    "noCounter": true
+    "noCounter": true,
+    "noteAfterFr": "Efforce-toi d’invoquer en faveur de tes enfants et jamais contre eux.",
+    "noteAfterEn": "Make an effort to supplicate for your children and never against them."
    },
    {
     "itemNumber": 6,
@@ -2913,7 +2969,9 @@ const ahwalData = [
     "noteEs": "Muslim 483",
     "noteBefore": "يُقَالُ فِي السُّجُودِ:",
     "noteBeforeEs": "Se dice en la postración:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "On le dit en prosternation :",
+    "noteBeforeEn": "Said in prostration:"
    },
    {
     "itemNumber": 6,
@@ -3020,7 +3078,9 @@ const ahwalData = [
     "noteEs": "Bujari 744 y Muslim 598",
     "noteBefore": "دُعَاءُ الِاسْتِفْتَاحِ بَعْدَ تَكْبِيرَةِ الْإِحْرَامِ:",
     "noteBeforeEs": "Súplica de apertura, tras el takbir inicial de la oración:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Invocation d’ouverture, après le takbir initial de la prière :",
+    "noteBeforeEn": "The opening supplication, after the initial takbir of the prayer:"
    },
    {
     "itemNumber": 5,
@@ -3349,7 +3409,9 @@ const ahwalData = [
     "noteEs": "Muslim 588",
     "noteBefore": "يُقَالُ فِي التَّشَهُّدِ الْأَخِيرِ قَبْلَ السَّلَامِ:",
     "noteBeforeEs": "Se dice en el último tashahhud, antes del saludo final:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "On le dit dans le dernier tachahhoud, avant le salut final :",
+    "noteBeforeEn": "Said in the final tashahhud, before the closing salam:"
    },
    {
     "itemNumber": 4,
@@ -3675,7 +3737,9 @@ const ahwalData = [
     "noteEs": "Muslim 3005",
     "noteBefore": "قَالَهَا الْغُلَامُ الْمُؤْمِنُ فِي قِصَّةِ أَصْحَابِ الْأُخْدُودِ:",
     "noteBeforeEs": "Lo dijo el joven creyente en la historia de la gente del foso:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Le jeune croyant l’a dit dans l’histoire des gens de la fosse :",
+    "noteBeforeEn": "The believing youth said this in the story of the People of the Trench:"
    },
    {
     "itemNumber": 4,
@@ -4331,7 +4395,9 @@ const ahwalData = [
     "noteEs": "Abu Dawud 1537 · auténtico",
     "noteBefore": "كَانَ ﷺ إِذَا خَافَ قَوْمًا قَالَ:",
     "noteBeforeEs": "Cuando el Profeta ﷺ temía a un pueblo, decía:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Lorsque le Prophète ﷺ craignait un peuple, il disait :",
+    "noteBeforeEn": "When the Prophet ﷺ feared a people, he would say:"
    },
    {
     "itemNumber": 4,
@@ -4646,7 +4712,9 @@ const ahwalData = [
     "noteEs": "Bujari 1166",
     "noteBefore": "صَلِّ رَكْعَتَيْنِ مِنْ غَيْرِ الْفَرِيضَةِ، ثُمَّ قُلْ، وَسَمِّ حَاجَتَكَ عِنْدَ قَوْلِكَ «هَذَا الْأَمْرَ»:",
     "noteBeforeEs": "Haz dos rak‘as voluntarias y luego di, nombrando tu asunto en lugar de «este asunto»:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Fais deux rak‘at surérogatoires, puis dis, en nommant ton affaire à la place de « cette affaire » :",
+    "noteBeforeEn": "Pray two voluntary rak‘ahs, then say, naming your matter in place of “this matter”:"
    },
    {
     "itemNumber": 3,
@@ -4871,7 +4939,9 @@ const ahwalData = [
     "noteEs": "Tirmidhi 3445 · hasan",
     "noteBefore": "أَوْصَى بِهَا النَّبِيُّ ﷺ رَجُلًا أَرَادَ السَّفَرَ:",
     "noteBeforeEs": "El Profeta ﷺ se lo recomendó a un hombre que iba a viajar:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Le Prophète ﷺ le recommanda à un homme qui s’apprêtait à voyager :",
+    "noteBeforeEn": "The Prophet ﷺ recommended it to a man who was about to travel:"
    },
    {
     "itemNumber": 4,
@@ -5061,7 +5131,9 @@ const ahwalData = [
     "noteEs": "Corán 21:89",
     "noCounter": true,
     "noteBefore": "دَعَا زَكَرِيَّا عَلَيْهِ السَّلَامُ رَبَّهُ:",
-    "noteBeforeEs": "El Profeta Zacarías invocó a su Señor:"
+    "noteBeforeEs": "El Profeta Zacarías invocó a su Señor:",
+    "noteBeforeFr": "Le prophète Zacharie (Zakariyya) invoqua son Seigneur :",
+    "noteBeforeEn": "The Prophet Zechariah (Zakariyya) called upon his Lord:"
    },
    {
     "itemNumber": 2,
@@ -5074,7 +5146,9 @@ const ahwalData = [
     "noteEs": "Abu Dawud 2160 · hasan",
     "noteBefore": "عِنْدَ الزَّوَاجِ يَقُولُ الرَّجُلُ، وَتَقُولُ الْمَرْأَةُ مِثْلَهُ لِزَوْجِهَا:",
     "noteBeforeEs": "Al casarse, lo dice el hombre y, de manera análoga, la mujer respecto a su marido:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Lors du mariage, l’homme le dit et, de manière analogue, la femme à propos de son mari :",
+    "noteBeforeEn": "On marrying, the man says it and, likewise, the woman says it concerning her husband:"
    },
    {
     "itemNumber": 3,
@@ -5169,7 +5243,9 @@ const ahwalData = [
     "noteEs": "Corán 59:10",
     "noCounter": true,
     "noteBefore": "يَقُولُ الَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ:",
-    "noteBeforeEs": "Quienes vienen después de ellos imploran:"
+    "noteBeforeEs": "Quienes vienen después de ellos imploran:",
+    "noteBeforeFr": "Ceux qui viennent après eux implorent :",
+    "noteBeforeEn": "Those who come after them plead:"
    },
    {
     "itemNumber": 2,
@@ -5195,7 +5271,9 @@ const ahwalData = [
     "noteEs": "Muslim 920 · Abu Dawud 3118",
     "noteBefore": "قَالَهُ النَّبِيُّ ﷺ عِنْدَ وَفَاةِ أَبِي سَلَمَةَ، وَيُقَالُ لِمَنْ نُحِبُّ بِذِكْرِ اسْمِهِ:",
     "noteBeforeEs": "Lo dijo el Profeta ﷺ ante la muerte de Abu Salama; se dice por quien amamos, nombrándolo:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Le Prophète ﷺ l’a dit à la mort d’Abou Salama ; on le dit pour celui que l’on aime, en le nommant :",
+    "noteBeforeEn": "The Prophet ﷺ said this at the death of Abu Salama; it is said for a loved one, mentioning their name:"
    },
    {
     "itemNumber": 4,
@@ -5219,7 +5297,9 @@ const ahwalData = [
     "noteEs": "Abu Dawud 3201 · auténtico",
     "noteBefore": "مِنْ دُعَاءِ صَلَاةِ الْجِنَازَةِ:",
     "noteBeforeEs": "De la súplica de la oración fúnebre:",
-    "noCounter": true
+    "noCounter": true,
+    "noteBeforeFr": "Tiré de l’invocation de la prière funéraire :",
+    "noteBeforeEn": "From the supplication of the funeral prayer:"
    },
    {
     "itemNumber": 6,
