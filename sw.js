@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'zad-v293';
+const CACHE_VERSION = 'zad-v294';
 // Al cambiar archivos de la app, subir CACHE_VERSION para que los móviles descarguen la versión nueva.
 
 const CORE_CACHE = CACHE_VERSION + '-core';
@@ -16,17 +16,6 @@ const CORE_FILES = [
   'ramadan.js',
   'ahwal.js',
   'ahwal_icons.js',
-  'center-muslim/center.js',
-  'center-muslim/center.css',
-  'center-muslim/progress.js',
-  'center-muslim/lessons.js',
-  'center-muslim/lessons_data.js',
-  'center-muslim/memorization.js',
-  'center-muslim/memorization_data.js',
-  'center-muslim/quizzes.js',
-  'center-muslim/quizzes_data.js',
-  'center-muslim/challenges.js',
-  'center-muslim/challenges_data.js',
   'Iconos/Ramadan.webp',
   'daily-routine.js',
   'daily-routine-storage.js',
