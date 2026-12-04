@@ -1012,3 +1012,6 @@ h1, h2, h3, #headerTitle,
 .zad-proof-ref { font-size: .8rem; font-weight: 700; color: #92400e; }
 .dark .zad-proof-ref { color: #fcd34d; }
 .zad-proof-grade { font-size: .75rem; color: #64748b; }
+
+/* Situaciones: latín y traducción centrados y del mismo tamaño que el árabe */
+.latin-text-style.ah-center,.es-text-style.ah-center{text-align:center!important;font-size:var(--app-font-size,1.125rem)!important;line-height:1.9!important}
