@@ -1483,7 +1483,7 @@ function renderButtonsGrid() {
   const grid = document.getElementById('buttonsGrid');
   if (!grid) return;
   grid.innerHTML = '';
-  const twoCols = currentSection === 'ahwal' && !currentFolderId;
+  const twoCols = false; // Situaciones: tarjetas una debajo de otra (antes en 2 columnas)
   grid.className = twoCols ? 'grid grid-cols-2 gap-2.5' : 'grid grid-cols-1 gap-3.5 sm:gap-4';
   const sectionModule = getSectionModule(currentSection);
   const data = getSectionEntries(sectionModule);
