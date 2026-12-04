@@ -25,3 +25,6 @@ Idioma de trabajo: español.
 
 ## Mushaf de Medina (Warsh)
 - EveryAyah numera en Hafs; el Mushaf es Warsh. Usar siempre la tabla `quran3_audmap.js` (ver `notas/audio-mushaf-warsh.md`).
+
+## Fuentes del Corán (guardadas para siempre)
+- CSV de Hafs + traducciones (Isa García ES, Hilali-Khan EN, Rashid FR) en `fuentes/quran/` (ver `LEEME.md`). Son la fuente para las aleyas de Situaciones. No borrar ni mover; no van a Android ni al service worker.

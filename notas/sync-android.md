@@ -14,3 +14,5 @@ Reglas (el usuario las fijó):
 
 ## Centro del musulmán (`center-muslim/`)
 - Solo modo admin y solo en la web de GitHub: **excluir** la carpeta `center-muslim/` y su `<script>` de `index.html` al sincronizar con Android (igual que el editor/admin).
+
+- Excluir `fuentes/` (CSV del Corán) al sincronizar con Android.

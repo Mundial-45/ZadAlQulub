@@ -14,12 +14,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ ٨٠﴾",
+    "text": "﴿وَإِذَا مَرِضۡتُ فَهُوَ يَشۡفِينِ ٨٠﴾",
     "latin": "Wa-idhā mariḍtu fahuwa yashfīn.",
     "explanationEs": "Cuando enfermo, Él es Quien me cura.",
     "note": "الشعراء ٨٠",
     "noteEs": "Corán 26:80",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"And when I am ill, it is He who cures me.",
+    "explanationFr": "qui, lorsque je tombe malade, me guérit,"
    },
    {
     "itemNumber": 2,
@@ -38,7 +40,7 @@ const ahwalData = [
     "itemNumber": 3,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
+    "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
     "latin": "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
     "explanationEs": "“No hay otra divinidad más que Tú. ¡Glorificado seas! En verdad he sido de los injustos”.",
     "noteEs": "Corán 21:87 · Tirmidhi 3505 · auténtico",
@@ -278,23 +280,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
+    "text": "﴿وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ ٩٧ وَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ ٩٨﴾",
     "latin": "Waqul rabbi aʿūdhu bika min hamazātish-shayāṭīni wa-aʿūdhu bika rabbi an yaḥḍurūn.",
     "explanationEs": "Di: “¡Señor mío! Me refugio en Ti de los susurros de los demonios, y me refugio en Ti, oh, Señor, de su presencia maligna”.",
     "note": "المؤمنون ٩٧-٩٨",
     "noteEs": "Corán 23:97-98",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And say: \"My Lord! I seek refuge with You from the whisperings (suggestions) of the Shayâtîn (devils). \"And I seek refuge with You, My Lord! lest they should come near me.\"",
+    "explanationFr": "Et dis : « J’implore, Seigneur, Ta protection contre les tentations des démons, et me mets sous Ta protection, Seigneur, contre leurs infâmes suggestions ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
+    "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
     "latin": "Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās.",
     "explanationEs": "Di: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”.",
     "note": "الناس ١-٦",
     "noteEs": "Corán 114:1-6",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\"",
+    "explanationFr": "Dis : « J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. »"
    },
    {
     "itemNumber": 3,
@@ -397,23 +403,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ ٥١﴾",
+    "text": "﴿قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوۡلَىٰنَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُؤۡمِنُونَ ٥١﴾",
     "latin": "Qul lan yuṣībanā illā mā katabal-lāhu lanā huwa mawlānā waʿalal-lāhi falyatawakkalil-muʾminūn.",
     "explanationEs": "Diles [¡Oh, Mujámmad!]: “Solo nos sucede lo que Dios decretó para nosotros. Él es nuestro Guardián, y a Dios se encomiendan los creyentes”.",
     "note": "التوبة ٥١",
     "noteEs": "Corán 9:51",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say: \"Nothing shall ever happen to us except what Allâh has ordained for us. He is our Maulâ (Lord, Helper and Protector).\" And in Allâh let the believers put their trust.",
+    "explanationFr": "Dis-leur : « Rien ne nous arrivera qui n’ait été décrété par Allah. Il est notre Protecteur. C’est à Allah seul que doivent s’en remettre les croyants. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
+    "text": "﴿وَإِن يَمۡسَسۡكَ ٱللَّهُ بِضُرّٖ فَلَا كَاشِفَ لَهُۥٓ إِلَّا هُوَۖ وَإِن يُرِدۡكَ بِخَيۡرٖ فَلَا رَآدَّ لِفَضۡلِهِۦۚ يُصِيبُ بِهِۦ مَن يَشَآءُ مِنۡ عِبَادِهِۦۚ وَهُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ١٠٧﴾",
     "latin": "Wa-in yamsaskal-lāhu biḍurrin falā kāshifa lahū illā huw wa-in yuridka bikhayrin falā rādda lifaḍlihī yuṣību bihī man yashāʾu min ʿibādihī wahuwal-ghafūrur-raḥīm.",
     "explanationEs": "Si Dios te azota con una desgracia, nadie excepto Él podrá librarte de ella. Y si te concede un bien, nadie podrá impedir que te alcance. Dios concede Su gracia a quien quiere de Sus siervos. Él es el Absolvedor, el Misericordioso.",
     "note": "يونس ١٠٧",
     "noteEs": "Corán 10:107",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And if Allâh touches you with harm, there is none who can remove it but He, and if He intends any good for you, there is none who can repel His Favour which He causes it to reach whomsoever of His slaves He wills. And He is the Oft-Forgiving, the Most Merciful.",
+    "explanationFr": "Si Allah t’afflige d’un mal, nul autre que Lui ne saurait t’en délivrer et s’Il te veut quelque bien, nul ne saurait te priver de Ses faveurs qu’Il accorde à qui Il veut parmi Ses serviteurs, Lui le Très Clément, le Très Miséricordieux."
    },
    {
     "itemNumber": 3,
@@ -509,23 +519,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا ٣٩﴾",
+    "text": "﴿وَلَوۡلَآ إِذۡ دَخَلۡتَ جَنَّتَكَ قُلۡتَ مَا شَآءَ ٱللَّهُ لَا قُوَّةَ إِلَّا بِٱللَّهِۚ إِن تَرَنِ أَنَا۠ أَقَلَّ مِنكَ مَالٗا وَوَلَدٗا ٣٩﴾",
     "latin": "Walawlā idh dakhalta jannataka qulta mā shāʾal-lāhu lā quwwata illā bil-lāh in tarani ana aqalla minka mālan wawaladā.",
     "explanationEs": "Deberías haber dicho cuando ingresaste a tus viñedos: ‘Esto es lo que Dios ha querido, todo el poder proviene de Dios’. Ya ves que poseo menos riqueza e hijos que tú.",
     "note": "الكهف ٣٩",
     "noteEs": "Corán 18:39",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"It was better for you to say, when you entered your garden: ‘That which Allâh wills (will come to pass)! There is no power but with Allâh!’ If you see me less than you in wealth, and children,",
+    "explanationFr": "Si seulement, en entrant dans ton jardin, tu disais : “Telle est la volonté d’Allah, il n’est de force que par Allah”. Si tu me vois moins pourvu que toi en biens et en enfants,"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
+    "text": "﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
     "latin": "Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad.",
     "explanationEs": "Di: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”.",
     "note": "الفلق ١-٥",
     "noteEs": "Corán 113:1-5",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"",
+    "explanationFr": "Dis : « J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. »"
    },
    {
     "itemNumber": 3,
@@ -632,23 +646,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ ٨٦﴾",
+    "text": "﴿قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ ٨٦﴾",
     "latin": "Qāla innamā ashkū baththī waḥuznī ilal-lāhi wa-aʿlamu minal-lāhi mā lā taʿlamūn.",
     "explanationEs": "Dijo [Jacob]: “Solo me quejo a Dios en mi lamento y mi dolor, y sé de Dios lo que ustedes no saben.",
     "note": "يوسف ٨٦",
     "noteEs": "Corán 12:86",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "He said: \"I only complain of my grief and sorrow to Allâh, and I know from Allâh that which you know not.",
+    "explanationFr": "Il répondit : « Je crie ma détresse et ma tristesse à Allah seul qui m’a révélé des choses que vous ignorez."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ ١٣٩﴾",
+    "text": "﴿وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ ١٣٩﴾",
     "latin": "Walā tahinū walā taḥzanū wa-antumul-aʿlawna in kuntum muʾminīn.",
     "explanationEs": "No se desanimen ni entristezcan, porque los que obtendrán el éxito finalmente serán los creyentes.",
     "note": "آل عمران ١٣٩",
     "noteEs": "Corán 3:139",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "So do not become weak (against your enemy), nor be sad, and you will be superior (in victory) if you are indeed (true) believers.",
+    "explanationFr": "Ne fléchissez pas et ne vous affligez pas, car la victoire finale vous est acquise si vous restez attachés à la foi."
    },
    {
     "itemNumber": 3,
@@ -744,18 +762,20 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا ٦﴾",
+    "text": "﴿فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا ٥ إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا ٦﴾",
     "latin": "Fa-inna maʿal-ʿusri yusran inna maʿal-ʿusri yusrā.",
     "explanationEs": "Con toda dificultad viene una facilidad. Realmente, con toda dificultad viene una facilidad.",
     "note": "الشرح ٥-٦",
     "noteEs": "Corán 94:5-6",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Verily, along with every hardship is relief, Verily, along with every hardship is relief (i.e. there is one hardship with two reliefs, so one hardship cannot overcome two reliefs).",
+    "explanationFr": "Sache qu’il n’est d’épreuve qui ne soit suivie d’une délivrance. Oui, il n’est pas d’épreuve qui ne soit suivie d’une délivrance."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿ذَٰلِكُمْ يُوعَظُ بِهِۦ مَن كَانَ يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۚ وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مَخْرَجًا ٢ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ فَهُوَ حَسْبُهُۥٓ ۚ إِنَّ ٱللَّهَ بَـٰلِغُ أَمْرِهِۦ ۚ قَدْ جَعَلَ ٱللَّهُ لِكُلِّ شَىْءٍ قَدْرًا ٣﴾",
+    "text": "﴿ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا ٣﴾",
     "latin": "Dhālikum yūʿaẓu bihī man kāna yuʾminu bil-lāhi wal-yawmil-ʾākhiri waman yattaqil-lāha yajʿal lahū makhrajan wayarzuqhu min ḥaythu lā yaḥtasibu waman yatawakkal ʿalal-lāhi fahuwa ḥasbuhū innal-lāha balighu amrihī qad jaʿalal-lāhu likulli shāʾin qadrā.",
     "explanationEs": "«Con esto se exhorta a quien cree en Dios y en el Día del Juicio. A quien tenga temor de Dios, Él le dará una solución, y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida».",
     "note": "الطلاق ٢-٣",
@@ -856,23 +876,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ١٧٣﴾",
+    "text": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ١٧٣﴾",
     "latin": "Alladhīna qāla lahumun-nāsu innan-nāsa qad jamaʿū lakum fakhshawhum fazādahum īmānan waqālū ḥasbunal-lāhu waniʿmal-wakīl.",
     "explanationEs": "A ellos les fue dicho: “Los enemigos se han agrupado contra ustedes, no podrán con ellos”. Pero esto solo les aumentó la fe y dijeron: “Dios es suficiente para nosotros, porque Él es el mejor protector”,",
     "note": "آل عمران ١٧٣",
     "noteEs": "Corán 3:173",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Those (i.e. believers) unto whom the people (hypocrites) said, \"Verily, the people (pagans) have gathered against you (a great army), therefore, fear them.\" But it (only) increased them in Faith, and they said: \"Allâh (Alone) is Sufficient for us, and He is the Best Disposer of affairs (for us).\"",
+    "explanationFr": "Ceux qui, lorsqu’il leur fut dit : « Prenez garde ! Vos ennemis ont rassemblé leurs forces contre vous », n’en furent que plus raffermis dans leur foi, affirmant : « Allah, notre plus sûr appui, nous suffit. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿إِنَّ ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسۡتَقَٰمُواْ تَتَنَزَّلُ عَلَيۡهِمُ ٱلۡمَلَٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحۡزَنُواْ وَأَبۡشِرُواْ بِٱلۡجَنَّةِ ٱلَّتِي كُنتُمۡ تُوعَدُونَ ٣٠﴾",
+    "text": "﴿إِنَّ ٱلَّذِينَ قَالُواْ رَبُّنَا ٱللَّهُ ثُمَّ ٱسۡتَقَٰمُواْ تَتَنَزَّلُ عَلَيۡهِمُ ٱلۡمَلَٰٓئِكَةُ أَلَّا تَخَافُواْ وَلَا تَحۡزَنُواْ وَأَبۡشِرُواْ بِٱلۡجَنَّةِ ٱلَّتِي كُنتُمۡ تُوعَدُونَ ٣٠﴾",
     "latin": "Inna alladhīna qālū rabbunal-lāhu thummastaqāmū tatanazzalu ʿalayhimul-malāʾikatu allā takhāfū walā taḥzanū wa-abshirū bil-jannati allatī kuntum tūʿadūn.",
     "explanationEs": "Quienes digan: “Nuestro Señor es Dios” y obren correctamente, los ángeles descenderán sobre ellos [y les dirán:] “No teman ni estén tristes. Bienaventurados sean porque tendrán el Paraíso que les fue prometido.",
     "note": "فصلت ٣٠",
     "noteEs": "Corán 41:30",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Verily, those who say: \"Our Lord is Allâh (Alone),\" and then they stand firm, on them the angels will descend (at the time of their death) (saying): \"Fear not, nor grieve! But receive the glad tidings of Paradise which you have been promised!",
+    "explanationFr": "Ceux qui disent : « Notre Seigneur est Allah » et suivent le droit chemin, s’entendent dire par les anges qui descendent sur eux : « Soyez sans crainte ! Ne vous affligez pas ! Réjouissez-vous, au contraire, de l’heureuse annonce du Paradis qui vous était promis."
    },
    {
     "itemNumber": 3,
@@ -968,23 +992,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ ٤٠﴾",
+    "text": "﴿إِلَّا تَنصُرُوهُ فَقَدۡ نَصَرَهُ ٱللَّهُ إِذۡ أَخۡرَجَهُ ٱلَّذِينَ كَفَرُواْ ثَانِيَ ٱثۡنَيۡنِ إِذۡ هُمَا فِي ٱلۡغَارِ إِذۡ يَقُولُ لِصَٰحِبِهِۦ لَا تَحۡزَنۡ إِنَّ ٱللَّهَ مَعَنَاۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيۡهِ وَأَيَّدَهُۥ بِجُنُودٖ لَّمۡ تَرَوۡهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُواْ ٱلسُّفۡلَىٰۗ وَكَلِمَةُ ٱللَّهِ هِيَ ٱلۡعُلۡيَاۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ ٤٠﴾",
     "latin": "Illā tanṣurūhu faqad naṣarahul-lāhu idh akhrajahu alladhīna kafarū thāniyathnayni idh humā fil-ghāri idh yaqūlu liṣāḥibihī lā taḥzan innal-lāha maʿanā fa-anzalal-lāhu sakīnatahū ʿalayhi wa-ayyadahū bijunūdin lam tarawhā wajaʿala kalimata alladhīna kafarus-suflā wakalimatul-lāhi hiyal-ʿulyā wal-lāhu ʿazīzun ḥakīm.",
     "explanationEs": "Si no lo socorren [al Mensajero], sepan que Dios [no necesita de ustedes, pues ya] lo auxilió aquella vez que los incrédulos lo expulsaron [de La Meca], cuando, estando en la caverna con su compañero [Abu Báker], le dijo: “No te entristezcas, pues Dios está con nosotros”. Entonces, Dios hizo descender Su sosiego sobre él [Abu Báker], los socorrió con un ejército [de ángeles] que ellos no veían, y dispuso que la palabra de los incrédulos se desvaneciera, y que la palabra de Dios sea la que prevalezca. Dios es Poderoso, Sabio.",
     "note": "التوبة ٤٠",
     "noteEs": "Corán 9:40",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "If you help him (Muhammad صلى الله عليه وسلم) not (it does not matter), for Allâh did indeed help him when the disbelievers drove him out, the second of the two; when they (Muhammad صلى الله عليه وسلم and Abu Bakr رضي الله عنه) were in the cave, he (صلى الله عليه وسلم) said to his companion (Abu Bakr رضي الله عنه): \"Be not sad (or afraid), surely Allâh is with us.\" Then Allâh sent down His Sakînah (calmness, tranquillity, peace) upon him, and strengthened him with forces (angels) which you saw not, and made the word of those who disbelieved the lowermost, while the Word of Allâh that became the uppermost; and Allâh is All-Mighty, All-Wise.",
+    "explanationFr": "Si vous refusez votre soutien au Messager, sachez qu’Allah lui a apporté le Sien lorsque, forcé par les impies à l’exil avec son compagnon, il dit à celui-ci dans la grotte où les deux hommes avaient trouvé refuge : « Ne t’afflige pas, Allah est avec nous ! » Allah fit alors descendre quiétude et sérénité sur Son Messager et l’assista d’armées invisibles. Puis Il renversa le culte des mécréants et éleva bien haut la religion de l’unicité. Allah est Tout-Puissant et infiniment Sage."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ١٨٦﴾",
+    "text": "﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ ١٨٦﴾",
     "latin": "Wa-idhā saʾalaka ʿibādī ʿannī fa-innī qarīb ujību daʿwatad-dāʿi idhā daʿān falyastajībū lī walyuʾminū bī laʿallāhum yarshudūn.",
     "explanationEs": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán.",
     "note": "البقرة ١٨٦",
     "noteEs": "Corán 2:186",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And when My slaves ask you (O Muhammad صلى الله عليه وسلم) concerning Me, then (answer them), I am indeed near (to them by My Knowledge). I respond to the invocations of the supplicant when he calls on Me (without any mediator or intercessor). So let them obey Me and believe in Me, so that they may be led aright.",
+    "explanationFr": "Que ceux de Mes serviteurs qui t’interrogent sur Moi sachent que Je suis tout proche et que J’exauce quiconque M’invoque sincèrement. Qu’ils suivent donc la voie du salut en se soumettant à Mes commandements et en croyant en Moi."
    },
    {
     "itemNumber": 3,
@@ -1093,12 +1121,14 @@ const ahwalData = [
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ٥٣﴾",
+    "text": "﴿۞ قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ ٥٣﴾",
     "latin": "Qul yā ʿibādiya alladhīna asrafū ʿalā anfusihim lā taqnaṭū min raḥmatil-lāh innal-lāha yaghfirudh-dhunūba jamīʿā innahū huwal-ghafūrur-raḥīm.",
     "explanationEs": "Di: “¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso”.",
     "note": "الزمر ٥٣",
     "noteEs": "Corán 39:53",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say: \"O ‘Ibâdî (My slaves) who have transgressed against themselves (by committing evil deeds and sins)! Despair not of the Mercy of Allâh: verily, Allâh forgives all sins. Truly He is Oft-Forgiving, Most Merciful.",
+    "explanationFr": "Dis : « Vous, mes serviteurs qui avez péché contre vous-mêmes. Ne désespérez pas de la miséricorde d’Allah qui, en vérité, pardonne tous les péchés. C’est Lui en effet le Très Clément, le Très Miséricordieux. »"
    },
    {
     "itemNumber": 3,
@@ -1196,23 +1226,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ ١٥٣﴾",
+    "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ ١٥٣﴾",
     "latin": "Yā ayyuhā alladhīna āmanustaʿīnū biṣ-ṣabri waṣ-ṣalāt innal-lāha maʿaṣ-ṣābirīn.",
     "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes.",
     "note": "البقرة ١٥٣",
     "noteEs": "Corán 2:153",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "O you who believe! Seek help in patience and As-Salât (the prayer). Truly! Allâh is with As-Sâbirûn (the patient).",
+    "explanationFr": "Vous qui croyez ! Armez-vous de patience et aidez-vous de la prière. Allah est avec ceux qui font preuve de constance."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٞۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٖ ١٠﴾",
+    "text": "﴿قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٞۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٖ ١٠﴾",
     "latin": "Qul yā ʿibādi alladhīna āmanū ttaqū rabbakum lilladhīna aḥsanū fī hādhihid-dunyā ḥasanat wa-arḍul-lāhi wāsiʿat innamā yuwaffaṣ-ṣābirūna ajrahum bighayri ḥisāb.",
     "explanationEs": "Diles: “¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite”.",
     "note": "الزمر ١٠",
     "noteEs": "Corán 39:10",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say (O Muhammad صلى الله عليه وسلم): \"O My slaves who believe (in the Oneness of Allâh - Islâmic Monotheism), be afraid of your Lord (Allâh) and keep your duty to Him. Good is (the reward) for those who do good in this world, and Allâh’s earth is spacious (so if you cannot worship Allâh at a place, then go to another)! Only those who are patient shall receive their reward in full, without reckoning.\"",
+    "explanationFr": "Dis : « Mes serviteurs qui avez la foi, craignez votre Seigneur ! » A ceux qui font le bien ici-bas est réservée une généreuse récompense. La terre d’Allah est assez vaste. En vérité, ceux qui font preuve de constance seront rétribués sans mesure."
    },
    {
     "itemNumber": 3,
@@ -1319,12 +1353,14 @@ const ahwalData = [
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا وَيَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَاۚ كُلّٞ فِي كِتَٰبٖ مُّبِينٖ ٦﴾",
+    "text": "﴿۞ وَمَا مِن دَآبَّةٖ فِي ٱلۡأَرۡضِ إِلَّا عَلَى ٱللَّهِ رِزۡقُهَا وَيَعۡلَمُ مُسۡتَقَرَّهَا وَمُسۡتَوۡدَعَهَاۚ كُلّٞ فِي كِتَٰبٖ مُّبِينٖ ٦﴾",
     "latin": "Wamā min dābbatin fil-arḍi illā ʿalal-lāhi rizquhā wayaʿlamu mustaqarrahā wamustawdaʿahā kullun fī kitābin mubīn.",
     "explanationEs": "No existe criatura en la Tierra sin que sea Dios Quien la sustenta, Él conoce su morada y por donde transita; todo está registrado en un Libro evidente.",
     "note": "هود ٦",
     "noteEs": "Corán 11:6",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And no moving (living) creature is there on earth but its provision is due from Allâh. And He knows its dwelling place and its deposit (in the uterus, grave). All is in a Clear Book (Al-Lauh Al-Mahfûz - the Book of Decrees with Allâh).",
+    "explanationFr": "Il n’est pas de créature sur terre dont Allah n’assure la nourriture et dont Il ne connaisse le repaire et la dernière demeure. Tout ceci est consigné dans un livre parfaitement clair."
    },
    {
     "itemNumber": 3,
@@ -1422,23 +1458,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ ١٠﴾",
+    "text": "﴿فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُواْ فِي ٱلۡأَرۡضِ وَٱبۡتَغُواْ مِن فَضۡلِ ٱللَّهِ وَٱذۡكُرُواْ ٱللَّهَ كَثِيرٗا لَّعَلَّكُمۡ تُفۡلِحُونَ ١٠﴾",
     "latin": "Fa-idhā quḍiyatiṣ-ṣalātu fantashirū fil-arḍi wabtaghū min faḍlil-lāhi wadhkurul-lāha kathīran laʿallakum tufliḥūn.",
     "explanationEs": "Cuando haya terminado la oración dispérsense por la tierra procurando el sustento de Dios, y recuerden mucho a Dios, que así alcanzarán el éxito.",
     "note": "الجمعة ١٠",
     "noteEs": "Corán 62:10",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Then when the (Jumu‘ah) Salât (prayer) is ended, you may disperse through the land, and seek the Bounty of Allâh (by working, etc.), and remember Allâh much: that you may be successful.",
+    "explanationFr": "Une fois la prière terminée, vous pouvez retourner à vos occupations en quête des faveurs d’Allah. Invoquez fréquemment le nom d’Allah dans l’espoir de faire votre bonheur et votre salut."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿هُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ ذَلُولٗا فَٱمۡشُواْ فِي مَنَاكِبِهَا وَكُلُواْ مِن رِّزۡقِهِۦۖ وَإِلَيۡهِ ٱلنُّشُورُ ١٥﴾",
+    "text": "﴿هُوَ ٱلَّذِي جَعَلَ لَكُمُ ٱلۡأَرۡضَ ذَلُولٗا فَٱمۡشُواْ فِي مَنَاكِبِهَا وَكُلُواْ مِن رِّزۡقِهِۦۖ وَإِلَيۡهِ ٱلنُّشُورُ ١٥﴾",
     "latin": "Huwa alladhī jaʿala lakumul-arḍa dhalūlan famshū fī manākibihā wakulū min rizqihī wa-ilayhin-nushūr.",
     "explanationEs": "Él es Quien les ha facilitado la vida sobre la Tierra. Recorran sus caminos y coman del sustento de Dios, que ante Él comparecerán.",
     "note": "الملك ١٥",
     "noteEs": "Corán 67:15",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "He it is Who has made the earth subservient to you (i.e. easy for you to walk, to live and to do agriculture on it); so walk in the path thereof and eat of His provision. And to Him will be the Resurrection.",
+    "explanationFr": "C’est Lui qui vous a facilité la vie sur terre. Parcourez donc ses contrées et nourrissez-vous des dons du Seigneur. C’est vers Lui que vous serez rassemblés."
    },
    {
     "itemNumber": 3,
@@ -1549,12 +1589,14 @@ const ahwalData = [
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَإِلَيۡهِ يُرۡجَعُ ٱلۡأَمۡرُ كُلُّهُۥ فَٱعۡبُدۡهُ وَتَوَكَّلۡ عَلَيۡهِۚ وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ ١٢٣﴾",
+    "text": "﴿وَلِلَّهِ غَيۡبُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَإِلَيۡهِ يُرۡجَعُ ٱلۡأَمۡرُ كُلُّهُۥ فَٱعۡبُدۡهُ وَتَوَكَّلۡ عَلَيۡهِۚ وَمَا رَبُّكَ بِغَٰفِلٍ عَمَّا تَعۡمَلُونَ ١٢٣﴾",
     "latin": "Walillāhi ghaybus-samāwāti wal-arḍi wa-ilayhi yurjaʿul-amru kulluhū faʿbudhu watawakkal ʿalayh wamā rabbuka bighāfilin ʿammā taʿmalūn.",
     "explanationEs": "Dios conoce lo oculto de los cielos y de la Tierra, y a Él retornan todos los asuntos. Adórenlo, pues, y encomiéndense a Él, y sepan que su Señor está bien atento a lo que hacen.",
     "note": "هود ١٢٣",
     "noteEs": "Corán 11:123",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And to Allâh belongs the Ghaib (Unseen) of the heavens and the earth, and to Him return all affairs (for decision). So worship Him (O Muhammad صلى الله عليه و سلم) and put your trust in Him. And your Lord is not unaware of what you (people) do.",
+    "explanationFr": "Allah seul connaît les mystères des cieux et de la terre, et c’est à Lui que tout fera retour. Voue-Lui donc un culte exclusif et sincère, et place ta confiance en Lui. Ton Seigneur n’est certainement pas inattentif à ce que vous faites."
    },
    {
     "itemNumber": 3,
@@ -1650,23 +1692,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿إِنَّ ٱلَّذِينَ يَتۡلُونَ كِتَٰبَ ٱللَّهِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ يَرۡجُونَ تِجَٰرَةٗ لَّن تَبُورَ لِيُوَفِّيَهُمۡ أُجُورَهُمۡ وَيَزِيدَهُم مِّن فَضۡلِهِۦٓۚ إِنَّهُۥ غَفُورٞ شَكُورٞ ٣٠﴾",
+    "text": "﴿إِنَّ ٱلَّذِينَ يَتۡلُونَ كِتَٰبَ ٱللَّهِ وَأَقَامُواْ ٱلصَّلَوٰةَ وَأَنفَقُواْ مِمَّا رَزَقۡنَٰهُمۡ سِرّٗا وَعَلَانِيَةٗ يَرۡجُونَ تِجَٰرَةٗ لَّن تَبُورَ ٢٩ لِيُوَفِّيَهُمۡ أُجُورَهُمۡ وَيَزِيدَهُم مِّن فَضۡلِهِۦٓۚ إِنَّهُۥ غَفُورٞ شَكُورٞ ٣٠﴾",
     "latin": "Inna alladhīna yatlūna kitābal-lāhi wa-aqāmuṣ-ṣalāta wa-anfaqū mimmā razaqnāhum sirran waʿalāniyatan yarjūna tijāratan lan tabūra liyuwaffiyahum ujūrahum wayazīdahum min faḍlihī innahū ghafūrun shakūr.",
     "explanationEs": "Quienes recitan el Libro de Dios, practican la oración y hacen caridades de aquello que les proveí, tanto en público como en secreto, tienen la esperanza de recibir una recompensa que jamás desaparecerá. Dios les retribuirá por sus obras y les concederá aún más de Su bendición, porque Él es Absolvedor, Recompensador.",
     "note": "فاطر ٢٩-٣٠",
     "noteEs": "Corán 35:29-30",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Verily, those who recite the Book of Allâh (this Qur’ân), and perform As-Salât (Iqâmat-as-Salât), and spend (in charity) out of what We have provided for them, secretly and openly, they hope for a (sure) trade-gain that will never perish. That He may pay them their wages in full, and give them (even) more, out of His Grace. Verily He is Oft-Forgiving, Most Ready to appreciate (good deeds and to recompense).",
+    "explanationFr": "Ceux qui récitent le Livre d’Allah, qui accomplissent la prière et qui, discrètement ou publiquement, offrent par charité une partie de ce qu’Il leur a accordé, peuvent espérer des gains impérissables par lesquels Allah les récompensera pleinement pour leurs œuvres tout en leur ajoutant de Ses faveurs. Il est Très Clément et Très Reconnaissant."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ يَخَافُونَ يَوۡمٗا تَتَقَلَّبُ فِيهِ ٱلۡقُلُوبُ وَٱلۡأَبۡصَٰرُ ٣٧﴾",
+    "text": "﴿رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ يَخَافُونَ يَوۡمٗا تَتَقَلَّبُ فِيهِ ٱلۡقُلُوبُ وَٱلۡأَبۡصَٰرُ ٣٧﴾",
     "latin": "Rijālun lā tulhīhim tijāratun walā bayʿun ʿan dhikril-lāhi wa-iqāmiṣ-ṣalāti wa-ītāʾiz-zakāti yakhāfūna yawman tataqallabu fīhil-qulūbu wal-abṣār.",
     "explanationEs": "[En las mezquitas hay] hombres a los que ni los negocios ni las ventas los distraen del recuerdo de Dios, la práctica de la oración prescrita y el pago del zakat, porque temen el día en que los corazones y las miradas se estremezcan.",
     "note": "النور ٣٧",
     "noteEs": "Corán 24:37",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Men whom neither trade nor sale (business) diverts from the Remembrance of Allâh (with heart and tongue), nor from performing As-Salât (Iqâmat-as-Salât), nor from giving the Zakât. They fear a Day when hearts and eyes will be overturned (out of the horror of the torment of the Day of Resurrection).",
+    "explanationFr": "des hommes que ni négoce, ni transaction ne saurait détourner de l’invocation d’Allah, de l’accomplissement de la prière et du versement de l’aumône, et qui redoutent le Jour où les cœurs et les regards seront bouleversés de terreur,"
    },
    {
     "itemNumber": 3,
@@ -1764,23 +1810,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلَوۡ أَنَّ أَهۡلَ ٱلۡقُرَىٰٓ ءَامَنُواْ وَٱتَّقَوۡاْ لَفَتَحۡنَا عَلَيۡهِم بَرَكَٰتٖ مِّنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ وَلَٰكِن كَذَّبُواْ فَأَخَذۡنَٰهُم بِمَا كَانُواْ يَكۡسِبُونَ ٩٦﴾",
+    "text": "﴿وَلَوۡ أَنَّ أَهۡلَ ٱلۡقُرَىٰٓ ءَامَنُواْ وَٱتَّقَوۡاْ لَفَتَحۡنَا عَلَيۡهِم بَرَكَٰتٖ مِّنَ ٱلسَّمَآءِ وَٱلۡأَرۡضِ وَلَٰكِن كَذَّبُواْ فَأَخَذۡنَٰهُم بِمَا كَانُواْ يَكۡسِبُونَ ٩٦﴾",
     "latin": "Walaw anna ahlal-qurā āmanū wattaqaw lafataḥnā ʿalayhim barakātin minas-samāʾi wal-arḍi walākin kadhdhabū fa-akhadhnāhum bimā kānū yaksibūn.",
     "explanationEs": "Pero si la gente de esas ciudades hubiera creído y tenido temor [de Dios], les habría abierto las bendiciones del cielo y de la Tierra. Pero desmintieron [a Mis Profetas] y los castigué por lo que habían cometido.",
     "note": "الأعراف ٩٦",
     "noteEs": "Corán 7:96",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And if the people of the towns had believed and had the Taqwâ (piety), certainly, We should have opened for them blessings from the heaven and the earth, but they belied (the Messengers). So We took them (with punishment) for what they used to earn (polytheism and crimes).",
+    "explanationFr": "Si les habitants de ces cités avaient cru aux Messagers et craint Allah, Nous leur aurions offert toutes les bénédictions du ciel et de la terre, mais ils ont préféré crier au mensonge. Nous les avons donc saisis pour prix de leurs agissements."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلۡ إِنَّ رَبِّي يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُ لَهُۥۚ وَمَآ أَنفَقۡتُم مِّن شَيۡءٖ فَهُوَ يُخۡلِفُهُۥۖ وَهُوَ خَيۡرُ ٱلرَّٰزِقِينَ ٣٩﴾",
+    "text": "﴿قُلۡ إِنَّ رَبِّي يَبۡسُطُ ٱلرِّزۡقَ لِمَن يَشَآءُ مِنۡ عِبَادِهِۦ وَيَقۡدِرُ لَهُۥۚ وَمَآ أَنفَقۡتُم مِّن شَيۡءٖ فَهُوَ يُخۡلِفُهُۥۖ وَهُوَ خَيۡرُ ٱلرَّٰزِقِينَ ٣٩﴾",
     "latin": "Qul inna rabbī yabsuṭur-rizqa liman yashāʾu min ʿibādihī wayaqdiru lahū wamā anfaqtum min shayʾin fahuwa yukhlifuhū wahuwa khayrur-rāziqīn.",
     "explanationEs": "Diles: “Mi Señor aumenta el sustento a quien Él quiere de Sus siervos y se lo restringe [a quien quiere], y todo lo que gasten en caridad, Él se los compensará. Él es el mejor proveedor”.",
     "note": "سبأ ٣٩",
     "noteEs": "Corán 34:39",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say: \"Truly, my Lord enlarges the provision for whom He wills of His slaves, and (also) restricts (it) for him, and whatsoever you spend of anything (in Allâh’s Cause), He will replace it. And He is the Best of providers.\"",
+    "explanationFr": "Dis : « Mon Seigneur dispense Ses faveurs à qui Il veut parmi Ses serviteurs, comblant certaines de Ses créatures, accordant aux autres avec mesure. Tout don que vous ferez par charité vous sera remplacé par votre Seigneur, le plus généreux des pourvoyeurs. »"
    },
    {
     "itemNumber": 3,
@@ -1878,23 +1928,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ ٢٨٠﴾",
+    "text": "﴿وَإِن كَانَ ذُو عُسۡرَةٖ فَنَظِرَةٌ إِلَىٰ مَيۡسَرَةٖۚ وَأَن تَصَدَّقُواْ خَيۡرٞ لَّكُمۡ إِن كُنتُمۡ تَعۡلَمُونَ ٢٨٠﴾",
     "latin": "Wa-in kāna dhū ʿusratin fanaẓiratun ilā maysarat wa-an taṣaddaqū khayrun lakum in kuntum taʿlamūn.",
     "explanationEs": "Si [quien les debe un préstamo] atraviesa una situación difícil, concédanle un nuevo plazo de pago hasta que esté en condición de saldar la deuda. Aunque si supieran la recompensa que tiene, harían algo mejor aún para ustedes: que es condonarle la deuda.",
     "note": "البقرة ٢٨٠",
     "noteEs": "Corán 2:280",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And if the debtor is in a hard time (has no money), then grant him time till it is easy for him to repay, but if you remit it by way of charity, that is better for you if you did but know.",
+    "explanationFr": "Si le débiteur n’est pas en mesure de rembourser ses dettes, accordez-lui un délai jusqu’à ce qu’il redevienne solvable. Mais il est préférable pour vous de lui consentir une remise de dette, si seulement vous saviez !"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلۡمُلۡكِ تُؤۡتِي ٱلۡمُلۡكَ مَن تَشَآءُ وَتَنزِعُ ٱلۡمُلۡكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُۖ بِيَدِكَ ٱلۡخَيۡرُۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ تُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ ٢٧﴾",
+    "text": "﴿قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلۡمُلۡكِ تُؤۡتِي ٱلۡمُلۡكَ مَن تَشَآءُ وَتَنزِعُ ٱلۡمُلۡكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُۖ بِيَدِكَ ٱلۡخَيۡرُۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ ٢٦ تُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابٖ ٢٧﴾",
     "latin": "Qulil-lāhumma mālikal-mulki tuʾtil-mulka man tashāʾu watanziʿul-mulka mimman tashāʾu watuʿizzu man tashāʾu watudhillu man tashā biyadikal-khayr innaka ʿalā kulli shayʾin qadīrun tūliju allayla fin-nahāri watūlijun-nahāra fī allayl watukhrijul-ḥayya minal-mayyiti watukhrijul-mayyita minal-ḥayy watarzuqu man tashāʾu bighayri ḥisāb.",
     "explanationEs": "Di: “¡Oh, Dios, [te imploro porque Tú eres] el Soberano Absoluto! Tú concedes el poder a quien quieres y se lo quitas a quien quieres, fortaleces a quien quieres y humillas a quien quieres. Todo el bien descansa en Tus manos. Tú tienes poder sobre todas las cosas. Tú haces que la noche entre en el día y el día en la noche. Tú haces surgir lo vivo de lo muerto y lo muerto de lo vivo. Tú sustentas sin medida a quien quieres”.",
     "note": "آل عمران ٢٦-٢٧",
     "noteEs": "Corán 3:26-27",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Say (O Muhammad صلى الله عليه وسلم): \"O Allâh! Possessor of the kingdom, You give the kingdom to whom You will, and You take the kingdom from whom You will, and You endue with honour whom You will, and You humiliate whom You will. In Your Hand is the good. Verily, You are Able to do all things. You make the night to enter into the day, and You make the day to enter into the night (i.e. increase and decrease in the hours of the night and the day during winter and summer), You bring the living out of the dead, and You bring the dead out of the living. And You give wealth and sustenance to whom You will, without limit (measure or account).",
+    "explanationFr": "Dis : « Ô Allah ! Toi qui règnes en Maître absolu sur la Création ! Tu accordes le pouvoir à qui Tu veux et arraches le pouvoir à qui Tu veux ! Tu honores qui Tu veux et rabaisses qui Tu veux. Le bien dépend entièrement de Toi. Tu as pouvoir sur toute chose. Tu fais pénétrer la nuit dans le jour et le jour dans la nuit. Tu tires le vivant du mort et le mort du vivant. Tu dispenses sans compter Tes bienfaits à qui Tu veux. »"
    },
    {
     "itemNumber": 3,
@@ -1990,23 +2044,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ ٨٠﴾",
+    "text": "﴿وَٱللَّهُ جَعَلَ لَكُم مِّنۢ بُيُوتِكُمۡ سَكَنٗا وَجَعَلَ لَكُم مِّن جُلُودِ ٱلۡأَنۡعَٰمِ بُيُوتٗا تَسۡتَخِفُّونَهَا يَوۡمَ ظَعۡنِكُمۡ وَيَوۡمَ إِقَامَتِكُمۡ وَمِنۡ أَصۡوَافِهَا وَأَوۡبَارِهَا وَأَشۡعَارِهَآ أَثَٰثٗا وَمَتَٰعًا إِلَىٰ حِينٖ ٨٠﴾",
     "latin": "Wal-lāhu jaʿala lakum min buyūtikum sakanan wajaʿala lakum min julūdil-anʿāmi buyūtan tastakhiffūnahā yawma ẓaʿnikum wayawma iqāmatikum wamin aṣwāfihā wa-awbārihā wa-ashʿārihā athāthan wamatāʿan ilā ḥīn.",
     "explanationEs": "Dios hizo que sus viviendas sean para ustedes un lugar de sosiego. Puso a su disposición el cuero de los rebaños para que hagan con él sus tiendas, las cuales son fáciles de transportar los días que viajan o acampan. También de su lana, pelo y crin hacen utensilios y alfombras con las que hacen confortable esta vida.",
     "note": "النحل ٨٠",
     "noteEs": "Corán 16:80",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And Allâh has made for you in your homes an abode, and made for you out of the hides of the cattle (tents for) dwelling, which you find so light (and handy) when you travel and when you stay (in your travels); and of their wool, fur, and hair (sheep wool, camel fur, and goat hair), furnishings and articles of convenience (e.g. carpets, blankets), comfort for a while.",
+    "explanationFr": "Allah a fait de vos maisons le lieu de votre séjour habituel et de votre repos, de même qu’Il a fait de vos tentes, confectionnées à partir des peaux de vos bêtes, des habitations légères à transporter et faciles à dresser. A partir de leur laine, de leur crin et de leur poil, vous confectionnez également des objets dont vous faites usage un certain temps."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَقُل رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ ٢٩﴾",
+    "text": "﴿وَقُل رَّبِّ أَنزِلۡنِي مُنزَلٗا مُّبَارَكٗا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ ٢٩﴾",
     "latin": "Waqul rabbi anzilnī munzalan mubārakan wa-anta khayrul-munzilīn.",
     "explanationEs": "Y di: “¡Señor mío! Hazme llegar a un destino bendito, pues Tú eres Quien mejor hace llegar a destino”.",
     "note": "المؤمنون ٢٩",
     "noteEs": "Corán 23:29",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And say: \"My Lord! Cause me to land at a blessed landing-place, for You are the Best of those who bring to land.\"",
+    "explanationFr": "Tu diras aussi : « Seigneur ! Fais-nous débarquer en une terre bénie. Car Toi seul peux nous faire arriver à bon port ! »"
    },
    {
     "itemNumber": 3,
@@ -2102,23 +2160,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلٗا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ ١٢٦﴾",
+    "text": "﴿وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنٗا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلٗا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ ١٢٦﴾",
     "latin": "Wa-idh qāla ibrāhimu rabbijʿal hādhā baladan āminan warzuq ahlahū minath-thamarāti man āmana minhum bil-lāhi wal-yawmil-ākhir qāla waman kafara fa-umattiʿuhū qalīlan thumma aḍṭarruhū ilā ʿadhābin-nār wabiʾsal-maṣīr.",
     "explanationEs": "Y [recuerden] cuando Abraham dijo: “¡Señor mío! Haz de esta ciudad [La Meca] un lugar seguro, y beneficia con frutos a los pobladores que creen en Dios y en el Día del Juicio Final”. Dijo [Dios]: “[Pero] al que rechace la verdad lo dejaré disfrutar por un tiempo, y después lo conduciré al castigo del Fuego. ¡Qué pésimo destino!”",
     "note": "البقرة ١٢٦",
     "noteEs": "Corán 2:126",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And (remember) when Ibrâhîm (Abraham) said, \"My Lord, make this city (Makkah) a place of security and provide its people with fruits, such of them as believe in Allâh and the Last Day.\" He (Allâh) answered: \"As for him who disbelieves, I shall leave him in contentment for a while, then I shall compel him to the torment of the Fire, and worst indeed is that destination!\"",
+    "explanationFr": "Abraham implora : « Veuille, Seigneur, faire de ce pays un sanctuaire et accorder des produits de la terre à ceux de ses habitants qui croient en Allah et au Jour dernier ! » Allah dit : « Quant à ceux qui rejetteront la foi, Je les laisserai jouir quelque temps de cette vie avant de leur imposer les tourments de l’Enfer. Et quelle horrible demeure ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
+    "text": "﴿وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقٖ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقٖ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنٗا نَّصِيرٗا ٨٠﴾",
     "latin": "Waqul rabbi adkhilnī mudkhala ṣidqin wa-akhrijnī mukhraja ṣidqin wajʿal lī min ladunka sulṭānan naṣīrā.",
     "explanationEs": "Di: “¡Señor mío! Concédeme una entrada y una salida dignas [en todos los asuntos de mi vida], y concédeme los medios para lograr el éxito”.",
     "note": "الإسراء ٨٠",
     "noteEs": "Corán 17:80",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And say (O Muhammad صلى الله عليه و سلم): My Lord! Let my entry (to the city of Al-Madinah) be good, and (likewise) my exit (from the city of Makkah) be good. And grant me from You an authority to help me (or a firm sign or a proof).",
+    "explanationFr": "Dis : « Assure-moi, Seigneur, une entrée des plus dignes et une sortie tout aussi digne. Et accorde-moi une force et des arguments que je puisse opposer à mes adversaires. »"
    },
    {
     "itemNumber": 3,
@@ -2214,23 +2276,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ ٣٦﴾",
+    "text": "﴿فِي بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرۡفَعَ وَيُذۡكَرَ فِيهَا ٱسۡمُهُۥ يُسَبِّحُ لَهُۥ فِيهَا بِٱلۡغُدُوِّ وَٱلۡأٓصَالِ ٣٦﴾",
     "latin": "Fī buyūtin adhinal-lāhu an turfaʿa wayudhkara fīhasmuhū yusabbiḥu lahū fīhā bil-ghuduwwi wal-āṣāl.",
     "explanationEs": "[Esas hornacinas están] en las casas [de oración] que Dios permitió que fueran erigidas y honradas para que se invoque Su nombre. En ellas Lo glorifican por la mañana y por la tarde.",
     "note": "النور ٣٦",
     "noteEs": "Corán 24:36",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "In houses (mosques) which Allâh has ordered to be raised (to be cleaned, and to be honoured), in them His Name is remembered [i.e. Adhan, Iqamah, Salât (prayers), invocations, recitation of the Qur’ân etc.]. Therein glorify Him (Allah) in the mornings and in the afternoons or the evenings,",
+    "explanationFr": "Dans des temples qu’Allah a permis d’élever afin que Son nom y soit invoqué, Lui rendent gloire matin et soir"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰ وَأَخِيهِ أَن تَبَوَّءَا لِقَوۡمِكُمَا بِمِصۡرَ بُيُوتٗا وَٱجۡعَلُواْ بُيُوتَكُمۡ قِبۡلَةٗ وَأَقِيمُواْ ٱلصَّلَوٰةَۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ ٨٧﴾",
+    "text": "﴿وَأَوۡحَيۡنَآ إِلَىٰ مُوسَىٰ وَأَخِيهِ أَن تَبَوَّءَا لِقَوۡمِكُمَا بِمِصۡرَ بُيُوتٗا وَٱجۡعَلُواْ بُيُوتَكُمۡ قِبۡلَةٗ وَأَقِيمُواْ ٱلصَّلَوٰةَۗ وَبَشِّرِ ٱلۡمُؤۡمِنِينَ ٨٧﴾",
     "latin": "Wa-awḥaynā ilā mūsā wa-akhīhi an tabawwaʾā liqawmikumā bimiṣra buyūtan wajʿalū buyūtakum qiblatan wa-aqīmuṣ-ṣalāt wabashshiril-muʾminīn.",
     "explanationEs": "Le inspiré a Moisés y a su hermano: “Reserven algunas casas en la ciudad para su pueblo. Conviertan sus casas en lugares de culto, y sean constantes en la oración. [Oh, Moisés]: Albricia [con el auxilio de Dios] a todos los creyentes”.",
     "note": "يونس ٨٧",
     "noteEs": "Corán 10:87",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And We revealed to Mûsâ (Moses) and his brother (saying): \"Provide dwellings for your people in Egypt, and make your dwellings as places for your worship, and perform As-Salât (Iqâmat-as-Salât ), and give glad tidings to the believers.\"",
+    "explanationFr": "Nous avons révélé à Moïse et son frère : « Faites dresser en Egypte, pour votre peuple, des tentes orientées vers la direction de la prière que vous accomplirez assidûment. Et fais heureuse annonce aux croyants ! »"
    },
    {
     "itemNumber": 3,
@@ -2326,23 +2392,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
+    "text": "﴿هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةٗ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ ٣٨﴾",
     "latin": "Hunālika daʿā zakariyyā rabbahū qāla rabbi hab lī min ladunka dhurriyyatan ṭayyibatā innaka samīʿud-duʿāʾ.",
     "explanationEs": "En el templo, Zacarías invocó a su Señor diciendo: “¡Señor mío! Concédeme una descendencia piadosa, Tú escuchas los ruegos”.",
     "note": "آل عمران ٣٨",
     "noteEs": "Corán 3:38",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "At that time Zakariyâ (Zachariya) invoked his Lord, saying: \"O my Lord! Grant me from You, a good offspring. You are indeed the All-Hearer of invocation.\"",
+    "explanationFr": "Zacharie invoqua alors son Seigneur : « Accorde-moi Seigneur, par un effet de Ta grâce, une descendance vertueuse. Tu exauces toujours les prières ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا ٧٤﴾",
+    "text": "﴿وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنٖ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا ٧٤﴾",
     "latin": "Walladhīna yaqūlūna rabbanā hab lanā min azwājinā wadhurriyyātinā qurrata aʿyunin wajʿalnā lil-muttaqīna imāmā.",
     "explanationEs": "Aquellos que piden: “¡Señor nuestro! Agrácianos con cónyuges y descendientes que sean un motivo de alegría y tranquilidad para nosotros, y haz que seamos un ejemplo para los que tienen temor [de Dios]”.",
     "note": "الفرقان ٧٤",
     "noteEs": "Corán 25:74",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And those who say: \"Our Lord! Bestow on us from our wives and our offspring the comfort of our eyes, and make us leaders of the Muttaqûn(the pious. See [2:2]).\"",
+    "explanationFr": "ceux qui disent : « Veuille, Seigneur, faire de nos épouses et de nos enfants une source de joie pour nous et faire de nous des modèles de piété. »"
    },
    {
     "itemNumber": 3,
@@ -2438,23 +2508,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
+    "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
     "latin": "Rabbijʿalnī muqīmaṣ-ṣalāti wamin dhurriyyatī rabbanā wataqabbal duʿāʾ.",
     "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica.",
     "note": "إبراهيم ٤٠",
     "noteEs": "Corán 14:40",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation.",
+    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ إِحۡسَٰنًاۖ حَمَلَتۡهُ أُمُّهُۥ كُرۡهٗا وَوَضَعَتۡهُ كُرۡهٗاۖ وَحَمۡلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهۡرًاۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرۡبَعِينَ سَنَةٗ قَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ ١٥﴾",
+    "text": "﴿وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ إِحۡسَٰنًاۖ حَمَلَتۡهُ أُمُّهُۥ كُرۡهٗا وَوَضَعَتۡهُ كُرۡهٗاۖ وَحَمۡلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهۡرًاۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرۡبَعِينَ سَنَةٗ قَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ ١٥﴾",
     "latin": "Wawaṣṣaynal-insāna biwālidayhi iḥsānā ḥamalathu ummuhū kurhan wawaḍaʿathu kurhā waḥamluhū wafiṣāluhū thalāthūna shahrā ḥattā idhā balagha ashuddahū wabalagha arbaʿīna sanatan qāla rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya waʿalā wālidayya wa-an aʿmala ṣāliḥan tarḍāhu wa-aṣliḥ lī fī dhurriyyatī innī tubtu ilayka wa-innī minal-muslimīn.",
     "explanationEs": "Le he ordenado al ser humano hacer el bien a sus padres. Su madre lo ha llevado [en el vientre] con esfuerzo, y con dolor lo dio a luz. El período del embarazo y la lactancia dura treinta meses. Cuando alcance la madurez, al llegar a los cuarenta años, debe decir [en súplica]: “¡Señor mío! Haz que sepa agradecerte los favores que nos has concedido, tanto a mí como a mis padres, y que pueda realizar obras buenas que Te complazcan. Concédeme una descendencia piadosa. Me arrepiento a Ti [de mis pecados] y soy de los musulmanes”.",
     "note": "الأحقاف ١٥",
     "noteEs": "Corán 46:15",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And We have enjoined on man to be dutiful and kind to his parents. His mother bears him with hardship. And she brings him forth with hardship, and the bearing of him, and the weaning of him is thirty months, till when he attains full strength and reaches forty years, he says: \"My Lord! Grant me the power and ability that I may be grateful for Your Favour which You have bestowed upon me and upon my parents, and that I may do righteous good deeds, such as please You, and make my offspring good. Truly, I have turned to You in repentance, and truly, I am one of the Muslims (submitting to Your Will).\"",
+    "explanationFr": "Nous avons ordonné à l’homme de bien traiter ses père et mère. Sa mère le porte dans la douleur et l’enfante dans la douleur. Sa gestation et son allaitement s’étalent sur une période de trente mois jusqu’à son sevrage. Lorsque, à l’âge de quarante ans, il atteint sa pleine maturité, il dit : « Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Accorde-moi une descendance vertueuse. Je reviens à Toi repentant et suis de ceux qui Te sont entièrement soumis. »"
    },
    {
     "itemNumber": 3,
@@ -2552,23 +2626,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ ٢١﴾",
+    "text": "﴿وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ ٢١﴾",
     "latin": "Wamin āyātihī an khalaqa lakum min anfusikum azwājan litaskunū ilayhā wajaʿala baynakum mawaddatan waraḥmatā inna fī dhālika la-yātin liqawmin yatafakkarūn.",
     "explanationEs": "Entre Sus signos está haber creado cónyuges de entre ustedes para que encuentren sosiego, y dispuso entre ustedes amor y misericordia. En ello hay signos para quienes reflexionan.",
     "note": "الروم ٢١",
     "noteEs": "Corán 30:21",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And among His Signs is this, that He created for you wives from among yourselves, that you may find repose in them, and He has put between you affection and mercy. Verily, in that are indeed signs for a people who reflect.",
+    "explanationFr": "Un autre signe de Sa toute-puissance est d’avoir créé pour vous des épouses de votre espèce auprès desquelles vous goûtez au repos et d’avoir fait naître entre vous affection et tendresse. Voilà bien des signes pour des hommes capables de les méditer."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَحِلُّ لَكُمۡ أَن تَرِثُواْ ٱلنِّسَآءَ كَرۡهٗاۖ وَلَا تَعۡضُلُوهُنَّ لِتَذۡهَبُواْ بِبَعۡضِ مَآ ءَاتَيۡتُمُوهُنَّ إِلَّآ أَن يَأۡتِينَ بِفَٰحِشَةٖ مُّبَيِّنَةٖۚ وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا ١٩﴾",
+    "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ لَا يَحِلُّ لَكُمۡ أَن تَرِثُواْ ٱلنِّسَآءَ كَرۡهٗاۖ وَلَا تَعۡضُلُوهُنَّ لِتَذۡهَبُواْ بِبَعۡضِ مَآ ءَاتَيۡتُمُوهُنَّ إِلَّآ أَن يَأۡتِينَ بِفَٰحِشَةٖ مُّبَيِّنَةٖۚ وَعَاشِرُوهُنَّ بِٱلۡمَعۡرُوفِۚ فَإِن كَرِهۡتُمُوهُنَّ فَعَسَىٰٓ أَن تَكۡرَهُواْ شَيۡـٔٗا وَيَجۡعَلَ ٱللَّهُ فِيهِ خَيۡرٗا كَثِيرٗا ١٩﴾",
     "latin": "Yā ayyuhā alladhīna āmanū lā yaḥillu lakum an tarithun-nisāʾa karhā walā taʿḍulūhunna litadhhabū bibaʿḍi mā ātaytumūhunna illā an yaʾtīna bifāḥishatin mubayyinat waʿāshirūhunna bil-maʿrūf fa-in karihtumūhunna faʿasā an takrahū shayʾan wayajʿalal-lāhu fīhi khayran kathīrā.",
     "explanationEs": "¡Oh, creyentes! Quedan abolidas las costumbres [paganas preislámicas] de heredar a las mujeres como un objeto y de obligarlas a casarse y retenerlas por la fuerza para recuperar parte de lo que les habían dado, a menos que ellas cometan un acto de inmoralidad. En lugar de eso, traten amablemente a las mujeres en la convivencia. Y si algo de ellas les llegara a disgustar [sean tolerantes], puede ser que les desagrade algo en lo que Dios ha puesto un bien para ustedes.",
     "note": "النساء ١٩",
     "noteEs": "Corán 4:19",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "O you who believe! You are forbidden to inherit women against their will; and you should not treat them with harshness, that you may take away part of the Mahr you have given them, unless they commit open illegal sexual intercourse; and live with them honourably. If you dislike them, it may be that you dislike a thing and Allâh brings through it a great deal of good.",
+    "explanationFr": "Vous qui croyez ! Il ne vous est pas permis de recevoir les femmes en héritage contre leur gré, ni de porter préjudice à vos épouses dans le but de récupérer une partie des biens que vous leur avez accordés, à moins qu’elles ne commettent une abomination prouvée. Veillez, au contraire, à vous comporter convenablement envers vos épouses. Et si vous éprouvez de l’aversion pour elles, sachez que vous pouvez avoir en aversion une chose dans laquelle Allah a placé une grande bénédiction."
    },
    {
     "itemNumber": 3,
@@ -2664,23 +2742,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ ١٠﴾",
+    "text": "﴿إِنَّمَا ٱلۡمُؤۡمِنُونَ إِخۡوَةٞ فَأَصۡلِحُواْ بَيۡنَ أَخَوَيۡكُمۡۚ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُرۡحَمُونَ ١٠﴾",
     "latin": "Innamal-muʾminūna ikhwatun fa-aṣliḥū bayna akhawaykum wattaqul-lāha laʿallakum turḥamūn.",
     "explanationEs": "Los creyentes son hermanos entre sí; reconcilien a sus hermanos y tengan temor de Dios para que Él les tenga misericordia.",
     "note": "الحجرات ١٠",
     "noteEs": "Corán 49:10",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "The believers are nothing else than brothers (in Islâmic religion). So make reconciliation between your brothers, and fear Allâh, that you may receive mercy.",
+    "explanationFr": "En réalité, les croyants sont des frères. Réconciliez donc vos frères ! Craignez Allah de manière à être touchés par Sa grâce !"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِنِ ٱمۡرَأَةٌ خَافَتۡ مِنۢ بَعۡلِهَا نُشُوزًا أَوۡ إِعۡرَاضٗا فَلَا جُنَاحَ عَلَيۡهِمَآ أَن يُصۡلِحَا بَيۡنَهُمَا صُلۡحٗاۚ وَٱلصُّلۡحُ خَيۡرٞۗ وَأُحۡضِرَتِ ٱلۡأَنفُسُ ٱلشُّحَّۚ وَإِن تُحۡسِنُواْ وَتَتَّقُواْ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعۡمَلُونَ خَبِيرٗا ١٢٨﴾",
+    "text": "﴿وَإِنِ ٱمۡرَأَةٌ خَافَتۡ مِنۢ بَعۡلِهَا نُشُوزًا أَوۡ إِعۡرَاضٗا فَلَا جُنَاحَ عَلَيۡهِمَآ أَن يُصۡلِحَا بَيۡنَهُمَا صُلۡحٗاۚ وَٱلصُّلۡحُ خَيۡرٞۗ وَأُحۡضِرَتِ ٱلۡأَنفُسُ ٱلشُّحَّۚ وَإِن تُحۡسِنُواْ وَتَتَّقُواْ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعۡمَلُونَ خَبِيرٗا ١٢٨﴾",
     "latin": "Wa-inimraʾatun khāfat min baʿlihā nushūzan aw iʿrāḍan falā junāḥa ʿalayhimā an yuṣliḥā baynahumā ṣulḥā waṣ-ṣulḥu khayr wa-uḥḍiratil-anfusush-shuḥḥ wa-in tuḥsinū watattaqū fa-innal-lāha kāna bimā taʿmalūna khabīrā.",
     "explanationEs": "Si una mujer teme de su marido maltrato o rechazo, no incurrirán en falta si ambos llegan a un acuerdo, pues un acuerdo [justo] es lo mejor. El alma es propensa a la avaricia, pero si hacen el bien y tienen temor de Dios, sepan que Dios sabe bien cuanto hacen.",
     "note": "النساء ١٢٨",
     "noteEs": "Corán 4:128",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And if a woman fears cruelty or desertion on her husband’s part, there is no sin on them both if they make terms of peace between themselves; and making peace is better. And human inner-selves are swayed by greed. But if you do good and keep away from evil, verily, Allâh is Ever Well-Acquainted with what you do.",
+    "explanationFr": "Si une femme se sent dédaignée ou délaissée par son époux, l’un et l’autre ne commettent aucun péché s’ils parviennent à un arrangement. Il est d’ailleurs toujours préférable de trouver un compromis, bien que l’homme soit par nature égoïste. Mais si, redoutant d’être injustes, vous vous montrez bienveillants, sachez qu’Allah est parfaitement informé de votre comportement."
    },
    {
     "itemNumber": 3,
@@ -2776,23 +2858,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
+    "text": "﴿قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ ٢٣﴾",
     "latin": "Qālā rabbanā ẓalamnā anfusanā wa-in lam taghfir lanā watarḥamnā lanakūnanna minal-khāsirīn.",
     "explanationEs": "Ellos dijeron [arrepentidos]: “¡Señor nuestro! Hemos sido injustos con nosotros mismos; si no nos perdonas y no nos tienes misericordia, seremos de los perdidos”.",
     "note": "الأعراف ٢٣",
     "noteEs": "Corán 7:23",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "They said: \"Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your Mercy, we shall certainly be of the losers.\"",
+    "explanationFr": "Ils dirent : « Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَمَا كَانَ قَوۡلَهُمۡ إِلَّآ أَن قَالُواْ رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ١٤٧﴾",
+    "text": "﴿وَمَا كَانَ قَوۡلَهُمۡ إِلَّآ أَن قَالُواْ رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ١٤٧﴾",
     "latin": "Wamā kāna qawlahum illā an qālū rabbanaghfir lanā dhunūbanā wa-isrāfanā fī amrinā wathabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.",
     "explanationEs": "No pronunciaban otras palabras más que: “¡Señor nuestro! Perdona nuestros pecados y nuestros excesos. Afirma nuestros pasos y concédenos el triunfo sobre los que rechazan la verdad”.",
     "note": "آل عمران ١٤٧",
     "noteEs": "Corán 3:147",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And they said nothing but: \"Our Lord! Forgive us our sins and our transgressions (in keeping our duties to You), establish our feet firmly, and give us victory over the disbelieving folk.\"",
+    "explanationFr": "Ces hommes n’avaient que ces mots à la bouche : « Veuille, Seigneur, nous pardonner nos péchés et nos excès, raffermir nos pas et nous faire triompher des impies ! »"
    },
    {
     "itemNumber": 3,
@@ -2890,23 +2976,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
+    "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠ رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
     "latin": "Rabbijʿalnī muqīmaṣ-ṣalāti wamin dhurriyyatī rabbanā wataqabbal duʿāʾi rabbanaghfir lī waliwālidayya walilmuʾminīna yawma yaqūmul-ḥisāb.",
     "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica. ¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”.",
     "note": "إبراهيم ٤٠-٤١",
     "noteEs": "Corán 14:40-41",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation. \"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\"",
+    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ ١٢٧﴾",
+    "text": "﴿وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ ١٢٧﴾",
     "latin": "Wa-idh yarfaʿu ibrāhimul-qawāʿida minal-bayti wa-ismāʿīlu rabbanā taqabbal minnā innaka antas-samīʿul-ʿalīm.",
     "explanationEs": "Y [recuerden] cuando Abraham e Ismael levantaron los cimientos de La Casa, dijeron: “¡Oh, Señor! Acepta nuestra obra. Tú eres el que todo lo oye, todo lo sabe”.",
     "note": "البقرة ١٢٧",
     "noteEs": "Corán 2:127",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And (remember) when Ibrâhîm (Abraham) and (his son) Ismâ‘îl (Ishmael) were raising the foundations of the House (the Ka‘bah at Makkah), (saying), \"Our Lord! Accept (this service) from us. Verily! You are the All-Hearer, the All-Knower.\"",
+    "explanationFr": "Au moment où ils établissaient les fondations du Sanctuaire, Abraham et Ismaël priaient : « Veuille, Seigneur, accepter cette œuvre de notre part ! Tu es, en vérité, Celui qui entends tout et sais tout."
    },
    {
     "itemNumber": 3,
@@ -3004,23 +3094,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
+    "text": "﴿ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ ٦ صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ ٧﴾",
     "latin": "Ihdinaṣ-ṣirāṭal-mustaqīma ṣirāṭa alladhīna anʿamta ʿalayhim ghayril-maghḍūbi ʿalayhim walaḍ-ḍāllīn.",
     "explanationEs": "¡Guíanos por el camino recto! El camino de los que has colmado con Tus favores, no el de los que han caído en Tu ira, ni el de los que se extraviaron.",
     "note": "الفاتحة ٦-٧",
     "noteEs": "Corán 1:6-7",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error).,",
+    "explanationFr": "Guide-nous dans le droit chemin, chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés, ni celui des égarés."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٨﴾",
+    "text": "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ ٨﴾",
     "latin": "Rabbanā lā tuzigh qulūbanā baʿda idh hadaytanā wahab lanā min ladunka raḥmatā innaka antal-wahhāb.",
     "explanationEs": "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso.",
     "note": "آل عمران ٨",
     "noteEs": "Corán 3:8",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "(They say): \"Our Lord! Let not our hearts deviate (from the truth) after You have guided us, and grant us mercy from You. Truly, You are the Bestower.\"",
+    "explanationFr": "Ils disent : « Seigneur ! Ne détourne pas nos cœurs de la foi après nous avoir guidés, mais accorde-nous, par un effet de Ta miséricorde, de Tes faveurs en nous maintenant fermement attachés à la foi. C’est Toi le Grand Donateur !"
    },
    {
     "itemNumber": 3,
@@ -3110,23 +3204,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٥٣﴾",
+    "text": "﴿رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ ٥٣﴾",
     "latin": "Rabbanā āmannā bimā anzalta wattabaʿnar-rasūla faktubnā maʿash-shāhidīn.",
     "explanationEs": "¡Señor nuestro! Creemos en lo que has revelado y seguimos a Tu Profeta. Cuéntanos entre los que dan testimonio de fe”.",
     "note": "آل عمران ٥٣",
     "noteEs": "Corán 3:53",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Our Lord! We believe in what You have sent down, and we follow the Messenger [‘Îsâ (Jesus)]; so write us down among those who bear witness (to the truth i.e. Lâ ilâha illallâh - none has the right to be worshipped but Allâh).",
+    "explanationFr": "Seigneur ! Nous avons foi en Ta révélation et suivons la voie de Ton Messager. Place-nous donc au nombre de ceux qui témoignent de la vérité. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
+    "text": "﴿ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ ١٦﴾",
     "latin": "Alladhīna yaqūlūna rabbanā innanā āmannā faghfir lanā dhunūbanā waqinā ʿadhāban-nār.",
     "explanationEs": "quienes dicen: “¡Señor nuestro! Creemos en Ti. Perdónanos nuestros pecados y líbranos del castigo del Fuego”.",
     "note": "آل عمران ١٦",
     "noteEs": "Corán 3:16",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Those who say: \"Our Lord! We have indeed believed, so forgive us our sins and save us from the punishment of the Fire.\"",
+    "explanationFr": "qui disent : « Nous croyons en Toi, Seigneur ! Veuille effacer nos péchés et nous préserver du châtiment de l’Enfer »,"
    },
    {
     "itemNumber": 3,
@@ -3218,23 +3316,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
+    "text": "﴿۞ رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
     "latin": "Rabbi qad ātaytanī minal-mulki waʿallamtanī min taʾwīlil-aḥādīth fāṭiras-samāwāti wal-arḍi anta waliyyi fid-dunyā wal-ākhirat tawaffanī musliman wa-alḥiqnī biṣ-ṣāliḥīn.",
     "explanationEs": "¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos”.",
     "note": "يوسف ١٠١",
     "noteEs": "Corán 12:101",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"My Lord! You have indeed bestowed on me of the sovereignty, and taught me something of the interpretation of dreams - the (Only) Creator of the heavens and the earth! You are my Walî (Protector, Helper, Supporter, Guardian, God, Lord.) in this world and in the Hereafter. Cause me to die as a Muslim (the one submitting to Your Will), and join me with the righteous.\"",
+    "explanationFr": "Seigneur ! Tu m’as investi d’une part d’autorité et m’as appris à interpréter les rêves. Toi, Créateur des cieux et de la terre, Tu es mon Maître ici-bas et dans l’au-delà. Fais-moi rejoindre, à ma mort, les croyants vertueux en homme entièrement soumis à Ta volonté ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣﴾",
+    "text": "﴿رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيٗا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ ١٩٣﴾",
     "latin": "Rabbanā innanā samiʿnā munādiyan yunādī lil-īmāni an āminū birabbikum faʾāmannā rabbanā faghfir lanā dhunūbanā wakaffir ʿannā sayyiʾātinā watawaffanā maʿal-abrār.",
     "explanationEs": "¡Señor nuestro! Hemos oído a quien convocaba a la fe, diciendo: ‘Crean en su Señor’, y creímos. ¡Señor nuestro! Perdona nuestros pecados, borra nuestras malas acciones y, al morir, reúnenos con los piadosos.",
     "note": "آل عمران ١٩٣",
     "noteEs": "Corán 3:193",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"Our Lord! Verily, we have heard the call of one (Muhammad صلى الله عليه وسلم) calling to Faith: ‘Believe in your Lord,’ and we have believed. Our Lord! Forgive us our sins and expiate from us our evil deeds, and make us die (in the state of righteousness) along with Al-Abrâr (the pious believers of Islamic Monotheism).",
+    "explanationFr": "Nous avons, Seigneur, entendu un homme appeler à la foi et à croire en Toi, et avons répondu à son appel. Veuille, Seigneur, pardonner nos péchés, effacer nos fautes et nous faire rejoindre, à notre mort, les pieux croyants."
    },
    {
     "itemNumber": 3,
@@ -3328,12 +3430,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
+    "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
     "latin": "Fataʿālal-lāhul-malikul-ḥaqq walā taʿjal bil-qurʾāni min qabli an yuqḍā ilayka waḥyuhū waqul rabbi zidnī ʿilmā.",
     "explanationEs": "¡Exaltado sea Dios! El único Soberano real. No te adelantes [¡Oh, Mujámmad!] a repetir lo que te es revelado del Corán hasta que [el ángel Gabriel] concluya [de recitarlo], y di: “¡Señor mío! Acrecienta mi conocimiento”.",
     "note": "طه ١١٤",
     "noteEs": "Corán 20:114",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Then High above all be Allâh, the True King. And be not in haste (O Muhammad صلى الله عليه وسلم) with the Qur’ân before its revelation is completed to you, and say: \"My Lord! Increase me in knowledge.\"",
+    "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis : « Veuille, Seigneur, accroître mon savoir ! »"
    },
    {
     "itemNumber": 2,
@@ -3430,12 +3534,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَتَبَسَّمَ ضَاحِكٗا مِّن قَوۡلِهَا وَقَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
+    "text": "﴿فَتَبَسَّمَ ضَاحِكٗا مِّن قَوۡلِهَا وَقَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحٗا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ ١٩﴾",
     "latin": "Fatabassama ḍāḥikan min qawlihā waqāla rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya waʿalā wālidayya wa-an aʿmala ṣāliḥan tarḍāhu wa-adkhilnī biraḥmatika fī ʿibādikaṣ-ṣāliḥīn.",
     "explanationEs": "[Salomón] al oír lo que ella decía, sonrió y exclamó: “¡Señor mío! Haz que te agradezca los favores que nos has concedido, tanto a mí como a mis padres, que haga obras de bien que Te complazcan, y cuéntame, por Tu misericordia, entre Tus siervos justos”.",
     "note": "النمل ١٩",
     "noteEs": "Corán 27:19",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "So he [Sulaimân (Solomon)] smiled, amused at her speech and said: \"My Lord! Grant me the power and ability that I may be grateful for Your Favours which You have bestowed on me and on my parents, and that I may do righteous good deeds that will please You, and admit me by Your Mercy among Your righteous slaves.\"",
+    "explanationFr": "Ces mots firent sourire Salomon qui dit : « Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Et veuille m’admettre, par un effet de Ta miséricorde, parmi Tes vertueux serviteurs ! »"
    },
    {
     "itemNumber": 2,
@@ -3536,23 +3642,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَدَعَا رَبَّهُۥٓ أَنِّي مَغۡلُوبٞ فَٱنتَصِرۡ ١٠﴾",
+    "text": "﴿فَدَعَا رَبَّهُۥٓ أَنِّي مَغۡلُوبٞ فَٱنتَصِرۡ ١٠﴾",
     "latin": "Fadaʿā rabbahū annī maghlūbun fantaṣir.",
     "explanationEs": "Entonces [Noé] invocó a su Señor: “¡Me han vencido, Te pido ayuda!”",
     "note": "القمر ١٠",
     "noteEs": "Corán 54:10",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Then he invoked his Lord (saying): \"I have been overcome, so help (me)!\"",
+    "explanationFr": "Invoquant son Seigneur, il dit : « Venge-moi de ce peuple qui me laisse impuissant ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَخَرَجَ مِنۡهَا خَآئِفٗا يَتَرَقَّبُۖ قَالَ رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٢١﴾",
+    "text": "﴿فَخَرَجَ مِنۡهَا خَآئِفٗا يَتَرَقَّبُۖ قَالَ رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ ٢١﴾",
     "latin": "Fakharaja minhā khāʾifan yataraqqab qāla rabbi najjinī minal-qawmiẓ-ẓālimīn.",
     "explanationEs": "Presuroso, Moisés se alejó de la ciudad con temor y cautela, diciendo: “¡Señor mío! Protégeme de los opresores”.",
     "note": "القصص ٢١",
     "noteEs": "Corán 28:21",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "So he escaped from there, looking about in a state of fear. He said: \"My Lord! Save me from the people who are Zâlimûn (polytheists and wrong-doers)!\"",
+    "explanationFr": "Avec la même appréhension et toujours sur ses gardes, Moïse quitta la ville en implorant : « Sauve-moi, Seigneur, de ce peuple injuste. »"
    },
    {
     "itemNumber": 3,
@@ -3644,23 +3754,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٥٠﴾",
+    "text": "﴿وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٥٠﴾",
     "latin": "Walammā barazū lijālūta wajunūdihī qālū rabbanā afrigh ʿalaynā ṣabran wathabbit aqdāmanā wanṣurnā ʿalal-qawmil-kāfirīn.",
     "explanationEs": "Al enfrentarse a Goliat y sus soldados suplicaban: “¡Señor nuestro! Danos paciencia, mantennos firmes y concédenos la victoria sobre los que niegan la verdad”.",
     "note": "البقرة ٢٥٠",
     "noteEs": "Corán 2:250",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And when they advanced to meet Jâlût (Goliath) and his forces, they invoked: \"Our Lord! Pour forth on us patience, and set firm our feet and make us victorious over the disbelieving people.\"",
+    "explanationFr": "Lorsqu’ils firent face à Goliath et son armée, ils implorèrent : « Veuille, Seigneur, nous armer de patience, raffermir nos pas et nous faire triompher de ce peuple impie ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنۡ ءَامَنَّا بِـَٔايَٰتِ رَبِّنَا لَمَّا جَآءَتۡنَاۚ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
+    "text": "﴿وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنۡ ءَامَنَّا بِـَٔايَٰتِ رَبِّنَا لَمَّا جَآءَتۡنَاۚ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرٗا وَتَوَفَّنَا مُسۡلِمِينَ ١٢٦﴾",
     "latin": "Wamā tanqimu minnā illā an āmannā biʾāyāti rabbinā lammā jāʾatnā rabbanā afrigh ʿalaynā ṣabran watawaffanā muslimīn.",
     "explanationEs": "Solo te vengas de nosotros porque hemos creído cuando llegaron los milagros de nuestro Señor. ¡Señor nuestro! Danos paciencia y haznos morir musulmanes, sometidos a Ti”.",
     "note": "الأعراف ١٢٦",
     "noteEs": "Corán 7:126",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"And you take vengeance on us only because we believed in the Ayât (proofs, evidence, lessons, signs, etc.) of our Lord when they reached us! Our Lord! pour out on us patience, and cause us to die as Muslims.\"",
+    "explanationFr": "Le seul reproche que tu puisses d’ailleurs nous faire est d’avoir cru aux signes de notre Seigneur qui se sont manifestés à nous. Veuille, Seigneur, nous armer de patience et nous rappeler à Toi entièrement soumis à Ta volonté. »"
    },
    {
     "itemNumber": 3,
@@ -3748,12 +3862,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قَدۡ كَانَتۡ لَكُمۡ أُسۡوَةٌ حَسَنَةٞ فِيٓ إِبۡرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذۡ قَالُواْ لِقَوۡمِهِمۡ إِنَّا بُرَءَٰٓؤُاْ مِنكُمۡ وَمِمَّا تَعۡبُدُونَ مِن دُونِ ٱللَّهِ كَفَرۡنَا بِكُمۡ وَبَدَا بَيۡنَنَا وَبَيۡنَكُمُ ٱلۡعَدَٰوَةُ وَٱلۡبَغۡضَآءُ أَبَدًا حَتَّىٰ تُؤۡمِنُواْ بِٱللَّهِ وَحۡدَهُۥٓ إِلَّا قَوۡلَ إِبۡرَٰهِيمَ لِأَبِيهِ لَأَسۡتَغۡفِرَنَّ لَكَ وَمَآ أَمۡلِكُ لَكَ مِنَ ٱللَّهِ مِن شَيۡءٖۖ رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٤﴾",
+    "text": "﴿قَدۡ كَانَتۡ لَكُمۡ أُسۡوَةٌ حَسَنَةٞ فِيٓ إِبۡرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذۡ قَالُواْ لِقَوۡمِهِمۡ إِنَّا بُرَءَٰٓؤُاْ مِنكُمۡ وَمِمَّا تَعۡبُدُونَ مِن دُونِ ٱللَّهِ كَفَرۡنَا بِكُمۡ وَبَدَا بَيۡنَنَا وَبَيۡنَكُمُ ٱلۡعَدَٰوَةُ وَٱلۡبَغۡضَآءُ أَبَدًا حَتَّىٰ تُؤۡمِنُواْ بِٱللَّهِ وَحۡدَهُۥٓ إِلَّا قَوۡلَ إِبۡرَٰهِيمَ لِأَبِيهِ لَأَسۡتَغۡفِرَنَّ لَكَ وَمَآ أَمۡلِكُ لَكَ مِنَ ٱللَّهِ مِن شَيۡءٖۖ رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ ٤﴾",
     "latin": "Qad kānat lakum uswatun ḥasanatun fī ibrāhīma walladhīna maʿahū idh qālū liqawmihim innā buraʾaʾu minkum wamimmā taʿbudūna min dūnil-lāhi kafarnā bikum wabadā baynanā wabaynakumul-ʿadāwatu wal-baghḍāʾu abadan ḥattā tuʾminū bil-lāhi waḥdahū illā qawla ibrāhīma li-abīhi la-astaghfiranna laka wamā amliku laka minal-lāhi min shay rabbanā ʿalayka tawakkalnā wa-ilayka anabnā wa-ilaykal-maṣīr.",
     "explanationEs": "Tienen un buen ejemplo en Abraham y sus seguidores, cuando dijeron a su pueblo: “Nosotros somos inocentes de ustedes y de cuanto adoran en lugar de Dios. Negamos que haya verdad en lo que ustedes creen, y comenzará la animadversión y el desacuerdo [en temas de creencia] hasta que no acepten que solamente Dios merece ser adorado”. Pero no hagan como Abraham, cuando le dijo a su padre: “Pediré perdón por ti, pero no puedo hacer nada por ti ante Dios”. [Abraham oraba diciendo:] “¡Señor nuestro! A Ti nos encomendamos, a Ti pedimos perdón y a Ti volveremos.",
     "note": "الممتحنة ٤",
     "noteEs": "Corán 60:4",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Indeed there has been an excellent example for you in Ibrâhîm (Abraham) and those with him, when they said to their people: \"Verily, we are free from you and whatever you worship besides Allâh: we have rejected you, and there has started between us and you hostility and hatred for ever until you believe in Allâh Alone\" - except the saying of Ibrâhîm (Abraham) to his father: \"Verily, I will ask forgiveness (from Allâh) for you, but I have no power to do anything for you before Allâh.\" Our Lord! In You (Alone) we put our trust, and to You (Alone) we turn in repentance, and to You (Alone) is (our) final Return.",
+    "explanationFr": "Vous avez un bel exemple en Abraham et en ses compagnons, lorsqu’ils dirent aux leurs : « Nous vous désavouons et vous renions, vous et les fausses divinités que vous adorez en dehors d’Allah. Inimitié et haine sont à jamais déclarées entre nous tant que vous ne croirez pas en Allah seul. » Exception faite de ces paroles adressées par Abraham à son père : « Je ne manquerai pas d’implorer le pardon d’Allah en ta faveur, bien que je ne puisse rien pour toi contre le châtiment d’Allah. » Abraham et ses compagnons implorèrent : « C’est à Toi, Seigneur, que nous nous en remettons, que nous revenons repentants et que nous retournerons !"
    },
    {
     "itemNumber": 2,
@@ -3852,23 +3968,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبَّنَآ إِنَّكَ تَعۡلَمُ مَا نُخۡفِي وَمَا نُعۡلِنُۗ وَمَا يَخۡفَىٰ عَلَى ٱللَّهِ مِن شَيۡءٖ فِي ٱلۡأَرۡضِ وَلَا فِي ٱلسَّمَآءِ ٣٨﴾",
+    "text": "﴿رَبَّنَآ إِنَّكَ تَعۡلَمُ مَا نُخۡفِي وَمَا نُعۡلِنُۗ وَمَا يَخۡفَىٰ عَلَى ٱللَّهِ مِن شَيۡءٖ فِي ٱلۡأَرۡضِ وَلَا فِي ٱلسَّمَآءِ ٣٨﴾",
     "latin": "Rabbanā innaka taʿlamu mā nukhfī wamā nuʿlin wamā yakhfā ʿalal-lāhi min shayʾin fil-arḍi walā fis-samāʾ.",
     "explanationEs": "¡Señor nuestro! Tú bien sabes lo que ocultamos y lo que manifestamos, y no hay nada en la Tierra ni en el cielo que pueda esconderse de Dios.",
     "note": "إبراهيم ٣٨",
     "noteEs": "Corán 14:38",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"O our Lord! Certainly, You know what we conceal and what we reveal. Nothing on the earth or in the heaven is hidden from Allâh.",
+    "explanationFr": "Seigneur ! Tu connais aussi bien ce que nous gardons secret que ce que nous laissons paraître. Rien, sur terre ou dans le ciel, ne saurait être caché à Allah."
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَمِنۡهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
+    "text": "﴿وَمِنۡهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١﴾",
     "latin": "Waminhum man yaqūlu rabbanā ātinā fid-dunyā ḥasanatan wafil-ākhirati ḥasanatan waqinā ʿadhāban-nār.",
     "explanationEs": "Pero entre ellos hay quienes dicen: “¡Señor nuestro! Danos bienestar en esta vida y en la otra, y presérvanos del tormento del Fuego”.",
     "note": "البقرة ٢٠١",
     "noteEs": "Corán 2:201",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And of them there are some who say: \"Our Lord! Give us in this world that which is good and in the Hereafter that which is good, and save us from the torment of the Fire!\"",
+    "explanationFr": "Et il en est qui implorent : « Seigneur ! Accorde-nous bonheur ici-bas et félicité dans l’au-delà, et préserve-nous du châtiment de l’Enfer ! »"
    },
    {
     "itemNumber": 3,
@@ -3960,12 +4080,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قَدِ ٱفۡتَرَيۡنَا عَلَى ٱللَّهِ كَذِبًا إِنۡ عُدۡنَا فِي مِلَّتِكُم بَعۡدَ إِذۡ نَجَّىٰنَا ٱللَّهُ مِنۡهَاۚ وَمَا يَكُونُ لَنَآ أَن نَّعُودَ فِيهَآ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّنَاۚ وَسِعَ رَبُّنَا كُلَّ شَيۡءٍ عِلۡمًاۚ عَلَى ٱللَّهِ تَوَكَّلۡنَاۚ رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ ٨٩﴾",
+    "text": "﴿قَدِ ٱفۡتَرَيۡنَا عَلَى ٱللَّهِ كَذِبًا إِنۡ عُدۡنَا فِي مِلَّتِكُم بَعۡدَ إِذۡ نَجَّىٰنَا ٱللَّهُ مِنۡهَاۚ وَمَا يَكُونُ لَنَآ أَن نَّعُودَ فِيهَآ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّنَاۚ وَسِعَ رَبُّنَا كُلَّ شَيۡءٍ عِلۡمًاۚ عَلَى ٱللَّهِ تَوَكَّلۡنَاۚ رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ ٨٩﴾",
     "latin": "Qadiftaraynā ʿalal-lāhi kadhiban in ʿudnā fī millatikum baʿda idh najjānal-lāhu minhā wamā yakūnu lanā an naʿūda fīhā illā an yashāʾal-lāhu rabbunā wasiʿa rabbunā kulla shayʾin ʿilmā ʿalal-lāhi tawakkalnā rabbanaftaḥ baynanā wabayna qawminā bil-ḥaqqi wa-anta khayrul-fātiḥīn.",
     "explanationEs": "Estaríamos mintiendo acerca de Dios si volviéramos a su religión después de que Dios nos ha salvado de ella, y no volveremos a ella salvo que fuera la voluntad de Dios, nuestro Señor. Su conocimiento lo abarca todo y a Dios nos encomendamos. ¡Señor nuestro! Juzga entre nosotros y nuestro pueblo, Tú eres el mejor de los jueces”.",
     "note": "الأعراف ٨٩",
     "noteEs": "Corán 7:89",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"We should have invented a lie against Allâh if we returned to your religion, after Allâh has rescued us from it. And it is not for us to return to it unless Allâh, our Lord, should will. Our Lord comprehends all things in His Knowledge. In Allâh (Alone) we put our trust. Our Lord! Judge between us and our people in truth, for You are the Best of those who give judgment.\"",
+    "explanationFr": "Nous prononcerions un infâme mensonge sur Allah si nous revenions à ce culte dont Il nous a délivrés. Nous ne saurions d’ailleurs revenir à cette religion que si Allah, notre Seigneur dont la science embrasse toute chose, en décide ainsi. Nous nous en remettons entièrement à Allah. Veuille, Seigneur, Toi le plus équitable des juges, trancher en toute justice ce différend qui nous oppose à notre peuple. »"
    },
    {
     "itemNumber": 2,
@@ -4064,23 +4186,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحٗا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ ١١٨﴾",
+    "text": "﴿فَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحٗا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ ١١٨﴾",
     "latin": "Faftaḥ baynī wabaynahum fatḥan wanajjinī waman maʿiya minal-muʾminīn.",
     "explanationEs": "Juzga definitivamente entre ellos y yo. Salva a los creyentes que están conmigo, y a mí con ellos”.",
     "note": "الشعراء ١١٨",
     "noteEs": "Corán 26:118",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Therefore judge You between me and them, and save me and those of the believers who are with me.\"",
+    "explanationFr": "Tranche donc notre différend de manière définitive. Sauve-moi, ainsi que les croyants qui me suivent. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ ١٦٩﴾",
+    "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ ١٦٩﴾",
     "latin": "Rabbi najjinī wa-ahlī mimmā yaʿmalūn.",
     "explanationEs": "¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen”.",
     "note": "الشعراء ١٦٩",
     "noteEs": "Corán 26:169",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"My Lord! Save me and my family from what they do.\"",
+    "explanationFr": "avant d’implorer : « Veuille, Seigneur, me préserver, ainsi que les miens, du châtiment qui les attend pour prix de leurs agissements ! »"
    },
    {
     "itemNumber": 3,
@@ -4095,7 +4221,7 @@ const ahwalData = [
    },
    {
     "itemNumber": 4,
-    "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
+    "text": "﴿لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧﴾",
     "explanationEs": "No hay más divinidad que Tú, ¡Glorificado seas! Ciertamente he sido de los injustos. — Isa García",
     "latin": "Lā ilāha illā Anta subḥānaka innī kuntu minaẓ-ẓālimīn.",
     "subtitleAr": "مِنَ السُّنَّةِ النَّبَوِيَّةِ",
@@ -4172,23 +4298,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَقَالُواْ عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٨٦﴾",
+    "text": "﴿فَقَالُواْ عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ ٨٥ وَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٨٦﴾",
     "latin": "Faqālū ʿalal-lāhi tawakkalnā rabbanā lā tajʿalnā fitnatan lilqawmiẓ-ẓālimīna wanajjinā biraḥmatika minal-qawmil-kāfirīn.",
     "explanationEs": "Dijeron: “En Dios nos encomendamos, ¡Señor nuestro! No permitas que nos domine este pueblo opresor. Y por Tu misericordia, sálvanos de la gente que rechaza el mensaje”.",
     "note": "يونس ٨٥-٨٦",
     "noteEs": "Corán 10:85-86",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "They said: \"In Allâh we put our trust. Our Lord! Make us not a trial for the folk who are Zâlimûn (polytheists and wrong-doers) (i.e. do not make them overpower us). \"And save us by Your Mercy from the disbelieving folk.\"",
+    "explanationFr": "Ils répondirent : « Nous nous en remettons entièrement à Allah. Ne nous place pas, Seigneur, sous le pouvoir des mécréants, car ils mettraient notre foi à l’épreuve ! Veuille, par un effet de Ta miséricorde, nous délivrer de ce peuple impie ! »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٥﴾",
+    "text": "﴿رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةٗ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ ٥﴾",
     "latin": "Rabbanā lā tajʿalnā fitnatan lilladhīna kafarū waghfir lanā rabbanā innaka antal-ʿazīzul-ḥakīm.",
     "explanationEs": "¡Señor nuestro! No permitas que los que se han negado a creer nos persigan, ni hagas de nosotros una causa por la cual se alejen [del Islam]. Perdónanos, ¡Señor nuestro! Tú eres el Poderoso, el Sabio”.",
     "note": "الممتحنة ٥",
     "noteEs": "Corán 60:5",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"Our Lord! Make us not a trial for the disbelievers, and forgive us, Our Lord! Verily, You, only You, are the All-Mighty, the All-Wise.\"",
+    "explanationFr": "Ne nous place pas, Seigneur, sous le pouvoir des mécréants qui mettraient alors notre foi à l’épreuve et pardonne-nous, Seigneur, Toi le Tout-Puissant, l’infiniment Sage. »"
    },
    {
     "itemNumber": 3,
@@ -4284,12 +4414,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
+    "text": "﴿لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ ٢٨٦﴾",
     "latin": "Lā yukalliful-lāhu nafsan illā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā rabbanā walā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalā alladhīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihī waʿfu ʿannā waghfir lanā warḥamnā anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn.",
     "explanationEs": "Dios no exige a nadie por encima de sus posibilidades, a su favor tendrá el bien que haga, y en su contra tendrá el mal que haga. “¡Señor nuestro! No nos castigues si olvidamos o cometemos un error. ¡Señor nuestro! No nos impongas una carga como la que impusiste a quienes nos precedieron. ¡Señor nuestro! No nos impongas algo superior a lo que podamos soportar. Perdónanos, absuélvenos y ten misericordia de nosotros. Tú eres nuestro Protector, concédenos el triunfo sobre los que niegan la verdad”.",
     "note": "البقرة ٢٨٦",
     "noteEs": "Corán 2:286",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\"",
+    "explanationFr": "Allah n’impose à une âme que ce qu’elle peut supporter. Elle sera récompensée pour ses bonnes œuvres, châtiée pour ses péchés. « Seigneur ! Ne nous tiens pas rigueur de nos oublis ou de nos erreurs ! Ne nous accable pas, Seigneur, d’un fardeau semblable à celui imposé aux nations qui nous ont précédés. Ne nous impose pas, Seigneur, ce que nous ne pouvons supporter. Veuille effacer nos fautes, pardonner nos péchés et nous faire miséricorde. Tu es notre Maître et Protecteur, accorde-nous donc la victoire sur les mécréants. »"
    },
    {
     "itemNumber": 2,
@@ -4388,12 +4520,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
+    "text": "﴿فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرٖ فَقِيرٞ ٢٤﴾",
     "latin": "Fasaqā lahumā thumma tawallā ilaẓ-ẓilli faqāla rabbi innī limā anzalta ilayya min khayrin faqīr.",
     "explanationEs": "Entonces [Moisés] abrevó al rebaño por ellas, y al terminar se retiró a la sombra y exclamó: “¡Señor mío! Realmente necesito cualquier gracia que me concedas”.",
     "note": "القصص ٢٤",
     "noteEs": "Corán 28:24",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "So he watered (their flocks) for them, then he turned back to shade, and said: \"My Lord! truly, I am in need of whatever good that You bestow on me!\"",
+    "explanationFr": "Moïse abreuva donc leurs bêtes, puis alla se mettre à l’ombre en implorant : « J’ai grand besoin, Seigneur, de tout bienfait que Tu voudras bien répandre sur moi. »"
    },
    {
     "itemNumber": 2,
@@ -4492,12 +4626,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَلَمَّا تَوَجَّهَ تِلۡقَآءَ مَدۡيَنَ قَالَ عَسَىٰ رَبِّيٓ أَن يَهۡدِيَنِي سَوَآءَ ٱلسَّبِيلِ ٢٢﴾",
+    "text": "﴿وَلَمَّا تَوَجَّهَ تِلۡقَآءَ مَدۡيَنَ قَالَ عَسَىٰ رَبِّيٓ أَن يَهۡدِيَنِي سَوَآءَ ٱلسَّبِيلِ ٢٢﴾",
     "latin": "Walammā tawajjaha tilqāʾa madyana qāla ʿasā rabbī an yahdiyanī sawāʾas-sabīl.",
     "explanationEs": "Y cuando se encontraba camino a Madián dijo: “¡Pueda que mi Señor me guie por el camino correcto!”",
     "note": "القصص ٢٢",
     "noteEs": "Corán 28:22",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And when he went towards (the land of) Madyan (Midian), he said: \"It may be that my Lord guides me to the Right Way.\"",
+    "explanationFr": "Se dirigeant vers Madian, il dit : « J’espère que mon Seigneur me mettra sur la bonne voie. »"
    },
    {
     "itemNumber": 2,
@@ -4598,12 +4734,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿إِذۡ أَوَى ٱلۡفِتۡيَةُ إِلَى ٱلۡكَهۡفِ فَقَالُواْ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا ١٠﴾",
+    "text": "﴿إِذۡ أَوَى ٱلۡفِتۡيَةُ إِلَى ٱلۡكَهۡفِ فَقَالُواْ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةٗ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدٗا ١٠﴾",
     "latin": "Idh awal-fityatu ilal-kahfi faqālū rabbanā ātinā min ladunka raḥmatan wahayyi lanā min amrinā rashadā.",
     "explanationEs": "Cuando los jóvenes se refugiaron en la caverna dijeron: “¡Señor nuestro! Acógenos en Tu misericordia y concédenos que nuestra situación se solucione correctamente”.",
     "note": "الكهف ١٠",
     "noteEs": "Corán 18:10",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "(Remember) when the young men fled for refuge (from their disbelieving folk) to the Cave. They said: \"Our Lord! Bestow on us mercy from Yourself, and facilitate for us our affair in the right way!\"",
+    "explanationFr": "Lorsque, s’étant réfugiés dans une caverne, ces jeunes gens implorèrent : « Veuille, Seigneur, par un effet de Ta miséricorde, nous assister dans notre entreprise et nous ménager une issue favorable. »"
    },
    {
     "itemNumber": 2,
@@ -4700,23 +4838,27 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿لِتَسۡتَوُۥاْ عَلَىٰ ظُهُورِهِۦ ثُمَّ تَذۡكُرُواْ نِعۡمَةَ رَبِّكُمۡ إِذَا ٱسۡتَوَيۡتُمۡ عَلَيۡهِ وَتَقُولُواْ سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ ١٤﴾",
+    "text": "﴿لِتَسۡتَوُۥاْ عَلَىٰ ظُهُورِهِۦ ثُمَّ تَذۡكُرُواْ نِعۡمَةَ رَبِّكُمۡ إِذَا ٱسۡتَوَيۡتُمۡ عَلَيۡهِ وَتَقُولُواْ سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ ١٣ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ ١٤﴾",
     "latin": "Litastawu ʿalā ẓuhūrihī thumma tadhkurū niʿmata rabbikum idhastawaytum ʿalayhi wataqūlū subḥāna alladhī sakhkhara lanā hādhā wamā kunnā lahū muqrinīna wa-innā ilā rabbinā lamunqalibūn.",
     "explanationEs": "para que se transporten en ellos y agradezcan las mercedes de su Señor. Pero una vez sentados digan: “Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo], y ante nuestro Señor hemos de regresar”.",
     "note": "الزخرف ١٣-١٤",
     "noteEs": "Corán 43:13-14",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "In order that you may mount on their backs, and then may remember the Favour of your Lord when you mount thereon, and say: \"Glory to Him Who has subjected this to us, and we could never have it (by our efforts). And verily, to Our Lord we indeed are to return!\"",
+    "explanationFr": "afin que, une fois installés sur eux, vous vous souveniez des faveurs de votre Seigneur et disiez : « Gloire à Celui qui nous a soumis ceci, ce dont nous étions nous-mêmes incapables. C’est en vérité à notre Seigneur que nous ferons tous retour. »"
    },
    {
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ ٤١﴾",
+    "text": "﴿۞ وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ ٤١﴾",
     "latin": "Waqālarkabū fīhā bismil-lāhi majrēhā wamursāhā inna rabbī laghafūrun raḥīm.",
     "explanationEs": "Dijo [Noé]: “¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso”.",
     "note": "هود ٤١",
     "noteEs": "Corán 11:41",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "And he [Nûh (Noah) عليه السلام] said: \"Embark therein: in the Name of Allâh will be its (moving) course and its (resting) anchorage. Surely, my Lord is Oft-Forgiving, Most Merciful.\" (Tafsir At-Tabarî)",
+    "explanationFr": "Noé dit : « Montez à bord. Qu’au nom d’Allah, l’Arche fende les flots et arrive à bon port. Mon Seigneur, en vérité, est Très Clément et Très Miséricordieux. »"
    },
    {
     "itemNumber": 3,
@@ -4808,12 +4950,14 @@ const ahwalData = [
     "itemNumber": 1,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي وَيَسِّرۡ لِيٓ أَمۡرِي وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
+    "text": "﴿قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦ وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨﴾",
     "latin": "Qāla rabbishraḥ lī ṣadrī wayassir lī amrī waḥlul ʿuqdatan min lisānī yafqahū qawlī.",
     "explanationEs": "Dijo [Moisés]: “¡Señor mío! Abre mi corazón [y dame valor], facilita mi misión, suelta el nudo que hay en mi lengua para que comprendan mis palabras,",
     "note": "طه ٢٥-٢٨",
     "noteEs": "Corán 20:25-28",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "[Mûsâ (Moses)] said: \"O my Lord! Open for me my chest (grant me self-confidence, contentment, and boldness). \"And ease my task for me; \"And loose the knot (the defect) from my tongue, (i.e. remove the incorrectness from my speech) [That occurred as a result of a brand of fire which Mûsâ (Moses) put in his mouth when he was an infant]. (Tafsir At-Tabarî). \"That they understand my speech.",
+    "explanationFr": "Moïse dit : « Veuille, Seigneur, dissiper l’angoisse qui m’oppresse, me faciliter l’accomplissement de ma mission, et me débarrasser de mes difficultés d’élocution, afin qu’ils saisissent parfaitement mes paroles."
    },
    {
     "itemNumber": 2,
@@ -5031,12 +5175,14 @@ const ahwalData = [
     "itemNumber": 2,
     "subtitleAr": "مِنَ الْقُرْآنِ الْكَرِيمِ",
     "subtitleEs": "Del Corán",
-    "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
+    "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
     "latin": "Rabbanaghfir lī waliwālidayya walilmuʾminīna yawma yaqūmul-ḥisāb.",
     "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”.",
     "note": "إبراهيم ٤١",
     "noteEs": "Corán 14:41",
-    "noCounter": true
+    "noCounter": true,
+    "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\"",
+    "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. »"
    },
    {
     "itemNumber": 3,
