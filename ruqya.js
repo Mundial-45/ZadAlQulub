@@ -360,7 +360,7 @@ const ruqyahData = [
           {
             "itemNumber": 28,
             "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbin-nās (1). Malikin-nās (2). Ilāhin-nās (3). Min sharril-waswāsil-khannās (4). Alladhī yuwaswisu fī ṣudūrin-nās (5). Minal-jinnati wan-nās (6).",
+            "latin": "Bismillāhir-Raḥmānir-Raḥīm\n❝Qul aʿūdhu bi-Rabbin-nās (1). Malikin-nās (2). Ilāhin-nās (3). Min sharril-waswāsil-khannās (4). Alladhī yuwaswisu fī ṣudūrin-nās (5). Minal-jinnati wan-nās❞ (6).",
             "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (114:1-6) — Traducción de Isa García",
             "count": 3,
             "maxCount": 3,
@@ -623,7 +623,7 @@ const ruqyahData = [
           {
             "itemNumber": 48,
             "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-            "latin": "Bismillāhir-Raḥmānir-Raḥīm\nQul aʿūdhu bi-Rabbin-nās (1). Malikin-nās (2). Ilāhin-nās (3). Min sharril-waswāsil-khannās (4). Alladhī yuwaswisu fī ṣudūrin-nās (5). Minal-jinnati wan-nās (6).",
+            "latin": "Bismillāhir-Raḥmānir-Raḥīm\n❝Qul aʿūdhu bi-Rabbin-nās (1). Malikin-nās (2). Ilāhin-nās (3). Min sharril-waswāsil-khannās (4). Alladhī yuwaswisu fī ṣudūrin-nās (5). Minal-jinnati wan-nās❞ (6).",
             "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (114:1-6) — Traducción de Isa García",
             "count": 3,
             "maxCount": 3,
