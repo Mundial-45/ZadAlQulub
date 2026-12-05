@@ -297,9 +297,9 @@
       card.appendChild(mk('h3', '', es ? c.tEs : c.tAr));
       var arEl = mk('div', 'adab-ar custom-text-size'); linkedText(arEl, c.ar, c.links);
       function dd(label, el) { var d = mk('details', 'ah-dd'); d.appendChild(mk('summary', '', label)); d.appendChild(el); return d; }
-      if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style', c.latin));
+      if (es && c.latin) card.appendChild(mk('div', 'adab-latin latin-text-style ah-center', c.latin));
       if (es) {
-        var esEl = mk('div', 'adab-es es-text-style'); linkedText(esEl, c.es, c.linksEs);
+        var esEl = mk('div', 'adab-es es-text-style ah-center'); linkedText(esEl, c.es, c.linksEs);
         card.appendChild(c.latin ? dd('Traducción', esEl) : esEl);
         card.appendChild(dd('Texto árabe', arEl));
       } else card.appendChild(arEl);
