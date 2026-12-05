@@ -35,3 +35,4 @@ Idioma de trabajo: español.
 
 ## Versículos del Corán (latín y traducción)
 - En el latín, el versículo va entre ❝ ❞ (equivalente de ﴿ ﴾). En la traducción: sin adornos (sin « »), con la referencia entre paréntesis y el traductor: «… (2:255) — Traducción de Isa García» (fr: Traduction de…, en: Translation by…). Si la traducción es de otra fuente, se pone esa; si no se sabe, solo la referencia.
+- Las aleyas y suras COMPLETAS se traducen siempre desde los CSV de `fuentes/quran/` (es Isa García, fr Rashid Maash, en Hilali-Khan), también en Azkar, Adya y Ruqya. En idiomas, el fr/en va en el diccionario `*_i18n.js` con la clave del texto español: si se cambia ese texto, hay que re-claveado el diccionario.

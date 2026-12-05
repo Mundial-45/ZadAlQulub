@@ -47,7 +47,7 @@ const adyaData = [
       "itemNumber": 5,
       "text": "﴿رَبَّنَآ إِنَّكَ جَامِعُ ٱلنَّاسِ لِيَوۡمٖ لَّا رَيۡبَ فِيهِۚ إِنَّ ٱللَّهَ لَا يُخۡلِفُ ٱلۡمِيعَادَ ٩﴾",
       "latin": "❝Rabbanā innaka jāmiʿu n-nāsi li-yawmin lā rayba fīh, innallāha lā yukhliful-mīʿād.❞",
-      "explanationEs": "¡Señor nuestro! [Atestiguamos que] Tú reunirás a los seres humanos para un Día ineludible. Allah no falta jamás a Su promesa. (3:9) — Traducción de Isa García",
+      "explanationEs": "¡Señor nuestro! [Atestiguamos que] Tú reunirás a los seres humanos para un Día ineludible. Dios no falta jamás a Su promesa”. (3:9) — Traducción de Isa García",
       "note": "سورة آل عمران الآية 9",
       "noteEs": "Corán 3:9",
       "audioUrls": [
@@ -170,7 +170,7 @@ const adyaData = [
       "itemNumber": 18,
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "❝Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.❞",
-      "explanationEs": "¡Señor mío! Haz que yo mantenga la oración, y también algunos de mis descendientes. ¡Señor nuestro! Acepta mi súplica. (14:40) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica. (14:40) — Traducción de Isa García",
       "note": "سورة إبراهيم الآية 40",
       "noteEs": "Corán 14:40",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-040.opus"]
@@ -179,7 +179,7 @@ const adyaData = [
       "itemNumber": 19,
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
-      "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio. (14:41) — Traducción de Isa García",
+      "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q014-041.opus"]
@@ -215,7 +215,7 @@ const adyaData = [
       "itemNumber": 23,
       "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "❝Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.❞",
-      "explanationEs": "Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento. (20:114) — Traducción de Isa García",
+      "explanationEs": "¡Exaltado sea Dios! El único Soberano real. No te adelantes [¡Oh, Mujámmad!] a repetir lo que te es revelado del Corán hasta que [el ángel Gabriel] concluya [de recitarlo], y di: “¡Señor mío! Acrecienta mi conocimiento”. (20:114) — Traducción de Isa García",
       "note": "سورة طه الآية 114",
       "noteEs": "Corán 20:114",
       "audioUrls": ["https://github.com/Mundial-45/ZadAlQulub-Audio/raw/refs/heads/main/Quran/Q020-114.opus"]
@@ -802,7 +802,7 @@ const adyaData = [
       "itemNumber": 76,
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
-      "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición. (71:28) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
       "note": "سورة نوح 28",
       "noteEs": "Corán 71:28",
       "audioUrls": [
@@ -824,7 +824,7 @@ const adyaData = [
       "itemNumber": 78,
       "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "❝Rabbanā wa-jʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan lak, wa arinā manāsikanā wa tub ʿalaynā, innaka antat-Tawwābur-Raḥīm.❞",
-      "explanationEs": "¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso. (2:128) — Traducción de Isa García",
+      "explanationEs": "“¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso”. (2:128) — Traducción de Isa García",
       "note": "سورة البقرة 128",
       "noteEs": "Corán 2:128",
       "audioUrls": [
@@ -846,7 +846,7 @@ const adyaData = [
       "itemNumber": 80,
       "text": "﴿رَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ ٤٠﴾",
       "latin": "❝Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ.❞",
-      "explanationEs": "¡Señor mío! Haz que yo mantenga la oración y también parte de mi descendencia. ¡Señor nuestro! Acepta mi súplica. (14:40) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Haz que tanto mis descendientes como yo seamos fervientes practicantes de la oración. ¡Señor nuestro! Concédeme esta súplica. (14:40) — Traducción de Isa García",
       "note": "سورة إبراهيم 40",
       "noteEs": "Corán 14:40",
       "audioUrls": [
@@ -857,7 +857,7 @@ const adyaData = [
       "itemNumber": 81,
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
-      "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca el Juicio. (14:41) — Traducción de Isa García",
+      "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
       "note": "سورة إبراهيم 41",
       "noteEs": "Corán 14:41",
       "audioUrls": [
@@ -880,7 +880,7 @@ const adyaData = [
       "itemNumber": 83,
       "text": "﴿رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ ١٠٠﴾",
       "latin": "❝Rabbi hab lī minaṣ-ṣāliḥīn.❞",
-      "explanationEs": "¡Señor mío! Concédeme un hijo justo. (37:100) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Concédeme un hijo justo”. (37:100) — Traducción de Isa García",
       "note": "سورة الصافات 100",
       "noteEs": "Corán 37:100",
       "audioUrls": [
@@ -902,7 +902,7 @@ const adyaData = [
       "itemNumber": 85,
       "text": "﴿رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ ١٦٩﴾",
       "latin": "❝Rabbi najjinī wa ahlī mimmā yaʿmalūn.❞",
-      "explanationEs": "¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen. (26:169) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Protégenos, a mi familia y a mí, de lo que ellos hacen”. (26:169) — Traducción de Isa García",
       "note": "سورة الشعراء 169",
       "noteEs": "Corán 26:169",
       "audioUrls": [
@@ -924,7 +924,7 @@ const adyaData = [
       "itemNumber": 87,
       "text": "﴿رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ١٠١﴾",
       "latin": "❝Rabbi qad ātaytanī minal-mulki wa ʿallamtanī min taʾwīlil-aḥādīth, fāṭiras-samāwāti wal-arḍ, anta waliyyī fid-dunyā wal-ākhira, tawaffanī musliman wa alḥiqnī biṣ-ṣāliḥīn.❞",
-      "explanationEs": "¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos. (12:101) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Me has concedido autoridad y me has enseñado la interpretación de los sueños. ¡Creador de los cielos y la Tierra! Tú eres mi Protector en esta vida y en la otra, hazme morir sometido a Ti, y reúneme con los virtuosos”. (12:101) — Traducción de Isa García",
       "note": "سورة يوسف 101",
       "noteEs": "Corán 12:101",
       "audioUrls": [
@@ -1089,7 +1089,7 @@ const adyaData = [
       "itemNumber": 102,
       "text": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا ١١٤﴾",
       "latin": "❝Fa-taʿālā Allāhu al-Maliku al-Ḥaqq, wa lā taʿjal bil-Qurʾāni min qabli an yuqḍā ilayka waḥyuh, wa qul Rabbi zidnī ʿilmā.❞",
-      "explanationEs": "Exaltado sea Allah, el Rey, la Verdad. No te apresures con el Corán antes de que se complete su revelación, y di: ¡Señor mío! Acrecienta mi conocimiento. (20:114) — Traducción de Isa García",
+      "explanationEs": "¡Exaltado sea Dios! El único Soberano real. No te adelantes [¡Oh, Mujámmad!] a repetir lo que te es revelado del Corán hasta que [el ángel Gabriel] concluya [de recitarlo], y di: “¡Señor mío! Acrecienta mi conocimiento”. (20:114) — Traducción de Isa García",
       "note": "سورة طه 114",
       "noteEs": "Corán 20:114",
       "audioUrls": [
@@ -1129,7 +1129,7 @@ const adyaData = [
       "itemNumber": 382,
       "text": "﴿ٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِ وَلَهُ ٱلۡحَمۡدُ فِي ٱلۡأٓخِرَةِۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ ١ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۚ وَهُوَ ٱلرَّحِيمُ ٱلۡغَفُورُ﴾",
       "latin": "❝Al-ḥamdu lillāhi alladhī lahū mā fis-samāwāti wa mā fil-arḍi wa lahul-ḥamdu fil-ākhirati wa huwal-ḥakīmul-khabīr. yaʿlamu mā yaliju fil-arḍi wa mā yakhruju minhā wa mā yanzilu mina s-samāʾi wa mā yaʿruju fīhā wa huwar-raḥīmul-ghafūr.❞",
-      "explanationEs": "Alabado sea Allah, a Quien pertenece cuanto hay en los cielos y en la tierra; y a Él pertenece la alabanza en la Otra Vida. Él es el Sabio, el Bien Informado. Sabe lo que penetra en la tierra y lo que sale de ella, lo que desciende del cielo y lo que asciende a él. Y Él es el Misericordioso, el Perdonador. (34:1-2) — Traducción de Isa García",
+      "explanationEs": "¡Alabado sea Dios, a Quien pertenece cuanto hay en los cielos y la Tierra! Suyas serán las alabanzas en la otra vida. Él es el Sabio, el que está bien informado. Sabe lo que ingresa en la tierra y lo que surge de ella. Lo que desciende del cielo y lo que sube hacia él. Él es el Misericordioso, el Perdonador. (34:1-2) — Traducción de Isa García",
       "note": "سورة سبأ 1–2",
       "noteEs": "Corán 34:1-2"
     },
@@ -1137,7 +1137,7 @@ const adyaData = [
       "itemNumber": 383,
       "text": "﴿ٱلۡحَمۡدُ لِلَّهِ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ جَاعِلِ ٱلۡمَلَٰٓئِكَةِ رُسُلًا أُوْلِيٓ أَجۡنِحَةٖ مَّثۡنَىٰ وَثُلَٰثَ وَرُبَٰعَۚ يَزِيدُ فِي ٱلۡخَلۡقِ مَا يَشَآءُۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
       "latin": "❝Al-ḥamdu lillāhi fāṭiris-samāwāti wal-arḍi jāʿilil-malāʾikati rusulan ulī ajniḥatin mathnā wa thulātha wa rubāʿ, yazīdu fil-khalqi mā yashāʾ, innallāha ʿalā kulli shayʾin qadīr.❞",
-      "explanationEs": "Alabado sea Allah, Creador de los cielos y de la tierra, que hizo de los ángeles mensajeros dotados de alas, de dos en dos, de tres en tres y de cuatro en cuatro. Aumenta en la creación lo que quiere. Ciertamente Allah tiene poder sobre todas las cosas. (35:1) — Traducción de Isa García",
+      "explanationEs": "¡Alabado sea Dios, el Originador de los cielos y de la Tierra! Dispuso que los ángeles fueran Sus enviados [para transmitir el Mensaje a Sus Profetas], dotados de dos, tres o cuatro alas. [Dios] añade a la creación lo que quiere. Dios tiene poder sobre todas las cosas. (35:1) — Traducción de Isa García",
       "note": "سورة فاطر 1",
       "noteEs": "Corán 35:1"
     },
@@ -1388,7 +1388,7 @@ const adyaData = [
       "itemNumber": 115,
       "text": "﴿فَقُلۡتُ ٱسۡتَغۡفِرُواْ رَبَّكُمۡ إِنَّهُۥ كَانَ غَفَّارٗا ١٠ يُرۡسِلِ ٱلسَّمَآءَ عَلَيۡكُم مِّدۡرَارٗا ١١ وَيُمۡدِدۡكُم بِأَمۡوَٰلٖ وَبَنِينَ وَيَجۡعَل لَّكُمۡ جَنَّٰتٖ وَيَجۡعَل لَّكُمۡ أَنۡهَٰرٗا ١٢﴾",
       "latin": "❝Fa-qultus-taghfirū Rabbakum innahū kāna ghaffārā. Yursilis-samāʾa ʿalaykum midrārā. Wa yumdidkum bi-amwālin wa banīna wa yajʿal lakum jannātin wa yajʿal lakum anhārā.❞",
-      "explanationEs": "Entonces dije: Pedid perdón a vuestro Señor, pues Él es sumamente Perdonador. Enviará sobre vosotros lluvias abundantes del cielo, os proveerá de bienes e hijos, y os concederá jardines y ríos. (71:10-12) — Traducción de Isa García",
+      "explanationEs": "Y les dije: ‘Pidan perdón a su Señor, porque Él es Indulgente, así les enviará del cielo bendiciones en abundancia, y les concederá numerosas propiedades y muchos hijos, como también les concederá jardines y ríos. (71:10-12) — Traducción de Isa García",
       "note": "سورة نوح الآيات 10-12",
       "noteEs": "Corán 71:10-12",
       "audioUrls": [
@@ -1675,7 +1675,7 @@ const adyaData = [
       "itemNumber": 140,
       "text": "﴿رَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةٗ مُّسۡلِمَةٗ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ ١٢٨﴾",
       "latin": "❝Rabbanā waj-ʿalnā muslimayni laka wa min dhurriyyatinā ummatan muslimatan laka wa arinā manāsikanā wa tub ʿalaynā innaka Antat-Tawwābur-Raḥīm.❞",
-      "explanationEs": "¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga (como una nación de musulmanes). Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso. (Al-Baqarah: 128) (2:128) — Traducción de Isa García",
+      "explanationEs": "“¡Señor nuestro! Haz que nosotros nos entreguemos a Tu voluntad, y que nuestra descendencia también lo haga [como una nación de musulmanes]. Enséñanos nuestros ritos para la peregrinación y acepta nuestro arrepentimiento; Tú eres el Indulgente, el Misericordioso”. (2:128) — Traducción de Isa García",
       "note": "سورة البقرة الآية 128",
       "noteEs": "Corán 2:128",
       "audioUrls": [
@@ -1686,7 +1686,7 @@ const adyaData = [
       "itemNumber": 141,
       "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
       "latin": "❝Rabbanāgh-fir lī wa li-wālidayya wa lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
-      "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se tome cuenta. (Ibrahim: 41) (14:41) — Traducción de Isa García",
+      "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
       "note": "سورة إبراهيم الآية 41",
       "noteEs": "Corán 14:41",
       "audioUrls": [
@@ -1741,7 +1741,7 @@ const adyaData = [
       "itemNumber": 146,
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
-      "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición. (Nuh: 28) (71:28) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
       "audioUrls": [
@@ -2118,7 +2118,7 @@ const adyaData = [
       "itemNumber": 180,
       "text": "﴿رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنٗا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا ٢٨﴾",
       "latin": "❝Rabbigh-fir lī wa li-wālidayya wa liman dakhala baytiya muʾminan wa lil-muʾminīna wal-muʾmināti wa lā tazidiẓ-ẓālimīna illā tabārā.❞",
-      "explanationEs": "¡Señor mío! Perdóname a mí, a mis padres, a quien ingrese creyente a mi casa, y a todos los creyentes y las creyentes, y no aumentes a los injustos sino en perdición. (Nuh: 28) (71:28) — Traducción de Isa García",
+      "explanationEs": "¡Señor mío! Perdóname y perdona a mis padres, a todo aquel que ingrese a mi casa como creyente, y a todos los hombres y mujeres que crean en Ti. Pero a los injustos opresores, acreciéntales su perdición”. (71:28) — Traducción de Isa García",
       "note": "سورة نوح من الآية 28",
       "noteEs": "Corán 71:28 (fragmento)",
       "audioUrls": [
@@ -3458,7 +3458,7 @@ const adyaData = [
           "subtitleEs": "Del Corán: por los padres y los creyentes",
           "text": "﴿رَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ ٤١﴾",
           "latin": "❝Rabbanā-ghfir lī wa-liwālidayya wa-lil-muʾminīna yawma yaqūmul-ḥisāb.❞",
-          "explanationEs": "¡Señor nuestro! Perdóname a mí, a mis padres y a los creyentes el Día en que se establezca la cuenta. Súplica del profeta Ibrahim (que la paz sea con él). (Ibrahim: 41) (14:41) — Traducción de Isa García",
+          "explanationEs": "¡Señor nuestro! Perdóname, así como a mis padres y a todos los creyentes el Día que se celebre el Juicio [Final]”. (14:41) — Traducción de Isa García",
           "note": "سورة إبراهيم الآية 41",
           "noteEs": "Corán 14:41",
           "audioUrls": [
