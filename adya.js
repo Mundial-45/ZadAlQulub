@@ -867,7 +867,7 @@ const adyaData = [
     {
       "itemNumber": 82,
       "text": "﴿رَبِّ هَبۡ لِي حُكۡمٗا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ ٨٣ وَٱجۡعَل لِّي لِسَانَ صِدۡقٖ فِي ٱلۡأٓخِرِينَ ٨٤ وَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ ٨٥﴾ ﴿وَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ ٨٧﴾",
-      "latin": "Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm. … Wa lā tukhzinī yaw❝ma yubʿathūn.❞",
+      "latin": "Rabbi hab lī ḥukman wa alḥiqnī biṣ-ṣāliḥīn, wa-jʿal lī lisāna ṣidqin fil-ākhirīn, wa-jʿalnī min warathati jannatin-naʿīm. … ❝Wa lā tukhzinī yawma yubʿathūn❞.",
       "explanationEs": "«¡Señor mío! Concédeme sabiduría y estar entre los justos. Concédeme tener una buena reputación entre las generaciones futuras. Hazme estar entre los que heredarán el Jardín de las Delicias».\n«Y no me humilles el Día de la Resurrección». — Traducción de Isa García",
       "note": "سورة الشعراء 83، 84، 85، 87",
       "noteEs": "Corán 26:83, 84, 85, 87",

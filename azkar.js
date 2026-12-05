@@ -21,7 +21,7 @@ const azkarData = [
                   {
                     "itemNumber": 2,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul h❝uwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. (112:1-4) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -34,7 +34,7 @@ const azkarData = [
                   {
                     "itemNumber": 3,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul a❝ʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. (113:1-5) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -47,7 +47,7 @@ const azkarData = [
                   {
                     "itemNumber": 4,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul a❝ʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (114:1-6) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -298,7 +298,7 @@ const azkarData = [
                   {
                     "itemNumber": 26,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul h❝uwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”. (112:1-4) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -311,7 +311,7 @@ const azkarData = [
                   {
                     "itemNumber": 27,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul a❝ʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”. (113:1-5) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -324,7 +324,7 @@ const azkarData = [
                   {
                     "itemNumber": 28,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul a❝ʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (114:1-6) — Traducción de Isa García",
                     "count": 3,
                     "maxCount": 3,
@@ -564,7 +564,7 @@ const azkarData = [
                   {
                     "itemNumber": 49,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾\n\nبِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾\n\nبِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul h❝uwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad.\n\nBismil-lāh❞ir-raḥmānir-raḥīm\nQul aʿūdhu birabbi❝l-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad.\n\nBismil-lāhir-raḥmānir-raḥ❞īm\nQul aʿūdhu birabbin-nāsi malikin-❝nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\nBismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\nBismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”.\n\nEn el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”.\n\nEn el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (112:1-114:6) — Traducción de Isa García",
                     "noteBefore": "يَجْمَعُ كَفَّيْهِ ثُمَّ يَنْفُثُ فِيهِمَا فَيَقْرَأُ فِيهِمَا:",
                     "noteBeforeEs": "Junta las palmas de sus manos, sopla suavemente en ellas y recita en ellas:",
@@ -1670,7 +1670,7 @@ const azkarData = [
                   {
                     "itemNumber": 125,
                     "text": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ \n﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤﴾\n\nبِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ٥﴾\n\nبِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ\n﴿قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ ١ مَلِكِ ٱلنَّاسِ ٢ إِلَٰهِ ٱلنَّاسِ ٣ مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ ٤ ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ ٥ مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ ٦﴾",
-                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\nQul h❝uwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad.\n\nBismil-lāh❞ir-raḥmānir-raḥīm\nQul aʿūdhu birabbi❝l-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad.\n\nBismil-lāhir-raḥmānir-raḥ❞īm\nQul aʿūdhu birabbin-nāsi malikin-❝nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās.❞",
+                    "latin": "Bismil-lāhir-raḥmānir-raḥīm\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\nBismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\nBismil-lāhir-raḥmānir-raḥīm\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
                     "explanationEs": "En el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Él es Al-lah, Uno. Al-lah es el Absoluto. No engendró ni fue engendrado. Y no hay nada ni nadie que sea semejante a Él”.\n\nEn el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor del amanecer, de todo el mal que existe en lo que Él creó, del mal de la oscuridad de la noche cuando se extiende, del mal de las [hechiceras] sopladoras de nudos, y del mal del envidioso cuando envidia”.\n\nEn el nombre de Dios, el Compasivo con toda la creación, el Misericordioso con los creyentes.\nDi: “Me refugio en el Señor de los seres humanos, en el Rey Soberano de los seres humanos, en el [único] Dios de los seres humanos, de la maldad del [demonio] susurrador que huye [cuando el nombre de Dios es mencionado], que susurra en los corazones de los seres humanos, y existe entre los yinn y entre los seres humanos”. (112:1-114:6) — Traducción de Isa García",
                     "count": 1,
                     "maxCount": 1,
