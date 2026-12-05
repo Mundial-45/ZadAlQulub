@@ -29,7 +29,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ﴾",
-              "es": "Yo soy Al-lah, y no hay más divinidad que Yo. Adórame solo a Mí y haz la oración para recordarme. — Isa García",
+              "es": "Yo soy Al-lah, y no hay más divinidad que Yo. Adórame solo a Mí y haz la oración para recordarme. — Traducción de Isa García",
               "refAr": "[طه: 14]",
               "refEs": "Corán 20:14 (Ṭāhā)"
             }
@@ -45,7 +45,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ﴾",
-              "es": "Di: «Él es Al-lah, Uno.» — Isa García",
+              "es": "Di: «Él es Al-lah, Uno.» — Traducción de Isa García",
               "refAr": "[الإخلاص: 1]",
               "refEs": "Corán 112:1 (Al-Ikhlāṣ)"
             }
@@ -61,7 +61,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى﴾",
-              "es": "Glorifica el nombre de tu Señor, el Altísimo. — Isa García",
+              "es": "Glorifica el nombre de tu Señor, el Altísimo. — Traducción de Isa García",
               "refAr": "[الأعلى: 1]",
               "refEs": "Corán 87:1 (Al-Aʿlā)"
             }
@@ -77,7 +77,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ﴾",
-              "es": "¡Lee! Que tu Señor es el más Generoso. — Isa García",
+              "es": "¡Lee! Que tu Señor es el más Generoso. — Traducción de Isa García",
               "refAr": "[العلق: 3]",
               "refEs": "Corán 96:3 (Al-ʿAlaq)"
             }
@@ -93,7 +93,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Isa García",
+              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Traducción de Isa García",
               "refAr": "[البقرة: 163]",
               "refEs": "Corán 2:163 (Al-Baqarah)"
             }
@@ -109,7 +109,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Isa García",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -125,7 +125,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Isa García",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -141,7 +141,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Isa García",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -157,7 +157,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلۡأَوَّلُ وَٱلۡأٓخِرُ وَٱلظَّٰهِرُ وَٱلۡبَاطِنُۖ وَهُوَ بِكُلِّ شَيۡءٍ عَلِيمٌ﴾",
-              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Isa García",
+              "es": "Él es el Primero y el Último, el Manifiesto y el Oculto. Él conoce todas las cosas. — Traducción de Isa García",
               "refAr": "[الحديد: 3]",
               "refEs": "Corán 57:3 (Al-Ḥadīd)"
             }
@@ -173,7 +173,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Isa García",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -189,7 +189,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّا كُنَّا مِن قَبۡلُ نَدۡعُوهُۖ إِنَّهُۥ هُوَ ٱلۡبَرُّ ٱلرَّحِيمُ﴾",
-              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso. — Isa García",
+              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso. — Traducción de Isa García",
               "refAr": "[الطور: 28]",
               "refEs": "Corán 52:28 (Aṭ-Ṭūr)"
             }
@@ -205,7 +205,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا خَلۡقُكُمۡ وَلَا بَعۡثُكُمۡ إِلَّا كَنَفۡسٖ وَٰحِدَةٍۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ﴾",
-              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Isa García",
+              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Traducción de Isa García",
               "refAr": "[لقمان: 28]",
               "refEs": "Corán 31:28 (Luqmān)"
             }
@@ -221,7 +221,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا﴾",
-              "es": "glorifica alabando a tu Señor y pide Su perdón; Él es Indulgente. — Isa García",
+              "es": "glorifica alabando a tu Señor y pide Su perdón; Él es Indulgente. — Traducción de Isa García",
               "refAr": "[النصر: 3]",
               "refEs": "Corán 110:3 (An-Naṣr)"
             }
@@ -237,7 +237,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -253,7 +253,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن كُلُّ نَفۡسٖ لَّمَّا عَلَيۡهَا حَافِظٞ﴾",
-              "es": "Todo ser humano tiene designado un ángel protector que registra sus obras. — Isa García",
+              "es": "Todo ser humano tiene designado un ángel protector que registra sus obras. — Traducción de Isa García",
               "refAr": "[الطارق: 4]",
               "refEs": "Corán 86:4 (Aṭ-Ṭāriq)"
             }
@@ -269,7 +269,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِذَا حُيِّيتُم بِتَحِيَّةٖ فَحَيُّواْ بِأَحۡسَنَ مِنۡهَآ أَوۡ رُدُّوهَآۗ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَيۡءٍ حَسِيبًا﴾",
-              "es": "Si los saludan respondan con un saludo igual o mejor. Dios tiene en cuenta todas las cosas. — Isa García",
+              "es": "Si los saludan respondan con un saludo igual o mejor. Dios tiene en cuenta todas las cosas. — Traducción de Isa García",
               "refAr": "[النساء: 86]",
               "refEs": "Corán 4:86 (An-Nisāʾ)"
             }
@@ -285,7 +285,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَمَا كَانَ لَهُۥ عَلَيۡهِم مِّن سُلۡطَٰنٍ إِلَّا لِنَعۡلَمَ مَن يُؤۡمِنُ بِٱلۡأٓخِرَةِ مِمَّنۡ هُوَ مِنۡهَا فِي شَكّٖۗ وَرَبُّكَ عَلَىٰ كُلِّ شَيۡءٍ حَفِيظٞ﴾",
-              "es": "[El demonio] no tenía poder sobre ellos, sino [que les susurró] para que se hiciera evidente quién creía en la otra vida y quién de ellos tenía dudas. Tu Señor está atento a todas las cosas. — Isa García",
+              "es": "[El demonio] no tenía poder sobre ellos, sino [que les susurró] para que se hiciera evidente quién creía en la otra vida y quién de ellos tenía dudas. Tu Señor está atento a todas las cosas. — Traducción de Isa García",
               "refAr": "[سبأ: 21]",
               "refEs": "Corán 34:21 (Sabaʾ)"
             }
@@ -301,7 +301,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالَ سَلَٰمٌ عَلَيۡكَۖ سَأَسۡتَغۡفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ بِي حَفِيّٗا﴾",
-              "es": "Dijo [Abraham]: «¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo.» — Isa García",
+              "es": "Dijo [Abraham]: «¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo.» — Traducción de Isa García",
               "refAr": "[مريم: 47]",
               "refEs": "Corán 19:47 (Maryam)"
             }
@@ -317,7 +317,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّهُۥ يُحۡيِ ٱلۡمَوۡتَىٰ وَأَنَّهُۥ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
-              "es": "Porque Dios es la Verdad. Él resucitará a los muertos, y es sobre toda cosa Poderoso. — Isa García",
+              "es": "Porque Dios es la Verdad. Él resucitará a los muertos, y es sobre toda cosa Poderoso. — Traducción de Isa García",
               "refAr": "[الحج: 6]",
               "refEs": "Corán 22:6 (Al-Ḥajj)"
             }
@@ -333,7 +333,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَوۡمَئِذٖ يُوَفِّيهِمُ ٱللَّهُ دِينَهُمُ ٱلۡحَقَّ وَيَعۡلَمُونَ أَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ ٱلۡمُبِينُ﴾",
-              "es": "Ese día, Dios les pagará lo que merecen por lo que hicieron, y finalmente sabrán que Dios es la Verdad evidente. — Isa García",
+              "es": "Ese día, Dios les pagará lo que merecen por lo que hicieron, y finalmente sabrán que Dios es la Verdad evidente. — Traducción de Isa García",
               "refAr": "[النور: 25]",
               "refEs": "Corán 24:25 (An-Nūr)"
             }
@@ -349,7 +349,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Isa García",
+              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Traducción de Isa García",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -365,7 +365,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Isa García",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Traducción de Isa García",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -381,7 +381,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
-              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Isa García",
+              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Traducción de Isa García",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
             }
@@ -397,7 +397,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾",
-              "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación. — Isa García",
+              "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación. — Traducción de Isa García",
               "refAr": "[آل عمران: 2]",
               "refEs": "Corán 3:2 (Āli ʿImrān)"
             }
@@ -413,7 +413,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡحَيُّ ٱلۡقَيُّومُ﴾",
-              "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación. — Isa García",
+              "es": "Dios, no hay otra divinidad que Él, el Viviente, se basta a Sí mismo y se ocupa de toda la creación. — Traducción de Isa García",
               "refAr": "[آل عمران: 2]",
               "refEs": "Corán 3:2 (Āli ʿImrān)"
             }
@@ -436,7 +436,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡقَاهِرُ فَوۡقَ عِبَادِهِۦۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ﴾",
-              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Isa García",
+              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Traducción de Isa García",
               "refAr": "[الأنعام: 18]",
               "refEs": "Corán 6:18 (Al-Anʿām)"
             }
@@ -452,7 +452,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Isa García",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -468,7 +468,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ رَبَّكَ هُوَ ٱلۡخَلَّٰقُ ٱلۡعَلِيمُ﴾",
-              "es": "Tu Señor es el Creador, el que todo lo sabe. — Isa García",
+              "es": "Tu Señor es el Creador, el que todo lo sabe. — Traducción de Isa García",
               "refAr": "[الحجر: 86]",
               "refEs": "Corán 15:86 (Al-Ḥijr)"
             }
@@ -484,7 +484,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَمِنَ ٱلنَّاسِ مَن يَشۡرِي نَفۡسَهُ ٱبۡتِغَآءَ مَرۡضَاتِ ٱللَّهِۚ وَٱللَّهُ رَءُوفُۢ بِٱلۡعِبَادِ﴾",
-              "es": "Aunque entre la gente hay quienes dan su vida anhelando complacer a Dios, y Dios es compasivo con Sus siervos. — Isa García",
+              "es": "Aunque entre la gente hay quienes dan su vida anhelando complacer a Dios, y Dios es compasivo con Sus siervos. — Traducción de Isa García",
               "refAr": "[البقرة: 207]",
               "refEs": "Corán 2:207 (Al-Baqarah)"
             }
@@ -500,7 +500,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾",
-              "es": "el Compasivo, el Misericordioso. — Isa García",
+              "es": "el Compasivo, el Misericordioso. — Traducción de Isa García",
               "refAr": "[الفاتحة: 3]",
               "refEs": "Corán 1:3 (Al-Fātiḥah)"
             }
@@ -516,7 +516,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ﴾",
-              "es": "el Compasivo, el Misericordioso. — Isa García",
+              "es": "el Compasivo, el Misericordioso. — Traducción de Isa García",
               "refAr": "[الفاتحة: 3]",
               "refEs": "Corán 1:3 (Al-Fātiḥah)"
             }
@@ -532,7 +532,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ﴾",
-              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Isa García",
+              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Traducción de Isa García",
               "refAr": "[الذاريات: 58]",
               "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
             }
@@ -548,7 +548,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّا يَحِلُّ لَكَ ٱلنِّسَآءُ مِنۢ بَعۡدُ وَلَآ أَن تَبَدَّلَ بِهِنَّ مِنۡ أَزۡوَٰجٖ وَلَوۡ أَعۡجَبَكَ حُسۡنُهُنَّ إِلَّا مَا مَلَكَتۡ يَمِينُكَۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ رَّقِيبٗا﴾",
-              "es": "No te será lícito que vuelvas a casarte luego de esta revelación, ni sustituir a una por otra aunque fueran muy hermosas, excepto lo que posea tu diestra. Dios todo lo observa. — Isa García",
+              "es": "No te será lícito que vuelvas a casarte luego de esta revelación, ni sustituir a una por otra aunque fueran muy hermosas, excepto lo que posea tu diestra. Dios todo lo observa. — Traducción de Isa García",
               "refAr": "[الأحزاب: 52]",
               "refEs": "Corán 33:52 (Al-Aḥzāb)"
             }
@@ -564,7 +564,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -580,7 +580,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا خَلۡقُكُمۡ وَلَا بَعۡثُكُمۡ إِلَّا كَنَفۡسٖ وَٰحِدَةٍۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٌ﴾",
-              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Isa García",
+              "es": "La creación de todos ustedes y su resurrección es [tan fácil para Dios] como si fuera la de un solo ser. Dios todo lo oye, todo lo ve. — Traducción de Isa García",
               "refAr": "[لقمان: 28]",
               "refEs": "Corán 31:28 (Luqmān)"
             }
@@ -596,7 +596,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّا يَفۡعَلُ ٱللَّهُ بِعَذَابِكُمۡ إِن شَكَرۡتُمۡ وَءَامَنتُمۡۚ وَكَانَ ٱللَّهُ شَاكِرًا عَلِيمٗا﴾",
-              "es": "¿Para qué iba Dios a castigarlos [por sus ofensas pasadas] si son [ahora] agradecidos y creyentes? Dios todo lo aprecia, todo lo sabe. — Isa García",
+              "es": "¿Para qué iba Dios a castigarlos [por sus ofensas pasadas] si son [ahora] agradecidos y creyentes? Dios todo lo aprecia, todo lo sabe. — Traducción de Isa García",
               "refAr": "[النساء: 147]",
               "refEs": "Corán 4:147 (An-Nisāʾ)"
             }
@@ -612,7 +612,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Isa García",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Traducción de Isa García",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -628,7 +628,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلَّذِي لَهُۥ مُلۡكُ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ﴾",
-              "es": "a Quien pertenece el reino de los cielos y de la tierra. Dios es testigo de todo. — Isa García",
+              "es": "a Quien pertenece el reino de los cielos y de la tierra. Dios es testigo de todo. — Traducción de Isa García",
               "refAr": "[البروج: 9]",
               "refEs": "Corán 85:9 (Al-Burūj)"
             }
@@ -644,7 +644,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱللَّهُ ٱلصَّمَدُ﴾",
-              "es": "Al-lah es el Absoluto. — Isa García",
+              "es": "Al-lah es el Absoluto. — Traducción de Isa García",
               "refAr": "[الإخلاص: 2]",
               "refEs": "Corán 112:2 (Al-Ikhlāṣ)"
             }
@@ -660,7 +660,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Conocedor de lo oculto y de lo manifiesto. Él es el Compasivo, el Misericordioso. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Conocedor de lo oculto y de lo manifiesto. Él es el Compasivo, el Misericordioso. — Traducción de Isa García",
               "refAr": "[الحشر: 22]",
               "refEs": "Corán 59:22 (Al-Ḥashr)"
             }
@@ -676,7 +676,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱلَّذِي يُصَوِّرُكُمۡ فِي ٱلۡأَرۡحَامِ كَيۡفَ يَشَآءُۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Quien, acorde a Su voluntad, les da forma en el útero. No hay otra divinidad salvo Él, el Poderoso, el Sabio. — Isa García",
+              "es": "Él es Quien, acorde a Su voluntad, les da forma en el útero. No hay otra divinidad salvo Él, el Poderoso, el Sabio. — Traducción de Isa García",
               "refAr": "[آل عمران: 6]",
               "refEs": "Corán 3:6 (Āli ʿImrān)"
             }
@@ -692,7 +692,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ﴾",
-              "es": "Glorifica el nombre de tu Señor, el Grandioso. — Isa García",
+              "es": "Glorifica el nombre de tu Señor, el Grandioso. — Traducción de Isa García",
               "refAr": "[الواقعة: 74]",
               "refEs": "Corán 56:74 (Al-Wāqiʿah)"
             }
@@ -708,7 +708,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَأُوْلَٰٓئِكَ عَسَى ٱللَّهُ أَن يَعۡفُوَ عَنۡهُمۡۚ وَكَانَ ٱللَّهُ عَفُوًّا غَفُورٗا﴾",
-              "es": "A ellos Dios los perdonará, porque Dios es Remisorio, Indulgente. — Isa García",
+              "es": "A ellos Dios los perdonará, porque Dios es Remisorio, Indulgente. — Traducción de Isa García",
               "refAr": "[النساء: 99]",
               "refEs": "Corán 4:99 (An-Nisāʾ)"
             }
@@ -724,7 +724,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Isa García",
+              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Traducción de Isa García",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -740,7 +740,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَا يَدۡعُونَ مِن دُونِهِ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ﴾",
-              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Isa García",
+              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Traducción de Isa García",
               "refAr": "[لقمان: 30]",
               "refEs": "Corán 31:30 (Luqmān)"
             }
@@ -756,7 +756,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ﴾",
-              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio. — Isa García",
+              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio. — Traducción de Isa García",
               "refAr": "[ص: 66]",
               "refEs": "Corán 38:66 (Ṣād)"
             }
@@ -772,7 +772,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ﴾",
-              "es": "Dijo [Noé]: «¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso.» — Isa García",
+              "es": "Dijo [Noé]: «¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso.» — Traducción de Isa García",
               "refAr": "[هود: 41]",
               "refEs": "Corán 11:41 (Hūd)"
             }
@@ -788,7 +788,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلۡفُقَرَآءُ إِلَى ٱللَّهِۖ وَٱللَّهُ هُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ﴾",
-              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Isa García",
+              "es": "¡Oh, gente! Ustedes son los que necesitan de Dios, mientras que Dios es el que tiene dominio absoluto y es digno de toda alabanza. — Traducción de Isa García",
               "refAr": "[فاطر: 15]",
               "refEs": "Corán 35:15 (Fāṭir)"
             }
@@ -804,7 +804,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ يَجۡمَعُ بَيۡنَنَا رَبُّنَا ثُمَّ يَفۡتَحُ بَيۡنَنَا بِٱلۡحَقِّ وَهُوَ ٱلۡفَتَّاحُ ٱلۡعَلِيمُ﴾",
-              "es": "Diles: «Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe.» — Isa García",
+              "es": "Diles: «Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe.» — Traducción de Isa García",
               "refAr": "[سبأ: 26]",
               "refEs": "Corán 34:26 (Sabaʾ)"
             }
@@ -820,7 +820,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَلَيۡسَ ذَٰلِكَ بِقَٰدِرٍ عَلَىٰٓ أَن يُحۡـِۧيَ ٱلۡمَوۡتَىٰ﴾",
-              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos. — Isa García",
+              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos. — Traducción de Isa García",
               "refAr": "[القيامة: 40]",
               "refEs": "Corán 75:40 (Al-Qiyāmah)"
             }
@@ -843,7 +843,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡقَاهِرُ فَوۡقَ عِبَادِهِۦۚ وَهُوَ ٱلۡحَكِيمُ ٱلۡخَبِيرُ﴾",
-              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Isa García",
+              "es": "Él tiene total dominio sobre Sus siervos, y Él es el Sabio, el Conocedor. — Traducción de Isa García",
               "refAr": "[الأنعام: 18]",
               "refEs": "Corán 6:18 (Al-Anʿām)"
             }
@@ -859,7 +859,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -875,7 +875,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يُسَبِّحُ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ لَهُ ٱلۡمُلۡكُ وَلَهُ ٱلۡحَمۡدُۖ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٌ﴾",
-              "es": "Todo cuanto existe en los cielos y en la Tierra glorifica a Dios. Suyo es el reino y Suyas son las alabanzas. Él tiene poder sobre todas las cosas. — Isa García",
+              "es": "Todo cuanto existe en los cielos y en la Tierra glorifica a Dios. Suyo es el reino y Suyas son las alabanzas. Él tiene poder sobre todas las cosas. — Traducción de Isa García",
               "refAr": "[التغابن: 1]",
               "refEs": "Corán 64:1 (At-Taghābun)"
             }
@@ -891,7 +891,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ﴾",
-              "es": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán. — Isa García",
+              "es": "Y cuando Mis siervos te pregunten por Mí [¡Oh, Mujámmad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que me obedezcan y crean en Mí, que así se encaminarán. — Traducción de Isa García",
               "refAr": "[البقرة: 186]",
               "refEs": "Corán 2:186 (Al-Baqarah)"
             }
@@ -907,7 +907,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ﴾",
-              "es": "No valoran ni enaltecen a Dios como Se merece. Dios es Fuerte, Poderoso. — Isa García",
+              "es": "No valoran ni enaltecen a Dios como Se merece. Dios es Fuerte, Poderoso. — Traducción de Isa García",
               "refAr": "[الحج: 74]",
               "refEs": "Corán 22:74 (Al-Ḥajj)"
             }
@@ -923,7 +923,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّوۡ أَرَادَ ٱللَّهُ أَن يَتَّخِذَ وَلَدٗا لَّٱصۡطَفَىٰ مِمَّا يَخۡلُقُ مَا يَشَآءُۚ سُبۡحَٰنَهُۥۖ هُوَ ٱللَّهُ ٱلۡوَٰحِدُ ٱلۡقَهَّارُ﴾",
-              "es": "Si Dios hubiera querido tomar a alguien como hijo, hubiera elegido a quien quisiera de entre Su creación. ¡Glorificado sea! Él es Dios, el Único, el Victorioso. — Isa García",
+              "es": "Si Dios hubiera querido tomar a alguien como hijo, hubiera elegido a quien quisiera de entre Su creación. ¡Glorificado sea! Él es Dios, el Único, el Victorioso. — Traducción de Isa García",
               "refAr": "[الزمر: 4]",
               "refEs": "Corán 39:4 (Az-Zumar)"
             }
@@ -939,7 +939,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَا يَدۡعُونَ مِن دُونِهِ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ﴾",
-              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Isa García",
+              "es": "Dios es la Verdad, y todo lo que invocan fuera de Él es falso. Dios es el Sublime, el Supremo. — Traducción de Isa García",
               "refAr": "[لقمان: 30]",
               "refEs": "Corán 31:30 (Luqmān)"
             }
@@ -955,7 +955,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾",
-              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso. — Isa García",
+              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso. — Traducción de Isa García",
               "refAr": "[الإنفطار: 6]",
               "refEs": "Corán 82:6 (Al-Infiṭār)"
             }
@@ -971,7 +971,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿لَّا تُدۡرِكُهُ ٱلۡأَبۡصَٰرُ وَهُوَ يُدۡرِكُ ٱلۡأَبۡصَٰرَۖ وَهُوَ ٱللَّطِيفُ ٱلۡخَبِيرُ﴾",
-              "es": "La vista [de los seres humanos] no puede abarcarlo, pero Él sí ve [a todos Sus siervos]. Él es el Sutil y el Conocedor. — Isa García",
+              "es": "La vista [de los seres humanos] no puede abarcarlo, pero Él sí ve [a todos Sus siervos]. Él es el Sutil y el Conocedor. — Traducción de Isa García",
               "refAr": "[الأنعام: 103]",
               "refEs": "Corán 6:103 (Al-Anʿām)"
             }
@@ -987,7 +987,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1003,7 +1003,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ ٱلۡكَبِيرُ ٱلۡمُتَعَالِ﴾",
-              "es": "Él conoce lo oculto y lo manifiesto, es el Grande, el Sublime. — Isa García",
+              "es": "Él conoce lo oculto y lo manifiesto, es el Grande, el Sublime. — Traducción de Isa García",
               "refAr": "[الرعد: 9]",
               "refEs": "Corán 13:9 (Ar-Raʿd)"
             }
@@ -1019,7 +1019,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1035,7 +1035,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلۡقُوَّةِ ٱلۡمَتِينُ﴾",
-              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Isa García",
+              "es": "ya que Dios es el Sustentador, el Fuerte, el Firme. — Traducción de Isa García",
               "refAr": "[الذاريات: 58]",
               "refEs": "Corán 51:58 (Adh-Dhāriyāt)"
             }
@@ -1051,7 +1051,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحٗاۚ قَالَ يَٰقَوۡمِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥۖ هُوَ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَٱسۡتَعۡمَرَكُمۡ فِيهَا فَٱسۡتَغۡفِرُوهُ ثُمَّ تُوبُوٓاْ إِلَيۡهِۚ إِنَّ رَبِّي قَرِيبٞ مُّجِيبٞ﴾",
-              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: «¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas.» — Isa García",
+              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: «¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas.» — Traducción de Isa García",
               "refAr": "[هود: 61]",
               "refEs": "Corán 11:61 (Hūd)"
             }
@@ -1067,7 +1067,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ذُو ٱلۡعَرۡشِ ٱلۡمَجِيدُ﴾",
-              "es": "Señor del Trono, el Majestuoso. — Isa García",
+              "es": "Señor del Trono, el Majestuoso. — Traducción de Isa García",
               "refAr": "[البروج: 15]",
               "refEs": "Corán 85:15 (Al-Burūj)"
             }
@@ -1083,7 +1083,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَلَآ إِنَّهُمۡ فِي مِرۡيَةٖ مِّن لِّقَآءِ رَبِّهِمۡۗ أَلَآ إِنَّهُۥ بِكُلِّ شَيۡءٖ مُّحِيطُۢ﴾",
-              "es": "Ellos realmente dudan del encuentro con su Señor. Pero Él lo abarca todo. — Isa García",
+              "es": "Ellos realmente dudan del encuentro con su Señor. Pero Él lo abarca todo. — Traducción de Isa García",
               "refAr": "[فصلت: 54]",
               "refEs": "Corán 41:54 (Fuṣṣilat)"
             }
@@ -1099,7 +1099,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ﴾",
-              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Isa García",
+              "es": "Él es Al-lah, el Creador, el Iniciador y el Formador. Suyos son los nombres más sublimes. Todo cuanto existe en los cielos y en la Tierra Lo glorifica. Él es el Poderoso, el Sabio. — Traducción de Isa García",
               "refAr": "[الحشر: 24]",
               "refEs": "Corán 59:24 (Al-Ḥashr)"
             }
@@ -1115,7 +1115,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فِي مَقۡعَدِ صِدۡقٍ عِندَ مَلِيكٖ مُّقۡتَدِرِۭ﴾",
-              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Isa García",
+              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Traducción de Isa García",
               "refAr": "[القمر: 55]",
               "refEs": "Corán 54:55 (Al-Qamar)"
             }
@@ -1131,7 +1131,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿مَّن يَشۡفَعۡ شَفَٰعَةً حَسَنَةٗ يَكُن لَّهُۥ نَصِيبٞ مِّنۡهَاۖ وَمَن يَشۡفَعۡ شَفَٰعَةٗ سَيِّئَةٗ يَكُن لَّهُۥ كِفۡلٞ مِّنۡهَاۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ مُّقِيتٗا﴾",
-              "es": "Quien interceda por una causa justa obtendrá parte de la recompensa [de Dios], y quien interceda por una causa injusta obtendrá parte del pecado [que implica]. Dios tiene poder sobre todas las cosas. — Isa García",
+              "es": "Quien interceda por una causa justa obtendrá parte de la recompensa [de Dios], y quien interceda por una causa injusta obtendrá parte del pecado [que implica]. Dios tiene poder sobre todas las cosas. — Traducción de Isa García",
               "refAr": "[النساء: 85]",
               "refEs": "Corán 4:85 (An-Nisāʾ)"
             }
@@ -1147,7 +1147,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۖ لَآ إِلَٰهَ إِلَّا هُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡكَرِيمِ﴾",
-              "es": "¡Exaltado sea Dios! El único Soberano real, no hay otra divinidad salvo Él, Señor del noble Trono. — Isa García",
+              "es": "¡Exaltado sea Dios! El único Soberano real, no hay otra divinidad salvo Él, Señor del noble Trono. — Traducción de Isa García",
               "refAr": "[المؤمنون: 116]",
               "refEs": "Corán 23:116 (Al-Muʾminūn)"
             }
@@ -1163,7 +1163,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿فِي مَقۡعَدِ صِدۡقٍ عِندَ مَلِيكٖ مُّقۡتَدِرِۭ﴾",
-              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Isa García",
+              "es": "en un lugar honorable, junto al Soberano Todopoderoso. — Traducción de Isa García",
               "refAr": "[القمر: 55]",
               "refEs": "Corán 54:55 (Al-Qamar)"
             }
@@ -1179,7 +1179,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Isa García",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Traducción de Isa García",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1195,7 +1195,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ﴾",
-              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Isa García",
+              "es": "Él es Al-lah, no hay otra divinidad salvo Él, el Soberano Supremo, el Santísimo, el Salvador, el Dispensador de seguridad, el Custodio [de la fe], el Todopoderoso, el Dominador y el Soberbio. ¡Glorificado sea Dios! Está por encima de las divinidades que Le asocian. — Traducción de Isa García",
               "refAr": "[الحشر: 23]",
               "refEs": "Corán 59:23 (Al-Ḥashr)"
             }
@@ -1211,7 +1211,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Isa García",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Traducción de Isa García",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1227,7 +1227,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞۖ لَّآ إِلَٰهَ إِلَّا هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ﴾",
-              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Isa García",
+              "es": "Su Dios es un Dios Único, no hay divinidad [con derecho a ser adorada] salvo Él, el Compasivo, el Misericordioso. — Traducción de Isa García",
               "refAr": "[البقرة: 163]",
               "refEs": "Corán 2:163 (Al-Baqarah)"
             }
@@ -1243,7 +1243,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ﴾",
-              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: «¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí». — Isa García",
+              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: «¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí». — Traducción de Isa García",
               "refAr": "[الأنبياء: 89]",
               "refEs": "Corán 21:89 (Al-Anbiyaʾ)"
             }
@@ -1259,7 +1259,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن يَتَفَرَّقَا يُغۡنِ ٱللَّهُ كُلّٗا مِّن سَعَتِهِۦۚ وَكَانَ ٱللَّهُ وَٰسِعًا حَكِيمٗا﴾",
-              "es": "Pero si se divorcian, Dios proveerá a cada uno de Su abundancia. Dios es Vasto, Sabio. — Isa García",
+              "es": "Pero si se divorcian, Dios proveerá a cada uno de Su abundancia. Dios es Vasto, Sabio. — Traducción de Isa García",
               "refAr": "[النساء: 130]",
               "refEs": "Corán 4:130 (An-Nisāʾ)"
             }
@@ -1275,7 +1275,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَهُوَ ٱلۡغَفُورُ ٱلۡوَدُودُ﴾",
-              "es": "Él es el Absolvedor, el Afectuoso. — Isa García",
+              "es": "Él es el Absolvedor, el Afectuoso. — Traducción de Isa García",
               "refAr": "[البروج: 14]",
               "refEs": "Corán 85:14 (Al-Burūj)"
             }
@@ -1291,7 +1291,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾",
-              "es": "A ellos les fue dicho: «Los enemigos se han agrupado contra ustedes, no podrán con ellos». Pero esto solo les aumentó la fe y dijeron: «Dios es suficiente para nosotros, porque Él es el mejor protector.» — Isa García",
+              "es": "A ellos les fue dicho: «Los enemigos se han agrupado contra ustedes, no podrán con ellos». Pero esto solo les aumentó la fe y dijeron: «Dios es suficiente para nosotros, porque Él es el mejor protector.» — Traducción de Isa García",
               "refAr": "[آل عمران: 173]",
               "refEs": "Corán 3:173 (Āli ʿImrān)"
             }
@@ -1307,7 +1307,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَمِ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَۖ فَٱللَّهُ هُوَ ٱلۡوَلِيُّ وَهُوَ يُحۡيِ ٱلۡمَوۡتَىٰ وَهُوَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
-              "es": "¿Acaso toman a los ídolos como protectores en lugar de Dios? Dios es el Protector, Él resucitará a los muertos, porque tiene poder sobre todas las cosas [y por eso es que solo Él es Quien merece ser adorado]. — Isa García",
+              "es": "¿Acaso toman a los ídolos como protectores en lugar de Dios? Dios es el Protector, Él resucitará a los muertos, porque tiene poder sobre todas las cosas [y por eso es que solo Él es Quien merece ser adorado]. — Traducción de Isa García",
               "refAr": "[الشورى: 9]",
               "refEs": "Corán 42:9 (Ash-Shūrā)"
             }
@@ -1323,7 +1323,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ﴾",
-              "es": "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso. — Isa García",
+              "es": "¡Señor nuestro! No permitas que nuestros corazones se desvíen después de habernos guiado. Concédenos Tu misericordia, Tú eres el Dadivoso. — Traducción de Isa García",
               "refAr": "[آل عمران: 8]",
               "refEs": "Corán 3:8 (Āli ʿImrān)"
             }
@@ -1416,7 +1416,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ﴾",
-              "es": "Todas las alabanzas son para Dios, Señor de todo cuanto existe. — Isa García",
+              "es": "Todas las alabanzas son para Dios, Señor de todo cuanto existe. — Traducción de Isa García",
               "refAr": "[الفاتحة: 2]",
               "refEs": "Corán 1:2 (Al-Fātiḥah)"
             }

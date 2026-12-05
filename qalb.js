@@ -46,7 +46,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ﴾",
-    "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo.\" — Isa García",
+    "explanationEs": "Y cuando su Señor anunció: \"Si Le agradecen, Él incrementará su sustento; y sepan que si lo rechazan, Su castigo será severo.\" — Traducción de Isa García",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:7)",
     "noteEs": "Sura Ibrahim (14:7)",
     "audioUrls": [
@@ -63,7 +63,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿فَٱذۡكُرُونِيٓ أَذۡكُرۡكُمۡ وَٱشۡكُرُواْ لِي وَلَا تَكۡفُرُونِ﴾",
-    "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos — Isa García",
+    "explanationEs": "Recuérdenme que Yo los recordaré; agradézcanme y no sean ingratos — Traducción de Isa García",
     "note": "سُورَةُ الْبَقَرَةِ (2:152)",
     "noteEs": "Sura Al-Baqara (2:152)",
     "audioUrls": [
@@ -78,7 +78,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَلَقَدۡ ءَاتَيۡنَا لُقۡمَٰنَ ٱلۡحِكۡمَةَ أَنِ ٱشۡكُرۡ لِلَّهِۚ وَمَن يَشۡكُرۡ فَإِنَّمَا يَشۡكُرُ لِنَفۡسِهِۦۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِيٌّ حَمِيدٞ﴾",
-    "explanationEs": "Agraciamos a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza.\" — Isa García",
+    "explanationEs": "Agraciamos a Luqmán con la sabiduría [y le dije]: \"Sé agradecido con Dios, pues quien agradece lo hace en beneficio propio, mientras que el ingrato debe saber que Dios no precisa del agradecimiento [de las personas] y es digno de toda alabanza.\" — Traducción de Isa García",
     "note": "سُورَةُ لُقْمَانَ (31:12)",
     "noteEs": "Sura Luqman (31:12)",
     "audioUrls": [
@@ -177,7 +177,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّٰبِرِينَ ٱلَّذِينَ إِذَآ أَصَٰبَتۡهُم مُّصِيبَةٞ قَالُوٓاْ إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ﴾",
-    "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero ¡albricia a los pacientes! Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones].\" — Isa García",
+    "explanationEs": "Los pondremos a prueba con algo de temor, hambre, pérdida de bienes materiales, vidas y frutos, pero ¡albricia a los pacientes! Aquellos que cuando les alcanza una desgracia dicen: \"De Dios provenimos, y a Él retornaremos [para que nos juzgue por nuestras acciones].\" — Traducción de Isa García",
     "note": "سُورَةُ الْبَقَرَةِ (2:155-156)",
     "noteEs": "Sura Al-Baqara (2:155-156)",
     "audioUrls": [
@@ -195,7 +195,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٞۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٖ﴾",
-    "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite.\" — Isa García",
+    "explanationEs": "Diles: \"¡Oh, siervos creyentes! Tengan temor de su Señor, y sepan que quienes obren bien en este mundo recibirán una bella recompensa, y que la Tierra de Dios es amplia. La recompensa para quienes sean pacientes y perseverantes no tendrá límite.\" — Traducción de Isa García",
     "note": "سُورَةُ الزُّمَرِ (39:10)",
     "noteEs": "Sura Az-Zumar (39:10)",
     "audioUrls": [
@@ -210,7 +210,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّٰبِرِينَ﴾",
-    "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes — Isa García",
+    "explanationEs": "¡Oh, creyentes! Busquen ayuda en la paciencia y la oración; que Dios está con los pacientes — Traducción de Isa García",
     "note": "سُورَةُ الْبَقَرَةِ (2:153)",
     "noteEs": "Sura Al-Baqara (2:153)",
     "audioUrls": [
@@ -309,7 +309,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ﴾",
-    "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso.\" — Isa García",
+    "explanationEs": "Di: \"¡Oh, siervos míos que están sumidos en el pecado [perjudicándose a sí mismos]! No desesperen de la misericordia de Dios. Dios tiene poder para perdonar todos los pecados. Él es el Perdonador, el Misericordioso.\" — Traducción de Isa García",
     "note": "سُورَةُ الزُّمَرِ (39:53)",
     "noteEs": "Sura Az-Zumar (39:53)",
     "audioUrls": [
@@ -326,7 +326,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةٗ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ﴾",
-    "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso.\" — Isa García",
+    "explanationEs": "¡Creyentes! Arrepiéntanse sinceramente ante Dios, puede que así su Señor borre sus faltas y los introduzca en jardines del Paraíso por donde corren ríos. Ese día Dios no avergonzará al Profeta ni a los que creyeron junto a él. Una luz se extenderá delante de ellos y a su derecha, y ellos dirán: \"¡Señor nuestro! Auméntanos nuestra luz y perdónanos. Tú eres sobre toda cosa poderoso.\" — Traducción de Isa García",
     "note": "سُورَةُ التَّحْرِيمِ (66:8)",
     "noteEs": "Sura At-Tahrim (66:8)",
     "audioUrls": [
@@ -341,7 +341,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ عَمَلٗا صَٰلِحٗا فَأُوْلَٰٓئِكَ يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمۡ حَسَنَٰتٖۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا﴾",
-    "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso — Isa García",
+    "explanationEs": "salvo quienes se arrepientan, crean y hagan obras de bien. A estos Dios les perdonará sus pecados, y en su lugar les registrará buenas obras. Dios es Absolvedor, Misericordioso — Traducción de Isa García",
     "note": "سُورَةُ الْفُرْقَانِ (25:70)",
     "noteEs": "Sura Al-Furqan (25:70)",
     "audioUrls": [
@@ -440,7 +440,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا﴾",
-    "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida — Isa García",
+    "explanationEs": "y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida — Traducción de Isa García",
     "note": "سُورَةُ الطَّلَاقِ (65:3)",
     "noteEs": "Sura At-Talaq (65:3)",
     "audioUrls": [
@@ -457,7 +457,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾",
-    "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector.\" — Isa García",
+    "explanationEs": "A ellos les fue dicho: \"Los enemigos se han agrupado contra ustedes, no podrán con ellos\". Pero esto solo les aumentó la fe y dijeron: \"Dios es suficiente para nosotros, porque Él es el mejor protector.\" — Traducción de Isa García",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:173)",
     "noteEs": "Sura Aal Imran (3:173)",
     "audioUrls": [
@@ -472,7 +472,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَمَا لَنَآ أَلَّا نَتَوَكَّلَ عَلَى ٱللَّهِ وَقَدۡ هَدَىٰنَا سُبُلَنَاۚ وَلَنَصۡبِرَنَّ عَلَىٰ مَآ ءَاذَيۡتُمُونَاۚ وَعَلَى ٱللَّهِ فَلۡيَتَوَكَّلِ ٱلۡمُتَوَكِّلُونَ﴾",
-    "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían — Isa García",
+    "explanationEs": "Nosotros nos encomendamos a Dios, pues Él nos ha guiado por Su camino, y seremos pacientes ante sus hostilidades. A Dios se encomiendan quienes en Él confían — Traducción de Isa García",
     "note": "سُورَةُ إِبْرَاهِيمَ (14:12)",
     "noteEs": "Sura Ibrahim (14:12)",
     "audioUrls": [
@@ -564,7 +564,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ﴾",
-    "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión — Isa García",
+    "explanationEs": "en la que únicamente se les ordenaba que fueran monoteístas adorando solo a Dios con sinceridad, que realizaran la oración y pagaran el zakat, pues esa es la verdadera religión — Traducción de Isa García",
     "note": "سُورَةُ الْبَيِّنَةِ (98:5)",
     "noteEs": "Sura Al-Bayyina (98:5)",
     "audioUrls": [
@@ -581,7 +581,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ لَا شَرِيكَ لَهُۥۖ وَبِذَٰلِكَ أُمِرۡتُ وَأَنَا۠ أَوَّلُ ٱلۡمُسۡلِمِينَ﴾",
-    "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo, Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios.\" — Isa García",
+    "explanationEs": "Diles: \"Mi oración, mi ofrenda, mi vida y mi muerte pertenecen a Dios, Señor del universo, Quien no tiene iguales. Esto es lo que se me ha ordenado creer, y soy el primero en someterse a Dios.\" — Traducción de Isa García",
     "note": "سُورَةُ الْأَنْعَامِ (6:162-163)",
     "noteEs": "Sura Al-Anam (6:162-163)",
     "audioUrls": [
@@ -597,7 +597,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿إِنَّآ أَنزَلۡنَآ إِلَيۡكَ ٱلۡكِتَٰبَ بِٱلۡحَقِّ فَٱعۡبُدِ ٱللَّهَ مُخۡلِصٗا لَّهُ ٱلدِّينَ أَلَا لِلَّهِ ٱلدِّينُ ٱلۡخَالِصُۚ وَٱلَّذِينَ ٱتَّخَذُواْ مِن دُونِهِۦٓ أَوۡلِيَآءَ مَا نَعۡبُدُهُمۡ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلۡفَىٰٓ إِنَّ ٱللَّهَ يَحۡكُمُ بَيۡنَهُمۡ فِي مَا هُمۡ فِيهِ يَخۡتَلِفُونَۗ إِنَّ ٱللَّهَ لَا يَهۡدِي مَنۡ هُوَ كَٰذِبٞ كَفَّارٞ﴾",
-    "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad — Isa García",
+    "explanationEs": "Te he revelado el Libro [¡oh, Mujámmad!] con la Verdad; adora solo a Dios rindiéndole culto sincero ¿Acaso no se le debe rendir culto sincero a Dios? Aquellos que toman a otros como protectores [y objeto de adoración] fuera de Él, dicen: \"Solo los adoramos para que nos acerquen a Dios [e intercedan por nosotros]\". Dios juzgará entre ellos [y los creyentes] acerca de lo que discrepan. Dios no guía a quien es mentiroso y niega la verdad — Traducción de Isa García",
     "note": "سُورَةُ الزُّمَرِ (39:2-3)",
     "noteEs": "Sura Az-Zumar (39:2-3)",
     "audioUrls": [
@@ -679,7 +679,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ مَن يَرۡتَدَّ مِنكُمۡ عَن دِينِهِۦ فَسَوۡفَ يَأۡتِي ٱللَّهُ بِقَوۡمٖ يُحِبُّهُمۡ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلۡمُؤۡمِنِينَ أَعِزَّةٍ عَلَى ٱلۡكَٰفِرِينَ يُجَٰهِدُونَ فِي سَبِيلِ ٱللَّهِ وَلَا يَخَافُونَ لَوۡمَةَ لَآئِمٖۚ ذَٰلِكَ فَضۡلُ ٱللَّهِ يُؤۡتِيهِ مَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ﴾",
-    "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe — Isa García",
+    "explanationEs": "¡Oh, creyentes! Si apostatan de su religión, Dios los suplantará por otros a quienes amará y ellos Lo amarán, que serán compasivos con los creyentes, severos con los que niegan la verdad, y combatirán por la causa de Dios sin temor a los reproches. Esas son las cualidades de quienes Dios ha bendecido. Dios es Vasto, todo lo sabe — Traducción de Isa García",
     "note": "سُورَةُ الْمَائِدَةِ (5:54)",
     "noteEs": "Sura Al-Maida (5:54)",
     "audioUrls": [
@@ -696,7 +696,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿قُلۡ إِن كُنتُمۡ تُحِبُّونَ ٱللَّهَ فَٱتَّبِعُونِي يُحۡبِبۡكُمُ ٱللَّهُ وَيَغۡفِرۡ لَكُمۡ ذُنُوبَكُمۡۚ وَٱللَّهُ غَفُورٞ رَّحِيمٞ﴾",
-    "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso — Isa García",
+    "explanationEs": "Di: \"Si verdaderamente aman a Dios, ¡síganme!, que Dios los amará y perdonará sus pecados\". Dios es Absolvedor, Misericordioso — Traducción de Isa García",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:31)",
     "noteEs": "Sura Aal Imran (3:31)",
     "audioUrls": [
@@ -711,7 +711,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَمِنَ ٱلنَّاسِ مَن يَتَّخِذُ مِن دُونِ ٱللَّهِ أَندَادٗا يُحِبُّونَهُمۡ كَحُبِّ ٱللَّهِۖ وَٱلَّذِينَ ءَامَنُوٓاْ أَشَدُّ حُبّٗا لِّلَّهِۗ وَلَوۡ يَرَى ٱلَّذِينَ ظَلَمُوٓاْ إِذۡ يَرَوۡنَ ٱلۡعَذَابَ أَنَّ ٱلۡقُوَّةَ لِلَّهِ جَمِيعٗا وَأَنَّ ٱللَّهَ شَدِيدُ ٱلۡعَذَابِ﴾",
-    "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo — Isa García",
+    "explanationEs": "Existen personas que toman en lugar de Dios a otros que consideran iguales [a Dios], y los aman como solo debe amarse a Dios; pero los creyentes aman más a Dios [de lo que éstos aman a sus divinidades]. Ya sabrán los injustos cuando vean el suplicio que les espera, que a Dios pertenece el poder absoluto y que Dios es severo en el castigo — Traducción de Isa García",
     "note": "سُورَةُ الْبَقَرَةِ (2:165)",
     "noteEs": "Sura Al-Baqara (2:165)",
     "audioUrls": [
@@ -810,7 +810,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿لَقَدۡ جَآءَكُمۡ رَسُولٞ مِّنۡ أَنفُسِكُمۡ عَزِيزٌ عَلَيۡهِ مَا عَنِتُّمۡ حَرِيصٌ عَلَيۡكُم بِٱلۡمُؤۡمِنِينَ رَءُوفٞ رَّحِيمٞ﴾",
-    "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes — Isa García",
+    "explanationEs": "Se les ha presentado un Mensajero de entre ustedes mismos que se apena por sus adversidades, se preocupa y desea que alcancen el bien [e ingresen al Paraíso]; es compasivo y misericordioso con los creyentes — Traducción de Isa García",
     "note": "سُورَةُ التَّوْبَةِ (9:128)",
     "noteEs": "Sura At-Tawba (9:128)",
     "audioUrls": [
@@ -827,7 +827,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿إِنَّ ٱللَّهَ وَمَلَٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِيِّۚ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ صَلُّواْ عَلَيۡهِ وَسَلِّمُواْ تَسۡلِيمًا﴾",
-    "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él — Isa García",
+    "explanationEs": "Dios bendice al Profeta y Sus ángeles piden [a Dios] que lo bendiga. ¡Oh, creyentes! Pidan bendiciones y paz por él — Traducción de Isa García",
     "note": "سُورَةُ الْأَحْزَابِ (33:56)",
     "noteEs": "Sura Al-Ahzab (33:56)",
     "audioUrls": [
@@ -842,7 +842,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَمَآ أَرۡسَلۡنَٰكَ إِلَّا رَحۡمَةٗ لِّلۡعَٰلَمِينَ﴾",
-    "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres — Isa García",
+    "explanationEs": "No te he enviado [¡oh, Mujámmad!] sino como misericordia para todos los seres — Traducción de Isa García",
     "note": "سُورَةُ الْأَنْبِيَاءِ (21:107)",
     "noteEs": "Sura Al-Anbiya (21:107)",
     "audioUrls": [
@@ -945,7 +945,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿تَتَجَافَىٰ جُنُوبُهُمۡ عَنِ ٱلۡمَضَاجِعِ يَدۡعُونَ رَبَّهُمۡ خَوۡفٗا وَطَمَعٗا وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ﴾",
-    "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído — Isa García",
+    "explanationEs": "se levantan de sus lechos para invocar a su Señor con temor y anhelo [de Su respuesta], y dan en caridad parte de lo que les he proveído — Traducción de Isa García",
     "note": "سُورَةُ السَّجْدَةِ (32:16)",
     "noteEs": "Sura As-Sajda (32:16)",
     "audioUrls": [
@@ -962,7 +962,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدٗا وَقَآئِمٗا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ﴾",
-    "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna y se pone de pie [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento — Isa García",
+    "explanationEs": "¿Acaso se puede comparar a [ese incrédulo] con quien se prosterna y se pone de pie [en oración] consagrándose en la noche, está consciente de la otra vida y anhela la misericordia de su Señor? Dile: \"¿Acaso son iguales los que tienen conocimiento y los que no tienen conocimiento?\" Solo reflexionan los dotados de entendimiento — Traducción de Isa García",
     "note": "سُورَةُ الزُّمَرِ (39:9)",
     "noteEs": "Sura Az-Zumar (39:9)",
     "audioUrls": [
@@ -977,7 +977,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿نَبِّئۡ عِبَادِيٓ أَنِّيٓ أَنَا ٱلۡغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِي هُوَ ٱلۡعَذَابُ ٱلۡأَلِيمُ﴾",
-    "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso — Isa García",
+    "explanationEs": "Anúnciales a Mis siervos [oh, Mujámmad] que soy el Absolvedor, el Misericordioso y que Mi castigo es el verdadero castigo doloroso — Traducción de Isa García",
     "note": "سُورَةُ الْحِجْرِ (15:49-50)",
     "noteEs": "Sura Al-Hijr (15:49-50)",
     "audioUrls": [
@@ -1070,7 +1070,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿جَزَآؤُهُمۡ عِندَ رَبِّهِمۡ جَنَّٰتُ عَدۡنٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ لِمَنۡ خَشِيَ رَبَّهُۥ﴾",
-    "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios — Isa García",
+    "explanationEs": "Ellos recibirán como recompensa de su Señor Jardines del Edén por donde corren ríos, en los que estarán eternamente. Dios estará complacido con ellos y ellos lo estarán con Él. Esto es lo que aguarda a quienes hayan tenido temor de Dios — Traducción de Isa García",
     "note": "سُورَةُ الْبَيِّنَةِ (98:8)",
     "noteEs": "Sura Al-Bayyina (98:8)",
     "audioUrls": [
@@ -1087,7 +1087,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰٓأَيَّتُهَا ٱلنَّفۡسُ ٱلۡمُطۡمَئِنَّةُ ٱرۡجِعِيٓ إِلَىٰ رَبِّكِ رَاضِيَةٗ مَّرۡضِيَّةٗ﴾",
-    "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor! Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo.\" — Isa García",
+    "explanationEs": "[Le será dicho al creyente:] \"¡Oh, alma que estás en paz con tu Señor! Vuelve a la vera de tu Señor complacida, porque Dios está complacido contigo.\" — Traducción de Isa García",
     "note": "سُورَةُ الْفَجْرِ (89:27-28)",
     "noteEs": "Sura Al-Fajr (89:27-28)",
     "audioUrls": [
@@ -1103,7 +1103,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿قَالَ ٱللَّهُ هَٰذَا يَوۡمُ يَنفَعُ ٱلصَّٰدِقِينَ صِدۡقُهُمۡۚ لَهُمۡ جَنَّٰتٞ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدٗاۖ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ﴾",
-    "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza — Isa García",
+    "explanationEs": "Dios dirá [el Día del Juicio]: \"Este es el día en que los sinceros disfrutarán su sinceridad. Tendrán jardines por donde corren ríos, en los que estarán por toda la eternidad. Dios estará complacido de ellos y ellos con Él. Esa será la bienaventuranza — Traducción de Isa García",
     "note": "سُورَةُ الْمَائِدَةِ (5:119)",
     "noteEs": "Sura Al-Maida (5:119)",
     "audioUrls": [
@@ -1184,7 +1184,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَفِي ٱلۡأَرۡضِ ءَايَٰتٞ لِّلۡمُوقِنِينَ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ﴾",
-    "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior. También en ustedes mismos. ¿Es que no ven? — Isa García",
+    "explanationEs": "En la Tierra hay signos para quienes tienen certeza interior. También en ustedes mismos. ¿Es que no ven? — Traducción de Isa García",
     "note": "سُورَةُ الذَّارِيَاتِ (51:20-21)",
     "noteEs": "Sura Adh-Dhariyat (51:20-21)",
     "audioUrls": [
@@ -1202,7 +1202,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَجَعَلۡنَا مِنۡهُمۡ أَئِمَّةٗ يَهۡدُونَ بِأَمۡرِنَا لَمَّا صَبَرُواْۖ وَكَانُواْ بِـَٔايَٰتِنَا يُوقِنُونَ﴾",
-    "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos — Isa García",
+    "explanationEs": "Hice de algunos de ellos líderes ejemplares para guiar [a la gente] por Mi voluntad, siempre que sean pacientes y tengan certeza de Mis signos — Traducción de Isa García",
     "note": "سُورَةُ السَّجْدَةِ (32:24)",
     "noteEs": "Sura As-Sajda (32:24)",
     "audioUrls": [
@@ -1217,7 +1217,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَكَذَٰلِكَ نُرِيٓ إِبۡرَٰهِيمَ مَلَكُوتَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَلِيَكُونَ مِنَ ٱلۡمُوقِنِينَ﴾",
-    "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza — Isa García",
+    "explanationEs": "Así fue que le mostré a Abraham los milagros de los cielos y de la Tierra, para que fuera de los que creen con certeza — Traducción de Isa García",
     "note": "سُورَةُ الْأَنْعَامِ (6:75)",
     "noteEs": "Sura Al-Anam (6:75)",
     "audioUrls": [
@@ -1309,7 +1309,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ﴾",
-    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones? — Isa García",
+    "explanationEs": "Los corazones de los creyentes se sosiegan con el recuerdo de Dios. ¿Acaso no es con el recuerdo de Dios que se sosiegan los corazones? — Traducción de Isa García",
     "note": "سُورَةُ الرَّعْدِ (13:28)",
     "noteEs": "Sura Ar-Raad (13:28)",
     "audioUrls": [
@@ -1326,7 +1326,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱذۡكُرُواْ ٱللَّهَ ذِكۡرٗا كَثِيرٗا وَسَبِّحُوهُ بُكۡرَةٗ وَأَصِيلًا﴾",
-    "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde — Isa García",
+    "explanationEs": "¡Oh, creyentes! Tengan presente a Dios en todo momento y glorifíquenlo por la mañana y por la tarde — Traducción de Isa García",
     "note": "سُورَةُ الْأَحْزَابِ (33:41-42)",
     "noteEs": "Sura Al-Ahzab (33:41-42)",
     "audioUrls": [
@@ -1342,7 +1342,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلٗا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ﴾",
-    "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego — Isa García",
+    "explanationEs": "que invocan a Dios de pie, sentados o recostados, que meditan en la creación de los cielos y la Tierra y dicen: \"¡Señor nuestro! No has creado todo esto sin un sentido. ¡Glorificado seas! Presérvanos del castigo del Fuego — Traducción de Isa García",
     "note": "سُورَةُ آلِ عِمْرَانَ (3:191)",
     "noteEs": "Sura Aal Imran (3:191)",
     "audioUrls": [
@@ -1434,7 +1434,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَلَقَدۡ خَلَقۡنَا ٱلۡإِنسَٰنَ وَنَعۡلَمُ مَا تُوَسۡوِسُ بِهِۦ نَفۡسُهُۥۖ وَنَحۡنُ أَقۡرَبُ إِلَيۡهِ مِنۡ حَبۡلِ ٱلۡوَرِيدِ﴾",
-    "explanationEs": "Creé al ser humano y sé lo que le susurra su propia alma. Estoy más cerca de él que su propia vena yugular — Isa García",
+    "explanationEs": "Creé al ser humano y sé lo que le susurra su propia alma. Estoy más cerca de él que su propia vena yugular — Traducción de Isa García",
     "note": "سُورَةُ ق (50:16)",
     "noteEs": "Sura Qaf (50:16)",
     "audioUrls": [
@@ -1451,7 +1451,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿هُوَ ٱلَّذِي خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضَ فِي سِتَّةِ أَيَّامٖ ثُمَّ ٱسۡتَوَىٰ عَلَى ٱلۡعَرۡشِۖ يَعۡلَمُ مَا يَلِجُ فِي ٱلۡأَرۡضِ وَمَا يَخۡرُجُ مِنۡهَا وَمَا يَنزِلُ مِنَ ٱلسَّمَآءِ وَمَا يَعۡرُجُ فِيهَاۖ وَهُوَ مَعَكُمۡ أَيۡنَ مَا كُنتُمۡۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ بَصِيرٞ﴾",
-    "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen — Isa García",
+    "explanationEs": "Él es Quien creó los cielos y la Tierra en seis eras. Luego, se estableció sobre el Trono. Sabe lo que ingresa en la tierra y cuanto sale de ella, lo que desciende del cielo y lo que asciende a él. Está con ustedes dondequiera que estén. Dios bien ve cuanto hacen — Traducción de Isa García",
     "note": "سُورَةُ الْحَدِيدِ (57:4)",
     "noteEs": "Sura Al-Hadid (57:4)",
     "audioUrls": [
@@ -1466,7 +1466,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ٱلَّذِي يَرَىٰكَ حِينَ تَقُومُ وَتَقَلُّبَكَ فِي ٱلسَّٰجِدِينَ﴾",
-    "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria] — Isa García",
+    "explanationEs": "El que te ve cuando te pones de pie [para orar en soledad] y cuando realizas tus movimientos entre los que se prosternan [durante la oración comunitaria] — Traducción de Isa García",
     "note": "سُورَةُ الشُّعَرَاءِ (26:218-219)",
     "noteEs": "Sura Ash-Shuara (26:218-219)",
     "audioUrls": [
@@ -1559,7 +1559,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ وَزِينَةٞ وَتَفَاخُرُۢ بَيۡنَكُمۡ وَتَكَاثُرٞ فِي ٱلۡأَمۡوَٰلِ وَٱلۡأَوۡلَٰدِۖ كَمَثَلِ غَيۡثٍ أَعۡجَبَ ٱلۡكُفَّارَ نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗاۖ وَفِي ٱلۡأٓخِرَةِ عَذَابٞ شَدِيدٞ وَمَغۡفِرَةٞ مِّنَ ٱللَّهِ وَرِضۡوَٰنٞۚ وَمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَآ إِلَّا مَتَٰعُ ٱلۡغُرُورِ﴾",
-    "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio — Isa García",
+    "explanationEs": "Sepan que la vida mundanal es juego, diversión, encanto, ostentación y rivalidad en riqueza e hijos. Es como la lluvia que genera plantas que alegran a los sembradores con su verdor, pero luego las ven amarillearse hasta convertirse en heno. En la otra vida, ustedes recibirán un castigo severo o el perdón de Dios y Su complacencia. La vida mundanal no es más que un disfrute ilusorio — Traducción de Isa García",
     "note": "سُورَةُ الْحَدِيدِ (57:20)",
     "noteEs": "Sura Al-Hadid (57:20)",
     "audioUrls": [
@@ -1576,7 +1576,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَٱبۡتَغِ فِيمَآ ءَاتَىٰكَ ٱللَّهُ ٱلدَّارَ ٱلۡأٓخِرَةَۖ وَلَا تَنسَ نَصِيبَكَ مِنَ ٱلدُّنۡيَاۖ وَأَحۡسِن كَمَآ أَحۡسَنَ ٱللَّهُ إِلَيۡكَۖ وَلَا تَبۡغِ ٱلۡفَسَادَ فِي ٱلۡأَرۡضِۖ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلۡمُفۡسِدِينَ﴾",
-    "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides de que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas] — Isa García",
+    "explanationEs": "Gánate el Paraíso con lo que Dios te ha concedido, y no te olvides de que también puedes disfrutar de lo que Dios ha hecho lícito en esta vida. Sé generoso [con tu prójimo] como Dios lo es contigo, y no contamines la tierra; Dios no ama a los que contaminan [a sabiendas] — Traducción de Isa García",
     "note": "سُورَةُ الْقَصَصِ (28:77)",
     "noteEs": "Sura Al-Qasas (28:77)",
     "audioUrls": [
@@ -1591,7 +1591,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ﴾",
-    "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna — Isa García",
+    "explanationEs": "Pero [muchos] prefieren la vida mundanal aunque deben saber que la vida del más allá es superior y eterna — Traducción de Isa García",
     "note": "سُورَةُ الْأَعْلَى (87:16-17)",
     "noteEs": "Sura Al-Ala (87:16-17)",
     "audioUrls": [
@@ -1684,7 +1684,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿أَلَمۡ يَعۡلَم بِأَنَّ ٱللَّهَ يَرَىٰ﴾",
-    "explanationEs": "¿Acaso no sabe que Dios lo ve? — Isa García",
+    "explanationEs": "¿Acaso no sabe que Dios lo ve? — Traducción de Isa García",
     "note": "سُورَةُ الْعَلَقِ (96:14)",
     "noteEs": "Sura Al-Alaq (96:14)",
     "audioUrls": [
@@ -1701,7 +1701,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿فَجَآءَتۡهُ إِحۡدَىٰهُمَا تَمۡشِي عَلَى ٱسۡتِحۡيَآءٖ قَالَتۡ إِنَّ أَبِي يَدۡعُوكَ لِيَجۡزِيَكَ أَجۡرَ مَا سَقَيۡتَ لَنَاۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيۡهِ ٱلۡقَصَصَ قَالَ لَا تَخَفۡۖ نَجَوۡتَ مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ﴾",
-    "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores — Isa García",
+    "explanationEs": "[Más tarde,] una de ellas regresó y acercándose a él con recato le dijo: \"Mi padre te envía una invitación para retribuirte por haber abrevado nuestro rebaño\". Y cuando se presentó ante él, le relató su historia, y [el padre de las dos mujeres] le dijo: \"No temas, [aquí] estás a salvo de los opresores — Traducción de Isa García",
     "note": "سُورَةُ الْقَصَصِ (28:25)",
     "noteEs": "Sura Al-Qasas (28:25)",
     "audioUrls": [
@@ -1716,7 +1716,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰبَنِيٓ ءَادَمَ قَدۡ أَنزَلۡنَا عَلَيۡكُمۡ لِبَاسٗا يُوَٰرِي سَوۡءَٰتِكُمۡ وَرِيشٗاۖ وَلِبَاسُ ٱلتَّقۡوَىٰ ذَٰلِكَ خَيۡرٞۚ ذَٰلِكَ مِنۡ ءَايَٰتِ ٱللَّهِ لَعَلَّهُمۡ يَذَّكَّرُونَ﴾",
-    "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar — Isa García",
+    "explanationEs": "¡Oh, hijos de Adán! Los he provisto con vestimentas para que cubran sus vergüenzas y para que se vistan con elegancia. Pero vestirse con la piedad es la mejor [vestimenta]. Eso es un signo de Dios para que puedan recapacitar — Traducción de Isa García",
     "note": "سُورَةُ الْأَعْرَافِ (7:26)",
     "noteEs": "Sura Al-Araf (7:26)",
     "audioUrls": [
@@ -1808,7 +1808,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ﴾",
-    "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos — Isa García",
+    "explanationEs": "¡Hijos míos! Vuelvan [a Egipto], averigüen sobre José y su hermano, y no desesperen de la bondad de Dios, pues no desesperan de la bondad de Dios sino los incrédulos — Traducción de Isa García",
     "note": "سُورَةُ يُوسُفَ (12:87)",
     "noteEs": "Sura Yusuf (12:87)",
     "audioUrls": [
@@ -1825,7 +1825,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ﴾",
-    "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Muhammad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que Me obedezcan y crean en Mí, que así se encaminarán — Isa García",
+    "explanationEs": "Y si Mis siervos te preguntan por Mí [¡oh, Muhammad!, diles] que estoy cerca de ellos. Respondo la súplica de quien Me invoca. [Entonces] que Me obedezcan y crean en Mí, que así se encaminarán — Traducción de Isa García",
     "note": "سُورَةُ الْبَقَرَةِ (2:186)",
     "noteEs": "Sura Al-Baqara (2:186)",
     "audioUrls": [
@@ -1840,7 +1840,7 @@ const qalbData = [
     "sharhLabAr": "هِدَايَاتُ الْآيَةِ",
     "sharhLabEs": "Lecciones de la aleya",
     "text": "﴿مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ وَلَلۡأٓخِرَةُ خَيۡرٞ لَّكَ مِنَ ٱلۡأُولَىٰ وَلَسَوۡفَ يُعۡطِيكَ رَبُّكَ فَتَرۡضَىٰٓ﴾",
-    "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Muhammad]. La vida del más allá será mejor para ti que esta. Tu Señor te agraciará y te complacerás — Isa García",
+    "explanationEs": "que tu Señor no te ha abandonado ni aborrecido [oh, Muhammad]. La vida del más allá será mejor para ti que esta. Tu Señor te agraciará y te complacerás — Traducción de Isa García",
     "note": "سُورَةُ الضُّحَى (93:3-5)",
     "noteEs": "Sura Ad-Duha (93:3-5)",
     "audioUrls": [

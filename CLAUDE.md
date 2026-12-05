@@ -32,3 +32,6 @@ Idioma de trabajo: español.
 ## Traducir instrucciones y fórmulas narrativas (toda la app)
 - En el campo `latin` solo se transliteran las palabras que se recitan. Las instrucciones («di», «siete veces», «cuando estornude…») y las fórmulas narrativas («Qāla rasūlu Allāhi ﷺ», «raḍiya Allāhu ʿanhu») NO se transliteran: se traducen al idioma elegido. ﷺ queda como símbolo.
 - Se guardan como `latin` (es), `latinFr`, `latinEn`; la app los lee con `langField(item,'latin')`. Las salawāt y honoríficos dentro de una súplica recitada se dejan en transliteración.
+
+## Versículos del Corán (latín y traducción)
+- En el latín, el versículo va entre ❝ ❞ (equivalente de ﴿ ﴾). En la traducción: sin adornos (sin « »), con la referencia entre paréntesis y el traductor: «… (2:255) — Traducción de Isa García» (fr: Traduction de…, en: Translation by…). Si la traducción es de otra fuente, se pone esa; si no se sabe, solo la referencia.
