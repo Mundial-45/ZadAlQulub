@@ -725,6 +725,7 @@ function sharedTextNorm(s) {
     .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[^؀-ۿA-Za-z0-9À-ɏ]/g, '');
 }
 function renderSharedTextNotice(item, isEs) {
+  return ''; // aviso de admin «comparte el mismo texto» desactivado (orden del usuario)
   if (typeof isAdminMode !== 'function' || !isAdminMode() || !item || item.isInfo || !currentSection) return '';
   const key = sharedTextNorm(item.text);
   if (!key) return '';
