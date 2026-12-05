@@ -45,7 +45,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ هُوَ ٱللَّهُ أَحَدٌ﴾",
-              "es": "Di: «Él es Al-lah, Uno.» — Traducción de Isa García",
+              "es": "Di: “Él es Al-lah, Uno. — Traducción de Isa García",
               "refAr": "[الإخلاص: 1]",
               "refEs": "Corán 112:1 (Al-Ikhlāṣ)"
             }
@@ -61,7 +61,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى﴾",
-              "es": "Glorifica el nombre de tu Señor, el Altísimo. — Traducción de Isa García",
+              "es": "Glorifica el nombre de tu Señor, el Altísimo, — Traducción de Isa García",
               "refAr": "[الأعلى: 1]",
               "refEs": "Corán 87:1 (Al-Aʿlā)"
             }
@@ -189,7 +189,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِنَّا كُنَّا مِن قَبۡلُ نَدۡعُوهُۖ إِنَّهُۥ هُوَ ٱلۡبَرُّ ٱلرَّحِيمُ﴾",
-              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso. — Traducción de Isa García",
+              "es": "A Él le suplicábamos, pues Él es el Bondadoso, el Misericordioso”. — Traducción de Isa García",
               "refAr": "[الطور: 28]",
               "refEs": "Corán 52:28 (Aṭ-Ṭūr)"
             }
@@ -301,7 +301,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالَ سَلَٰمٌ عَلَيۡكَۖ سَأَسۡتَغۡفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ بِي حَفِيّٗا﴾",
-              "es": "Dijo [Abraham]: «¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo.» — Traducción de Isa García",
+              "es": "Dijo [Abraham]: “¡Que la paz sea sobre ti! Pediré perdón por ti a mi Señor. Él ha sido generoso conmigo. — Traducción de Isa García",
               "refAr": "[مريم: 47]",
               "refEs": "Corán 19:47 (Maryam)"
             }
@@ -349,7 +349,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Traducción de Isa García",
+              "es": "Dijeron: “¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio”. — Traducción de Isa García",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -365,7 +365,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Traducción de Isa García",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante, — Traducción de Isa García",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -612,7 +612,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿إِن تُقۡرِضُواْ ٱللَّهَ قَرۡضًا حَسَنٗا يُضَٰعِفۡهُ لَكُمۡ وَيَغۡفِرۡ لَكُمۡۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ﴾",
-              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante. — Traducción de Isa García",
+              "es": "Si hacen a Dios un préstamo generoso, Él lo devolverá multiplicado y perdonará sus faltas. Dios es Agradecido, Tolerante, — Traducción de Isa García",
               "refAr": "[التغابن: 17]",
               "refEs": "Corán 64:17 (At-Taghābun)"
             }
@@ -724,7 +724,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قَالُواْ سُبۡحَٰنَكَ لَا عِلۡمَ لَنَآ إِلَّا مَا عَلَّمۡتَنَآۖ إِنَّكَ أَنتَ ٱلۡعَلِيمُ ٱلۡحَكِيمُ﴾",
-              "es": "Dijeron: «¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio». — Traducción de Isa García",
+              "es": "Dijeron: “¡Glorificado seas! No tenemos más conocimiento que el que Tú nos has concedido, Tú todo lo conoces y eres el más Sabio”. — Traducción de Isa García",
               "refAr": "[البقرة: 32]",
               "refEs": "Corán 2:32 (Al-Baqarah)"
             }
@@ -756,7 +756,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا ٱلۡعَزِيزُ ٱلۡغَفَّٰرُ﴾",
-              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio. — Traducción de Isa García",
+              "es": "Señor de los cielos, de la Tierra, y de todo cuanto existe entre ellos, el Poderoso, el Remisorio”. — Traducción de Isa García",
               "refAr": "[ص: 66]",
               "refEs": "Corán 38:66 (Ṣād)"
             }
@@ -772,7 +772,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَقَالَ ٱرۡكَبُواْ فِيهَا بِسۡمِ ٱللَّهِ مَجۡر۪ىٰهَا وَمُرۡسَىٰهَآۚ إِنَّ رَبِّي لَغَفُورٞ رَّحِيمٞ﴾",
-              "es": "Dijo [Noé]: «¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso.» — Traducción de Isa García",
+              "es": "Dijo [Noé]: “¡Suban al arca! ¡Que en el nombre de Dios navegue y llegue a buen puerto! Mi Señor es Perdonador, Misericordioso”. — Traducción de Isa García",
               "refAr": "[هود: 41]",
               "refEs": "Corán 11:41 (Hūd)"
             }
@@ -804,7 +804,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿قُلۡ يَجۡمَعُ بَيۡنَنَا رَبُّنَا ثُمَّ يَفۡتَحُ بَيۡنَنَا بِٱلۡحَقِّ وَهُوَ ٱلۡفَتَّاحُ ٱلۡعَلِيمُ﴾",
-              "es": "Diles: «Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe.» — Traducción de Isa García",
+              "es": "Diles: “Nuestro Señor nos congregará [el Día del Juicio], luego juzgará entre nosotros con equidad; Él es el verdadero Juez, y Él todo lo sabe”. — Traducción de Isa García",
               "refAr": "[سبأ: 26]",
               "refEs": "Corán 34:26 (Sabaʾ)"
             }
@@ -820,7 +820,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿أَلَيۡسَ ذَٰلِكَ بِقَٰدِرٍ عَلَىٰٓ أَن يُحۡـِۧيَ ٱلۡمَوۡتَىٰ﴾",
-              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos. — Traducción de Isa García",
+              "es": "Quien ha hecho todo esto, ¿acaso no va a ser capaz de resucitar a los muertos? — Traducción de Isa García",
               "refAr": "[القيامة: 40]",
               "refEs": "Corán 75:40 (Al-Qiyāmah)"
             }
@@ -955,7 +955,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿يَٰٓأَيُّهَا ٱلۡإِنسَٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلۡكَرِيمِ﴾",
-              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso. — Traducción de Isa García",
+              "es": "¡Oh, seres humanos! ¿Qué fue lo que los engañó para que se apartaran de su Señor Generoso? — Traducción de Isa García",
               "refAr": "[الإنفطار: 6]",
               "refEs": "Corán 82:6 (Al-Infiṭār)"
             }
@@ -1051,7 +1051,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِلَىٰ ثَمُودَ أَخَاهُمۡ صَٰلِحٗاۚ قَالَ يَٰقَوۡمِ ٱعۡبُدُواْ ٱللَّهَ مَا لَكُم مِّنۡ إِلَٰهٍ غَيۡرُهُۥۖ هُوَ أَنشَأَكُم مِّنَ ٱلۡأَرۡضِ وَٱسۡتَعۡمَرَكُمۡ فِيهَا فَٱسۡتَغۡفِرُوهُ ثُمَّ تُوبُوٓاْ إِلَيۡهِۚ إِنَّ رَبِّي قَرِيبٞ مُّجِيبٞ﴾",
-              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: «¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas.» — Traducción de Isa García",
+              "es": "Y al pueblo de Zamud le envié [como Profeta] a su hermano Sálih, quien les dijo: “¡Oh, pueblo mío! Adoren a Dios, pues no existe otra divinidad salvo Él. Él los creó de la tierra y los hizo vivir en ella. Imploren Su perdón y arrepiéntanse, porque mi Señor está próximo [cuando Lo invocan] y responde sus súplicas”. — Traducción de Isa García",
               "refAr": "[هود: 61]",
               "refEs": "Corán 11:61 (Hūd)"
             }
@@ -1179,7 +1179,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Traducción de Isa García",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor! — Traducción de Isa García",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1211,7 +1211,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَإِن تَوَلَّوۡاْ فَٱعۡلَمُوٓاْ أَنَّ ٱللَّهَ مَوۡلَىٰكُمۡۚ نِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ﴾",
-              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor. — Traducción de Isa García",
+              "es": "Pero si ellos se niegan [y prefieren seguir persiguiendo a los creyentes], sepan ustedes que Dios es su Protector. ¡Qué excelente Protector y qué excelente Defensor! — Traducción de Isa García",
               "refAr": "[الأنفال: 40]",
               "refEs": "Corán 8:40 (Al-Anfāl)"
             }
@@ -1243,7 +1243,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدٗا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ﴾",
-              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: «¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí». — Traducción de Isa García",
+              "es": "Cuando [el Profeta] Zacarías invocó a su Señor: “¡Señor mío! No me dejes solo [sin hijos]. Tú eres el más noble en cuidar lo que dejo tras de mí”. — Traducción de Isa García",
               "refAr": "[الأنبياء: 89]",
               "refEs": "Corán 21:89 (Al-Anbiyaʾ)"
             }
@@ -1291,7 +1291,7 @@
             "proof": {
               "type": "quran",
               "ar": "﴿ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ﴾",
-              "es": "A ellos les fue dicho: «Los enemigos se han agrupado contra ustedes, no podrán con ellos». Pero esto solo les aumentó la fe y dijeron: «Dios es suficiente para nosotros, porque Él es el mejor protector.» — Traducción de Isa García",
+              "es": "A ellos les fue dicho: “Los enemigos se han agrupado contra ustedes, no podrán con ellos”. Pero esto solo les aumentó la fe y dijeron: “Dios es suficiente para nosotros, porque Él es el mejor protector”, — Traducción de Isa García",
               "refAr": "[آل عمران: 173]",
               "refEs": "Corán 3:173 (Āli ʿImrān)"
             }
