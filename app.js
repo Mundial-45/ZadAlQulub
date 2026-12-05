@@ -2204,7 +2204,7 @@ function renderProof(item, isEs) {
 function langField(item, base) {
   let L = 'Es';
   try { if (typeof appLang !== 'undefined') L = appLang === 'fr' ? 'Fr' : appLang === 'en' ? 'En' : 'Es'; } catch (e) {}
-  return item[base + L] || item[base + 'Es'] || '';
+  return item[base + L] || item[base + 'Es'] || item[base] || '';
 }
 
 function renderZikrNote(arText, esText, isEs, kind) {
@@ -2320,7 +2320,7 @@ function renderGroupItems() {
       ${renderZikrNote(item.noteBefore, langField(item, 'noteBefore'), isEs, 'before')}
             ${isEs ? `
         <div class="space-y-4">
-          ${item.latin ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(item.latin, item, stageInfo, false)}</div>` : ''}
+          ${langField(item,'latin') ? `<div class="text-sm sm:text-base md:text-lg text-slate-800 dark:text-slate-200 latin-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} italic text-center font-semibold bg-amber-100/50 dark:bg-slate-900/70 p-4 rounded-2xl border border-amber-300/60 dark:border-slate-700 shadow-sm whitespace-pre-line">${formatStagedText(langField(item,'latin'), item, stageInfo, false)}</div>` : ''}
           ${isAhwEs ? renderZikrNote(item.noteAfter, langField(item, 'noteAfter'), isEs, 'after') : ''}
           ${ahDD(item.latin ? ahLbl[0] : null, explanationTxt ? `<div class="text-base sm:text-lg md:text-xl text-slate-900 dark:text-slate-50 es-text-style${currentSection === 'ahwal' ? ' ah-center' : ''} text-center font-bold bg-emerald-50/90 dark:bg-emerald-950/60 p-4 sm:p-5 rounded-2xl border border-emerald-300/60 dark:border-emerald-800/80 leading-relaxed shadow-sm whitespace-pre-line">${applyXrefs(applyXref(formatStagedText(explanationTxt, item, stageInfo, false), item), item, 'explanationEs')}</div>` : '')}
           ${renderItemTable(item, true)}
@@ -2433,7 +2433,7 @@ function showFavorites(skipPushState = false) {
       card.className = 'bg-white dark:bg-slate-800 p-5 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm space-y-3';
       card.innerHTML = `
         <p class="fav-text custom-text-size${favQuranFont} text-base font-medium leading-relaxed text-slate-800 dark:text-slate-100 whitespace-pre-line" dir="rtl">${formatQuotedText(text)}</p>
-        ${isEs && found.item.latin ? `<p class="fav-es text-sm italic leading-relaxed text-slate-600 dark:text-slate-300 whitespace-pre-line" dir="ltr">${formatTextWithNewlines(found.item.latin)}</p>` : ''}
+        ${isEs && langField(found.item,'latin') ? `<p class="fav-es text-sm italic leading-relaxed text-slate-600 dark:text-slate-300 whitespace-pre-line" dir="ltr">${formatTextWithNewlines(langField(found.item,'latin'))}</p>` : ''}
         ${isEs && found.item.explanationEs ? `<p class="fav-es text-sm leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="ltr">${formatTextWithNewlines(found.item.explanationEs)}</p>` : ''}
         <div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-700/50">
           <div class="flex items-center space-x-2 space-x-reverse">

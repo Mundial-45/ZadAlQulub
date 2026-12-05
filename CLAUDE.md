@@ -28,3 +28,7 @@ Idioma de trabajo: español.
 
 ## Fuentes del Corán (guardadas para siempre)
 - CSV de Hafs + traducciones (Isa García ES, Hilali-Khan EN, Rashid FR) en `fuentes/quran/` (ver `LEEME.md`). Son la fuente para las aleyas de Situaciones. No borrar ni mover; no van a Android ni al service worker.
+
+## Traducir instrucciones y fórmulas narrativas (toda la app)
+- En el campo `latin` solo se transliteran las palabras que se recitan. Las instrucciones («di», «siete veces», «cuando estornude…») y las fórmulas narrativas («Qāla rasūlu Allāhi ﷺ», «raḍiya Allāhu ʿanhu») NO se transliteran: se traducen al idioma elegido. ﷺ queda como símbolo.
+- Se guardan como `latin` (es), `latinFr`, `latinEn`; la app los lee con `langField(item,'latin')`. Las salawāt y honoríficos dentro de una súplica recitada se dejan en transliteración.

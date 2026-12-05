@@ -101,6 +101,7 @@ function renderTasbeehGrid() {
 
   tasbeehItems.forEach(item => {
     const val = getTasbeehCount(item.id);
+    const LAT = (typeof langField === 'function') ? langField(item, 'latin') : item.latin;
     const card = document.createElement('div');
     card.id = 'tasbeeh-card-' + item.id;
     card.className = 'card-paper-bg rounded-3xl p-6 shadow-lg border border-amber-200/80 dark:border-slate-700 flex flex-col items-center justify-between space-y-4 transition-all duration-300';
@@ -108,8 +109,8 @@ function renderTasbeehGrid() {
       <div class="text-center w-full">
         ${isEs ? `
           <div class="space-y-2">
-            ${item.latin ? `<p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 latin-text-style italic font-semibold bg-slate-50 dark:bg-slate-900/60 p-3 rounded-xl border border-slate-200 dark:border-slate-800 whitespace-pre-line">${formatTextWithNewlines(item.latin)}</p>` : ''}
-            ${item.latin ? `<details class="ah-dd"><summary>Traducción</summary><p class="text-base sm:text-lg font-bold es-text-style text-slate-900 dark:text-slate-100 whitespace-pre-line">${formatTextWithNewlines(item.es)}</p></details>` : `<p class="text-base sm:text-lg font-bold es-text-style text-slate-900 dark:text-slate-100 whitespace-pre-line">${formatTextWithNewlines(item.es)}</p>`}
+            ${LAT ? `<p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 latin-text-style italic font-semibold bg-slate-50 dark:bg-slate-900/60 p-3 rounded-xl border border-slate-200 dark:border-slate-800 whitespace-pre-line">${formatTextWithNewlines(LAT)}</p>` : ''}
+            ${LAT ? `<details class="ah-dd"><summary>Traducción</summary><p class="text-base sm:text-lg font-bold es-text-style text-slate-900 dark:text-slate-100 whitespace-pre-line">${formatTextWithNewlines(item.es)}</p></details>` : `<p class="text-base sm:text-lg font-bold es-text-style text-slate-900 dark:text-slate-100 whitespace-pre-line">${formatTextWithNewlines(item.es)}</p>`}
             <details class="ah-dd"><summary>Texto árabe</summary><div class="text-lg sm:text-xl font-bold text-emerald-800 dark:text-emerald-300 pt-2 border-t border-slate-100 dark:border-slate-700/60 dir-rtl whitespace-pre-line">${formatTextWithNewlines(item.ar)}</div></details>
           </div>
         ` : `
