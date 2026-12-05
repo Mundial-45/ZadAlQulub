@@ -27,7 +27,7 @@ Idioma de trabajo: español.
 - EveryAyah numera en Hafs; el Mushaf es Warsh. Usar siempre la tabla `quran3_audmap.js` (ver `notas/audio-mushaf-warsh.md`).
 
 ## Fuentes del Corán (guardadas para siempre)
-- CSV de Hafs + traducciones (Isa García ES, Hilali-Khan EN, Rashid FR) en `fuentes/quran/` (ver `LEEME.md`). Son la fuente para las aleyas de Situaciones. No borrar ni mover; no van a Android ni al service worker.
+- CSV de Hafs + traducciones (Isa García ES, Rowwad EN, Rashid FR) en `fuentes/quran/` (ver `LEEME.md`). Son la fuente para las aleyas de Situaciones. No borrar ni mover; no van a Android ni al service worker.
 
 ## Traducir instrucciones y fórmulas narrativas (toda la app)
 - En el campo `latin` solo se transliteran las palabras que se recitan. Las instrucciones («di», «siete veces», «cuando estornude…») y las fórmulas narrativas («Qāla rasūlu Allāhi ﷺ», «raḍiya Allāhu ʿanhu») NO se transliteran: se traducen al idioma elegido. ﷺ queda como símbolo.
@@ -35,4 +35,4 @@ Idioma de trabajo: español.
 
 ## Versículos del Corán (latín y traducción)
 - En el latín, el versículo va entre ❝ ❞ (equivalente de ﴿ ﴾). En la traducción: sin adornos (sin « »), con la referencia entre paréntesis y el traductor: «… (2:255) — Traducción de Isa García» (fr: Traduction de…, en: Translation by…). Si la traducción es de otra fuente, se pone esa; si no se sabe, solo la referencia.
-- Las aleyas y suras COMPLETAS se traducen siempre desde los CSV de `fuentes/quran/` (es Isa García, fr Rashid Maash, en Hilali-Khan), en toda la app (Azkar, Adya, Ruqya, Qalb, pruebas de Asma…). En la web de idiomas la traducción fr/en se guarda DIRECTAMENTE en el elemento (`explanationFr`/`explanationEn`, y `proof.esFr`/`proof.esEn`), nunca por el texto español: i18n.js usa esos campos primero y el diccionario `*_i18n.js` solo como respaldo. Los fragmentos de aleya (una súplica dentro de una aleya) conservan su traducción actual porque el CSV solo trae aleyas enteras.
+- Las aleyas y suras COMPLETAS se traducen siempre desde los CSV de `fuentes/quran/` (es Isa García, fr Rashid Maash, en Rowwad Translation Center), en toda la app (Azkar, Adya, Ruqya, Qalb, pruebas de Asma…). En la web de idiomas la traducción fr/en se guarda DIRECTAMENTE en el elemento (`explanationFr`/`explanationEn`, y `proof.esFr`/`proof.esEn`), nunca por el texto español: i18n.js usa esos campos primero y el diccionario `*_i18n.js` solo como respaldo. Los fragmentos de aleya (una súplica dentro de una aleya) conservan su traducción actual porque el CSV solo trae aleyas enteras.

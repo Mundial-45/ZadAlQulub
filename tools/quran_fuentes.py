@@ -10,7 +10,7 @@ def hafs():
     return {(int(x['sora']),int(x['aya_no'])):x for x in r}
 H=hafs()
 ES={(int(x['sura']),int(x['aya'])):x['translation'] for x in rows('spanish_garcia_v1.0.2.csv')}
-EN={(int(x['sura']),int(x['aya'])):x['translation'] for x in rows('english_hilali_khan_v1.1.3.csv')}
+EN={(int(x['sura']),int(x['aya'])):x['translation'] for x in rows('english_rwwad_v1.0.21.csv')}
 FR={(int(x['sura']),int(x['aya'])):x['translation'] for x in rows('french_rashid_v1.0.3.csv')}
 def clean(s,es=False):
     s=re.sub(r'\s*\[\d+\]','',s)
