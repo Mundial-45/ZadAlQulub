@@ -144,7 +144,7 @@
     cards: [
       { tAr: 'مِنْ كَلَامِ اللَّهِ: الْفَاتِحَةُ', tEs: 'Del Corán: Al-Fatiha',
         ar: '﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ﴾',
-        latin: 'Al-ḥamdu lillāhi rabbi l-ʿālamīn. Ar-raḥmāni r-raḥīm. Māliki yawmi d-dīn.',
+        latin: '❝Al-ḥamdu lillāhi rabbi l-ʿālamīn. Ar-raḥmāni r-raḥīm. Māliki yawmi d-dīn❞.',
         es: 'Alabanza a Allah, Señor de los mundos. El Clemente, el Misericordioso. Dueño del Día del Juicio. (Corán 1:2-4). Lo mejor para alabar a Allah es lo que Él mismo dijo de Sí.',
         src: [{ n: 'إسلام ويب – الشيخ أحمد حطيبة', e: 'IslamWeb – Sheij Ahmad Hatiba', u: 'https://audio.islamweb.net/audio/index.php?page=FullContent&audioid=144794' }] },
       { tAr: 'ثَنَاءٌ نَبَوِيٌّ (مُتَّفَقٌ عَلَيْهِ)', tEs: 'Alabanza profética (Bujari y Muslim)',
