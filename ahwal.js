@@ -21,7 +21,11 @@ const ahwalData = [
     "noteEs": "Corán 26:80",
     "noCounter": true,
     "explanationEn": "\"And when I am ill, it is He who cures me. (26:80) — Translation by Hilali-Khan",
-    "explanationFr": "qui, lorsque je tombe malade, me guérit, (26:80) — Traduction de Rashid Maash"
+    "explanationFr": "qui, lorsque je tombe malade, me guérit, (26:80) — Traduction de Rashid Maash",
+    "noteFr": "Coran 26:80",
+    "noteEn": "Quran 26:80",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -36,7 +40,13 @@ const ahwalData = [
     "noteBefore": "دَعَا أَيُّوبُ عَلَيْهِ السَّلَامُ رَبَّهُ:",
     "noteBeforeEs": "El Profeta Job invocó a su Señor:",
     "noteBeforeFr": "Le prophète Job (Ayyoub) invoqua son Seigneur :",
-    "noteBeforeEn": "The Prophet Job (Ayyub) called upon his Lord:"
+    "noteBeforeEn": "The Prophet Job (Ayyub) called upon his Lord:",
+    "explanationFr": "« [Ô Allah ! Tu sais bien que] j’ai été éprouvé par la maladie, mais Tu es le plus Miséricordieux. » (21:83)",
+    "explanationEn": "“[O Allah! You know well that] I have been afflicted with illness, but You are the Most Merciful.” (21:83)",
+    "noteFr": "Coran 21:83",
+    "noteEn": "Quran 21:83",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -51,7 +61,13 @@ const ahwalData = [
     "noteBefore": "دُعَاءُ يُونُسَ عَلَيْهِ السَّلَامُ فِي بَطْنِ الْحُوتِ:",
     "noteBeforeEs": "Súplica del Profeta Jonás en el vientre de la ballena:",
     "noteBeforeFr": "Invocation du prophète Jonas (Yunus) dans le ventre de la baleine :",
-    "noteBeforeEn": "The supplication of the Prophet Jonah (Yunus) in the belly of the whale:"
+    "noteBeforeEn": "The supplication of the Prophet Jonah (Yunus) in the belly of the whale:",
+    "explanationFr": "« Il n’y a de divinité que Toi. Gloire à Toi ! J’ai vraiment été du nombre des injustes. » (21:87)",
+    "explanationEn": "“There is no god but You. Glory be to You! Truly I have been among the wrongdoers.” (21:87)",
+    "noteFr": "Coran 21:87 · Tirmidhi 3505 · authentique",
+    "noteEn": "Quran 21:87 · Tirmidhi 3505 · authentic",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 4,
@@ -66,7 +82,13 @@ const ahwalData = [
     "noteAfterEs": "Se dice sobre el enfermo pasando la mano derecha.",
     "noCounter": true,
     "noteAfterFr": "On la dit sur le malade en passant la main droite sur lui.",
-    "noteAfterEn": "It is said over the sick person while passing the right hand over them."
+    "noteAfterEn": "It is said over the sick person while passing the right hand over them.",
+    "explanationFr": "« Éloigne le mal, Seigneur des hommes ! Guéris, car Tu es le Guérisseur ; il n’y a de guérison que Ta guérison, une guérison qui ne laisse aucune trace de maladie. »",
+    "explanationEn": "“Remove the harm, Lord of mankind! Heal, for You are the Healer; there is no healing but Your healing, a healing that leaves no trace of illness.”",
+    "noteFr": "Boukhari 5675",
+    "noteEn": "Bukhari 5675",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -82,7 +104,13 @@ const ahwalData = [
     "count": 7,
     "maxCount": 7,
     "noteBeforeFr": "Pose la main sur l’endroit douloureux, dis trois fois « Bismillah », puis dis ceci sept fois :",
-    "noteBeforeEn": "Place your hand on the place of pain, say “Bismillah” three times, then say this seven times:"
+    "noteBeforeEn": "Place your hand on the place of pain, say “Bismillah” three times, then say this seven times:",
+    "explanationFr": "« Je me réfugie dans la force d’Allah et dans Sa puissance contre le mal que je ressens et que je redoute. »",
+    "explanationEn": "“I seek refuge in the might of Allah and in His power from the evil that I feel and that I fear.”",
+    "noteFr": "Muslim 2202",
+    "noteEn": "Muslim 2202",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -105,7 +133,11 @@ const ahwalData = [
     "latinFr": "Aʿūdhu bil-lāhis-samīʿil-ʿalīmi minash-shayṭānir-rajīm, min hamzihi wanafkhihi wanafthih\n\nSe récite 7 fois :\n❝Bismil-lāhir-raḥmānir-raḥīmil-ḥamdu lillāhi rabbil-ʿālamīnar-raḥmānir-raḥīmi māliki yawmid-dīni iyyāka naʿbudu wa-iyyāka nastaʿīnuhdinaṣ-ṣirāṭal-mustaqīma ṣirāṭa alladhīna anʿamta ʿalayhim ghayril-maghḍūbi ʿalayhim walaḍ-ḍāllīn❞.\n\nUne fois :\n❝Allāhu lā ilāha illā huwal-ḥayyul-qayyūm lā taʾkhudhuhū sinatun walā nawm lahū mā fis-samāwāti wamā fil-arḍ man dhā alladhī yashfaʿu ʿindahū illā bi-idhnihī yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihī illā bimā shā wasiʿa kursiyyuhus-samāwāti wal-arḍ walā yaʾūduhū ḥifẓuhumā wahuwal-ʿaliyyul-ʿaẓīm❞.\n\nUne fois :\n❝Āmanar-rasūlu bimā unzila ilayhi min rabbihī wal-muʾminūn kullun āmana bil-lāhi wamalāʾikatihī wakutubihī warusulihī lā nufarriqu bayna aḥadin min rusulihī waqālū samiʿnā wa-aṭaʿnā ghufrānaka rabbanā wa-ilaykal-maṣīru lā yukalliful-lāhu nafsan illā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā rabbanā walā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalā alladhīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihī waʿfu ʿannā waghfir lanā warḥamnā anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn❞.\n\n3 fois :\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "latinEn": "Aʿūdhu bil-lāhis-samīʿil-ʿalīmi minash-shayṭānir-rajīm, min hamzihi wanafkhihi wanafthih\n\nRecited 7 times:\n❝Bismil-lāhir-raḥmānir-raḥīmil-ḥamdu lillāhi rabbil-ʿālamīnar-raḥmānir-raḥīmi māliki yawmid-dīni iyyāka naʿbudu wa-iyyāka nastaʿīnuhdinaṣ-ṣirāṭal-mustaqīma ṣirāṭa alladhīna anʿamta ʿalayhim ghayril-maghḍūbi ʿalayhim walaḍ-ḍāllīn❞.\n\nOnce:\n❝Allāhu lā ilāha illā huwal-ḥayyul-qayyūm lā taʾkhudhuhū sinatun walā nawm lahū mā fis-samāwāti wamā fil-arḍ man dhā alladhī yashfaʿu ʿindahū illā bi-idhnihī yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihī illā bimā shā wasiʿa kursiyyuhus-samāwāti wal-arḍ walā yaʾūduhū ḥifẓuhumā wahuwal-ʿaliyyul-ʿaẓīm❞.\n\nOnce:\n❝Āmanar-rasūlu bimā unzila ilayhi min rabbihī wal-muʾminūn kullun āmana bil-lāhi wamalāʾikatihī wakutubihī warusulihī lā nufarriqu bayna aḥadin min rusulihī waqālū samiʿnā wa-aṭaʿnā ghufrānaka rabbanā wa-ilaykal-maṣīru lā yukalliful-lāhu nafsan illā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā rabbanā walā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalā alladhīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihī waʿfu ʿannā waghfir lanā warḥamnā anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn❞.\n\n3 times:\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 times:\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 times:\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "explanationFr": "« Je cherche refuge auprès de Dieu, l’Audient, l’Omniscient, contre Satan le lapidé : contre ses insinuations, son souffle et son crachement. »\n\nSe récite 7 fois :\nAu nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur de la Création, le Tout Miséricordieux, le Très Miséricordieux, Maître souverain du Jour de la rétribution. C’est Toi seul que nous adorons et de Toi seul que nous implorons aide. Guide-nous dans le droit chemin, chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés, ni celui des égarés.\n\nUne fois :\nAllah ! Il n’est de divinité digne d’être adorée que Lui, le Dieu Vivant et Eternel. Il n’est gagné ni par le sommeil, ni même par la somnolence. Tout ce qui se trouve dans les cieux et sur la terre Lui appartient. Qui donc pourrait intercéder auprès de Lui sans Sa permission ? Il connaît leur avenir comme leur passé, tandis que les hommes n’embrassent de Sa science et de Ses mystères que ce qu’Il veut bien leur dévoiler. Son Koursi embrasse les cieux et la terre dont Il assure la pérennité sans aucune difficulté. Il est le Très Haut, le Très Glorieux.\n\nUne fois :\nLe Messager a cru en ce qui lui a été révélé de la part de son Seigneur, de même que les croyants, tous ont cru en Allah, en Ses anges, Ses Ecritures et Ses Messagers, affirmant : « Nous ne faisons aucune différence entre Ses Messagers. » Disant encore : « Nous avons entendu Tes paroles et nous obéissons à Tes ordres. Nous implorons, Seigneur, Ton pardon. C’est à Toi que nous retournerons. » Allah n’impose à une âme que ce qu’elle peut supporter. Elle sera récompensée pour ses bonnes œuvres, châtiée pour ses péchés. « Seigneur ! Ne nous tiens pas rigueur de nos oublis ou de nos erreurs ! Ne nous accable pas, Seigneur, d’un fardeau semblable à celui imposé aux nations qui nous ont précédés. Ne nous impose pas, Seigneur, ce que nous ne pouvons supporter. Veuille effacer nos fautes, pardonner nos péchés et nous faire miséricorde. Tu es notre Maître et Protecteur, accorde-nous donc la victoire sur les mécréants. »\n\n3 fois :\nDis : « Allah est la seule et unique divinité. Allah est le Maître dont nul ne peut se passer. Il n’a pas engendré, ni été Lui-même engendré. Et nul dans Sa création n’est à même de L’égaler. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. »",
-    "explanationEn": "“I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed: from his insinuations, his blowing and his spitting.”\n\nRecited 7 times:\nIn the Name of Allâh, the Most Gracious, the Most Merciful All the praises and thanks be to Allâh, the Lord of the ‘Âlamîn (mankind, jinn and all that exists). The Most Gracious, the Most Merciful. The Only Owner (and the Only Ruling Judge) of the Day of Recompense (i.e. the Day of Resurrection) You (Alone) we worship, and You (Alone) we ask for help (for each and everything). Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error).,\n\nOnce:\nAllâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). Neither slumber nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is he that can intercede with Him except with His Permission? He knows what happens to them (His creatures) in this world, and what will happen to them in the Hereafter. And they will never compass anything of His Knowledge except that which He wills. His Kursî extends over the heavens and the earth, and He feels no fatigue in guarding and preserving them. And He is the Most High, the Most Great. [This Verse 2:255 is called Ayat-ul-Kursî ]\n\nOnce:\nThe Messenger (Muhammad صلى الله عليه وسلم) believes in what has been sent down to him from his Lord, and (so do) the believers. Each one believes in Allâh, His Angels, His Books, and His Messengers. (They say), \"We make no distinction between one another of His Messengers\" - and they say, \"We hear, and we obey. (We seek) Your Forgiveness, our Lord, and to You is the return (of all).\" Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\"\n\n3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\""
+    "explanationEn": "“I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed: from his insinuations, his blowing and his spitting.”\n\nRecited 7 times:\nIn the Name of Allâh, the Most Gracious, the Most Merciful All the praises and thanks be to Allâh, the Lord of the ‘Âlamîn (mankind, jinn and all that exists). The Most Gracious, the Most Merciful. The Only Owner (and the Only Ruling Judge) of the Day of Recompense (i.e. the Day of Resurrection) You (Alone) we worship, and You (Alone) we ask for help (for each and everything). Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error).,\n\nOnce:\nAllâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). Neither slumber nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is he that can intercede with Him except with His Permission? He knows what happens to them (His creatures) in this world, and what will happen to them in the Hereafter. And they will never compass anything of His Knowledge except that which He wills. His Kursî extends over the heavens and the earth, and He feels no fatigue in guarding and preserving them. And He is the Most High, the Most Great. [This Verse 2:255 is called Ayat-ul-Kursî ]\n\nOnce:\nThe Messenger (Muhammad صلى الله عليه وسلم) believes in what has been sent down to him from his Lord, and (so do) the believers. Each one believes in Allâh, His Angels, His Books, and His Messengers. (They say), \"We make no distinction between one another of His Messengers\" - and they say, \"We hear, and we obey. (We seek) Your Forgiveness, our Lord, and to You is the return (of all).\" Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\"\n\n3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\"",
+    "noteFr": "Boukhari 5016 et 5017",
+    "noteEn": "Bukhari 5016 and 5017",
+    "subtitleFr": "Ruqya, de la Sunna du Prophète ﷺ",
+    "subtitleEn": "Ruqya, from the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -114,7 +146,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَا شَافِيَ الْمَرْضَى وَمُعَافِيَ الْمُبْتَلَيْنَ، قَدْ نَزَلَ بِي الْمَرَضُ وَأَنْتَ أَرْحَمُ بِي مِنْ نَفْسِي، فَاكْتُبْ لِي شِفَاءً عَاجِلًا لَا يُغَادِرُ سَقَمًا، وَاجْعَلْ فِي مَرَضِي تَكْفِيرًا لِسَيِّئَاتِي وَرِفْعَةً لِدَرَجَاتِي، وَأَعِنِّي عَلَى الصَّبْرِ وَالشُّكْرِ.",
     "latin": "Allāhumma yā shāfiyal-marḍā wamuʿāfiyal-mubtalayn, qad nazala bil-maraḍu wa-anta arḥamu bī min nafsī, faktub lī shifāʾan ʿājilan lā yughādiru saqamā, wajʿal fī maraḍī takfīran lisayyiʾātī warifʿatan lidarajātī, wa-aʿinnī ʿalaṣ-ṣabri wash-shukr.",
     "explanationEs": "«¡Oh Dios, Sanador de los enfermos y Quien da bienestar a los probados! La enfermedad ha caído sobre mí y Tú eres más compasivo conmigo que yo mismo: escríbeme una curación pronta que no deje rastro de enfermedad, haz de mi enfermedad una expiación de mis faltas y una elevación de mis grados, y ayúdame a ser paciente y agradecido».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, Guérisseur des malades et Toi qui accordes le bien-être aux éprouvés ! La maladie s’est abattue sur moi et Tu es plus compatissant envers moi que moi-même : prescris-moi une guérison prompte qui ne laisse aucune trace de maladie, fais de ma maladie une expiation de mes fautes et une élévation de mes degrés, et aide-moi à être patient et reconnaissant. »",
+    "explanationEn": "“O Allah, Healer of the sick and Giver of well-being to the afflicted! Illness has befallen me and You are more compassionate to me than I am to myself: decree for me a swift cure that leaves no trace of illness, make my illness an expiation for my faults and a raising of my ranks, and help me to be patient and grateful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -123,7 +159,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ الْأَلَمَ قَدِ اشْتَدَّ وَالْقَلْبَ قَدْ ضَاقَ، وَأَنْتَ الَّذِي لَا يُعْجِزُكَ شَيْءٌ، فَاكْشِفْ عَنِّي هَذَا الْوَجَعَ، وَهَوِّنْ عَلَيَّ لَحَظَاتِهِ، وَأَلْهِمْنِي صَبْرًا يَحْمِلُنِي حَتَّى يَزُولَ، وَلَا تَجْعَلْ شِدَّتَهُ سَبَبًا لِسَخَطٍ أَوْ جَزَعٍ.",
     "latin": "Allāhumma innal-alama qadishtadda wal-qalba qad ḍāq, wa-anta alladhī lā yuʿjizuka shayʾ, fakshif ʿannī hādhal-wajaʿ, wahawwin ʿalayya laḥaẓātih, wa-alhimnī ṣabran yaḥmilunī ḥattā yazūl, walā tajʿal shiddatahu sababan lisakhaṭin aw jazaʿ.",
     "explanationEs": "«¡Oh Dios! El dolor se ha intensificado y el corazón se ha estrechado; Tú eres Aquel a quien nada se le resiste. Aparta de mí este dolor, hazme más llevaderos sus momentos, inspírame una paciencia que me sostenga hasta que desaparezca y no permitas que su dureza me lleve al enojo o a la desesperación».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! La douleur s’est intensifiée et mon cœur s’est resserré ; Tu es Celui à qui rien ne résiste. Éloigne de moi cette douleur, rends-en les moments plus supportables, inspire-moi une patience qui me soutienne jusqu’à ce qu’elle disparaisse, et ne permets pas que sa dureté me mène à la colère ou au désespoir. »",
+    "explanationEn": "“O Allah! The pain has grown intense and my heart has tightened; You are the One to whom nothing is hard. Take this pain away from me, make its moments easier to bear, inspire me with a patience that sustains me until it disappears, and do not let its harshness lead me to anger or despair.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -132,7 +172,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أُصْبِحُ مُتْعَبًا وَأُمْسِي مُثْقَلًا، وَلَا قُوَّةَ لِي إِلَّا بِكَ، فَجَدِّدْ نَشَاطِي وَاشْرَحْ صَدْرِي، وَبَارِكْ لِي فِي قَلِيلِ جُهْدِي حَتَّى يَكْفِيَنِي، وَاجْعَلْ تَعَبِي فِي الْخَيْرِ مَرْفُوعًا عِنْدَكَ وَمَأْجُورًا، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
     "latin": "Allāhumma innī uṣbiḥu mutʿaban wa-umsī muthqalā, walā quwwata lī illā bik, fajaddid nashāṭī washraḥ ṣadrī, wabārik lī fī qalīli juhdī ḥattā yakfiyanī, wajʿal taʿabī fil-khayri marfūʿan ʿindaka wamaʾjūrā, walā takilnī ilā nafsī ṭarfata ʿayn.",
     "explanationEs": "«¡Oh Dios! Amanezco cansado y anochezco agobiado y no tengo fuerza sino en Ti. Renueva mi ánimo, abre mi pecho, bendice mi poco esfuerzo hasta que me baste, haz que mi fatiga en el bien sea elevada y recompensada junto a Ti y no me dejes a mi suerte ni un instante».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je me lève fatigué et je me couche accablé, et je n’ai de force qu’en Toi. Renouvelle mon élan, ouvre ma poitrine, bénis mon faible effort jusqu’à ce qu’il me suffise, fais que ma fatigue dans le bien soit élevée et récompensée auprès de Toi, et ne m’abandonne pas à moi-même, ne serait-ce qu’un instant. »",
+    "explanationEn": "“O Allah! I wake up tired and I go to bed worn out, and I have no strength except in You. Renew my spirit, open my chest, bless my little effort until it is enough for me, make my weariness in good deeds exalted and rewarded with You, and do not leave me to myself even for a moment.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -141,9 +185,15 @@ const ahwalData = [
     "text": "رَبِّ إِنَّ جَسَدِي يَشْكُو الْإِرْهَاقَ وَقَلْبِي يَشْكُو الثِّقَلَ، فَامْنُنْ عَلَيَّ بِرَاحَةٍ تُعِيدُ إِلَيَّ نَفْسِي، وَقُوَّةٍ تُعِينُنِي عَلَى أَدَاءِ وَاجِبَاتِي، وَاجْعَلْ رَاحَتِي بَعْدَ التَّعَبِ مِنْ فَضْلِكَ، وَاصْرِفْ عَنِّي الْكَسَلَ وَالْفُتُورَ.",
     "latin": "Rabbi inna jasadī yashkul-irhāqa waqalbī yashkuth-thiqal, famnun ʿalayya birāḥatin tuʿīdu ilayya nafsī, waquwwatin tuʿīnunī ʿalā adāʾi wājibātī, wajʿal rāḥatī baʿdat-taʿabi min faḍlik, waṣrif ʿannil-kasala wal-futūr.",
     "explanationEs": "«Señor mío, mi cuerpo se queja de agotamiento y mi corazón de pesadez. Concédeme un descanso que me devuelva a mí mismo, una fuerza que me ayude a cumplir mis obligaciones, haz que mi reposo tras el cansancio sea un favor Tuyo y aparta de mí la pereza y el desánimo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, mon corps se plaint d’épuisement et mon cœur de lourdeur. Accorde-moi un repos qui me rende à moi-même, une force qui m’aide à accomplir mes obligations, fais que mon repos après la fatigue soit une faveur de Ta part, et éloigne de moi la paresse et le découragement. »",
+    "explanationEn": "“My Lord, my body complains of exhaustion and my heart of heaviness. Grant me a rest that restores me to myself, a strength that helps me fulfil my duties, make my rest after fatigue a favor from You, and keep laziness and discouragement away from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je suis malade (douleur, fatigue, épuisement)",
+  "titleEn": "I am ill (pain, tiredness, exhaustion)"
  },
  {
   "id": "ah_insomnia",
@@ -184,7 +234,11 @@ const ahwalData = [
     "latinFr": "Lecture complète de la sourate Al-Mulk.\n\nLecture complète de la sourate As-Sajda.",
     "latinEn": "Reading Surah Al-Mulk in full.\n\nReading Surah As-Sajdah in full.",
     "explanationFr": "Lecture complète de la sourate Al-Mulk.\n\nLecture complète de la sourate As-Sajda.",
-    "explanationEn": "Reading Surah Al-Mulk in full.\n\nReading Surah As-Sajdah in full."
+    "explanationEn": "Reading Surah Al-Mulk in full.\n\nReading Surah As-Sajdah in full.",
+    "noteFr": "Tirmidhi 3404 · authentique",
+    "noteEn": "Tirmidhi 3404 · authentic",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -207,7 +261,11 @@ const ahwalData = [
     "latinFr": "3 fois :\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "latinEn": "3 times:\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 times:\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 times:\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "explanationFr": "3 fois :\nDis : « Allah est la seule et unique divinité. Allah est le Maître dont nul ne peut se passer. Il n’a pas engendré, ni été Lui-même engendré. Et nul dans Sa création n’est à même de L’égaler. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. »",
-    "explanationEn": "3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\""
+    "explanationEn": "3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\"",
+    "noteFr": "Boukhari 5017",
+    "noteEn": "Bukhari 5017",
+    "subtitleFr": "Des adhkar du sommeil",
+    "subtitleEn": "From the adhkar of sleep"
    },
    {
     "itemNumber": 3,
@@ -218,7 +276,13 @@ const ahwalData = [
     "explanationEs": "«En Tu nombre, oh Dios, muero y vivo».",
     "note": "البخاري ٦٣٢٤",
     "noteEs": "Bujari 6324",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« En Ton nom, ô Allah, je meurs et je vis. »",
+    "explanationEn": "“In Your name, O Allah, I die and I live.”",
+    "noteFr": "Boukhari 6324",
+    "noteEn": "Bukhari 6324",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -229,7 +293,13 @@ const ahwalData = [
     "explanationEs": "«En Tu nombre, Señor mío, apoyo mi costado y con Tu ayuda lo levanto. Si retienes mi alma, ten misericordia de ella; y si la devuelves, protégela como proteges a Tus siervos justos».",
     "note": "البخاري ٦٣٢٠",
     "noteEs": "Bujari 6320",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« En Ton nom, mon Seigneur, je pose mon flanc et avec Ton aide je le relève. Si Tu retiens mon âme, aie pitié d’elle ; et si Tu la renvoies, protège-la comme Tu protèges Tes serviteurs vertueux. »",
+    "explanationEn": "“In Your name, my Lord, I lay down my side and with Your help I raise it. If You take my soul, have mercy on it; and if You send it back, protect it as You protect Your righteous servants.”",
+    "noteFr": "Boukhari 6320",
+    "noteEn": "Bukhari 6320",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -245,7 +315,13 @@ const ahwalData = [
     "count": 3,
     "maxCount": 3,
     "noteBeforeFr": "En te couchant, place la main droite sous la joue et dis trois fois :",
-    "noteBeforeEn": "When you lie down, place your right hand under your cheek and say three times:"
+    "noteBeforeEn": "When you lie down, place your right hand under your cheek and say three times:",
+    "explanationFr": "« Ô Allah ! Préserve-moi de Ton châtiment le jour où Tu ressusciteras Tes serviteurs. »",
+    "explanationEn": "“O Allah! Protect me from Your punishment on the day You resurrect Your servants.”",
+    "noteFr": "Abu Dawud 5045",
+    "noteEn": "Abu Dawud 5045",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -264,7 +340,13 @@ const ahwalData = [
     "noteBeforeFr": "Pour celui qui se réveille la nuit :",
     "noteBeforeEn": "For whoever wakes up during the night:",
     "noteAfterFr": "Ensuite il peut invoquer et il sera exaucé, si Dieu le veut.",
-    "noteAfterEn": "Then he may supplicate and he will be answered, God willing."
+    "noteAfterEn": "Then he may supplicate and he will be answered, God willing.",
+    "explanationFr": "« Il n’y a de dieu qu’Allah, Unique, sans associé. À Lui la royauté et à Lui la louange, et Il est capable de toute chose. Louange à Allah, gloire à Allah, il n’y a de dieu qu’Allah, Allah est le plus grand, et il n’y a de force ni de puissance qu’en Allah. »",
+    "explanationEn": "“There is no god but Allah, alone, with no partner. His is the dominion and His is the praise, and He has power over all things. Praise be to Allah, glory be to Allah, there is no god but Allah, Allah is the greatest, and there is no might or power except with Allah.”",
+    "noteFr": "Boukhari 1154",
+    "noteEn": "Bukhari 1154",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -273,7 +355,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ عَيْنَيَّ تَسْهَرَانِ وَقَلْبِي مُتَعَلِّقٌ بِمَا يُقْلِقُهُ، فَأَنْزِلْ عَلَيَّ سَكِينَتَكَ وَأَلْقِ عَلَيَّ نُعَاسًا أَمَنَةً مِنْكَ، وَاصْرِفْ عَنْ فِكْرِي كُلَّ هَمٍّ وَظَنٍّ، وَاجْعَلْ نَوْمِي رَاحَةً لِجَسَدِي وَعَوْنًا لِي عَلَى طَاعَتِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma inna ʿaynayya tasharāni waqalbī mutaʿalliqun bimā yuqliquh, fa-anzil ʿalayya sakīnataka wa-alqi ʿalayya nuʿāsan amanatan mink, waṣrif ʿan fikrī kulla hammin waẓann, wajʿal nawmī rāḥatan lijasadī waʿawnan lī ʿalā ṭāʿatik, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Mis ojos se desvelan y mi corazón está pendiente de lo que lo inquieta. Haz descender sobre mí Tu serenidad, envíame un sopor tranquilizador de Tu parte, aparta de mi mente toda preocupación y conjetura y haz de mi sueño un descanso para mi cuerpo y una ayuda para obedecerte; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Mes yeux veillent et mon cœur est tourné vers ce qui le tourmente. Fais descendre sur moi Ta sérénité, envoie-moi de Ta part une somnolence apaisante, éloigne de mon esprit tout souci et toute conjecture, et fais de mon sommeil un repos pour mon corps et une aide pour T’obéir ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! My eyes stay awake and my heart is fixed on what troubles it. Send down upon me Your tranquility, send me from You a calming drowsiness, remove from my mind every worry and conjecture, and make my sleep a rest for my body and a help to obey You; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -282,7 +368,11 @@ const ahwalData = [
     "text": "يَا مَنْ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ، أَنْتَ تَرَى سَهَرِي وَتَسْمَعُ أَنِينِي، فَاكْفِنِي مَا أَهَمَّنِي مِنْ أَمْرِ الدُّنْيَا وَالْآخِرَةِ، وَأُسْلِمُ لَكَ أَمْرِي فَلَا تَكِلْنِي لِغَيْرِكَ، وَارْزُقْنِي نَوْمًا هَنِيئًا يُجَدِّدُ قُوَّتِي وَيُصْلِحُ حَالِي.",
     "latin": "Yā man lā taʾkhudhuhu sinatun walā nawm, anta tarā saharī watasmaʿu anīnī, fakfinī mā ahammanī min amrid-dunyā wal-ākhirat, wa-uslimu laka amrī falā takilnī lighayrik, warzuqnī nawman hanīʾan yujaddidu quwwatī wayuṣliḥu ḥālī.",
     "explanationEs": "«Oh Tú, a quien no vence ni el sopor ni el sueño: Tú ves mi desvelo y oyes mi lamento. Líbrame de lo que me preocupa de esta vida y de la otra; te encomiendo mi asunto, no me dejes en manos de otro y concédeme un sueño placentero que renueve mis fuerzas y arregle mi estado».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Toi que ni la somnolence ni le sommeil ne saisissent : Tu vois mon insomnie et Tu entends ma plainte. Délivre-moi de ce qui me préoccupe en cette vie et dans l’autre ; je Te confie mon affaire, ne me laisse pas entre les mains d’un autre et accorde-moi un sommeil agréable qui renouvelle mes forces et améliore mon état. »",
+    "explanationEn": "“O You whom neither drowsiness nor sleep overtakes: You see my sleeplessness and hear my lament. Free me from what concerns me in this life and the next; I entrust my affair to You, do not leave me in the hands of another, and grant me a pleasant sleep that renews my strength and improves my condition.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -291,7 +381,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أُسْلِمُ إِلَيْكَ كُلَّ مَا مَضَى مِنْ يَوْمِي، وَأُفَوِّضُ إِلَيْكَ كُلَّ مَا يَأْتِي فِي غَدِي، فَاغْفِرْ لِي زَلَّاتِي، وَأَذْهِبْ عَنِّي وَسَاوِسَ اللَّيْلِ وَأَفْكَارَهُ، وَاحْفَظْنِي بِحِفْظِكَ مِنْ كُلِّ شَيْطَانٍ وَكَابُوسٍ وَفَزَعٍ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma innī uslimu ilayka kulla mā maḍā min yawmī, wa-ufawwiḍu ilayka kulla mā yaʾtī fī ghadī, faghfir lī zallātī, wa-adhhib ʿannī wasāwisal-layli wa-afkārah, waḥfaẓnī biḥifẓika min kulli shayṭānin wakābūsin wafazaʿ, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Te entrego todo lo que pasó de mi día y Te encomiendo todo lo que traiga mi mañana. Perdona mis tropiezos, aparta de mí los susurros y pensamientos de la noche y protégeme con Tu protección de todo demonio, pesadilla y sobresalto; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te remets tout ce qui est passé de ma journée et je Te confie tout ce que mon lendemain apportera. Pardonne mes faux pas, éloigne de moi les murmures et les pensées de la nuit, et protège-moi de Ta protection contre tout démon, cauchemar et sursaut ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! I hand over to You all that has passed of my day and I entrust to You all that my morrow will bring. Forgive my slips, keep away from me the whispers and thoughts of the night, and protect me with Your protection from every devil, nightmare and fright; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -300,9 +394,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ لَيْلِي سَكَنًا وَنَوْمِي سُبَاتًا وَرَاحَةً، وَاجْعَلْ آخِرَ مَا أَقُولُهُ ذِكْرَكَ وَحَمْدَكَ، وَإِنْ قُمْتُ فِي جَوْفِ اللَّيْلِ فَاجْعَلْهُ قِيَامًا خَاشِعًا وَدُعَاءً مُجَابًا، ثُمَّ رُدَّ إِلَيَّ نُعَاسِي بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhummajʿal laylī sakanan wanawmī subātan warāḥatā, wajʿal ākhira mā aqūluhu dhikraka waḥamdak, wa-in qumtu fī jawfil-layli fajʿalhu qiyāman khāshiʿan waduʿāʾan mujābā, thumma rudda ilayya nuʿāsī biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Haz de mi noche un sosiego y de mi sueño un descanso; que lo último que diga sea Tu recuerdo y Tu alabanza. Si me levanto a medianoche, que sea para una oración recogida y una súplica aceptada, y luego devuélveme el sueño por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais de ma nuit un apaisement et de mon sommeil un repos ; que les dernières paroles que je dis soient Ton rappel et Ta louange. Si je me lève au milieu de la nuit, que ce soit pour une prière recueillie et une invocation exaucée, puis rends-moi le sommeil par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! Make my night a calm and my sleep a rest; let the last thing I say be Your remembrance and Your praise. If I rise in the middle of the night, let it be for a humble prayer and an accepted supplication, and then return me to sleep by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je souffre d’insomnie",
+  "titleEn": "I suffer from insomnia"
  },
  {
   "id": "ah_waswas",
@@ -323,7 +423,11 @@ const ahwalData = [
     "noteEs": "Corán 23:97-98",
     "noCounter": true,
     "explanationEn": "And say: \"My Lord! I seek refuge with You from the whisperings (suggestions) of the Shayâtîn (devils). \"And I seek refuge with You, My Lord! lest they should come near me.\" (23:97-98) — Translation by Hilali-Khan",
-    "explanationFr": "Et dis :  J’implore, Seigneur, Ta protection contre les tentations des démons, et me mets sous Ta protection, Seigneur, contre leurs infâmes suggestions ! (23:97-98) — Traduction de Rashid Maash"
+    "explanationFr": "Et dis :  J’implore, Seigneur, Ta protection contre les tentations des démons, et me mets sous Ta protection, Seigneur, contre leurs infâmes suggestions ! (23:97-98) — Traduction de Rashid Maash",
+    "noteFr": "Coran 23:97-98",
+    "noteEn": "Quran 23:97-98",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -336,7 +440,11 @@ const ahwalData = [
     "noteEs": "Corán 114:1-6",
     "noCounter": true,
     "explanationEn": "Say: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\" (114:1-6) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. (114:1-6) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. (114:1-6) — Traduction de Rashid Maash",
+    "noteFr": "Coran 114:1-6",
+    "noteEn": "Quran 114:1-6",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -351,7 +459,13 @@ const ahwalData = [
     "noteAfterEs": "Se lo dijo el Profeta ﷺ a quien se quejó de susurros.",
     "noCounter": true,
     "noteAfterFr": "Le Prophète ﷺ l’a dit à celui qui se plaignait des insinuations.",
-    "noteAfterEn": "The Prophet ﷺ said this to someone who complained of whispers."
+    "noteAfterEn": "The Prophet ﷺ said this to someone who complained of whispers.",
+    "explanationFr": "« Louange à Allah, qui a réduit la ruse de Shaytan à un simple murmure. »",
+    "explanationEn": "“Praise be to Allah, who has turned back the plot of Shaytan to a mere whisper.”",
+    "noteFr": "Abu Dawud 5112 · authentique",
+    "noteEn": "Abu Dawud 5112 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -366,7 +480,13 @@ const ahwalData = [
     "noteBeforeEs": "Cuando llegue el susurro, di esto, busca refugio en Dios y déjalo.",
     "noCounter": true,
     "noteBeforeFr": "Quand vient l’insinuation, dis ceci, cherche refuge auprès de Dieu et laisse-la.",
-    "noteBeforeEn": "When the whisper comes, say this, seek refuge in God and let it go."
+    "noteBeforeEn": "When the whisper comes, say this, seek refuge in God and let it go.",
+    "explanationFr": "« Je crois en Allah et en Ses messagers. »",
+    "explanationEn": "“I believe in Allah and in His messengers.”",
+    "noteFr": "Muslim 134",
+    "noteEn": "Muslim 134",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -382,7 +502,13 @@ const ahwalData = [
     "count": 3,
     "maxCount": 3,
     "noteBeforeFr": "Trois fois le matin et le soir :",
-    "noteBeforeEn": "Three times in the morning and in the evening:"
+    "noteBeforeEn": "Three times in the morning and in the evening:",
+    "explanationFr": "« Au nom d’Allah, avec le nom duquel rien ne nuit, ni sur la terre ni dans le ciel ; Il est Celui qui entend tout, Celui qui sait tout. »",
+    "explanationEn": "“In the name of Allah, with whose name nothing on earth or in heaven can cause harm; He is the All-Hearing, the All-Knowing.”",
+    "noteFr": "Abu Dawud 5088 · authentique",
+    "noteEn": "Abu Dawud 5088 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -393,7 +519,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي",
     "noteEs": "Tirmidhi",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Toi qui fais tourner les cœurs ! Affermis mon cœur dans Ta religion.",
+    "explanationEn": "O You who turn the hearts! Make my heart firm in Your religion.",
+    "noteFr": "Tirmidhi",
+    "noteEn": "Tirmidhi",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -402,7 +534,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ وَوَسَاوِسِ الصُّدُورِ، فَأَغْلِقْ دُونِي أَبْوَابَ الشَّكِّ وَالْوَهْمِ، وَامْلَأْ قَلْبِي إِيمَانًا وَيَقِينًا، وَاجْعَلْنِي إِذَا خَطَرَ لِي خَاطِرُ السُّوءِ أَعْرَضْتُ عَنْهُ وَاسْتَعَذْتُ بِكَ.",
     "latin": "Allāhumma innī aʿūdhu bika min hamazātish-shayāṭīni wawasāwisiṣ-ṣudūr, fa-aghliq dūnī abwābash-shakki wal-wahm, wamla qalbī īmānan wayaqīnā, wajʿalnī idhā khaṭara lī khāṭirus-sūʾi aʿraḍtu ʿanhu wastaʿadhtu bik.",
     "explanationEs": "«¡Oh Dios! Me refugio en Ti de los incitamientos de los demonios y de los susurros de los pechos. Cierra ante mí las puertas de la duda y la ilusión, llena mi corazón de fe y certeza y haz que, cuando me venga un mal pensamiento, me aparte de él y me refugie en Ti».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre les incitations des démons et les murmures des poitrines. Ferme devant moi les portes du doute et de l’illusion, remplis mon cœur de foi et de certitude, et fais que, lorsqu’une mauvaise pensée me vient, je m’en détourne et me réfugie en Toi. »",
+    "explanationEn": "“O Allah! I seek refuge in You from the incitements of the devils and the whispers of the chests. Close before me the doors of doubt and illusion, fill my heart with faith and certainty, and make it so that, when an evil thought comes to me, I turn away from it and take refuge in You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -411,7 +547,11 @@ const ahwalData = [
     "text": "رَبِّ ثَبِّتْ قَلْبِي عَلَى دِينِكَ، وَطَهِّرْ فِكْرِي مِنْ كُلِّ خَاطِرٍ يُؤْذِينِي، وَلَا تَجْعَلْ لِلشَّيْطَانِ عَلَيَّ سَبِيلًا، وَأَبْدِلْ خَوْفِي طُمَأْنِينَةً وَشَكِّي يَقِينًا، وَأَعِنِّي عَلَى أَنْ أَتْرُكَ مُجَادَلَةَ الْوَسْوَاسِ فَلَا أُطِيلَ النَّظَرَ فِيمَا يُلْقِيهِ.",
     "latin": "Rabbi thabbit qalbī ʿalā dīnik, waṭahhir fikrī min kulli khāṭirin yuʾdhīnī, walā tajʿal lil-shayṭāni ʿalayya sabīlā, wa-abdil khawfī ṭumaʾnīnatan washakkī yaqīnā, wa-aʿinnī ʿalā an atruka mujādalatal-waswāsi falā uṭīlan-naẓara fīmā yulqīh.",
     "explanationEs": "«Señor mío, afianza mi corazón en Tu religión, purifica mi mente de todo pensamiento que me dañe, no des a Shaitán camino alguno sobre mí, cambia mi miedo por calma y mi duda por certeza, y ayúdame a no discutir con el susurro ni a detenerme en lo que me arroja».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, affermis mon cœur dans Ta religion, purifie mon esprit de toute pensée qui me nuit, ne donne à Shaytan aucun chemin sur moi, change ma peur en calme et mon doute en certitude, et aide-moi à ne pas discuter avec le murmure ni à m’arrêter à ce qu’il me jette. »",
+    "explanationEn": "“My Lord, make my heart firm in Your religion, purify my mind of every thought that harms me, give Shaytan no way over me, change my fear into calm and my doubt into certainty, and help me not to argue with the whisper nor to dwell on what it throws at me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -420,7 +560,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اشْرَحْ لِي صَدْرِي، وَاجْعَلْ طُمَأْنِينَتِي بِذِكْرِكَ، وَاعْصِمْنِي مِنْ كَيْدِ الشَّيْطَانِ وَمَكْرِهِ، وَارْزُقْنِي سَلَامَةَ الْقَلْبِ وَصِحَّةَ الْفَهْمِ وَحُسْنَ الظَّنِّ بِكَ، وَلَا تَجْعَلْ شَيْئًا مِنْ هَذِهِ الْخَوَاطِرِ حُجَّةً عَلَيَّ وَلَا سَبَبًا لِعَذَابِي.",
     "latin": "Allāhummashraḥ lī ṣadrī, wajʿal ṭumaʾnīnatī bidhikrik, waʿṣimnī min kaydish-shayṭāni wamakrih, warzuqnī salāmatal-qalbi waṣiḥḥatal-fahmi waḥusnaẓ-ẓanni bik, walā tajʿal shayʾan min hādhihil-khawāṭiri ḥujjatan ʿalayya walā sababan liʿadhābī.",
     "explanationEs": "«¡Oh Dios! Abre mi pecho, haz que mi calma esté en Tu recuerdo y presérvame de la artimaña y el engaño de Shaitán. Concédeme un corazón sano, buen entendimiento y buena opinión de Ti, y que ninguno de estos pensamientos sea una prueba contra mí ni causa de mi castigo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ouvre ma poitrine, fais que mon calme soit dans Ton rappel et préserve-moi de la ruse et de la tromperie de Shaytan. Accorde-moi un cœur sain, une bonne compréhension et une bonne opinion de Toi, et qu’aucune de ces pensées ne soit une épreuve contre moi ni cause de mon châtiment. »",
+    "explanationEn": "“O Allah! Open my chest, make my calm lie in Your remembrance and preserve me from the plot and deceit of Shaytan. Grant me a sound heart, good understanding and a good opinion of You, and let none of these thoughts be a trial against me nor a cause of my punishment.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -429,9 +573,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّكَ تَعْلَمُ أَنَّ هَذِهِ الْأَفْكَارَ تُؤْلِمُنِي وَأَنَّنِي أَكْرَهُهَا، فَاجْعَلْ كَرَاهِيَتِي لَهَا صَرِيحَ الْإِيمَانِ، وَاكْفِنِي شَرَّهَا، وَأَرِحْ قَلْبِي مِنْهَا، وَأَعِنِّي عَلَى الِانْشِغَالِ بِمَا يَنْفَعُنِي مِنْ ذِكْرِكَ وَطَاعَتِكَ وَعَمَلِي.",
     "latin": "Allāhumma innaka taʿlamu anna hādhihil-afkāra tuʾlimunī wa-annanī akrahuhā, fajʿal karāhiyatī lahā ṣarīḥal-īmān, wakfinī sharrahā, wa-ariḥ qalbī minhā, wa-aʿinnī ʿalā linshighāli bimā yanfaʿunī min dhikrika waṭāʿatika waʿamalī.",
     "explanationEs": "«¡Oh Dios! Tú sabes que estos pensamientos me hacen daño y que los aborrezco. Haz que ese rechazo sea fe pura, líbrame de su mal, da reposo a mi corazón y ayúdame a ocuparme en lo que me beneficia: Tu recuerdo, Tu obediencia y mi trabajo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Tu sais que ces pensées me font du mal et que je les déteste. Fais de ce rejet une foi pure, délivre-moi de leur mal, donne du repos à mon cœur et aide-moi à m’occuper de ce qui m’est utile : Ton rappel, Ton obéissance et mon travail. »",
+    "explanationEn": "“O Allah! You know that these thoughts harm me and that I hate them. Make this rejection pure faith, free me from their evil, give my heart rest, and help me occupy myself with what benefits me: Your remembrance, obedience to You and my work.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je souffre de murmures et d’obsessions",
+  "titleEn": "I suffer from whispers and obsessions"
  },
  {
   "id": "ah_fear_illness",
@@ -452,7 +602,11 @@ const ahwalData = [
     "noteEs": "Corán 9:51",
     "noCounter": true,
     "explanationEn": "Say: \"Nothing shall ever happen to us except what Allâh has ordained for us. He is our Maulâ (Lord, Helper and Protector).\" And in Allâh let the believers put their trust. (9:51) — Translation by Hilali-Khan",
-    "explanationFr": "Dis-leur :  Rien ne nous arrivera qui n’ait été décrété par Allah. Il est notre Protecteur. C’est à Allah seul que doivent s’en remettre les croyants. (9:51) — Traduction de Rashid Maash"
+    "explanationFr": "Dis-leur :  Rien ne nous arrivera qui n’ait été décrété par Allah. Il est notre Protecteur. C’est à Allah seul que doivent s’en remettre les croyants. (9:51) — Traduction de Rashid Maash",
+    "noteFr": "Coran 9:51",
+    "noteEn": "Quran 9:51",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -465,7 +619,11 @@ const ahwalData = [
     "noteEs": "Corán 10:107",
     "noCounter": true,
     "explanationEn": "And if Allâh touches you with harm, there is none who can remove it but He, and if He intends any good for you, there is none who can repel His Favour which He causes it to reach whomsoever of His slaves He wills. And He is the Oft-Forgiving, the Most Merciful. (10:107) — Translation by Hilali-Khan",
-    "explanationFr": "Si Allah t’afflige d’un mal, nul autre que Lui ne saurait t’en délivrer et s’Il te veut quelque bien, nul ne saurait te priver de Ses faveurs qu’Il accorde à qui Il veut parmi Ses serviteurs, Lui le Très Clément, le Très Miséricordieux. (10:107) — Traduction de Rashid Maash"
+    "explanationFr": "Si Allah t’afflige d’un mal, nul autre que Lui ne saurait t’en délivrer et s’Il te veut quelque bien, nul ne saurait te priver de Ses faveurs qu’Il accorde à qui Il veut parmi Ses serviteurs, Lui le Très Clément, le Très Miséricordieux. (10:107) — Traduction de Rashid Maash",
+    "noteFr": "Coran 10:107",
+    "noteEn": "Quran 10:107",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -476,7 +634,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Me refugio en Ti de la lepra blanca, de la locura, de la lepra y de las peores enfermedades».",
     "note": "أبو داود ١٥٥٤ · صحيح",
     "noteEs": "Abu Dawud 1554 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre la lèpre blanche, la folie, la lèpre et les pires maladies. »",
+    "explanationEn": "“O Allah! I seek refuge in You from leprosy, madness, elephantiasis and the worst of illnesses.”",
+    "noteFr": "Abu Dawud 1554 · authentique",
+    "noteEn": "Abu Dawud 1554 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -487,7 +651,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Me refugio en Ti de que desaparezca Tu bendición, de que cambie el bienestar que me diste, de Tu castigo repentino y de todo Tu enojo».",
     "note": "مسلم ٢٧٣٩",
     "noteEs": "Muslim 2739",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre la disparition de Ta bénédiction, le changement du bien-être que Tu m’as donné, Ton châtiment soudain et toute Ta colère. »",
+    "explanationEn": "“O Allah! I seek refuge in You from the disappearance of Your blessing, the change of the well-being You gave me, Your sudden punishment and all Your wrath.”",
+    "noteFr": "Muslim 2739",
+    "noteEn": "Muslim 2739",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -498,7 +668,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Te pido el perdón y el bienestar en esta vida y en la otra».",
     "note": "ابن ماجه ٣٨٧١ · صحيح",
     "noteEs": "Ibn Mayah 3871 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande le pardon et le bien-être en cette vie et dans l’autre. »",
+    "explanationEn": "“O Allah! I ask You for forgiveness and well-being in this life and the next.”",
+    "noteFr": "Ibn Majah 3871 · authentique",
+    "noteEn": "Ibn Majah 3871 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -509,7 +685,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود · حسن",
     "noteEs": "Abu Dawud · hasan",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi la santé dans mon corps. Ô Allah ! Accorde-moi la santé dans mon ouïe. Ô Allah ! Accorde-moi la santé dans ma vue. Il n’y a de divinité que Toi. Ô Allah ! Je me réfugie auprès de Toi contre la mécréance et la pauvreté, et je me réfugie auprès de Toi contre le châtiment de la tombe. Il n’y a de divinité que Toi.",
+    "explanationEn": "O Allah! Grant me health in my body. O Allah! Grant me health in my hearing. O Allah! Grant me health in my sight. There is no god but You. O Allah! I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. There is no god but You.",
+    "noteFr": "Abu Dawud · hasan",
+    "noteEn": "Abu Dawud · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -518,7 +700,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَخَافُ الْمَرَضَ وَأَنْتَ الْحَافِظُ الْمُعَافِي، فَاحْفَظْ لِي صِحَّتِي وَعَافِيَتِي، وَلَا تُرِنِي فِي نَفْسِي وَلَا فِيمَنْ أُحِبُّ مَكْرُوهًا، وَاجْعَلْ خَوْفِي دَافِعًا لِلْأَخْذِ بِالْأَسْبَابِ لَا بَابًا لِلْقَلَقِ وَالْوَسْوَاسِ.",
     "latin": "Allāhumma innī akhāful-maraḍa wa-antal-ḥāfiẓul-muʿāfī, faḥfaẓ lī ṣiḥḥatī waʿāfiyatī, walā turinī fī nafsī walā fīman uḥibbu makrūhā, wajʿal khawfī dāfiʿan lil-akhdhi bil-asbābi lā bāban lil-qalaqi wal-waswās.",
     "explanationEs": "«¡Oh Dios! Temo la enfermedad y Tú eres el Protector que da bienestar: guarda mi salud y mi bienestar, no me hagas ver nada desagradable en mí ni en quienes amo, y haz que mi miedo me empuje a tomar las medidas necesarias y no sea una puerta a la inquietud y al susurro».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je crains la maladie et Tu es le Protecteur qui accorde le bien-être : préserve ma santé et mon bien-être, ne me fais rien voir de déplaisant en moi ni chez ceux que j’aime, et fais que ma peur me pousse à prendre les mesures nécessaires et ne soit pas une porte vers l’inquiétude et le murmure. »",
+    "explanationEn": "“O Allah! I fear illness and You are the Protector who grants well-being: preserve my health and my well-being, let me see nothing displeasing in myself or in those I love, and make my fear push me to take the necessary measures and not be a door to worry and whispering.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -527,7 +713,11 @@ const ahwalData = [
     "text": "رَبِّ إِنِّي أَتَوَكَّلُ عَلَيْكَ فِي صِحَّتِي وَأَهْلِي، فَاكْتُبْ لَنَا السَّلَامَةَ وَالْعَافِيَةَ، وَإِنْ قَدَّرْتَ ابْتِلَاءً فَأَلْهِمْنَا الصَّبْرَ وَالرِّضَا، وَاجْعَلْ قَلْبِي مُطْمَئِنًّا بِأَنَّ مَا كَتَبْتَهُ لِي هُوَ الْخَيْرُ، وَأَنَّ الْأَمْرَ كُلَّهُ بِيَدِكَ.",
     "latin": "Rabbi innī atawakkalu ʿalayka fī ṣiḥḥatī wa-ahlī, faktub lanas-salāmata wal-ʿāfiyat, wa-in qaddartabtilāʾan fa-alhimnaṣ-ṣabra war-riḍā, wajʿal qalbī muṭmaʾinnan bi-anna mā katabtahu lī huwal-khayr, wa-annal-amra kullahu biyadik.",
     "explanationEs": "«Señor mío, confío en Ti por mi salud y mi familia: escríbenos la salvación y el bienestar. Si decretas una prueba, inspíranos paciencia y conformidad, y haz que mi corazón se tranquilice sabiendo que lo que has escrito para mí es lo mejor y que todo el asunto está en Tu mano».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, je Te fais confiance pour ma santé et ma famille : prescris-nous le salut et le bien-être. Si Tu décrètes une épreuve, inspire-nous patience et contentement, et apaise mon cœur en lui faisant savoir que ce que Tu as écrit pour moi est le meilleur et que toute l’affaire est dans Ta main. »",
+    "explanationEn": "“My Lord, I trust in You for my health and my family: decree for us safety and well-being. If You decree a trial, inspire us with patience and contentment, and calm my heart by letting it know that what You have written for me is best and that the whole matter is in Your hand.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -536,7 +726,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَذْهِبْ عَنِّي الْأَوْهَامَ الَّتِي تُخَوِّفُنِي مِنْ كُلِّ عَارِضٍ فِي جَسَدِي، وَاشْرَحْ صَدْرِي بِالتَّوَكُّلِ عَلَيْكَ، وَاجْعَلْنِي أَطْلُبُ الْعِلَاجَ إِنْ لَزِمَ بِلَا ذُعْرٍ، وَأُسَلِّمُ لَكَ بَعْدَ ذَلِكَ، فَأَنْتَ الْحَكِيمُ الْخَبِيرُ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma adhhib ʿannil-awhāma allatī tukhawwifunī min kulli ʿāriḍin fī jasadī, washraḥ ṣadrī bit-tawakkuli ʿalayk, wajʿalnī aṭlubul-ʿilāja in lazima bilā dhuʿr, wa-usallimu laka baʿda dhālik, fa-antal-ḥakīmul-khabīr, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Aparta de mí las ilusiones que me asustan ante cada molestia de mi cuerpo, abre mi pecho a la confianza en Ti y haz que busque tratamiento, si hace falta, sin pánico, y que después me abandone a Ti: Tú eres el Sabio, el Bien Informado; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Éloigne de moi les illusions qui m’effraient à chaque gêne de mon corps, ouvre ma poitrine à la confiance en Toi, fais que je cherche un traitement, si besoin, sans panique, puis que je m’en remette à Toi : Tu es le Sage, le Parfaitement Informé ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! Remove from me the illusions that frighten me at every discomfort of my body, open my chest to trust in You, make me seek treatment, if needed, without panic, and then entrust myself to You: You are the All-Wise, the All-Aware; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -545,9 +739,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ حُسْنَ الْخَاتِمَةِ وَتَمَامَ الصِّحَّةِ، وَأَعُوذُ بِكَ مِنْ أَوْجَاعِ الْجَسَدِ وَأَسْقَامِهِ وَمِنْ قَلَقِ النَّفْسِ وَاضْطِرَابِهَا، وَاجْعَلْ عَافِيَتِي عَوْنًا لِي عَلَى طَاعَتِكَ، وَاجْعَلْ أَيَّامِي كُلَّهَا فِي حِفْظِكَ وَسَتْرِكَ.",
     "latin": "Allāhumma innī asʾaluka ḥusnal-khātimati watamāmaṣ-ṣiḥḥat, wa-aʿūdhu bika min awjāʿil-jasadi wa-asqāmihi wamin qalaqin-nafsi waḍṭirābihā, wajʿal ʿāfiyatī ʿawnan lī ʿalā ṭāʿatik, wajʿal ayyāmī kullahā fī ḥifẓika wasatrik.",
     "explanationEs": "«¡Oh Dios! Te pido un buen final y una salud completa, y me refugio en Ti de los dolores y enfermedades del cuerpo y de la inquietud y agitación del alma. Haz que mi bienestar sea ayuda para obedecerte y que todos mis días transcurran bajo Tu protección y Tu velo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande une bonne fin et une santé complète, et je me réfugie auprès de Toi contre les douleurs et les maladies du corps et contre l’inquiétude et l’agitation de l’âme. Fais que mon bien-être soit une aide pour T’obéir et que tous mes jours s’écoulent sous Ta protection et Ton voile. »",
+    "explanationEn": "“O Allah! I ask You for a good ending and complete health, and I seek refuge in You from the aches and illnesses of the body and from the restlessness and agitation of the soul. Make my well-being a help to obey You and let all my days pass under Your protection and Your covering.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’ai peur de la maladie",
+  "titleEn": "I am afraid of illness"
  },
  {
   "id": "ah_evil_eye",
@@ -568,7 +768,11 @@ const ahwalData = [
     "noteEs": "Corán 18:39",
     "noCounter": true,
     "explanationEn": "\"It was better for you to say, when you entered your garden: ‘That which Allâh wills (will come to pass)! There is no power but with Allâh!’ If you see me less than you in wealth, and children, (18:39) — Translation by Hilali-Khan",
-    "explanationFr": "Si seulement, en entrant dans ton jardin, tu disais : “Telle est la volonté d’Allah, il n’est de force que par Allah”. Si tu me vois moins pourvu que toi en biens et en enfants, (18:39) — Traduction de Rashid Maash"
+    "explanationFr": "Si seulement, en entrant dans ton jardin, tu disais : “Telle est la volonté d’Allah, il n’est de force que par Allah”. Si tu me vois moins pourvu que toi en biens et en enfants, (18:39) — Traduction de Rashid Maash",
+    "noteFr": "Coran 18:39",
+    "noteEn": "Quran 18:39",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -581,7 +785,11 @@ const ahwalData = [
     "noteEs": "Corán 113:1-5",
     "noCounter": true,
     "explanationEn": "Say: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\" (113:1-5) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. (113:1-5) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. (113:1-5) — Traduction de Rashid Maash",
+    "noteFr": "Coran 113:1-5",
+    "noteEn": "Quran 113:1-5",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -604,7 +812,11 @@ const ahwalData = [
     "latinFr": "Aʿūdhu bil-lāhis-samīʿil-ʿalīmi minash-shayṭānir-rajīm, min hamzihi wanafkhihi wanafthih\n\nSe récite 7 fois :\n❝Bismil-lāhir-raḥmānir-raḥīmil-ḥamdu lillāhi rabbil-ʿālamīnar-raḥmānir-raḥīmi māliki yawmid-dīni iyyāka naʿbudu wa-iyyāka nastaʿīnuhdinaṣ-ṣirāṭal-mustaqīma ṣirāṭa alladhīna anʿamta ʿalayhim ghayril-maghḍūbi ʿalayhim walaḍ-ḍāllīn❞.\n\nUne fois :\n❝Wattabaʿū mā tatlush-shayāṭīnu ʿalā mulki sulaymān wamā kafara sulaymānu walākinnash-shayāṭīna kafarū yuʿallimūnan-nāsas-siḥra wamā unzila ʿalal-malakayni bibābila hārūta wamārūt wamā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur fayataʿallamūna minhumā mā yufarriqūna bihī baynal-marʾi wazawjihī wamā hum biḍārrīna bihī min aḥadin illā bi-idhnil-lāh wayataʿallamūna mā yaḍurruhum walā yanfaʿuhum walaqad ʿalimū lamanishtarāhu mā lahū fil-ākhirati min khalāq walabiʾsa mā sharaw bihī anfusahum law kānū yaʿlamūn❞.\n\nUne fois :\n❝Allāhu lā ilāha illā huwal-ḥayyul-qayyūm lā taʾkhudhuhū sinatun walā nawm lahū mā fis-samāwāti wamā fil-arḍ man dhā alladhī yashfaʿu ʿindahū illā bi-idhnihī yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihī illā bimā shā wasiʿa kursiyyuhus-samāwāti wal-arḍ walā yaʾūduhū ḥifẓuhumā wahuwal-ʿaliyyul-ʿaẓīm❞.\n\nUne fois :\n❝Āmanar-rasūlu bimā unzila ilayhi min rabbihī wal-muʾminūn kullun āmana bil-lāhi wamalāʾikatihī wakutubihī warusulihī lā nufarriqu bayna aḥadin min rusulihī waqālū samiʿnā wa-aṭaʿnā ghufrānaka rabbanā wa-ilaykal-maṣīru lā yukalliful-lāhu nafsan illā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā rabbanā walā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalā alladhīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihī waʿfu ʿannā waghfir lanā warḥamnā anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn❞.\n\nUne fois :\n❝Fawaqaʿal-ḥaqqu wabaṭala mā kānū yaʿmalūna faghulibū hunālika wanqalabū ṣāghirīna wa-ulqiyas-saḥaratu sājidīna qālū āmannā birabbil-ʿālamīna rabbi mūsā wahārūn❞.\n3 fois :\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 fois :\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "latinEn": "Aʿūdhu bil-lāhis-samīʿil-ʿalīmi minash-shayṭānir-rajīm, min hamzihi wanafkhihi wanafthih\n\nRecited 7 times:\n❝Bismil-lāhir-raḥmānir-raḥīmil-ḥamdu lillāhi rabbil-ʿālamīnar-raḥmānir-raḥīmi māliki yawmid-dīni iyyāka naʿbudu wa-iyyāka nastaʿīnuhdinaṣ-ṣirāṭal-mustaqīma ṣirāṭa alladhīna anʿamta ʿalayhim ghayril-maghḍūbi ʿalayhim walaḍ-ḍāllīn❞.\n\nOnce:\n❝Wattabaʿū mā tatlush-shayāṭīnu ʿalā mulki sulaymān wamā kafara sulaymānu walākinnash-shayāṭīna kafarū yuʿallimūnan-nāsas-siḥra wamā unzila ʿalal-malakayni bibābila hārūta wamārūt wamā yuʿallimāni min aḥadin ḥattā yaqūlā innamā naḥnu fitnatun falā takfur fayataʿallamūna minhumā mā yufarriqūna bihī baynal-marʾi wazawjihī wamā hum biḍārrīna bihī min aḥadin illā bi-idhnil-lāh wayataʿallamūna mā yaḍurruhum walā yanfaʿuhum walaqad ʿalimū lamanishtarāhu mā lahū fil-ākhirati min khalāq walabiʾsa mā sharaw bihī anfusahum law kānū yaʿlamūn❞.\n\nOnce:\n❝Allāhu lā ilāha illā huwal-ḥayyul-qayyūm lā taʾkhudhuhū sinatun walā nawm lahū mā fis-samāwāti wamā fil-arḍ man dhā alladhī yashfaʿu ʿindahū illā bi-idhnihī yaʿlamu mā bayna aydīhim wamā khalfahum walā yuḥīṭūna bishayʾin min ʿilmihī illā bimā shā wasiʿa kursiyyuhus-samāwāti wal-arḍ walā yaʾūduhū ḥifẓuhumā wahuwal-ʿaliyyul-ʿaẓīm❞.\n\nOnce:\n❝Āmanar-rasūlu bimā unzila ilayhi min rabbihī wal-muʾminūn kullun āmana bil-lāhi wamalāʾikatihī wakutubihī warusulihī lā nufarriqu bayna aḥadin min rusulihī waqālū samiʿnā wa-aṭaʿnā ghufrānaka rabbanā wa-ilaykal-maṣīru lā yukalliful-lāhu nafsan illā wusʿahā lahā mā kasabat waʿalayhā maktasabat rabbanā lā tuʾākhidhnā in nasīnā aw akhṭaʾnā rabbanā walā taḥmil ʿalaynā iṣran kamā ḥamaltahū ʿalā alladhīna min qablinā rabbanā walā tuḥammilnā mā lā ṭāqata lanā bihī waʿfu ʿannā waghfir lanā warḥamnā anta mawlānā fanṣurnā ʿalal-qawmil-kāfirīn❞.\n\nOnce:\n❝Fawaqaʿal-ḥaqqu wabaṭala mā kānū yaʿmalūna faghulibū hunālika wanqalabū ṣāghirīna wa-ulqiyas-saḥaratu sājidīna qālū āmannā birabbil-ʿālamīna rabbi mūsā wahārūn❞.\n3 times:\n❝Qul huwal-lāhu aḥadunil-lāhuṣ-ṣamadu lam yalid walam yūlad walam yakun lahū kufuwan aḥad❞.\n\n3 times:\n❝Qul aʿūdhu birabbil-falaqi min sharri mā khalaqa wamin sharri ghāsiqin idhā waqaba wamin sharrin-naffāthāti fil-ʿuqadi wamin sharri ḥāsidin idhā ḥasad❞.\n\n3 times:\n❝Qul aʿūdhu birabbin-nāsi malikin-nāsi ilāhin-nāsi min sharril-waswāsil-khannāsi alladhī yuwaswisu fī ṣudūrin-nāsi minal-jinnati wan-nās❞.",
     "explanationFr": "« Je cherche refuge auprès de Dieu, l’Audient, l’Omniscient, contre Satan le lapidé : contre ses insinuations, son souffle et son crachement. »\n\nSe récite 7 fois :\nAu nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur de la Création, le Tout Miséricordieux, le Très Miséricordieux, Maître souverain du Jour de la rétribution. C’est Toi seul que nous adorons et de Toi seul que nous implorons aide. Guide-nous dans le droit chemin, chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés, ni celui des égarés.\n\nUne fois :\nIls préfèrent suivre les allégations des démons sur le règne de Salomon, qui pourtant n’a pas renié la foi, contrairement aux démons qui enseignent aux hommes la sorcellerie, et ce qui a été révélé aux deux anges Hârout et Mârout à Babel. Mais ceux-ci n’initiaient personne à la sorcellerie avant de le mettre en garde ainsi : « Nous n’agissons que pour tenter les hommes, prends donc garde de renier la foi en apprenant la sorcellerie ! » Auprès de ces deux anges, les initiés apprenaient comment séparer l’homme de sa femme. Mais leur magie ne saurait nuire aux hommes que par la volonté d’Allah. Ce qu’ils apprennent ainsi ne leur est d’aucune utilité, leur portant seulement préjudice. Ils savent d’ailleurs pertinemment que celui qui choisit la sorcellerie sera privé de toute félicité dans l’au-delà. Bien mauvais choix que celui de ces hommes qui ont ainsi vendu leurs âmes à vil prix. Si seulement ils en étaient conscients !\n\nUne fois :\nAllah ! Il n’est de divinité digne d’être adorée que Lui, le Dieu Vivant et Eternel. Il n’est gagné ni par le sommeil, ni même par la somnolence. Tout ce qui se trouve dans les cieux et sur la terre Lui appartient. Qui donc pourrait intercéder auprès de Lui sans Sa permission ? Il connaît leur avenir comme leur passé, tandis que les hommes n’embrassent de Sa science et de Ses mystères que ce qu’Il veut bien leur dévoiler. Son Koursi embrasse les cieux et la terre dont Il assure la pérennité sans aucune difficulté. Il est le Très Haut, le Très Glorieux.\n\nUne fois :\nLe Messager a cru en ce qui lui a été révélé de la part de son Seigneur, de même que les croyants, tous ont cru en Allah, en Ses anges, Ses Ecritures et Ses Messagers, affirmant : « Nous ne faisons aucune différence entre Ses Messagers. » Disant encore : « Nous avons entendu Tes paroles et nous obéissons à Tes ordres. Nous implorons, Seigneur, Ton pardon. C’est à Toi que nous retournerons. » Allah n’impose à une âme que ce qu’elle peut supporter. Elle sera récompensée pour ses bonnes œuvres, châtiée pour ses péchés. « Seigneur ! Ne nous tiens pas rigueur de nos oublis ou de nos erreurs ! Ne nous accable pas, Seigneur, d’un fardeau semblable à celui imposé aux nations qui nous ont précédés. Ne nous impose pas, Seigneur, ce que nous ne pouvons supporter. Veuille effacer nos fautes, pardonner nos péchés et nous faire miséricorde. Tu es notre Maître et Protecteur, accorde-nous donc la victoire sur les mécréants. »\n\nUne fois :\nLa vérité éclata et leurs manœuvres furent démasquées. Ils se retirèrent donc, vaincus et humiliés. Se jetant face contre terre, les magiciens s’exclamèrent : « Nous croyons maintenant au Seigneur de la Création, Seigneur de Moïse et Aaron. »\n3 fois :\nDis : « Allah est la seule et unique divinité. Allah est le Maître dont nul ne peut se passer. Il n’a pas engendré, ni été Lui-même engendré. Et nul dans Sa création n’est à même de L’égaler. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur de l’aube, contre le mal qui se trouve dans ce qu’Il a créé, contre le mal de la nuit qui étend son obscurité, contre le charme maléfique de tous les sorciers, contre l’envieux qui donne libre cours à sa méchanceté. »\n\n3 fois :\nDis : « J’implore la protection du Seigneur des hommes, Maître des hommes, Dieu des hommes, contre le mal du démon qui se dérobe ou s’insinue chez l’homme, soufflant d’insidieuses pensées dans le cœur des hommes, qu’il soit du nombre des djinns ou du nombre des hommes. »",
-    "explanationEn": "“I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed: from his insinuations, his blowing and his spitting.”\n\nRecited 7 times:\nIn the Name of Allâh, the Most Gracious, the Most Merciful All the praises and thanks be to Allâh, the Lord of the ‘Âlamîn (mankind, jinn and all that exists). The Most Gracious, the Most Merciful. The Only Owner (and the Only Ruling Judge) of the Day of Recompense (i.e. the Day of Resurrection) You (Alone) we worship, and You (Alone) we ask for help (for each and everything). Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error).,\n\nOnce:\nThey followed what the Shayâtîn (devils) gave out (falsely of the magic) in the lifetime of Sulaimân (Solomon). Sulaimân did not disbelieve, but the Shayâtîn (devils) disbelieved, teaching men magic and such things that came down at Babylon to the two angels, Hârût and Mârût, but neither of these two (angels) taught anyone (such things) till they had said, \"We are only for trial, so disbelieve not (by learning this magic from us).\" And from these (angels) people learn that by which they cause separation between man and his wife, but they could not thus harm anyone except by Allâh’s Leave. And they learn that which harms them and profits them not. And indeed they knew that the buyers of it (magic) would have no share in the Hereafter. And how bad indeed was that for which they sold their ownselves, if they but knew.\n\nOnce:\nAllâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). Neither slumber nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is he that can intercede with Him except with His Permission? He knows what happens to them (His creatures) in this world, and what will happen to them in the Hereafter. And they will never compass anything of His Knowledge except that which He wills. His Kursî extends over the heavens and the earth, and He feels no fatigue in guarding and preserving them. And He is the Most High, the Most Great. [This Verse 2:255 is called Ayat-ul-Kursî ]\n\nOnce:\nThe Messenger (Muhammad صلى الله عليه وسلم) believes in what has been sent down to him from his Lord, and (so do) the believers. Each one believes in Allâh, His Angels, His Books, and His Messengers. (They say), \"We make no distinction between one another of His Messengers\" - and they say, \"We hear, and we obey. (We seek) Your Forgiveness, our Lord, and to You is the return (of all).\" Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\"\n\nOnce:\nThus truth was confirmed, and all that they did was made of no effect. So they were defeated there and returned disgraced. And the sorcerers fell down prostrate. They said: \"We believe in the Lord of the ‘Âlamîn (mankind, jinn and all that exists). \"The Lord of Mûsâ (Moses) and Hârûn (Aaron).\"\n3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\""
+    "explanationEn": "“I seek refuge in God, the All-Hearing, the All-Knowing, from Satan the accursed: from his insinuations, his blowing and his spitting.”\n\nRecited 7 times:\nIn the Name of Allâh, the Most Gracious, the Most Merciful All the praises and thanks be to Allâh, the Lord of the ‘Âlamîn (mankind, jinn and all that exists). The Most Gracious, the Most Merciful. The Only Owner (and the Only Ruling Judge) of the Day of Recompense (i.e. the Day of Resurrection) You (Alone) we worship, and You (Alone) we ask for help (for each and everything). Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error).,\n\nOnce:\nThey followed what the Shayâtîn (devils) gave out (falsely of the magic) in the lifetime of Sulaimân (Solomon). Sulaimân did not disbelieve, but the Shayâtîn (devils) disbelieved, teaching men magic and such things that came down at Babylon to the two angels, Hârût and Mârût, but neither of these two (angels) taught anyone (such things) till they had said, \"We are only for trial, so disbelieve not (by learning this magic from us).\" And from these (angels) people learn that by which they cause separation between man and his wife, but they could not thus harm anyone except by Allâh’s Leave. And they learn that which harms them and profits them not. And indeed they knew that the buyers of it (magic) would have no share in the Hereafter. And how bad indeed was that for which they sold their ownselves, if they but knew.\n\nOnce:\nAllâh! Lâ ilâha illa Huwa (none has the right to be worshipped but He), Al-Hayyul-Qayyum (the Ever Living, the One Who sustains and protects all that exists). Neither slumber nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is he that can intercede with Him except with His Permission? He knows what happens to them (His creatures) in this world, and what will happen to them in the Hereafter. And they will never compass anything of His Knowledge except that which He wills. His Kursî extends over the heavens and the earth, and He feels no fatigue in guarding and preserving them. And He is the Most High, the Most Great. [This Verse 2:255 is called Ayat-ul-Kursî ]\n\nOnce:\nThe Messenger (Muhammad صلى الله عليه وسلم) believes in what has been sent down to him from his Lord, and (so do) the believers. Each one believes in Allâh, His Angels, His Books, and His Messengers. (They say), \"We make no distinction between one another of His Messengers\" - and they say, \"We hear, and we obey. (We seek) Your Forgiveness, our Lord, and to You is the return (of all).\" Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\"\n\nOnce:\nThus truth was confirmed, and all that they did was made of no effect. So they were defeated there and returned disgraced. And the sorcerers fell down prostrate. They said: \"We believe in the Lord of the ‘Âlamîn (mankind, jinn and all that exists). \"The Lord of Mûsâ (Moses) and Hârûn (Aaron).\"\n3 times:\nSay (O Muhammad صلى الله عليه وسلم): \"He is Allâh, (the) One. \"Allâh-us-Samad (السيد الذي يصمد إليه في الحاجات) [Allâh the Self-Sufficient Master, Whom all creatures need, (He neither eats nor drinks)]. \"He begets not, nor was He begotten. \"And there is none co-equal or comparable unto Him.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh), the Lord of the daybreak, \"From the evil of what He has created, \"And from the evil of the darkening (night) as it comes with its darkness; (or the moon as it sets or goes away), \"And from the evil of those who practise witchcraft when they blow in the knots, \"And from the evil of the envier when he envies.\"\n\n3 times:\nSay: \"I seek refuge with (Allâh) the Lord of mankind, \"The King of mankind - \"The Ilâh (God) of mankind, \"From the evil of the whisperer (devil who whispers evil in the hearts of men) who withdraws (from his whispering in one’s heart after one remembers Allâh). \"Who whispers in the breasts of mankind. \"Of jinn and men.\"",
+    "noteFr": "Boukhari 5736 et 5016",
+    "noteEn": "Bukhari 5736 and 5016",
+    "subtitleFr": "Ruqya, de la Sunna du Prophète ﷺ",
+    "subtitleEn": "Ruqya, from the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -620,7 +832,13 @@ const ahwalData = [
     "count": 3,
     "maxCount": 3,
     "noteBeforeFr": "Trois fois au crépuscule du soir :",
-    "noteBeforeEn": "Three times in the evening:"
+    "noteBeforeEn": "Three times in the evening:",
+    "explanationFr": "« Je me réfugie dans les paroles parfaites d’Allah contre le mal de ce qu’Il a créé. »",
+    "explanationEn": "“I seek refuge in the perfect words of Allah from the evil of what He has created.”",
+    "noteFr": "Muslim 2708",
+    "noteEn": "Muslim 2708",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -635,7 +853,13 @@ const ahwalData = [
     "noteAfterEs": "La ruqya de Yibril al Profeta ﷺ.",
     "noCounter": true,
     "noteAfterFr": "La roqya de Jibril pour le Prophète ﷺ.",
-    "noteAfterEn": "Jibril’s ruqya for the Prophet ﷺ."
+    "noteAfterEn": "Jibril’s ruqya for the Prophet ﷺ.",
+    "explanationFr": "« Au nom d’Allah, je te fais la ruqya, contre tout ce qui te nuit, contre le mal de toute âme et de tout œil envieux. Qu’Allah te guérisse. Au nom d’Allah, je te fais la ruqya. »",
+    "explanationEn": "“In the name of Allah I recite ruqya over you, against everything that harms you, against the evil of every soul and every envious eye. May Allah heal you. In the name of Allah I recite ruqya over you.”",
+    "noteFr": "Muslim 2186",
+    "noteEn": "Muslim 2186",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -650,7 +874,13 @@ const ahwalData = [
     "note": "البخاري ٣٣٧١",
     "noteAfter": "كَانَ النَّبِيُّ ﷺ يُعَوِّذُ بِهَا الْحَسَنَ وَالْحُسَيْنَ: «أُعِيذُكُمَا…»، وَيَقُولُهَا الْمَرْءُ لِنَفْسِهِ: «أَعُوذُ…».",
     "noteAfterFr": "Le Prophète ﷺ en protégeait Hasan et Husayn en disant « U‘îdhukumâ… » ; pour soi-même on dit « A‘ûdhu… ».",
-    "noteAfterEn": "The Prophet ﷺ would protect Hasan and Husayn with it, saying “U‘īdhukumā…”; for oneself one says “A‘ūdhu…”."
+    "noteAfterEn": "The Prophet ﷺ would protect Hasan and Husayn with it, saying “U‘īdhukumā…”; for oneself one says “A‘ūdhu…”.",
+    "explanationFr": "« Je me réfugie dans les paroles parfaites d’Allah contre tout démon, tout animal nuisible et tout mauvais œil. »",
+    "explanationEn": "“I seek refuge in the perfect words of Allah from every devil, every harmful creature and every evil eye.”",
+    "noteFr": "Boukhari 3371",
+    "noteEn": "Bukhari 3371",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -659,7 +889,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ احْفَظْنِي وَأَهْلِي وَمَالِي وَوَلَدِي مِنْ كُلِّ عَيْنٍ لَامَّةٍ وَنَفْسٍ حَاسِدَةٍ، وَبَارِكْ لَنَا فِيمَا رَزَقْتَنَا، وَاكْفِنَا شَرَّ مَنْ يَحْسُدُ، وَاجْعَلْنَا فِي كَنَفِكَ وَرِعَايَتِكَ لَا يَصِلُ إِلَيْنَا مَكْرُوهٌ إِلَّا بِإِذْنِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhummaḥfaẓnī wa-ahlī wamālī wawaladī min kulli ʿaynin lāmmatin wanafsin ḥāsidat, wabārik lanā fīmā razaqtanā, wakfinā sharra man yaḥsud, wajʿalnā fī kanafika wariʿāyatika lā yaṣilu ilaynā makrūhun illā bi-idhnik, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Protégeme a mí, a mi familia, mis bienes y mis hijos de todo mal de ojo y de toda alma envidiosa; bendícenos en lo que nos has dado, líbranos del mal del envidioso y ponnos bajo Tu amparo y cuidado, de modo que nada desagradable nos alcance sino con Tu permiso; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Protège-moi, ainsi que ma famille, mes biens et mes enfants, de tout mauvais œil et de toute âme envieuse ; bénis-nous dans ce que Tu nous as donné, délivre-nous du mal de l’envieux et place-nous sous Ton abri et Ta garde, de sorte que rien de désagréable ne nous atteigne sans Ta permission ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! Protect me, my family, my possessions and my children from every evil eye and every envious soul; bless us in what You have given us, free us from the evil of the envious, and place us under Your shelter and care, so that nothing unpleasant reaches us except by Your permission; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -668,7 +902,11 @@ const ahwalData = [
     "text": "رَبِّ إِنْ أَصَابَتْنِي عَيْنٌ أَوْ حَسَدٌ فَاشْفِنِي مِنْهُ شِفَاءً عَاجِلًا، وَارْدُدْ عَنِّي أَثَرَهُ، وَأَبْدِلْنِي بِهِ خَيْرًا، وَطَهِّرْ قَلْبِي مِنَ الْحَسَدِ وَالْغِلِّ تُجَاهَ إِخْوَانِي، وَاجْعَلْنِي مِمَّنْ إِذَا رَأَى مَا يُعْجِبُهُ بَارَكَ وَلَمْ يَحْسُدْ.",
     "latin": "Rabbi in aṣābatnī ʿaynun aw ḥasadun fashfinī minhu shifāʾan ʿājilā, wardud ʿannī atharah, wa-abdilnī bihi khayrā, waṭahhir qalbī minal-ḥasadi wal-ghilli tujāha ikhwānī, wajʿalnī mimman idhā raʾā mā yuʿjibuhu bāraka walam yaḥsud.",
     "explanationEs": "«Señor mío, si me alcanzó mal de ojo o envidia, cúrame pronto de ello, aparta su efecto y cámbialo por un bien; purifica mi corazón de envidia y rencor hacia mis hermanos y hazme de quienes, al ver algo que les gusta, piden la bendición y no envidian».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, si le mauvais œil ou l’envie m’a atteint, guéris-moi vite de cela, éloigne son effet et change-le en bien ; purifie mon cœur de l’envie et de la rancune envers mes frères, et fais de moi l’un de ceux qui, voyant quelque chose qui leur plaît, demandent la bénédiction et n’envient pas. »",
+    "explanationEn": "“My Lord, if the evil eye or envy has touched me, heal me quickly from it, remove its effect and change it into good; purify my heart of envy and resentment toward my brothers, and make me one of those who, seeing something they like, ask for blessing and do not envy.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -677,7 +915,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ أَنْ تَجْعَلَ نِعَمَكَ عَلَيَّ مَحْفُوظَةً بِحِفْظِكَ، وَأَنْ تُلْهِمَنِي الْقَوْلَ بِمَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ عِنْدَ كُلِّ نِعْمَةٍ، وَتَصْرِفَ عَنِّي أَعْيُنَ الْحَاسِدِينَ، وَتَسْتُرَنِي بِسِتْرِكَ الْجَمِيلِ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Allāhumma innī asʾaluka an tajʿala niʿamaka ʿalayya maḥfūẓatan biḥifẓik, wa-an tulhimanil-qawla bimā shāʾal-lāhu lā quwwata illā bil-lāhi ʿinda kulli niʿmat, wataṣrifa ʿannī aʿyunal-ḥāsidīn, watasturanī bisitrikal-jamīl, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«¡Oh Dios! Te pido que mantengas Tus bendiciones sobre mí bajo Tu protección, que me inspires decir “Ma sha Allah, la qüwwata illa bil·lah” ante cada bendición, que apartes de mí los ojos de los envidiosos y que me cubras con Tu hermoso velo; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande de maintenir Tes bénédictions sur moi sous Ta protection, de m’inspirer de dire « Ma sha Allah, la quwwata illa billah » devant chaque bienfait, d’éloigner de moi les yeux des envieux et de me couvrir de Ton beau voile ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“O Allah! I ask You to keep Your blessings upon me under Your protection, to inspire me to say ‘Ma sha Allah, la quwwata illa billah’ at every blessing, to keep the eyes of the envious away from me and to cover me with Your beautiful veil; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -686,9 +928,15 @@ const ahwalData = [
     "text": "رَبِّ أَعُوذُ بِكَ مِنْ شَرِّ مَا خَلَقْتَ وَمِنْ شَرِّ كُلِّ ذِي شَرٍّ، وَأَسْأَلُكَ أَنْ تَكُونَ فِي حِفْظِكَ وَأَمَانِكَ نَفْسِي وَأَهْلِي وَبَيْتِي، وَأَنْ تُبْطِلَ كَيْدَ مَنْ كَادَ لِي، وَتَرُدَّ كَيْدَهُ فِي نَحْرِهِ، وَتُعَافِيَنِي مِنْهُ بِقُدْرَتِكَ، وَاجْعَلْ ذَلِكَ كُلَّهُ بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ.",
     "latin": "Rabbi aʿūdhu bika min sharri mā khalaqta wamin sharri kulli dhī sharr, wa-asʾaluka an takūna fī ḥifẓika wa-amānika nafsī wa-ahlī wabaytī, wa-an tubṭila kayda man kāda lī, watarudda kaydahu fī naḥrih, watuʿāfiyanī minhu biqudratik, wajʿal dhālika kullahu biraḥmatika yā arḥamar-rāḥimīn.",
     "explanationEs": "«Señor mío, me refugio en Ti del mal de lo que has creado y del mal de todo malhechor. Te pido que mi persona, mi familia y mi casa estén bajo Tu protección y seguridad, que anules la maquinación de quien trame contra mí, hagas volver su trampa contra él y me des bienestar frente a ello con Tu poder; y que todo ello sea por Tu misericordia, oh el más Misericordioso de los misericordiosos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, je me réfugie auprès de Toi contre le mal de ce que Tu as créé et contre le mal de tout malfaiteur. Je Te demande que ma personne, ma famille et ma maison soient sous Ta protection et Ta sécurité, que Tu annules le complot de quiconque trame contre moi, que Tu fasses retomber son piège sur lui et que Tu me donnes le bien-être face à cela par Ta puissance ; et que tout cela soit par Ta miséricorde, ô le plus Miséricordieux des miséricordieux. »",
+    "explanationEn": "“My Lord, I seek refuge in You from the evil of what You have created and from the evil of every wrongdoer. I ask You to place my person, my family and my home under Your protection and safety, to nullify the scheme of whoever plots against me, to turn his trap back upon him and to give me well-being against it by Your power; and let all of this be by Your mercy, O Most Merciful of the merciful.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je crains le mauvais œil, l’envie et la magie",
+  "titleEn": "I fear the evil eye, envy and magic"
  },
  {
   "id": "ah_sad",
@@ -709,7 +957,11 @@ const ahwalData = [
     "noteEs": "Corán 12:86",
     "noCounter": true,
     "explanationEn": "He said: \"I only complain of my grief and sorrow to Allâh, and I know from Allâh that which you know not. (12:86) — Translation by Hilali-Khan",
-    "explanationFr": "Il répondit :  Je crie ma détresse et ma tristesse à Allah seul qui m’a révélé des choses que vous ignorez. (12:86) — Traduction de Rashid Maash"
+    "explanationFr": "Il répondit :  Je crie ma détresse et ma tristesse à Allah seul qui m’a révélé des choses que vous ignorez. (12:86) — Traduction de Rashid Maash",
+    "noteFr": "Coran 12:86",
+    "noteEn": "Quran 12:86",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -722,7 +974,11 @@ const ahwalData = [
     "noteEs": "Corán 3:139",
     "noCounter": true,
     "explanationEn": "So do not become weak (against your enemy), nor be sad, and you will be superior (in victory) if you are indeed (true) believers. (3:139) — Translation by Hilali-Khan",
-    "explanationFr": "Ne fléchissez pas et ne vous affligez pas, car la victoire finale vous est acquise si vous restez attachés à la foi. (3:139) — Traduction de Rashid Maash"
+    "explanationFr": "Ne fléchissez pas et ne vous affligez pas, car la victoire finale vous est acquise si vous restez attachés à la foi. (3:139) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:139",
+    "noteEn": "Quran 3:139",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -733,7 +989,13 @@ const ahwalData = [
     "noteEs": "Bujari 6369",
     "noCounter": true,
     "latin": "Allāhumma innī aʿūdhu bika mina l-hammi wa l-ḥazan, wa l-ʿajzi wa l-kasal, wa l-bukhli wa l-jubn, wa ḍalaʿi d-dayn, wa ghalabati r-rijāl.",
-    "note": "البخاري ٦٣٦٩"
+    "note": "البخاري ٦٣٦٩",
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre le souci et la tristesse, l’incapacité et la paresse, l’avarice et la lâcheté, le poids des dettes et la domination des hommes. »",
+    "explanationEn": "“O Allah! I seek refuge in You from worry and sadness, from incapacity and laziness, from miserliness and cowardice, from the burden of debts and the domination of men.”",
+    "noteFr": "Boukhari 6369",
+    "noteEn": "Bukhari 6369",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -744,7 +1006,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أحمد · صحيح",
     "noteEs": "Ahmad · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je suis Ton serviteur, fils de Ton serviteur et de Ta servante. Mon front est dans Ta main ; Ton décret s’accomplit sur moi et Ton jugement à mon égard est juste. Je Te supplie par chacun des noms qui T’appartiennent, par lesquels Tu T’es nommé, que Tu as révélés dans Ton Livre, que Tu as enseignés à l’une de Tes créatures ou que Tu as réservés dans la science de l’inconnu qui n’est qu’à Toi, de faire du noble Coran le printemps de mon cœur, la lumière de ma poitrine, le soulagement de ma tristesse et la disparition de mes soucis.\n",
+    "explanationEn": "O Allah! I am Your servant, the son of Your servant and of Your maidservant. My forelock is in Your hand; Your decree is carried out upon me and Your judgment concerning me is just. I ask You by every name that belongs to You, by which You have named Yourself, which You have revealed in Your Book, taught to any of Your creation, or kept to Yourself in the knowledge of the unseen, that You make the Noble Quran the spring of my heart, the light of my chest, the departure of my sorrow and the relief of my worries.\n",
+    "noteFr": "Ahmad · authentique",
+    "noteEn": "Ahmad · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -755,7 +1023,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Redresse et améliore ma religion, qui est la sauvegarde de toutes mes affaires. Redresse et améliore ma vie d’ici-bas, dans laquelle se déroule mon existence. Redresse et améliore ma vie dans l’au-delà, vers laquelle sera mon retour.\n\nFais que la vie soit pour moi un surcroît en tout bien, et que la mort soit pour moi un repos de tout mal.",
+    "explanationEn": "O Allah! Set right and improve my religion, which is the safeguard of all my affairs. Set right and improve my worldly life, in which my existence passes. Set right and improve my life in the Hereafter, to which I shall return.\n\nMake life an increase for me in every good, and make death a rest for me from every evil.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -766,7 +1040,13 @@ const ahwalData = [
     "note": "الترمذي ٣٥٢٤ · حسن",
     "noteEs": "Tirmidhi 3524 · hasan",
     "noCounter": true,
-    "latin": "Yā Ḥayyu yā Qayyūmu bi-raḥmatika astaghīth."
+    "latin": "Yā Ḥayyu yā Qayyūmu bi-raḥmatika astaghīth.",
+    "explanationFr": "« Ô Vivant, ô Subsistant par Lui-même ! Par Ta miséricorde je demande secours. »",
+    "explanationEn": "“O Ever-Living, O Self-Sustaining! By Your mercy I seek relief.”",
+    "noteFr": "Tirmidhi 3524 · hasan",
+    "noteEn": "Tirmidhi 3524 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -775,7 +1055,11 @@ const ahwalData = [
     "latin": "Allāhumma innaka taʿlamu wa hum lā yaʿlamūn, Allāhumma ariḥ qalbī wa hawwin ʿalayya wasqinī ṣabrā, wa aʿūdhu bika min ghaṣṣatil-qalbi wa ḍīqin-nafas, Allāhummam-saḥ ʿalā qalbī bi-raḥmatin minka wa lā tajʿal lī ḥuznan yuqliqunī.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, Tu sais et ils ne savent pas. Ô Allah, apaise mon cœur, facilite-moi les choses et donne-moi de la patience. Je me réfugie auprès de Toi contre l’angoisse du cœur et le manque d’air. Ô Allah, caresse mon cœur d’une miséricorde de Ta part et ne laisse en moi aucune tristesse qui me trouble.",
+    "explanationEn": "O Allah, You know and they do not know. O Allah, give rest to my heart, make things easy for me and give me patience. I seek refuge in You from the anguish of the heart and from shortness of breath. O Allah, soothe my heart with a mercy from You and leave in me no sadness that disturbs me.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -784,7 +1068,11 @@ const ahwalData = [
     "latin": "Ujburnī yā Allāh, fa-inna bī kusūran lā yarāhā aḥadun illā anta, mutaʿammiqatun fī rūḥī, taslubu minnī ḍaḥakātī wa-hanāʾa ayyāmī. Lā aḥada yaṣilu ilayhā siwāka, yā Allāh.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Répare ce qui est brisé en moi, car je porte en moi des blessures que nul ne peut voir, sauf Toi ; des blessures profondément enracinées dans mon âme, qui m’arrachent les sourires et la sérénité de mes jours. Nul ne peut les atteindre, sauf Toi, ô Allah !",
+    "explanationEn": "O Allah! Mend what is broken in me, for I carry wounds within that no one can see except You; wounds deeply rooted in my soul, which steal from me the smiles and serenity of my days. No one can reach them except You, O Allah!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -793,7 +1081,11 @@ const ahwalData = [
     "latin": "Yā Rabb, laysa lī siwāka ashkū ilayhi ḍaʿfī, wa lā ghayruka abuththuhu ḥuznī, fa-Anta alladhī tajburu al-kasīr, wa tughīthu al-malhūf, wa taghfiru adh-dhanb, wa tasturu al-ʿayb, wa tujību al-muḍṭarra idhā daʿāk, wa takshifu as-sūʾa ʿamman nādāk, wa lā yakhību man rajāk, wa lā yaḍillu mani istahdāk, wa lā yadhillu man wālāk. Antal-ʿAlīmu bis-sarāʾir, al-Khabīru biḍ-ḍamāʾir, al-Muṭṭaliʿu ʿalāl-khawāṭir. Anta alladhī idhā duʿīta ajabt, wa idhā suʾilta aʿṭayt, wa idhā istughfirta ghafart. Rabbi innī massaniya aḍ-ḍurru wa Anta arḥamu ar-rāḥimīn, fa-kshif mā bī min ḍurr, wajbur kasrī, wastur ʿaybī, wa ānis waḥshatī, wa lā tajʿalnī bi-duʿāʾika shaqiyyā, wa kun bī raʾūfan raḥīmā, yā khayra al-masʾūlīn, wa yā khayra al-muʿṭīn. Yā Akrama al-akramīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur ! Je n’ai personne d’autre que Toi à qui me plaindre de ma faiblesse, ni personne en dehors de Toi à qui confier ma tristesse : Tu es Celui qui répare le brisé, secourt l’affligé, pardonne le péché, couvre le défaut et répond au nécessiteux quand il T’invoque ; Tu éloignes le mal de celui qui T’appelle, et n’est pas déçu celui qui T’attend, ne s’égare pas celui qui Te demande la guidance, n’est pas humilié celui qui Te prend pour protecteur. Tu connais les secrets, Tu es informé des consciences et Tu vois les pensées les plus intimes. Tu es Celui qui, quand on L’invoque, répond ; quand on Lui demande, donne ; et quand on Lui demande pardon, pardonne. Seigneur, le mal m’a atteint et Tu es le plus Miséricordieux des miséricordieux : éloigne de moi le tort que je subis, répare mon abattement, couvre mes défauts, accompagne ma solitude, ne fais pas que je sois malheureux en T’invoquant et sois avec moi Compatissant et Miséricordieux, ô le meilleur de ceux à qui l’on demande et le meilleur de ceux qui donnent. Ô le plus Généreux des généreux !",
+    "explanationEn": "O Lord! I have no one but You to whom I can complain of my weakness, nor anyone besides You to whom I can entrust my sadness: You are the One who mends the broken, comes to the aid of the afflicted, forgives sin, covers faults and answers the needy when he calls upon You; You remove harm from whoever calls You, and he who waits for You is not disappointed, he who asks You for guidance is not led astray, and he who takes You as protector is not humiliated. You know the secrets, You are informed of the consciences and You see the most intimate thoughts. You are the One who, when invoked, answers; when asked, gives; and when asked for forgiveness, forgives. Lord, harm has reached me and You are the Most Merciful of the merciful: remove from me the harm I suffer, mend my brokenness, cover my faults, accompany my loneliness, do not let me be wretched in calling upon You, and be with me Compassionate and Merciful, O best of those who are asked and best of those who give. O Most Generous of the generous!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -802,9 +1094,15 @@ const ahwalData = [
     "latin": "Allāhumma innī ḍaʿīfun fa-qawwinī, wa innī dhalīlun fa-aʿizzinī, wa innī faqīrun farzuqnī, wa asʾaluka khayral-umūri kullihā wa khawātimal-khayri wa jawāmiʿah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je suis faible, fortifie-moi ; je suis abattu, donne-moi de la dignité ; je suis pauvre, pourvois-moi. Je Te demande le meilleur de toutes les affaires, leurs meilleures issues et tout bien qu’elles puissent réunir.",
+    "explanationEn": "O Allah! I am weak, strengthen me; I am downcast, give me dignity; I am poor, provide for me. I ask You for the best of all affairs, their best outcomes and every good they may bring together.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je suis triste",
+  "titleEn": "I am sad"
  },
  {
   "id": "ah_worried",
@@ -825,7 +1123,11 @@ const ahwalData = [
     "noteEs": "Corán 94:5-6",
     "noCounter": true,
     "explanationEn": "Verily, along with every hardship is relief, Verily, along with every hardship is relief (i.e. there is one hardship with two reliefs, so one hardship cannot overcome two reliefs). (94:5-6) — Translation by Hilali-Khan",
-    "explanationFr": "Sache qu’il n’est d’épreuve qui ne soit suivie d’une délivrance. Oui, il n’est pas d’épreuve qui ne soit suivie d’une délivrance. (94:5-6) — Traduction de Rashid Maash"
+    "explanationFr": "Sache qu’il n’est d’épreuve qui ne soit suivie d’une délivrance. Oui, il n’est pas d’épreuve qui ne soit suivie d’une délivrance. (94:5-6) — Traduction de Rashid Maash",
+    "noteFr": "Coran 94:5-6",
+    "noteEn": "Quran 94:5-6",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -836,7 +1138,13 @@ const ahwalData = [
     "explanationEs": "Con esto se exhorta a quien cree en Dios y en el Día del Juicio. A quien tenga temor de Dios, Él le dará una solución, y le dará sustento de donde no lo esperaba. Quien deposite su confianza en Dios, sepa que Él le será suficiente. Dios hará que el designio se cumpla, y ha establecido para cada cosa un término y una medida. (65:2-3)",
     "note": "الطلاق ٢-٣",
     "noteEs": "Corán 65:2-3",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Cela est enjoint à celui qui croit en Allah et au Jour dernier. Quiconque craint Allah, Il lui donnera une issue et lui accordera Ses bienfaits d’où il ne s’y attendait pas. Quiconque place sa confiance en Allah, qu’il sache que Celui-ci lui suffira. Allah accomplit Son dessein, et Il a établi pour chaque chose un terme et une mesure. (65:2-3)",
+    "explanationEn": "This is an admonition to whoever believes in Allah and the Last Day. Whoever fears Allah, He will give him a way out, and will provide for him from where he does not expect. Whoever places his trust in Allah, let him know that He will suffice him. Allah will bring about His purpose, and He has set for everything a term and a measure. (65:2-3)",
+    "noteFr": "Coran 65:2-3",
+    "noteEn": "Quran 65:2-3",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -847,7 +1155,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ٥٠٩٠ · حسن",
     "noteEs": "Abu Dawud 5090 · hasan",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, c’est Ta miséricorde que j’espère, ne me confie donc pas à moi-même, ne serait-ce que le temps d’un clin d’œil, et mets en ordre toutes mes affaires. Il n’y a de divinité que Toi.",
+    "explanationEn": "O Allah, it is Your mercy that I hope for, so do not entrust me to myself even for the blink of an eye, and set right all my affairs. There is no god but You.",
+    "noteFr": "Abu Dawud 5090 · hasan",
+    "noteEn": "Abu Dawud 5090 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -858,7 +1172,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ٦٣٤٦ ومسلم",
     "noteEs": "Bujari 6346 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Il n’y a de divinité digne d’adoration qu’Allah, le Grandiose, le Longanime. Il n’y a de divinité digne d’adoration qu’Allah, Seigneur du Trône grandiose. Il n’y a de divinité digne d’adoration qu’Allah, Seigneur des cieux, Seigneur de la terre et Seigneur du Trône noble.",
+    "explanationEn": "There is no deity worthy of worship except Allah, the Magnificent, the Forbearing. There is no deity worthy of worship except Allah, Lord of the Mighty Throne. There is no deity worthy of worship except Allah, Lord of the heavens, Lord of the earth and Lord of the Noble Throne.",
+    "noteFr": "Boukhari 6346 et Muslim",
+    "noteEn": "Bukhari 6346 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -869,7 +1189,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود وابن ماجه",
     "noteEs": "Abu Dawud e Ibn Mayah",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Allah, Allah est mon Seigneur, je ne Lui associe absolument rien.",
+    "explanationEn": "Allah, Allah is my Lord; I associate nothing whatsoever with Him.",
+    "noteFr": "Abu Dawud et Ibn Majah",
+    "noteEn": "Abu Dawud and Ibn Majah",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -880,7 +1206,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أحمد والنسائي",
     "noteEs": "Ahmad y Nasai",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Il n’y a de divinité digne d’adoration qu’Allah, le Généreux, le Longanime. Gloire et bénédiction à Allah, Seigneur du Trône grandiose ! Et toute louange appartient à Allah, Seigneur des mondes.",
+    "explanationEn": "There is no deity worthy of worship except Allah, the Generous, the Forbearing. Glory and blessing be to Allah, Lord of the Mighty Throne! And all praise belongs to Allah, Lord of the worlds.",
+    "noteFr": "Ahmad et Nasai",
+    "noteEn": "Ahmad and Nasai",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -889,7 +1221,11 @@ const ahwalData = [
     "text": "إِلَهِي، أَنْتَ تَعْلَمُ مَا تُخْفِيهِ الصُّدُورُ، وَتَسْمَعُ دُعَاءَ الْمُضْطَرِّ إِذَا نَادَاكَ، فَلَا تَرُدَّنِي خَائِبًا وَأَنَا أَقِفُ بِبَابِكَ. يَا رَبِّ، إِنْ ضَاقَ رِزْقِي فَافْتَحْ لِي مِنْ فَضْلِكَ، وَإِنْ ثَقُلَ دَيْنِي فَأَعِنِّي عَلَى قَضَائِهِ، وَإِنْ ضَعُفَتْ نَفْسِي فَقَوِّهَا بِطَاعَتِكَ. لَا تَجْعَلْ حَاجَتِي إِلَى النَّاسِ تُذِلُّنِي، وَلَا تَجْعَلْ غِنَايَ بِمَا رَزَقْتَنِي يُنْسِينِي فَقْرِي إِلَيْكَ. عَلِّمْنِي أَنْ أَسْعَى بِأَمَانَةٍ، وَأَرْضَى بِمَا قَسَمْتَ، وَأُحْسِنَ إِلَى مَنْ أَحْسَنَتْ إِلَيْهِ الدُّنْيَا وَمَنْ ضَاقَتْ عَلَيْهِ. إِلَهِي، إِذَا فَتَحْتَ لِي بَابًا مِنَ الْخَيْرِ فَاجْعَلْنِي شَاكِرًا، وَإِذَا أَغْلَقْتَ عَنِّي بَابًا فَاجْعَلْنِي صَابِرًا وَمُحْسِنَ الظَّنِّ بِكَ. اصْرِفْ عَنِّي الْحَسَدَ وَالطَّمَعَ وَسُوءَ الظَّنِّ، وَازْرَعْ فِي قَلْبِي الْقَنَاعَةَ وَالرِّفْقَ وَالْكَرَمَ. وَاجْعَلْ مَا تَرْزُقُنِي عَوْنًا عَلَى ذِكْرِكَ وَخِدْمَةِ خَلْقِكَ، لَا سَبَبًا لِلْغَفْلَةِ وَالْكِبْرِ. يَا وَاسِعَ الْفَضْلِ، اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ، وَبِرَحْمَتِكَ عَمَّنْ سِوَاكَ.",
     "explanationEs": "¡Oh Dios mío! Tú conoces lo que esconden los pechos y escuchas la súplica del afligido cuando Te llama; no me devuelvas decepcionado mientras permanezco ante Tu puerta. Si mi sustento se estrecha, ábreme una salida de Tu favor; si mi deuda pesa, ayúdame a saldarla; y si mi alma se debilita, fortalécela mediante Tu obediencia. No permitas que mi necesidad de la gente me humille ni que la riqueza que me concedas me haga olvidar que dependo de Ti. Enséñame a esforzarme con honradez, aceptar lo que has repartido y tratar con bondad tanto a quien prospera como a quien atraviesa dificultades. Cuando me abras una puerta del bien, hazme agradecido; y cuando cierres una puerta, concédeme paciencia y buena opinión de Ti. Aparta de mí la envidia, la codicia y los malos pensamientos; siembra en mi corazón la conformidad, la delicadeza y la generosidad. Haz que lo que me concedas me ayude a recordarte y servir a Tus criaturas, y no sea motivo de negligencia ni arrogancia. ¡Dueño del favor inmenso!, hazme suficiente lo lícito frente a lo ilícito, Tu obediencia frente a la desobediencia y Tu misericordia frente a todo lo demás.",
     "latin": "Ilāhī, Anta taʿlamu mā tukhfīhi al-ṣudūr, wa tasmaʿu duʿāʾa al-muḍṭarri idhā nādāk, fa-lā taruddanī khāʾiban wa anā aqifu bibābik. Yā Rabbi, in ḍāqa rizqī faftaḥ lī min faḍlik, wa in thaqula daynī fa-aʿinnī ʿalā qaḍāʾih, wa in ḍaʿufat nafsī fa-qawwihā bi-ṭāʿatik. Lā tajʿal ḥājatī ilā al-nāsi tudhillunī, wa lā tajʿal ghināya bimā razaqtanī yunsīnī faqrī ilayk. ʿAllimnī an asʿā bi-amānah, wa arḍā bimā qasamt, wa uḥsina ilā man aḥsanat ilayhi al-dunyā wa man ḍāqat ʿalayh. Ilāhī, idhā fataḥta lī bāban mina al-khayri fajʿalnī shākirā, wa idhā aghlaqta ʿannī bāban fajʿalnī ṣābirā wa muḥsina al-ẓanni bik. Iṣrif ʿannī al-ḥasada wa al-ṭamaʿa wa sūʾa al-ẓann, wazraʿ fī qalbī al-qanāʿata wa al-rifqa wa al-karam. Wajʿal mā tarzuqunī ʿawnan ʿalā dhikrika wa khidmati khalqik, lā sababan lil-ghaflati wa al-kibr. Yā wāsiʿa al-faḍl, ikfinī bi-ḥalālika ʿan ḥarāmik, wa bi-ṭāʿatika ʿan maʿṣiyatik, wa bi-raḥmatika ʿamman siwāk.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Tu connais ce que cachent les poitrines et Tu entends l’invocation de l’affligé quand il T’appelle ; ne me renvoie pas déçu alors que je demeure devant Ta porte. Si ma subsistance se resserre, ouvre-moi une issue par Ta faveur ; si ma dette pèse, aide-moi à l’acquitter ; et si mon âme s’affaiblit, fortifie-la par Ton obéissance. Ne permets pas que mon besoin des gens m’humilie ni que la richesse que Tu m’accordes me fasse oublier que je dépends de Toi. Enseigne-moi à m’efforcer avec honnêteté, à accepter ce que Tu as réparti et à traiter avec bonté aussi bien celui qui prospère que celui qui traverse des difficultés. Quand Tu m’ouvres une porte du bien, rends-moi reconnaissant ; et quand Tu fermes une porte, accorde-moi la patience et une bonne opinion de Toi. Éloigne de moi l’envie, la convoitise et les mauvaises pensées ; sème dans mon cœur le contentement, la délicatesse et la générosité. Fais que ce que Tu m’accordes m’aide à me souvenir de Toi et à servir Tes créatures, et ne soit cause ni de négligence ni d’arrogance. Maître de la faveur immense, fais que le licite me suffise face à l’illicite, Ton obéissance face à la désobéissance et Ta miséricorde face à tout le reste.",
+    "explanationEn": "O my God! You know what the chests conceal and You hear the supplication of the afflicted when he calls upon You; do not send me back disappointed while I remain at Your door. If my provision narrows, open for me a way out from Your favor; if my debt weighs heavy, help me to settle it; and if my soul weakens, strengthen it through obedience to You. Do not let my need of people humble me, nor the wealth You grant me make me forget that I depend on You. Teach me to strive with honesty, to accept what You have apportioned, and to treat with kindness both the one who prospers and the one who goes through hardship. When You open a door of good for me, make me grateful; and when You close a door, grant me patience and a good opinion of You. Remove from me envy, greed and evil thoughts; plant in my heart contentment, gentleness and generosity. Let what You grant me help me to remember You and to serve Your creatures, and let it not be a cause of heedlessness or arrogance. Owner of immense favor, make the lawful sufficient for me against the unlawful, Your obedience against disobedience, and Your mercy against all else.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -898,7 +1234,11 @@ const ahwalData = [
     "latin": "Allāhumma-kfinī mā ahammanī, wa-mā lā ahtammu lahu. Allāhumma zawwidnī bit-taqwā, waghfir lī dhanbī, wa-wajjihnī lil-khayri aynamā tawajjahtu. Allāhumma yassirnī lil-yusrā, wa-jannibnī al-ʿusrā. Allāhumma-jʿal lī min kulli mā ahammanī wa-karabanī fī umūri dunyāya wa-ākhiratī farajan wa-makhrajan, warzuqnī min ḥaythu lā aḥtasib, waghfir lī dhunūbī, wa-thabbit rajāʾī fīka fī qalbī, wajʿal rajāʾī fīka waḥdaka, ḥattā lā arjū aḥadan ghayraka. Yā man yastaghnī ʿan jamīʿi khalqihi, wa-lā yastaghnī ʿanhu aḥadun min khalqihi. Yā Aḥadu, yā Ṣamadu, ilayka yantahī ar-rajāʾu, wa-lā yurjā siwāka.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Protège-moi de ce qui me préoccupe et aussi de ce à quoi je ne prête pas attention. Ô Allah ! Munis-moi de la crainte révérencielle envers Toi, pardonne mes péchés et guide-moi vers le bien partout où je me dirige.\n\nÔ Allah ! Facilite-moi le chemin de la facilité et écarte-moi du chemin de la difficulté.\n\nÔ Allah ! Accorde-moi, face à tout ce qui me préoccupe et m’angoisse, tant dans les affaires de ma vie terrestre que dans celles de ma vie future, un soulagement et une issue. Pourvois-moi d’où je ne m’y attends pas, pardonne mes péchés, fortifie dans mon cœur mon espoir en Toi et fais que mon espoir soit placé en Toi seul, afin que je n’attende de personne d’autre que de Toi.\n\nÔ Toi qui n’as besoin d’aucune de Tes créatures, alors qu’aucune de Tes créatures ne peut se passer de Toi ! Ô Unique ! Ô Absolu ! Vers Toi va toute espérance et nul autre que Toi ne mérite d’être espéré.",
+    "explanationEn": "O Allah! Protect me from what concerns me and also from what I pay no attention to. O Allah! Provide me with reverent fear of You, forgive my sins and guide me to good wherever I turn.\n\nO Allah! Make easy for me the path of ease and keep me away from the path of difficulty.\n\nO Allah! Grant me, in everything that concerns and distresses me, in the affairs of both my worldly life and my future life, relief and a way out. Provide for me from where I do not expect, forgive my sins, strengthen in my heart my hope in You and make my hope rest in You alone, so that I expect nothing from anyone but You.\n\nO You who have no need of any of Your creatures, while none of Your creatures can do without You! O One! O Absolute! To You every hope goes, and none but You deserves to be hoped for.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -907,7 +1247,11 @@ const ahwalData = [
     "latin": "Yā kāshifa ḍurri Ayyūb, yā Mujība daʿwatil-muḍṭarrīn, wa kāshifa ghammil-maghmūmīn, asʾaluka an tufarrija hammī, yā Fārijal-ghamm, ajʿal lī min amrī farajan wa makhrajā, yā Sāmiʿa kulli shakwā, wa kāshifa kulli karb.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, Toi qui as écarté l’affliction d’Ayyub ! Ô Toi qui réponds à l’invocation de ceux qui sont dans la détresse et dissipes l’angoisse des affligés ! Je Te demande d’alléger mon souci. Ô Toi qui dissipes l’angoisse, accorde-moi dans mes affaires soulagement et issue ! Ô Toi qui entends toute plainte et écartes toute affliction !",
+    "explanationEn": "O Allah, You who removed the affliction of Ayyub! O You who answer the supplication of those in distress and dispel the anguish of the afflicted! I ask You to lighten my worry. O You who dispel anguish, grant me in my affairs relief and a way out! O You who hear every complaint and remove every affliction!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -916,9 +1260,15 @@ const ahwalData = [
     "latin": "Allāhumma inna ḍarūratanā qad ḥaffat, wa laysa lahā illā Anta, fakshifhā, yā Mufarrijal-humūm. Lā ilāha illā Anta, subḥānaka, innī kuntu minaẓ-ẓālimīn. Allāhummakfinī mā ahammanī. Allāhumma yā ḥābisa yada Ibrāhīma ʿan dhabḥi ibnih, yā rāfiʿa shaʾni Yūsufa ʿalā ikhwatihi wa ahlih.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Notre besoin nous presse et nul sauf Toi ne peut y remédier ; soulage-le, ô Toi qui dissipes les soucis ! Il n’y a de divinité digne d’adoration que Toi. Gloire à Toi ! En vérité, j’ai été du nombre des injustes. Ô Allah, suffis-moi dans ce qui me préoccupe ! Ô Allah, Toi qui as retenu la main d’Ibrahim pour qu’il ne sacrifie pas son fils et as élevé la position de Yusuf au-dessus de ses frères et de sa famille !",
+    "explanationEn": "O Allah! Our need presses upon us and none but You can remedy it; relieve it, O You who dispel worries! There is no deity worthy of worship except You. Glory be to You! Truly, I have been among the wrongdoers. O Allah, be sufficient for me in what concerns me! O Allah, You who stayed the hand of Ibrahim so that he would not sacrifice his son and raised the rank of Yusuf above his brothers and his family!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je suis accablé et oppressé",
+  "titleEn": "I am overwhelmed and feel oppressed"
  },
  {
   "id": "ah_anxious_afraid",
@@ -939,7 +1289,11 @@ const ahwalData = [
     "noteEs": "Corán 3:173",
     "noCounter": true,
     "explanationEn": "Those (i.e. believers) unto whom the people (hypocrites) said, \"Verily, the people (pagans) have gathered against you (a great army), therefore, fear them.\" But it (only) increased them in Faith, and they said: \"Allâh (Alone) is Sufficient for us, and He is the Best Disposer of affairs (for us).\" (3:173) — Translation by Hilali-Khan",
-    "explanationFr": "Ceux qui, lorsqu’il leur fut dit :  Prenez garde ! Vos ennemis ont rassemblé leurs forces contre vous , n’en furent que plus raffermis dans leur foi, affirmant :  Allah, notre plus sûr appui, nous suffit. (3:173) — Traduction de Rashid Maash"
+    "explanationFr": "Ceux qui, lorsqu’il leur fut dit :  Prenez garde ! Vos ennemis ont rassemblé leurs forces contre vous , n’en furent que plus raffermis dans leur foi, affirmant :  Allah, notre plus sûr appui, nous suffit. (3:173) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:173",
+    "noteEn": "Quran 3:173",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -952,7 +1306,11 @@ const ahwalData = [
     "noteEs": "Corán 41:30",
     "noCounter": true,
     "explanationEn": "Verily, those who say: \"Our Lord is Allâh (Alone),\" and then they stand firm, on them the angels will descend (at the time of their death) (saying): \"Fear not, nor grieve! But receive the glad tidings of Paradise which you have been promised! (41:30) — Translation by Hilali-Khan",
-    "explanationFr": "Ceux qui disent :  Notre Seigneur est Allah  et suivent le droit chemin, s’entendent dire par les anges qui descendent sur eux :  Soyez sans crainte ! Ne vous affligez pas ! Réjouissez-vous, au contraire, de l’heureuse annonce du Paradis qui vous était promis. (41:30) — Traduction de Rashid Maash"
+    "explanationFr": "Ceux qui disent :  Notre Seigneur est Allah  et suivent le droit chemin, s’entendent dire par les anges qui descendent sur eux :  Soyez sans crainte ! Ne vous affligez pas ! Réjouissez-vous, au contraire, de l’heureuse annonce du Paradis qui vous était promis. (41:30) — Traduction de Rashid Maash",
+    "noteFr": "Coran 41:30",
+    "noteEn": "Quran 41:30",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -963,7 +1321,13 @@ const ahwalData = [
     "note": "البخاري ٤٥٦٣",
     "noteEs": "Bujari 4563",
     "noCounter": true,
-    "latin": "Ḥasbunā llāhu wa niʿma l-wakīl."
+    "latin": "Ḥasbunā llāhu wa niʿma l-wakīl.",
+    "explanationFr": "« Allah nous suffit ; quel excellent Protecteur ! »",
+    "explanationEn": "“Allah is sufficient for us; what an excellent Protector!”",
+    "noteFr": "Boukhari 4563",
+    "noteEn": "Bukhari 4563",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -974,7 +1338,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi contre les épreuves sévères, contre la chute dans la misère, contre un mauvais décret et contre la joie malveillante des ennemis.",
+    "explanationEn": "O Allah! I seek refuge in You from severe trials, from falling into misery, from an evil decree and from the gloating of enemies.",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -985,7 +1355,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! À Toi je me soumets, en Toi je crois, en Toi je place ma confiance, vers Toi je reviens repentant et pour Toi je combats.\n\nÔ Allah ! Je me réfugie dans Ta puissance et Ta majesté pour que Tu ne me détournes pas du droit chemin. Il n’y a de divinité digne d’adoration que Toi. Tu es le Vivant qui ne meurt jamais, alors que les djinns et les êtres humains meurent.",
+    "explanationEn": "O Allah! To You I submit, in You I believe, in You I place my trust, to You I turn in repentance and for You I contend.\n\nO Allah! I seek refuge in Your power and majesty that You not lead me astray from the straight path. There is no deity worthy of worship except You. You are the Ever-Living who never dies, while the jinn and mankind die.",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -996,7 +1372,13 @@ const ahwalData = [
     "note": "البخاري ٨٤٤",
     "noteEs": "Bujari 844",
     "latin": "Allāhumma lā māniʿa limā aʿṭayt, wa lā muʿṭiya limā manaʿt, wa lā yanfaʿu dhā l-jaddi minkal-jadd.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Nul ne peut empêcher ce que Tu donnes, nul ne peut donner ce que Tu empêches, et au puissant sa puissance ne profite pas face à Toi. »",
+    "explanationEn": "“O Allah! None can withhold what You give, none can give what You withhold, and the might of the mighty does not benefit him against You.”",
+    "noteFr": "Boukhari 844",
+    "noteEn": "Bukhari 844",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1005,7 +1387,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَبْدِلْ قَلَقِي سَكِينَةً، وَحَيْرَتِي هِدَايَةً، وَضَعْفِي قُوَّةً فِي طَاعَتِكَ، وَشَتَاتِي اجْتِمَاعًا عَلَى الْخَيْرِ. وَارْزُقْنِي مِنَ الصَّبْرِ مَا يُعِينُنِي عَلَى مَا لَا أَسْتَطِيعُ تَغْيِيرَهُ، وَمِنَ الْحِكْمَةِ مَا يُرْشِدُنِي إِلَى مَا يَنْبَغِي أَنْ أَفْعَلَهُ، وَمِنَ الشَّجَاعَةِ مَا يَحْمِلُنِي عَلَى اتِّخَاذِ الْقَرَارِ الصَّالِحِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ تَشَتُّتِ الْقَلْبِ، وَمِنْ ضِيقِ الصَّدْرِ، وَمِنْ وَسَاوِسِ النَّفْسِ. رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي. وَاجْعَلْ سَكِينَتَكَ فِي قَلْبِي، وَنُورَ الْهُدَى فِي بَصِيرَتِي، وَتَوْفِيقَكَ رَفِيقِي فِي كُلِّ أَمْرٍ. وَأَلْهِمْنِي رُشْدِي فِي كُلِّ قَرَارٍ أَتَّخِذُهُ، وَبَارِكْ لِي فِيهِ. وَاجْعَلْ عَاقِبَةَ أَمْرِي رَشَدًا، وَأَلْهِمْنِي ذِكْرَكَ فِي كُلِّ حِينٍ، يَا أَرْحَمَ الرَّاحِمِينَ.",
     "explanationEs": "¡Oh Allah! Cambia mi ansiedad por serenidad, mi perplejidad por guía, mi debilidad por fortaleza en Tu obediencia, y mi dispersión por unión en el bien. Concédeme la paciencia que me ayude sobre lo que no puedo cambiar, la sabiduría que me guíe a lo que debo hacer y el valor que me lleve a tomar la decisión correcta. Oh Allah, me refugio en Ti de la dispersión del corazón, de la estrechez del pecho y de los susurros del alma. «¡Señor! Ensancha mi pecho, facilítame mi asunto y desata el nudo de mi lengua para que entiendan mis palabras». Pon Tu sosiego en mi corazón, la luz de la guía en mi entendimiento y haz que Tu ayuda me acompañe en todo asunto. Inspírame la rectitud en cada decisión que tome y bendícela para mí. Haz que el desenlace de mi asunto sea la rectitud e inspírame Tu recuerdo en todo momento, oh el más Misericordioso de los misericordiosos.",
     "latin": "Allāhumma abdil qalaqī sakīnah, wa ḥayratī hidāyah, wa ḍaʿfī quwwatan fī ṭāʿatik, wa shatātī ijtimāʿan ʿalāl-khayr. Warzuqnī minaṣ-ṣabri mā yuʿīnunī ʿalā mā lā astaṭīʿu taghyīrah, wa minal-ḥikmati mā yurshidunī ilā mā yanbaghī an afʿalah, wa minaṣ-ṣajāʿati mā yaḥmilunī ʿalāt-tikhādhil-qarāriṣ-ṣāliḥ. Allāhumma innī aʿūdhu bika min tashattuti al-qalb, wa min ḍīqi aṣ-ṣadr, wa min wasāwisi an-nafs. Rabbi ishraḥ lī ṣadrī, wa yassir lī amrī, waḥlul ʿuqdatan min lisānī, yafqahū qawlī. Wajʿal sakīnataka fī qalbī, wa nūra al-hudā fī baṣīratī, wa tawfīqaka rafīqī fī kulli amr. Wa alhimnī rushdī fī kulli qarārin attakhidhuh, wa bārik lī fīh. Wajʿal ʿāqibata amrī rashadā, wa alhimnī dhikraka fī kulli ḥīn, yā Arḥama ar-rāḥimīn.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Change mon anxiété en sérénité, ma perplexité en guidance, ma faiblesse en force dans Ton obéissance, et ma dispersion en union dans le bien. Accorde-moi la patience qui m’aide face à ce que je ne peux pas changer, la sagesse qui me guide vers ce que je dois faire et le courage qui me mène à prendre la bonne décision. Ô Allah, je me réfugie auprès de Toi contre la dispersion du cœur, l’étroitesse de la poitrine et les murmures de l’âme. « Seigneur ! Ouvre-moi ma poitrine, facilite-moi ma tâche et dénoue le nœud de ma langue pour qu’ils comprennent mes paroles. » Place Ta sérénité dans mon cœur, la lumière de la guidance dans mon intelligence et fais que Ton aide m’accompagne en toute affaire. Inspire-moi la droiture dans chaque décision que je prends et bénis-la pour moi. Fais que l’issue de mon affaire soit la droiture et inspire-moi Ton rappel à chaque instant, ô le plus Miséricordieux des miséricordieux.",
+    "explanationEn": "O Allah! Change my anxiety into serenity, my perplexity into guidance, my weakness into strength in obeying You, and my scatteredness into unity in good. Grant me the patience that helps me with what I cannot change, the wisdom that guides me to what I must do, and the courage that leads me to make the right decision. O Allah, I seek refuge in You from the scattering of the heart, the tightness of the chest and the whispers of the soul. “My Lord! Expand my chest, make my task easy for me, and untie the knot from my tongue so that they understand my words.” Place Your tranquility in my heart, the light of guidance in my understanding, and let Your help accompany me in every matter. Inspire me with rectitude in every decision I make and bless it for me. Make the outcome of my affair be rectitude and inspire me with Your remembrance at every moment, O Most Merciful of the merciful.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1014,7 +1400,11 @@ const ahwalData = [
     "latin": "Allāhumma innī lā aʿlamu mā yaḥmiluhu lī al-mustaqbal, wa-Anta taʿlamu mā kāna wa-mā yakūn. Fajʿal mā yaʾtī min ayyāmī khayran lī fī dīnī wa-dunyāya. Allāhumma waffiqnī lit-takhṭīṭi wal-ʿamal, wa-iḥfaẓnī mina at-taʿalluqi bil-amānī bidūni saʿy. Wa-idhā taghayyarat khuṭaṭī fa-aʿinnī ʿalā taqabbuli dhālik, warzuqnī ḥusna aẓ-ẓanni bika wa-ṣidqa at-tawakkuli ʿalayk. Allāhumma innī astakhīruka bi-ʿilmik, wa astaqdiruka bi-qudratik, wa asʾaluka min faḍlika al-ʿaẓīm, fa-innaka taqdiru wa lā aqdir, wa taʿlamu wa lā aʿlam, wa Anta ʿallāmu al-ghuyūb. Fa-qdur liya al-khayra ḥaythu kāna thumma arḍinī bih, wa lā tajʿalnī aqūlu li-shayʾin innī fāʿilun dhālika ghadan illā an yashāʾa Allāh. Wa mā zawayta ʿannī mimmā uḥibbu fa-jʿalhu farāghan lī fīmā tuḥibb, yā ʿAlīmu yā Ḥakīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je ne sais pas ce que l’avenir me réserve, alors que Tu sais ce qui s’est produit et ce qui se produira. Fais que les jours à venir soient bons pour ma religion et ma vie. Aide-moi à planifier et à m’efforcer, et protège-moi de m’accrocher à des désirs sans travailler pour les atteindre. Si mes plans changent, aide-moi à accepter cette situation et accorde-moi une bonne opinion de Toi et une confiance sincère en Toi. Ô Allah, je Te demande de choisir pour moi par Ta science, je Te demande la capacité par Ta puissance et je Te demande de Ta faveur immense, car Tu peux et je ne peux pas, Tu sais et je ne sais pas, et Tu es le Connaisseur de l’invisible. Décrète pour moi le bien où que je sois, puis rends-moi satisfait de lui ; et ne permets pas que je dise de quelque chose « je le ferai demain » sans ajouter « si Allah le veut ». Et ce que Tu m’as retenu de ce que j’aime, transforme-le en temps libre pour moi dans ce que Tu aimes, ô Omniscient, ô Sage.",
+    "explanationEn": "O Allah! I do not know what the future holds for me, while You know what has happened and what will happen. Make the coming days good for my religion and my life. Help me to plan and to strive, and protect me from clinging to wishes without working to attain them. If my plans change, help me to accept that situation and grant me a good opinion of You and a sincere trust in You. O Allah, I ask You to choose for me through Your knowledge, I ask You for ability through Your power and I ask You from Your immense favor, for You are able and I am not, You know and I do not, and You are the Knower of the unseen. Decree for me good wherever I may be and then make me content with it; and do not let me say of anything “I will do it tomorrow” without adding “if Allah wills.” And what You have withheld from me of what I love, turn it into free time for me in what You love, O Omniscient, O Wise.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1023,7 +1413,11 @@ const ahwalData = [
     "latin": "Allāhumma in kāna fī qalbī khawfun fa-baddilhu ṭumaʾnīnah, wa in kāna fīhi ḥuznun farzuqniyaṣ-ṣabra wal-faraj, wa in kāna fīhi taraddudun fahdinī ilāṣ-ṣawāb, wa in kāna fīhi taqṣīrun fa-aʿinnī ʿalāl-iṣlāḥ. Allāhumma innī asʾaluka qalban khāshiʿā, wa yaqīnan ṣādiqā, wa ṣabran jamīlā, wa farajan qarībā. Allāhumma anzil ʿalā qalbī as-sakīnata kamā anzaltahā fī qulūbi al-muʾminīna li-yazdādū īmānan maʿa īmānihim. Wa idhā ishtaddat ʿalayya al-umūru fa-dhakkirnī anna amra al-muʾmini kullahu lahu khayr: in aṣābathu sarrāʾu shakara fa-kāna khayran lah, wa in aṣābathu ḍarrāʾu ṣabara fa-kāna khayran lah. Wajʿalnī mina ash-shākirīna aṣ-ṣābirīna ar-rāḍīn. Wa abdilnī bi-kulli ḍīqin farajā, wa bi-kulli hammin rāḥah, wa bi-kulli khawfin amnā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Si dans mon cœur il y a de la crainte, change-la en tranquillité ; s’il y a de la tristesse, accorde-moi patience et soulagement ; s’il y a du doute, guide-moi vers ce qui est juste ; et s’il y a de la négligence, aide-moi à la corriger. Ô Allah, je Te demande un cœur humble, une certitude véritable, une belle patience et un soulagement proche. Ô Allah, fais descendre la sérénité sur mon cœur comme Tu l’as fait descendre dans les cœurs des croyants pour que leur foi s’accroisse. Et lorsque les affaires me deviennent dures, rappelle-moi que tout est un bien pour le croyant : s’il lui arrive quelque chose d’agréable, il remercie, et c’est un bien pour lui ; et s’il lui arrive une adversité, il patiente, et c’est un bien pour lui. Fais de moi l’un des reconnaissants, des patients et de ceux qui acceptent Ton décret. Et change pour moi toute étroitesse en soulagement, tout souci en repos et toute crainte en sécurité.",
+    "explanationEn": "O Allah! If there is fear in my heart, change it into tranquility; if there is sadness, grant me patience and relief; if there is doubt, guide me to what is right; and if there is heedlessness, help me to amend it. O Allah, I ask You for a humble heart, true certainty, beautiful patience and near relief. O Allah, send down tranquility upon my heart as You sent it down into the hearts of the believers so that they would increase in faith along with their faith. And when matters become hard for me, remind me that everything is good for the believer: if something pleasant befalls him, he is grateful, and that is good for him; and if adversity befalls him, he is patient, and that is good for him. Make me one of the grateful, the patient and those who accept Your decree. And change for me every tightness into relief, every worry into rest and every fear into safety.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1032,9 +1426,15 @@ const ahwalData = [
     "latin": "Yā Rabbī, innī astawdiʿuka mustaqbalī wa ayyāmī wa aḥlāmī, falā tajʿal khawfī akbara min yaqīnī bik, waktub lī al-khayra ḥaythu kān.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Je Te confie mon avenir, mes jours et mes rêves. Ne permets pas que ma peur soit plus grande que ma certitude en Toi, et décrète-moi le bien où qu’il se trouve.",
+    "explanationEn": "My Lord! I entrust to You my future, my days and my dreams. Do not let my fear be greater than my certainty in You, and decree for me good wherever it may be.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je suis anxieux et j’ai peur (aussi de l’avenir)",
+  "titleEn": "I am anxious and afraid (also of the future)"
  },
  {
   "id": "ah_lonely",
@@ -1055,7 +1455,11 @@ const ahwalData = [
     "noteEs": "Corán 9:40",
     "noCounter": true,
     "explanationEn": "If you help him (Muhammad صلى الله عليه وسلم) not (it does not matter), for Allâh did indeed help him when the disbelievers drove him out, the second of the two; when they (Muhammad صلى الله عليه وسلم and Abu Bakr رضي الله عنه) were in the cave, he (صلى الله عليه وسلم) said to his companion (Abu Bakr رضي الله عنه): \"Be not sad (or afraid), surely Allâh is with us.\" Then Allâh sent down His Sakînah (calmness, tranquillity, peace) upon him, and strengthened him with forces (angels) which you saw not, and made the word of those who disbelieved the lowermost, while the Word of Allâh that became the uppermost; and Allâh is All-Mighty, All-Wise. (9:40) — Translation by Hilali-Khan",
-    "explanationFr": "Si vous refusez votre soutien au Messager, sachez qu’Allah lui a apporté le Sien lorsque, forcé par les impies à l’exil avec son compagnon, il dit à celui-ci dans la grotte où les deux hommes avaient trouvé refuge :  Ne t’afflige pas, Allah est avec nous !  Allah fit alors descendre quiétude et sérénité sur Son Messager et l’assista d’armées invisibles. Puis Il renversa le culte des mécréants et éleva bien haut la religion de l’unicité. Allah est Tout-Puissant et infiniment Sage. (9:40) — Traduction de Rashid Maash"
+    "explanationFr": "Si vous refusez votre soutien au Messager, sachez qu’Allah lui a apporté le Sien lorsque, forcé par les impies à l’exil avec son compagnon, il dit à celui-ci dans la grotte où les deux hommes avaient trouvé refuge :  Ne t’afflige pas, Allah est avec nous !  Allah fit alors descendre quiétude et sérénité sur Son Messager et l’assista d’armées invisibles. Puis Il renversa le culte des mécréants et éleva bien haut la religion de l’unicité. Allah est Tout-Puissant et infiniment Sage. (9:40) — Traduction de Rashid Maash",
+    "noteFr": "Coran 9:40",
+    "noteEn": "Quran 9:40",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1068,7 +1472,11 @@ const ahwalData = [
     "noteEs": "Corán 2:186",
     "noCounter": true,
     "explanationEn": "And when My slaves ask you (O Muhammad صلى الله عليه وسلم) concerning Me, then (answer them), I am indeed near (to them by My Knowledge). I respond to the invocations of the supplicant when he calls on Me (without any mediator or intercessor). So let them obey Me and believe in Me, so that they may be led aright. (2:186) — Translation by Hilali-Khan",
-    "explanationFr": "Que ceux de Mes serviteurs qui t’interrogent sur Moi sachent que Je suis tout proche et que J’exauce quiconque M’invoque sincèrement. Qu’ils suivent donc la voie du salut en se soumettant à Mes commandements et en croyant en Moi. (2:186) — Traduction de Rashid Maash"
+    "explanationFr": "Que ceux de Mes serviteurs qui t’interrogent sur Moi sachent que Je suis tout proche et que J’exauce quiconque M’invoque sincèrement. Qu’ils suivent donc la voie du salut en se soumettant à Mes commandements et en croyant en Moi. (2:186) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:186",
+    "noteEn": "Quran 2:186",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1079,7 +1487,13 @@ const ahwalData = [
     "explanationEs": "«Yo estoy según la opinión que Mi siervo tiene de Mí, y estoy con él cuando me recuerda».",
     "note": "البخاري ٧٤٠٥ · حديث قدسي",
     "noteEs": "Bujari 7405 · hadiz qudsi",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Je suis selon l’opinion que Mon serviteur a de Moi, et Je suis avec lui lorsqu’il se souvient de Moi. »",
+    "explanationEn": "“I am as My servant thinks of Me, and I am with him when he remembers Me.”",
+    "noteFr": "Boukhari 7405 · hadith qudsi",
+    "noteEn": "Bukhari 7405 · hadith qudsi",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1090,7 +1504,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود والترمذي",
     "noteEs": "Abu Dawud y Tirmidhi",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, aide-moi et ne m’oppose pas d’aide ; donne-moi la victoire et ne la donne pas contre moi ; use de stratagème en ma faveur et non contre moi ; guide-moi et facilite-moi la guidance ; aide-moi contre celui qui me fait du tort. Mon Seigneur, fais de moi quelqu’un de très reconnaissant envers Toi, qui se souvient beaucoup de Toi, Te craint beaucoup, T’obéit beaucoup, humble devant Toi, suppliant et repentant envers Toi. Mon Seigneur, accepte mon repentir, lave mon péché, exauce mon invocation, affermis mon argument, guide mon cœur, redresse ma langue et arrache la rancune de mon cœur. »",
+    "explanationEn": "“My Lord, help me and do not help against me; give me victory and do not give it against me; plan in my favor and do not plan against me; guide me and make guidance easy for me; help me against whoever wrongs me. My Lord, make me very grateful to You, one who remembers You often, fears You greatly, obeys You greatly, humble before You, beseeching and repentant toward You. My Lord, accept my repentance, wash away my sin, answer my supplication, make firm my argument, guide my heart, straighten my tongue and pull out the resentment from my heart.”",
+    "noteFr": "Abu Dawud et Tirmidhi",
+    "noteEn": "Abu Dawud and Tirmidhi",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1101,7 +1521,13 @@ const ahwalData = [
     "note": "مسلم ١٣٤٢",
     "noteEs": "Muslim 1342",
     "latin": "Allāhumma anta ṣ-ṣāḥibu fis-safar, wal-khalīfatu fil-ahl.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Tu es le Compagnon du voyage et le Successeur [qui veille] sur la famille. »",
+    "explanationEn": "“O Allah! You are the Companion on the journey and the Successor [who watches over] the family.”",
+    "noteFr": "Muslim 1342",
+    "noteEn": "Muslim 1342",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1112,7 +1538,13 @@ const ahwalData = [
     "note": "أبو داود ١٥٢٢ · صحيح",
     "noteEs": "Abu Dawud 1522 · auténtico",
     "latin": "Allāhumma aʿinnī ʿalā dhikrika wa shukrika wa ḥusni ʿibādatik.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Aide-moi à T’invoquer, à Te remercier et à T’adorer de la meilleure manière. »",
+    "explanationEn": "“O Allah! Help me to remember You, to thank You and to worship You in the best way.”",
+    "noteFr": "Abu Dawud 1522 · authentique",
+    "noteEn": "Abu Dawud 1522 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1121,7 +1553,11 @@ const ahwalData = [
     "text": "رَبِّ، يَا مَنْ هُوَ فَوْقَ عِبَادِهِ قَاهِرٌ، يَا مَنْ هُوَ مُطَّلِعٌ عَلَيْهِمْ وَنَاظِرٌ، يَا مَنْ هُوَ قَرِيبٌ مُجِيبٌ، يَا مَنْ هُوَ الْأَوَّلُ وَالْآخِرُ، وَالظَّاهِرُ وَالْبَاطِنُ، يَا إِلَهَ الْعِبَادِ، يَا كَرِيمُ يَا جَوَادُ، يَا صَاحِبَ الْجُودِ وَالْكَرَمِ وَالْإِحْسَانِ، يَا ذَا الْفَضْلِ وَالنِّعَمِ وَالْغُفْرَانِ، يَا مَنْ عَلَيْهِ يَتَوَكَّلُ الْمُتَوَكِّلُونَ، يَا مَنْ إِلَيْهِ يَلْجَأُ الْخَائِفُونَ، يَا مَنْ بِكَرَمِهِ وَجَمِيلِ عَوَائِدِهِ يَتَعَلَّقُ الرَّاجُونَ، يَا مَنْ بِسُلْطَانِ قَهْرِهِ وَعَظِيمِ قُدْرَتِهِ يَسْتَغِيثُ الْمُضْطَرُّونَ، يَا مَنْ بِوَاسِعِ عَطَائِهِ وَسَعَةِ رَحْمَتِهِ وَجَزِيلِ فَضْلِهِ وَجَمِيلِ مِنَّتِهِ تُبْسَطُ الْأَيْدِي وَيَسْأَلُ السَّائِلُونَ، يَا مَنْ عَلَيْهِ الْمُتَّكَلُ، يَا مَنْ إِذَا شَاءَ فَعَلَ، وَلَا يُسْأَلُ عَمَّا يَفْعَلُ، يَا مَنْ لَا يُبْرِمُهُ سُؤَالُ مَنْ سَأَلَ: هَا أَنَا عَبْدُكَ الضَّعِيفُ بِبَابِكَ، قَدْ ضَاقَتْ بِيَ الْأَسْبَابُ، وَانْقَطَعَتْ دُونِي الْأَبْوَابُ إِلَّا بَابَكَ، فَلَا تَرُدَّنِي خَائِبًا، وَفَرِّجْ هَمِّي، وَاكْشِفْ كَرْبِي، وَاقْضِ حَاجَتِي، وَاجْعَلْ لِي مِنْ أَمْرِي فَرَجًا وَمَخْرَجًا، يَا أَرْحَمَ الرَّاحِمِينَ.",
     "explanationEs": "¡Señor! Oh Aquel que domina por encima de Sus siervos, oh Aquel que los observa y los ve, oh Aquel que está cerca y responde, oh Aquel que es el Primero y el Último, el Manifiesto y el Oculto, oh Dios de los siervos, oh Generoso, oh Magnánimo, oh Poseedor de la generosidad, la nobleza y la beneficencia, oh Poseedor del favor, las bendiciones y el perdón; oh Aquel en Quien confían los que se encomiendan, oh Aquel en Quien se refugian los temerosos, oh Aquel a cuya generosidad y hermosos favores se aferran los esperanzados, oh Aquel a cuyo poder supremo y gran omnipotencia imploran los angustiados, oh Aquel ante cuya amplia dádiva, inmensa misericordia, abundante favor y hermosa gracia se extienden las manos y piden los que piden; oh Aquel en Quien recae toda confianza, oh Aquel que, cuando quiere algo, lo hace, y no se Le pregunta por lo que hace; oh Aquel a Quien no cansa la petición de quien pide: aquí estoy, Tu siervo débil, ante Tu puerta. Se me han agotado los medios y se me han cerrado todas las puertas salvo la Tuya; no me rechaces decepcionado, alivia mi preocupación, disipa mi angustia, satisface mi necesidad y dame alivio y salida en mi asunto, oh el más Misericordioso de los misericordiosos.",
     "latin": "Rabbi, yā man huwa fawqa ʿibādihi qāhir, yā man huwa muṭṭaliʿun ʿalayhim wa nāẓir, yā man huwa qarībun mujīb, yā man huwa al-Awwalu wal-Ākhiru waẓ-Ẓāhiru wal-Bāṭin, yā Ilāha al-ʿibād, yā Karīmu yā Jawād, yā Ṣāḥiba al-jūdi wal-karami wal-iḥsān, yā Dhal-faḍli wan-niʿami wal-ghufrān, yā man ʿalayhi yatawakkalu al-mutawakkilūn, yā man ilayhi yaljaʾu al-khāʾifūn, yā man bi-karamihi wa jamīli ʿawāʾidihi yataʿallaqu ar-rājūn, yā man bi-sulṭāni qahrihi wa ʿaẓīmi qudratihi yastaghīthu al-muḍṭarrūn, yā man bi-wāsiʿi ʿaṭāʾihi wa saʿati raḥmatihi wa jazīli faḍlihi wa jamīli minnatihi tubsaṭu al-aydī wa yasʾalu as-sāʾilūn, yā man ʿalayhi al-muttakal, yā man idhā shāʾa faʿal, wa lā yusʾalu ʿammā yafʿal, yā man lā yubrimuhu suʾālu man saʾal: hā ana ʿabduka aḍ-ḍaʿīfu bi-bābik, qad ḍāqat biya al-asbāb, wanqaṭaʿat dūniya al-abwābu illā bābak, fa-lā taruddanī khāʾibā, wa farrij hammī, wakshif karbī, waqḍi ḥājatī, wajʿal lī min amrī farajan wa makhrajā, yā Arḥama ar-rāḥimīn.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Seigneur ! Ô Celui qui domine Ses serviteurs, ô Celui qui les observe et les voit, ô Celui qui est proche et répond, ô Celui qui est le Premier et le Dernier, l’Apparent et le Caché, ô Dieu des serviteurs, ô Généreux, ô Magnanime, ô Détenteur de la générosité, de la noblesse et de la bienfaisance, ô Détenteur de la faveur, des bénédictions et du pardon ; ô Celui en qui se confient ceux qui s’en remettent à Lui, ô Celui auprès de qui se réfugient les craintifs, ô Celui à la générosité et aux belles faveurs duquel s’attachent ceux qui espèrent, ô Celui à la puissance suprême et à la grande toute-puissance duquel implorent les angoissés, ô Celui devant la large largesse, l’immense miséricorde, l’abondante faveur et la belle grâce duquel se tendent les mains et demandent ceux qui demandent ; ô Celui en qui repose toute confiance, ô Celui qui, lorsqu’Il veut une chose, la fait, et à qui l’on ne demande pas compte de ce qu’Il fait ; ô Celui que ne lasse pas la demande de celui qui demande : me voici, Ton faible serviteur, devant Ta porte. Les moyens m’ont manqué et toutes les portes se sont fermées devant moi hormis la Tienne ; ne me renvoie pas déçu, allège mon souci, dissipe mon angoisse, comble mon besoin et accorde-moi soulagement et issue dans mon affaire, ô le plus Miséricordieux des miséricordieux.",
+    "explanationEn": "Lord! O You who dominate over Your servants, O You who observe them and see them, O You who are near and respond, O You who are the First and the Last, the Manifest and the Hidden, O God of the servants, O Generous, O Magnanimous, O Possessor of generosity, nobility and beneficence, O Possessor of favor, blessings and forgiveness; O You in whom those who entrust themselves place their trust, O You in whom the fearful take refuge, O You to whose generosity and beautiful favors the hopeful cling, O You to whose supreme power and great omnipotence the distressed plead, O You before whose vast bounty, immense mercy, abundant favor and beautiful grace hands are stretched out and askers ask; O You upon whom all trust rests, O You who, when He wills a thing, does it, and is not questioned about what He does; O You whom the request of the one who asks does not weary: here I am, Your weak servant, at Your door. My means have run out and all doors have closed before me except Yours; do not turn me away disappointed, lighten my worry, dispel my anguish, fulfil my need and grant me relief and a way out in my affair, O Most Merciful of the merciful.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1130,7 +1566,11 @@ const ahwalData = [
     "latin": "Rabbi: ilā man ashtakī wa Antal-ʿAlīmul-Qādir? Am bi-man nastanṣiru wa Antal-Waliyyun-Nāṣir? Am bi-man astaghīthu wa Antal-Qawiyyul-Qāhir? Am ilā man atawajjahu wa Antal-Karīmus-Sātir? Yā man huwal-Awwalu wal-Ākhiru waẓ-Ẓāhiru wal-Bāṭin, yā Mufarrijal-kurubāt, yā Muzīlal-ʿaẓīmāt, yā Mujībad-daʿawāt, yā Ghāfiraz-zallāt, yā Sātiral-ʿawrāt, yā Rafīʿad-darajāt, yā Rabbal-araḍīna was-samāwāt, yā man huwa ʿawnī wa maljaʾī wa mawlāya wa sanadī, yā man lā yashghaluhu samʿun ʿan samʿ, wa lā tashtabihu ʿalayhi al-aṣwāt, wa lā yuʿjizuhu kathratu as-sāʾilīn, farrij ʿannī mā ahammanī, wakshif ʿannī mā aghammanī, waqḍi ḥājatī, fa-innahu lā yaqḍī al-ḥājāti illā Ant, wa lā yakshifu al-kurubāti siwāk.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Seigneur ! À qui me plaindre alors que Tu es le Savant, le Tout-Puissant ? Auprès de qui chercher secours alors que Tu es le Protecteur, le Secoureur ? À qui demander aide alors que Tu es le Fort, le Dominateur suprême ? Ou vers qui me tourner alors que Tu es le Généreux, Celui qui couvre ? Ô Celui qui est le Premier et le Dernier, l’Apparent et le Caché, ô Dissipateur des afflictions, ô Éloigneur des grandes calamités, ô Celui qui exauce les invocations, ô Pardonneur des faux pas, ô Celui qui couvre les fautes, ô Celui qui élève les degrés, ô Seigneur des terres et des cieux, ô Celui qui est mon aide, mon refuge, mon protecteur et mon soutien : ô Celui pour qui entendre l’un n’empêche pas d’entendre l’autre, que les voix ne confondent pas et que la multitude de ceux qui demandent n’épuise pas : allège ce qui me préoccupe, dissipe ce qui m’afflige et comble mon besoin, car nul ne comble les besoins sinon Toi, et nul ne dissipe les angoisses en dehors de Toi.",
+    "explanationEn": "Lord! To whom shall I complain while You are the All-Knowing, the Almighty? In whom shall we seek help while You are the Protector, the Helper? Whom shall I ask for aid while You are the Strong, the Supreme Dominator? Or toward whom shall I turn while You are the Generous, the Concealer? O You who are the First and the Last, the Manifest and the Hidden, O Dispeller of afflictions, O Remover of great calamities, O Answerer of supplications, O Forgiver of slips, O Concealer of faults, O Raiser of ranks, O Lord of the lands and the heavens, O You who are my help, my refuge, my protector and my support: O You for whom hearing one does not prevent hearing another, whom voices do not confuse and whom the multitude of askers does not exhaust: relieve what concerns me, dispel what afflicts me and fulfil my need, for none fulfils needs but You, and none dispels anguish besides You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1139,7 +1579,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, kam min amrin ḍāqat bihi nafsī wa Anta taʿlamuh, wa kam min ḥājatin akhfaytuhā ʿanin-nāsi wa Anta tarāhā, wa kam min damʿatin ḥabastuhā fī ʿaynī wa Anta taʿlamu sababahā, wa kam min khawfin sakana qalbī wa Antal-qādiru ʿalā an tubaddilahu amnan wa ṭumaʾnīnah. Fa-yā man yaʿlamu as-sirra wa akhfā, wa yasmaʿu ash-shakwā, wa yakshifu al-balwā, ashkū ilayka ḍaʿfa quwwatī, wa qillata ḥīlatī, wa hawānī ʿalā an-nās, yā Arḥama ar-rāḥimīn, Anta Rabbu al-mustaḍʿafīna wa Anta Rabbī. In lam yakun bika ghaḍabun ʿalayya fa-lā ubālī, wa lākinna ʿāfiyataka hiya awsaʿu lī. Fa-baddil ḍīqī saʿah, wa ʿusrī yusrā, wa dumūʿī faraḥā, wajʿal lī min ladunka sulṭānan naṣīrā. Wa anzil ʿalā qalbī sakīnatan min ʿindik, wa abdilnī bil-khawfi amnā, fa-innaka Anta al-Muʾminu al-Muhaymin.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Seigneur ! Que de choses ont angoissé mon âme et Tu les connais, que de besoins j’ai cachés aux gens et Tu les vois, que de larmes j’ai retenues dans mes yeux et Tu en connais la cause, et que de crainte a habité mon cœur, Toi qui as le pouvoir de la changer en sécurité et en tranquillité. Ô Toi qui connais le secret et ce qui est plus caché encore, qui entends la plainte et écartes l’épreuve : je me plains à Toi de la faiblesse de mes forces, de la rareté de mes ressources et du peu que je vaux aux yeux des gens. Ô le plus Miséricordieux des miséricordieux, Tu es le Seigneur des faibles et Tu es mon Seigneur. Si Tu n’es pas courroucé contre moi, le reste m’importe peu, bien que Ton bien-être soit pour moi plus vaste. Change mon étroitesse en aisance, ma difficulté en facilité et mes larmes en joie, et accorde-moi de Ta part un appui qui me secoure. Fais descendre sur mon cœur une sérénité de Ta part et change ma crainte en sécurité, car Tu es Celui qui accorde la sécurité, le Gardien.",
+    "explanationEn": "Lord! How many things have distressed my soul and You know them, how many needs have I hidden from people and You see them, how many tears have I held back in my eyes and You know their cause, and how much fear has dwelt in my heart, You who are able to change it into safety and tranquility. O You who know the secret and what is yet more hidden, who hear the complaint and remove the trial: I complain to You of the weakness of my strength, the scarcity of my resources and how little I am worth in the eyes of people. O Most Merciful of the merciful, You are the Lord of the weak and You are my Lord. If You are not angry with me, I care not for the rest, although Your well-being is wider for me. Change my tightness into ease, my difficulty into facility and my tears into joy, and grant me from You a support that helps me. Send down upon my heart a tranquility from You and change my fear into safety, for You are the Giver of safety, the Guardian.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1148,9 +1592,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَا رَاحِمَ عَبْرَتِي، يَا مُقِيلَ عَثْرَتِي، يَا رُكْنِي الْوَثِيقَ، وَيَا مَوْلَايَ الْمُشْفِقَ، وَيَا رَبَّ الْبَيْتِ الْعَتِيقِ، يَا فَارِجَ الْهَمِّ، وَكَاشِفَ الْغَمِّ، وَيَا مُنْزِلَ الْقَطْرِ، وَيَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ، يَا رَحْمَنَ الدُّنْيَا وَالْآخِرَةِ وَرَحِيمَهُمَا، يَا كَاشِفَ كُلِّ ضُرٍّ وَبَلِيَّةٍ، وَيَا عَالِمَ كُلِّ خَفِيَّةٍ، يَا أَرْحَمَ الرَّاحِمِينَ. اللَّهُمَّ إِنَّكَ تَعْلَمُ سِرِّي وَعَلَانِيَتِي، فَاقْبَلْ مَعْذِرَتِي، وَتَعْلَمُ حَاجَتِي فَأَعْطِنِي سُؤْلِي، وَتَعْلَمُ مَا فِي نَفْسِي فَاغْفِرْ لِي ذُنُوبِي. وَارْزُقْنِي قَلْبًا سَلِيمًا وَنِيَّةً خَالِصَةً، وَأَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَطَاعَتِكَ. وَاجْعَلْنِي رَحِيمًا بِعِبَادِكَ، صَابِرًا عِنْدَ الْبَلَاءِ، شَاكِرًا عِنْدَ النِّعْمَاءِ، وَاغْفِرْ لِي وَلِوَالِدَيَّ، وَأَصْلِحْ دِينِي وَدُنْيَايَ وَآخِرَتِي. يَا ذَا الْجَلَالِ وَالْإِكْرَامِ.",
     "explanationEs": "¡Oh Allah! Oh Aquel que tiene misericordia de mis lágrimas, oh Aquel que perdona mi tropiezo, oh mi pilar firme, oh mi Protector compasivo, oh Señor de la Antigua Casa (la Kaaba), oh Eliminador de la preocupación, oh Aliviador de la angustia, oh Emisor de la lluvia, oh Aquel que responde a la súplica de los necesitados, oh Clemente y Misericordioso de este mundo y del Más Allá, oh Quitador de todo mal y aflicción, oh Conocedor de todo secreto, oh el Más Misericordioso de los misericordiosos. ¡Oh Allah! Tú conoces mi secreto y mi manifestación, así que acepta mi disculpa; conoces mi necesidad, así que concédeme mi petición; y conoces lo que alojo en mi alma, así que perdona mis pecados. Concédeme un corazón sano y una intención sincera, y ayúdame a recordarte, agradecerte y obedecerte. Hazme misericordioso con Tus siervos, paciente ante las pruebas y agradecido por Tus favores. Perdóname, perdona a mis padres y corrige mi religión, mi vida y mi otra vida. ¡Oh Poseedor de la Majestad y la Generosidad!",
     "latin": "Allāhumma yā rāḥima ʿabratī, yā muqīla ʿathratī, yā rukniyal-wathīq, wa yā mawlāyal-mushfiq, wa yā Rabbal-baytil-ʿatīq, yā fārijal-hamm, wa kāshifal-ghamm, wa yā munzilal-qaṭr, wa yā mujība daʿwatil-muḍṭarrīn, yā Raḥmānad-dunyā wal-ākhirati wa Raḥīmahumā, yā kāshifa kulli ḍurrin wa baliyyah, wa yā ʿālima kulli khafiyyah, yā Arḥamar-rāḥimīn. Allāhumma innaka taʿlamu sirrī wa ʿalāniyatī, faqbal maʿdhiratī, wa taʿlamu ḥājatī fa-aʿṭinī suʾlī, wa taʿlamu mā fī nafsī faghfir lī dhunūbī. Warzuqnī qalban salīman wa niyyatan khāliṣah, wa aʿinnī ʿalā dhikrika wa shukrika wa ṭāʿatik. Wajʿalnī raḥīman bi-ʿibādik, ṣābiran ʿinda al-balāʾ, shākiran ʿinda an-niʿmāʾ, waghfir lī wa li-wālidayya, wa aṣliḥ dīnī wa dunyāya wa ākhiratī. Yā Dhal-Jalāli wal-Ikrām.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Ô Celui qui a pitié de mes larmes, ô Celui qui pardonne mon faux pas, ô mon pilier ferme, ô mon Protecteur compatissant, ô Seigneur de l’Antique Maison (la Kaaba), ô Celui qui ôte le souci, ô Celui qui soulage l’angoisse, ô Envoyeur de la pluie, ô Celui qui répond à l’invocation des nécessiteux, ô Clément et Miséricordieux de ce monde et de l’au-delà, ô Celui qui écarte tout mal et toute affliction, ô Connaisseur de tout secret, ô le plus Miséricordieux des miséricordieux. Ô Allah ! Tu connais mon secret et ce que je manifeste, accepte donc mon excuse ; Tu connais mon besoin, accorde-moi donc ma demande ; et Tu connais ce que je loge dans mon âme, pardonne donc mes péchés. Accorde-moi un cœur sain et une intention sincère, et aide-moi à T’invoquer, à Te remercier et à T’obéir. Fais de moi un être miséricordieux envers Tes serviteurs, patient dans les épreuves et reconnaissant pour Tes faveurs. Pardonne-moi, pardonne à mes parents et redresse ma religion, ma vie et mon autre vie. Ô Détenteur de la Majesté et de la Générosité !",
+    "explanationEn": "O Allah! O You who have mercy on my tears, O You who forgive my slip, O my firm pillar, O my compassionate Protector, O Lord of the Ancient House (the Kaaba), O Remover of worry, O Reliever of distress, O Sender of the rain, O You who answer the supplication of the needy, O Clement and Merciful of this world and the Hereafter, O Remover of every evil and affliction, O Knower of every secret, O Most Merciful of the merciful. O Allah! You know my secret and what I make manifest, so accept my excuse; You know my need, so grant my request; and You know what I harbor in my soul, so forgive my sins. Grant me a sound heart and a sincere intention, and help me to remember You, thank You and obey You. Make me merciful toward Your servants, patient in trials and grateful for Your favors. Forgive me, forgive my parents and set right my religion, my life and my other life. O Possessor of Majesty and Generosity!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je me sens seul",
+  "titleEn": "I feel lonely"
  },
  {
   "id": "ah_frustrated",
@@ -1173,7 +1623,13 @@ const ahwalData = [
     "noteBefore": "قَالَ يَعْقُوبُ عَلَيْهِ السَّلَامُ لِبَنِيهِ:",
     "noteBeforeEs": "Jacob dijo a sus hijos:",
     "noteBeforeFr": "Jacob dit à ses fils :",
-    "noteBeforeEn": "Jacob said to his sons:"
+    "noteBeforeEn": "Jacob said to his sons:",
+    "explanationFr": "« Ne désespérez pas de la bonté d’Allah, car seuls les mécréants désespèrent de la bonté d’Allah. » (12:87)",
+    "explanationEn": "“Do not despair of the mercy of Allah, for none despairs of the mercy of Allah except the disbelievers.” (12:87)",
+    "noteFr": "Coran 12:87",
+    "noteEn": "Quran 12:87",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1186,7 +1642,11 @@ const ahwalData = [
     "noteEs": "Corán 39:53",
     "noCounter": true,
     "explanationEn": "Say: \"O ‘Ibâdî (My slaves) who have transgressed against themselves (by committing evil deeds and sins)! Despair not of the Mercy of Allâh: verily, Allâh forgives all sins. Truly He is Oft-Forgiving, Most Merciful. (39:53) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  Vous, mes serviteurs qui avez péché contre vous-mêmes. Ne désespérez pas de la miséricorde d’Allah qui, en vérité, pardonne tous les péchés. C’est Lui en effet le Très Clément, le Très Miséricordieux. (39:53) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  Vous, mes serviteurs qui avez péché contre vous-mêmes. Ne désespérez pas de la miséricorde d’Allah qui, en vérité, pardonne tous les péchés. C’est Lui en effet le Très Clément, le Très Miséricordieux. (39:53) — Traduction de Rashid Maash",
+    "noteFr": "Coran 39:53",
+    "noteEn": "Quran 39:53",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1201,7 +1661,13 @@ const ahwalData = [
     "noteBeforeEs": "No te desesperes de suplicar:",
     "noCounter": true,
     "noteBeforeFr": "Ne désespère pas d’invoquer :",
-    "noteBeforeEn": "Do not despair of supplicating:"
+    "noteBeforeEn": "Do not despair of supplicating:",
+    "explanationFr": "« L’invocation de l’un de vous est exaucée tant qu’il ne s’impatiente pas en disant : “J’ai invoqué et je n’ai pas été exaucé.” »",
+    "explanationEn": "“The supplication of any of you is answered as long as he does not grow impatient, saying: ‘I have supplicated and I have not been answered.’”",
+    "noteFr": "Boukhari 6340",
+    "noteEn": "Bukhari 6340",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1214,7 +1680,13 @@ const ahwalData = [
     "explanationEs": "«Esfuérzate en lo que te beneficia, pide ayuda a Dios y no te rindas. Si algo te sucede, no digas “si hubiera hecho tal cosa…”, sino di: “Es el decreto de Dios y Él hace lo que quiere”».",
     "note": "مسلم ٢٦٦٤",
     "noteEs": "Muslim 2664",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Efforce-toi dans ce qui t’est utile, demande l’aide d’Allah et ne te décourage pas. S’il t’arrive quelque chose, ne dis pas “si j’avais fait telle chose…”, mais dis : “C’est le décret d’Allah et Il fait ce qu’Il veut.” »",
+    "explanationEn": "“Strive for what benefits you, seek help from Allah and do not give up. If something befalls you, do not say ‘if only I had done such and such…’, but say: ‘It is the decree of Allah and He does what He wills.’”",
+    "noteFr": "Muslim 2664",
+    "noteEn": "Muslim 2664",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1225,7 +1697,13 @@ const ahwalData = [
     "note": "البخاري ٦٣٨٤",
     "noteEs": "Bujari 6384",
     "noCounter": true,
-    "latin": "Lā ḥawla wa lā quwwata illā billāh."
+    "latin": "Lā ḥawla wa lā quwwata illā billāh.",
+    "explanationFr": "« Il n’y a de force ni de puissance qu’en Allah. »",
+    "explanationEn": "“There is no might and no power except with Allah.”",
+    "noteFr": "Boukhari 6384",
+    "noteEn": "Bukhari 6384",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1236,7 +1714,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أحمد · صحيح",
     "noteEs": "Ahmad · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! À Toi toute la louange. Ô Allah ! Nul ne peut retenir ce que Tu as accordé, ni accorder ce que Tu as retenu. Nul ne peut guider celui que Tu as égaré, ni égarer celui que Tu as guidé. Nul ne peut donner ce que Tu as refusé, ni empêcher ce que Tu as accordé. Nul ne peut rapprocher ce que Tu as éloigné, ni éloigner ce que Tu as rapproché.\nÔ Allah ! Répands sur nous Tes bénédictions, Ta miséricorde, Ta faveur et Ta subsistance.\nÔ Allah ! Je Te demande le bonheur permanent, qui jamais ne change ni ne disparaît.\nÔ Allah ! Je Te demande le bien-être aux temps de besoin et la sécurité aux temps de crainte.\nÔ Allah ! Je me réfugie auprès de Toi contre le mal de ce que Tu nous as accordé et le mal de ce que Tu nous as refusé.\nÔ Allah ! Fais-nous aimer la foi et embellis nos cœurs par elle. Fais-nous détester la mécréance, la perversité et la désobéissance, et compte-nous parmi les bien guidés.\nÔ Allah ! Fais-nous mourir musulmans, accorde-nous de vivre en musulmans et réunis-nous avec les justes, sans déshonneur ni tribulation.\nÔ Allah ! Combats les mécréants qui traitent Tes messagers de menteurs et détournent les gens de Ton chemin. Fais tomber sur eux Ton châtiment et Ton tourment.\nÔ Allah ! Combats les mécréants parmi ceux qui ont reçu le Livre. Ô Allah, Dieu de la Vérité !",
+    "explanationEn": "O Allah! All praise is Yours. O Allah! None can withhold what You have granted, nor grant what You have withheld. None can guide whom You have led astray, nor lead astray whom You have guided. None can give what You have denied, nor prevent what You have granted. None can bring near what You have put far, nor put far what You have brought near.\nO Allah! Pour upon us Your blessings, Your mercy, Your favor and Your provision.\nO Allah! I ask You for lasting bliss, which never changes or disappears.\nO Allah! I ask You for well-being in times of need and safety in times of fear.\nO Allah! I seek refuge in You from the evil of what You have given us and the evil of what You have withheld from us.\nO Allah! Make us love faith and adorn our hearts with it. Make us hate disbelief, wickedness and disobedience, and count us among the rightly guided.\nO Allah! Make us die as Muslims, grant us to live as Muslims and join us with the righteous, without disgrace or tribulation.\nO Allah! Fight the disbelievers who deny Your messengers and turn people away from Your path. Send down upon them Your punishment and Your torment.\nO Allah! Fight the disbelievers among those who were given the Book. O Allah, God of Truth!",
+    "noteFr": "Ahmad · authentique",
+    "noteEn": "Ahmad · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1245,7 +1729,11 @@ const ahwalData = [
     "latin": "Yā Rabbī, idhā insaddat kullul-abwābi fī wajhī, iftaḥ lī bāba raḥmatik, wa idhā ʿajaztu ʿan ījādil-ḥall, fadabbir lī amrī fa-anta khayrul-mudabbirīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Quand toutes les portes se ferment devant moi, ouvre-moi la porte de Ta miséricorde. Et quand je suis incapable de trouver une solution, charge-Toi de mes affaires, car Tu es le meilleur de ceux qui disposent et organisent.",
+    "explanationEn": "My Lord! When all doors close before me, open for me the door of Your mercy. And when I am unable to find a solution, take charge of my affairs, for You are the best of those who arrange and organize.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1254,7 +1742,11 @@ const ahwalData = [
     "latin": "Yā Rabbī, lā urīdu illā farajan yuṭamʾinu qalbī, wa khayran yunsīnī marārata mā maḍā, wa ʿiwaḍan jamīlan mink.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Je ne désire rien d’autre qu’un soulagement qui apaise mon cœur, un bien qui me fasse oublier l’amertume du passé et une belle compensation venant de Toi.",
+    "explanationEn": "My Lord! I desire nothing but a relief that calms my heart, a good that makes me forget the bitterness of the past and a beautiful compensation from You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1263,7 +1755,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, in lam yataghayyar ḥāliyal-yawm, fa-lā tadaʿ qalbī yayʾasu min faḍlik, wa in taʾakhkhara mā arjūh, fa-lā tajʿalnī usīʾuẓ-ẓanna bik. Arzuqnī yaqīnan bi-annaka tasmaʿunī, wa taʿlamu ḥālī, wa anna raḥmataka wāsiʿah. Yā Rabb, inna nabiyyaka ṣallā Allāhu ʿalayhi wa sallam akhbaranā annaka tastajību lil-ʿabdi mā lam yastaʿjil, fa-lā tajʿalnī mina al-mustaʿjilīna alladhīna yaqūlūn: daʿawtu fa-lam yustajab lī. Wajʿal qalbī mūqinan anna duʿāʾī lā yaḍīʿu ʿindak: fa-immā an tuʿajjilahu lī, wa immā an taddakhirahu lī fī al-ākhirah, wa immā an taṣrifa ʿannī mina as-sūʾi mithlah. Fa-rzuqnī aṣ-ṣabra ʿalā intiẓāri farajik, wal-ilḥāḥa fī suʾālik, waṭ-ṭumaʾnīnata ilā waʿdik. Yā Samīʿa ad-duʿāʾ. Wa lā taruddanī khāʾibā, wa lā tajʿalnī min raḥmatika maḥrūmā, fa-innaka Qarībun Mujīb.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur ! Si ma situation ne change pas aujourd’hui, ne laisse pas mon cœur désespérer de Ta grâce ; et si ce que j’espère tarde, ne me fais pas avoir de mauvaises pensées à Ton sujet. Accorde-moi la certitude que Tu m’entends, que Tu connais mon état et que Ta miséricorde est immense. Seigneur, Ton Prophète ﷺ nous a informés que Tu réponds au serviteur tant qu’il ne s’impatiente pas ; ne fais donc pas de moi l’un des impatients qui disent : « J’ai invoqué et je n’ai pas été exaucé. » Fais que mon cœur ait la certitude que mon invocation ne se perd pas auprès de Toi : soit Tu me l’accordes bientôt, soit Tu me la gardes pour l’au-delà, soit Tu écartes de moi un mal équivalent. Accorde-moi la patience en attendant Ton soulagement, l’insistance en Te demandant et la sérénité face à Ta promesse. Ô Toi qui entends l’invocation ! Ne me renvoie pas déçu et ne me prive pas de Ta miséricorde, car Tu es proche et Tu réponds.",
+    "explanationEn": "O Lord! If my situation does not change today, do not let my heart despair of Your grace; and if what I hope for is delayed, do not make me think ill of You. Grant me the certainty that You hear me, that You know my state and that Your mercy is immense. Lord, Your Prophet ﷺ informed us that You answer the servant as long as he does not grow impatient; so do not make me one of the impatient who say: “I have supplicated and I have not been answered.” Give my heart the certainty that my supplication is not lost with You: either You grant it to me soon, or You store it for me for the Hereafter, or You remove from me an equivalent evil. Grant me patience while I await Your relief, persistence in asking You and serenity before Your promise. O You who hear supplication! Do not turn me away disappointed or deprive me of Your mercy, for You are near and You answer.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1272,9 +1768,15 @@ const ahwalData = [
     "text": "إِلَهِي، إِذَا دَعَوْتُكَ فَلَا تَحْجُبْ عَنِّي إِجَابَتَكَ، وَإِذَا رَجَوْتُكَ فَلَا تَقْطَعْ عَنِّي رَحْمَتَكَ، فَإِنِّي عَبْدٌ ضَعِيفٌ لَا يَسْتَغْنِي عَنْ لُطْفِكَ طَرْفَةَ عَيْنٍ. يَا رَبِّ، لَا تَجْعَلْ مُصِيبَتِي فِي دِينِي، وَلَا تَجْعَلِ الدُّنْيَا أَكْبَرَ هَمِّي، وَاجْعَلِ الْآخِرَةَ نُورَ قَلْبِي وَغَايَةَ رَجَائِي. إِنْ أَخْطَأْتُ فَافْتَحْ لِي بَابَ التَّوْبَةِ، وَإِنْ أَحْسَنْتُ فَاحْفَظْ عَلَيَّ نِعْمَةَ الْإِخْلَاصِ، وَإِنِ ابْتُلِيتُ فَارْزُقْنِي صَبْرًا لَا يُفْسِدُهُ الْجَزَعُ. اللَّهُمَّ أَصْلِحْ مَا بَيْنِي وَبَيْنَ أَهْلِي، وَاجْعَلْ بَيْتَنَا مَوْطِنًا لِلْمَوَدَّةِ وَالسَّكِينَةِ، وَاحْفَظْ مَنْ أُحِبُّ مِنَ الْفِتَنِ وَالْأَذَى. اغْفِرْ لِوَالِدَيَّ وَلِمَنْ عَلَّمَنِي خَيْرًا، وَارْحَمْ مَنْ سَبَقَنَا إِلَيْكَ، وَاشْفِ مَرْضَانَا، وَفَرِّجْ هَمَّ الْمَكْرُوبِينَ. لَا تَجْعَلْنِي أَحْقِرُ أَحَدًا مِنْ خَلْقِكَ، وَذَكِّرْنِي بِعُيُوبِي قَبْلَ أَنْ أَنْشَغِلَ بِعُيُوبِ النَّاسِ. وَاجْعَلْنِي مِفْتَاحًا لِلْخَيْرِ، مُغْلَاقًا لِلشَّرِّ، أُحِبُّ لِلنَّاسِ مَا أُحِبُّ لِنَفْسِي. يَا رَبِّ، تَقَبَّلْ دُعَائِي، وَاغْفِرْ تَقْصِيرِي، وَاجْعَلْ خَاتِمَتِي عَلَى الْإِيمَانِ وَالرِّضَا.",
     "explanationEs": "¡Oh Dios mío! Cuando Te invoque, no me prives de Tu respuesta; cuando deposite en Ti mi esperanza, no apartes de mí Tu misericordia. Soy un siervo débil que no puede prescindir de Tu cuidado ni por un instante. Señor, no permitas que mi desgracia afecte a mi fe ni que este mundo sea mi preocupación más grande; haz que la otra vida sea la luz de mi corazón y el horizonte de mi esperanza. Si me equivoco, ábreme la puerta del arrepentimiento; si obro bien, conserva en mí la sinceridad; y si soy probado, concédeme una paciencia que la desesperación no destruya. ¡Oh Allah! Mejora la relación entre mi familia y yo, haz de nuestro hogar un lugar de afecto y tranquilidad y protege a mis seres queridos de las tentaciones y del daño. Perdona a mis padres y a quienes me enseñaron el bien; ten misericordia de quienes nos precedieron, cura a nuestros enfermos y alivia a quienes sufren. No permitas que desprecie a ninguna de Tus criaturas y recuérdame mis propios defectos antes de ocuparme de los ajenos. Hazme una llave para el bien y un cerrojo para el mal, y ayúdame a desear para los demás lo que deseo para mí. Acepta mi súplica, perdona mis faltas y concede que mi final sea con fe y satisfacción.",
     "latin": "Ilāhī, idhā daʿawtuka fa-lā taḥjub ʿannī ijābatak, wa idhā rajawtuka fa-lā taqṭaʿ ʿannī raḥmatak, fa-innī ʿabdun ḍaʿīfun lā yastaghnī ʿan luṭfika ṭarfata ʿayn. Yā Rabbi, lā tajʿal muṣībatī fī dīnī, wa lā tajʿal al-dunyā akbara hammī, wajʿal al-ākhirata nūra qalbī wa ghāyata rajāʾī. In akhṭaʾtu faftaḥ lī bāba al-tawbah, wa in aḥsantu faḥfaẓ ʿalayya niʿmata al-ikhlāṣ, wa in ubtulītu farzuqnī ṣabran lā yufsiduhu al-jazaʿ. Allāhumma aṣliḥ mā baynī wa bayna ahlī, wajʿal baytanā mawṭinan lil-mawaddati wa al-sakīnah, waḥfaẓ man uḥibbu mina al-fitani wa al-adhā. Ighfir li-wālidayya wa liman ʿallamanī khayrā, warḥam man sabaqanā ilayk, washfi marḍānā, wa farrij hamma al-makrūbīn. Lā tajʿalnī aḥqiru aḥadan min khalqik, wa dhakkirnī bi-ʿuyūbī qabla an anshaghila bi-ʿuyūbi al-nās. Wajʿalnī miftāḥan lil-khayr, mughlāqan lil-sharr, uḥibbu lil-nāsi mā uḥibbu li-nafsī. Yā Rabbi, taqabbal duʿāʾī, waghfir taqṣīrī, wajʿal khātimatī ʿalā al-īmāni wa al-riḍā.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Quand je T’invoque, ne me prive pas de Ta réponse ; quand je place en Toi mon espoir, n’écarte pas de moi Ta miséricorde. Je suis un faible serviteur qui ne peut se passer de Ta sollicitude, ne serait-ce qu’un instant. Seigneur, ne permets pas que mon malheur affecte ma foi ni que ce monde soit ma plus grande préoccupation ; fais que l’au-delà soit la lumière de mon cœur et l’horizon de mon espoir. Si je me trompe, ouvre-moi la porte du repentir ; si j’agis bien, conserve en moi la sincérité ; et si je suis éprouvé, accorde-moi une patience que le désespoir ne détruise pas. Ô Allah ! Améliore la relation entre ma famille et moi, fais de notre foyer un lieu d’affection et de tranquillité et protège mes proches des tentations et du mal. Pardonne à mes parents et à ceux qui m’ont enseigné le bien ; aie pitié de ceux qui nous ont précédés, guéris nos malades et soulage ceux qui souffrent. Ne permets pas que je méprise aucune de Tes créatures et rappelle-moi mes propres défauts avant que je ne m’occupe de ceux des autres. Fais de moi une clé pour le bien et un verrou pour le mal, et aide-moi à désirer pour les autres ce que je désire pour moi. Accepte mon invocation, pardonne mes fautes et accorde que ma fin soit avec la foi et le contentement.",
+    "explanationEn": "O my God! When I call upon You, do not deprive me of Your answer; when I place my hope in You, do not withdraw Your mercy from me. I am a weak servant who cannot do without Your care even for a moment. Lord, do not let my misfortune affect my faith nor let this world be my greatest concern; make the Hereafter the light of my heart and the horizon of my hope. If I err, open for me the door of repentance; if I do well, preserve sincerity in me; and if I am tested, grant me a patience that despair does not destroy. O Allah! Improve the relationship between my family and me, make our home a place of affection and tranquility and protect my loved ones from temptations and harm. Forgive my parents and those who taught me good; have mercy on those who preceded us, heal our sick and relieve those who suffer. Do not let me look down on any of Your creatures, and remind me of my own faults before I busy myself with those of others. Make me a key to good and a lock against evil, and help me to wish for others what I wish for myself. Accept my supplication, forgive my faults and grant that my end be with faith and contentment.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je me sens frustré",
+  "titleEn": "I feel frustrated"
  },
  {
   "id": "ah_patience",
@@ -1295,7 +1797,11 @@ const ahwalData = [
     "noteEs": "Corán 2:153",
     "noCounter": true,
     "explanationEn": "O you who believe! Seek help in patience and As-Salât (the prayer). Truly! Allâh is with As-Sâbirûn (the patient). (2:153) — Translation by Hilali-Khan",
-    "explanationFr": "Vous qui croyez ! Armez-vous de patience et aidez-vous de la prière. Allah est avec ceux qui font preuve de constance. (2:153) — Traduction de Rashid Maash"
+    "explanationFr": "Vous qui croyez ! Armez-vous de patience et aidez-vous de la prière. Allah est avec ceux qui font preuve de constance. (2:153) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:153",
+    "noteEn": "Quran 2:153",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1308,7 +1814,11 @@ const ahwalData = [
     "noteEs": "Corán 39:10",
     "noCounter": true,
     "explanationEn": "Say (O Muhammad صلى الله عليه وسلم): \"O My slaves who believe (in the Oneness of Allâh - Islâmic Monotheism), be afraid of your Lord (Allâh) and keep your duty to Him. Good is (the reward) for those who do good in this world, and Allâh’s earth is spacious (so if you cannot worship Allâh at a place, then go to another)! Only those who are patient shall receive their reward in full, without reckoning.\" (39:10) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  Mes serviteurs qui avez la foi, craignez votre Seigneur !  A ceux qui font le bien ici-bas est réservée une généreuse récompense. La terre d’Allah est assez vaste. En vérité, ceux qui font preuve de constance seront rétribués sans mesure. (39:10) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  Mes serviteurs qui avez la foi, craignez votre Seigneur !  A ceux qui font le bien ici-bas est réservée une généreuse récompense. La terre d’Allah est assez vaste. En vérité, ceux qui font preuve de constance seront rétribués sans mesure. (39:10) — Traduction de Rashid Maash",
+    "noteFr": "Coran 39:10",
+    "noteEn": "Quran 39:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1319,7 +1829,13 @@ const ahwalData = [
     "explanationEs": "«¡Qué admirable es el asunto del creyente! Todo es bien para él, y eso solo es para el creyente: si le llega algo agradable agradece y es bien para él; si le llega algo dañino tiene paciencia y es bien para él».",
     "note": "مسلم ٢٩٩٩",
     "noteEs": "Muslim 2999",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Comme l’affaire du croyant est admirable ! Tout est un bien pour lui, et cela n’est le cas que pour le croyant : s’il lui arrive quelque chose d’agréable, il remercie et c’est un bien pour lui ; s’il lui arrive quelque chose de nuisible, il patiente et c’est un bien pour lui. »",
+    "explanationEn": "“How wonderful is the affair of the believer! All of it is good for him, and this is so for no one but the believer: if something pleasant befalls him, he is grateful and that is good for him; if something harmful befalls him, he is patient and that is good for him.”",
+    "noteFr": "Muslim 2999",
+    "noteEn": "Muslim 2999",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1330,7 +1846,13 @@ const ahwalData = [
     "explanationEs": "«Quien se esfuerce en ser paciente, Dios lo hará paciente; y a nadie se le ha dado un don mejor ni más amplio que la paciencia».",
     "note": "البخاري ١٤٦٩",
     "noteEs": "Bujari 1469",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Quiconque s’efforce d’être patient, Allah le rendra patient ; et nul n’a reçu de don meilleur ni plus vaste que la patience. »",
+    "explanationEn": "“Whoever strives to be patient, Allah will make him patient; and no one has been given a better or wider gift than patience.”",
+    "noteFr": "Boukhari 1469",
+    "noteEn": "Bukhari 1469",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1341,7 +1863,13 @@ const ahwalData = [
     "explanationEs": "«No le alcanza al musulmán fatiga, enfermedad, preocupación, tristeza, daño ni aflicción, ni siquiera una espina que le pinche, sin que Dios le borre con ello parte de sus faltas».",
     "note": "البخاري ٥٦٤١",
     "noteEs": "Bujari 5641",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Il n’atteint le musulman ni fatigue, ni maladie, ni souci, ni tristesse, ni mal, ni affliction, pas même une épine qui le pique, sans qu’Allah n’efface par cela une partie de ses fautes. »",
+    "explanationEn": "“No fatigue, illness, worry, sadness, harm or distress befalls a Muslim, not even a thorn that pricks him, except that Allah erases through it some of his faults.”",
+    "noteFr": "Boukhari 5641",
+    "noteEn": "Bukhari 5641",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1352,7 +1880,13 @@ const ahwalData = [
     "explanationEs": "«La verdadera paciencia es la del primer golpe».",
     "note": "البخاري ١٢٨٣",
     "noteEs": "Bujari 1283",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« La véritable patience est celle du premier choc. »",
+    "explanationEn": "“True patience is at the first strike.”",
+    "noteFr": "Boukhari 1283",
+    "noteEn": "Bukhari 1283",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1361,7 +1895,11 @@ const ahwalData = [
     "latin": "Allāhumma urzuqnī ar-riḍā bi-qadarika, waṣ-ṣabra ʿalā mā taqḍīhi, wa-ḥusna aẓ-ẓanni bik. Allāhumma idhā fātanī mā uḥibbu fa-lā tajʿalnī askhaṭ, wa-idhā aṣābanī mā akrahu fa-aʿinnī ʿalā aṣ-ṣabri wal-iḥtisāb. ʿAllimnī an aʿmala bimā astaṭīʿu, wa-an usallima laka mā lā amliku taghyīrah. Wajʿalnī shākiran fī ar-rakhāʾi wa-ṣābiran fī al-balāʾ. Allāhumma innī asʾaluka ar-riḍā baʿda al-qaḍāʾ, wa barda al-ʿayshi baʿda al-mawt, wa ladhdhata an-naẓari ilā wajhik, wash-shawqa ilā liqāʾik, fī ghayri ḍarrāʾa muḍirrah wa lā fitnatin muḍillah. Wa idhā aṣābatnī muṣībatun fa-alhimnī an aqūl: innā lillāhi wa innā ilayhi rājiʿūn, Allāhumma ʾjurnī fī muṣībatī, wa akhlif lī khayran minhā. Fa-innaka lā taqḍī li-ʿabdika al-muʾmini qaḍāʾan illā kāna khayran lah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi d’accepter Ton décret, d’être patient face à ce que Tu disposes et de garder une bonne opinion de Toi. Lorsque je perds ce que j’aime, ne permets pas que je me révolte contre Ton décret ; et lorsque m’atteint quelque chose qui me déplaît, aide-moi à être patient et à rechercher Ta récompense. Enseigne-moi à agir selon mes possibilités et à Te confier ce que je ne peux pas changer. Fais de moi quelqu’un de reconnaissant dans la prospérité et de patient dans les épreuves. Ô Allah, je Te demande l’acceptation après le décret, la fraîcheur de la vie après la mort, le délice de contempler Ton Visage et le désir ardent de Te rencontrer, sans adversité nuisible ni épreuve qui égare. Et lorsque m’atteint un malheur, inspire-moi de dire : « Nous appartenons à Allah et c’est à Lui que nous retournons. Ô Allah, récompense-moi dans mon malheur et donne-moi en échange mieux que ce que j’ai perdu. » Car Tu ne décrètes rien pour Ton serviteur croyant sans que ce soit un bien pour lui.",
+    "explanationEn": "O Allah! Grant me to accept Your decree, to be patient with what You ordain and to keep a good opinion of You. When I lose what I love, do not let me rebel against Your decree; and when something displeasing befalls me, help me to be patient and to seek Your reward. Teach me to act according to my means and to entrust to You what I cannot change. Make me grateful in prosperity and patient in trials. O Allah, I ask You for contentment after the decree, the coolness of life after death, the delight of gazing upon Your Face and the longing to meet You, without harmful adversity or misleading trial. And when a misfortune befalls me, inspire me to say: “Truly we belong to Allah and to Him we shall return. O Allah, reward me in my misfortune and give me in exchange something better than what I lost.” For You decree nothing for Your believing servant but that it is good for him.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1370,7 +1908,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي قُوَّةً دُونَ غُرُورٍ، وَصَبْرًا دُونَ يَأْسٍ، وَرَجَاءً دُونَ غَفْلَةٍ، وَطُمَأْنِينَةً تُعِينُنِي عَلَى مُوَاجَهَةِ الْخَوْفِ. أَعِنِّي عَلَى الْأَخْذِ بِأَسْبَابِ الْعَافِيَةِ، وَعَلَى طَلَبِ الْمَشُورَةِ النَّافِعَةِ، وَعَلَى الْتِزَامِ مَا يَنْفَعُنِي بِإِذْنِكَ. وَاجْعَلْنِي أُحْسِنُ الظَّنَّ بِكَ وَأُحْسِنُ التَّدْبِيرَ لِنَفْسِي، فَلَا أُهْمِلُ الْعِلَاجَ وَلَا أَتَّكِلُ عَلَيْهِ وَحْدَهُ، وَأَتَوَكَّلُ عَلَيْكَ وَأَنَا آخِذٌ بِالْأَسْبَابِ. وَارْزُقْنِي الِانْضِبَاطَ فِي مَوَاعِيدِي وَدَوَائِي وَغِذَائِي وَنَوْمِي، وَالِاعْتِدَالَ فِيمَا آكُلُ وَأَشْرَبُ، وَالْبُعْدَ عَمَّا يَضُرُّنِي مِنَ الْعَادَاتِ. وَلَا تَجْعَلْ خَوْفِي مِنَ الْمَرَضِ يَسْرِقُ مِنِّي طُمَأْنِينَةَ الْقَلْبِ، وَلَا تَجْعَلْ شُغْلِي بِجَسَدِي يُنْسِينِي رُوحِي وَدِينِي وَصَلَاتِي. وَاجْعَلْ لِي مِنْ كُلِّ ضَعْفٍ قُوَّةً بِكَ، فَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِكَ. اللَّهُمَّ لَا تَجْعَلْنِي أُقَارِنُ مَرَضِي بِصِحَّةِ غَيْرِي فَأَسْخَطَ عَلَى قَضَائِكَ، بَلِ اجْعَلْنِي أَنْظُرُ إِلَى مَنْ هُوَ أَشَدُّ بَلَاءً مِنِّي فَأَشْكُرَ نِعَمَكَ الَّتِي لَا تُحْصَى. وَاجْعَلْ لِي مِنَ الْأَهْلِ وَالْأَصْدِقَاءِ مَنْ يُعِينُنِي وَيُخَفِّفُ عَنِّي، وَارْزُقْنِي أَنْ أَطْلُبَ الْعَوْنَ دُونَ حَرَجٍ، وَأَنْ أَقْبَلَهُ دُونَ مِنَّةٍ.",
     "explanationEs": "¡Oh Allah! Concédeme fuerza sin orgullo, paciencia sin desesperación, esperanza sin negligencia y una tranquilidad que me ayude a enfrentar el temor. Ayúdame a adoptar los medios para el bienestar, a buscar consejos útiles y a apegarme a lo que me beneficia con Tu permiso. Haz que piense bien de Ti y administre bien mi cuidado: que no descuide el tratamiento ni me apoye solo en él, sino que confíe en Ti mientras uso los medios. Concédeme disciplina en mis citas, mi medicación, mi alimentación y mi sueño, moderación en lo que como y bebo, y alejamiento de los hábitos que me dañan. Que mi miedo a la enfermedad no me robe la tranquilidad del corazón, y que la atención a mi cuerpo no me haga olvidar mi espíritu, mi religión y mi oración. Haz que de toda debilidad nazca en mí una fuerza que viene de Ti; no hay poder ni fuerza sino en Ti. ¡Oh Allah! No me hagas comparar mi enfermedad con la salud de otros hasta disgustarme con Tu decreto; haz más bien que mire a quien sufre una prueba mayor que la mía y así agradezca Tus bendiciones innumerables. Pon a mi lado familiares y amigos que me ayuden y me alivien, y concédeme pedir ayuda sin vergüenza y aceptarla sin sentirme en deuda.",
     "latin": "Allāhumma arzuqnī quwwatan dūna ghurūr, wa ṣabran dūna yaʾs, wa rajāʾan dūna ghaflah, wa ṭumaʾnīnatan tuʿīnunī ʿalā muwājahatil-khawf. Aʿinnī ʿalāl-akhdhi bi-asbābil-ʿāfiyah, wa ʿalā ṭalabil-mashūratin-nāfiʿah, wa ʿalā ltizāmi mā yanfaʿunī bi-idhnik. Wajʿalnī uḥsinuẓ-ẓanna bika wa uḥsinut-tadbīra li-nafsī, fa-lā uhmilul-ʿilāja wa lā attakilu ʿalayhi waḥdah, wa atawakkalu ʿalayka wa ana ākhidhun bil-asbāb. Warzuqniyal-inḍibāṭa fī mawāʿīdī wa dawāʾī wa ghidhāʾī wa nawmī, wal-iʿtidāla fīmā akulu wa ashrab, wal-buʿda ʿammā yaḍurrunī minal-ʿādāt. Wa lā tajʿal khawfī minal-maraḍi yasriqu minnī ṭumaʾnīnatal-qalb, wa lā tajʿal shughlī bi-jasadī yunsīnī rūḥī wa dīnī wa ṣalātī. Wajʿal lī min kulli ḍaʿfin quwwatan bik, fa-lā ḥawla wa lā quwwata illā bik. Allāhumma lā tajʿalnī uqārinu maraḍī bi-ṣiḥḥati ghayrī fa-askhaṭa ʿalā qaḍāʾik, balijʿalnī anẓuru ilā man huwa ashaddu balāʾan minnī fa-ashkura niʿamakal-latī lā tuḥṣā. Wajʿal lī minal-ahli wal-aṣdiqāʾi man yuʿīnunī wa yukhaffifu ʿannī, warzuqnī an aṭlubal-ʿawna dūna ḥaraj, wa an aqbalahu dūna minnah.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi la force sans orgueil, la patience sans désespoir, l’espoir sans négligence et une tranquillité qui m’aide à affronter la crainte. Aide-moi à adopter les moyens du bien-être, à chercher des conseils utiles et à m’attacher à ce qui m’est bénéfique avec Ta permission. Fais que je pense du bien de Toi et que je gère bien mes soins : que je ne néglige pas le traitement ni ne m’appuie uniquement sur lui, mais que je me confie à Toi tout en utilisant les moyens. Accorde-moi de la discipline dans mes rendez-vous, mes médicaments, mon alimentation et mon sommeil, de la modération dans ce que je mange et bois, et l’éloignement des habitudes qui me nuisent. Que ma peur de la maladie ne me vole pas la tranquillité du cœur, et que l’attention portée à mon corps ne me fasse pas oublier mon esprit, ma religion et ma prière. Fais naître de toute faiblesse en moi une force qui vient de Toi ; il n’y a de puissance ni de force qu’en Toi. Ô Allah ! Ne me fais pas comparer ma maladie à la santé des autres jusqu’à me déplaire de Ton décret ; fais plutôt que je regarde celui qui subit une épreuve plus grande que la mienne et que je remercie ainsi pour Tes bienfaits innombrables. Place à mes côtés des proches et des amis qui m’aident et me soulagent, et accorde-moi de demander de l’aide sans honte et de l’accepter sans me sentir redevable.",
+    "explanationEn": "O Allah! Grant me strength without pride, patience without despair, hope without heedlessness and a tranquility that helps me face fear. Help me adopt the means to well-being, to seek useful advice and to hold to what benefits me, with Your permission. Make me think well of You and manage my care well: let me not neglect treatment nor rely on it alone, but trust in You while using the means. Grant me discipline in my appointments, my medication, my food and my sleep, moderation in what I eat and drink, and distance from the habits that harm me. Let my fear of illness not rob me of peace of heart, and let attention to my body not make me forget my spirit, my religion and my prayer. Let every weakness in me give rise to a strength that comes from You; there is no power or strength except in You. O Allah! Do not let me compare my illness with the health of others until I am displeased with Your decree; rather, let me look at one who suffers a greater trial than mine and so give thanks for Your countless blessings. Place at my side relatives and friends who help and comfort me, and grant me to ask for help without shame and to accept it without feeling indebted.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1379,7 +1921,11 @@ const ahwalData = [
     "latin": "Allāhumma idhā nazalat bī shiddatun fa-aʿinnī ʿalā muwājahatihā biṣ-ṣabri wal-ḥikmah. Allāhumma lā tajʿali al-miḥana tuḍʿifu īmānī, wa-lā tajʿali al-khawfa yamnaʿunī mina al-ʿamali aṣ-ṣāliḥ. Iftaḥ lī abwāba al-faraj, wa-dullnī ʿalā al-asbābi an-nāfiʿah, wa-aʿinnī ʿalā istiʿmālihā. Wajʿalnī adhkuruka fī ash-shiddati war-rakhāʾ, wa-asʾaluka al-ʿawna fī kulli ḥāl. Lā ilāha illā Allāhu al-ʿAẓīmu al-Ḥalīm, lā ilāha illā Allāhu Rabbu al-ʿarshi al-ʿaẓīm, lā ilāha illā Allāhu Rabbu as-samāwāti wa Rabbu al-arḍi wa Rabbu al-ʿarshi al-karīm. Allāhumma lā sahla illā mā jaʿaltahu sahlā, wa Anta tajʿalu al-ḥazna idhā shiʾta sahlā; fa-sahhil ʿalayya kulla ʿasīr, fa-inna taysīra al-ʿasīri ʿalayka yasīr. Wa farrij ʿannī kulla karb, yā Qarību yā Mujīb.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Lorsqu’une difficulté me survient, aide-moi à l’affronter avec patience et sagesse. Ne permets pas que les épreuves affaiblissent ma foi ni que la peur m’empêche d’accomplir de bonnes œuvres. Ouvre-moi les portes du soulagement, guide-moi vers les moyens bénéfiques et aide-moi à les utiliser. Fais que je me souvienne de Toi aussi bien dans la difficulté que dans la prospérité, et que je cherche Ton aide en toute circonstance. Il n’y a de dieu qu’Allah, le Grandiose, le Longanime ; il n’y a de dieu qu’Allah, le Seigneur du Trône grandiose ; il n’y a de dieu qu’Allah, le Seigneur des cieux, le Seigneur de la terre et le Seigneur du Trône noble. Ô Allah, rien n’est facile sauf ce que Tu rends facile, et Tu rends facile le difficile si Tu le veux ; facilite-moi donc toute difficulté, car faciliter le difficile est aisé pour Toi. Et soulage toute angoisse qui m’afflige, ô Proche, ô Toi qui réponds.",
+    "explanationEn": "O Allah! When a difficulty befalls me, help me face it with patience and wisdom. Do not let trials weaken my faith nor let fear prevent me from doing good deeds. Open for me the doors of relief, guide me to the beneficial means and help me use them. Make me remember You in hardship as in prosperity, and seek Your help in every circumstance. There is no god but Allah, the Magnificent, the Forbearing; there is no god but Allah, the Lord of the Mighty Throne; there is no god but Allah, the Lord of the heavens, the Lord of the earth and the Lord of the Noble Throne. O Allah, nothing is easy except what You make easy, and You make the difficult easy if You will; so ease for me every difficulty, because making the difficult easy is easy for You. And relieve every anguish that afflicts me, O Near One, O You who answer.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1388,9 +1934,15 @@ const ahwalData = [
     "latin": "Yā Rabbī, qawwinī ḥīna aḍʿafu, wa ṭamʾin qalbī ḥīna akhāfu, wa lā tuḥammilnī mā lā ṭāqata lī bih, wa kun maʿī fī kulli laḥẓah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Donne-moi de la force quand je faiblis, apaise mon cœur quand j’ai peur, ne m’impose pas ce que je ne peux supporter et accompagne-moi à chaque instant.",
+    "explanationEn": "My Lord! Give me strength when I grow weak, calm my heart when I am afraid, do not burden me with what I cannot bear and accompany me at every moment.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’ai besoin de patience et de force",
+  "titleEn": "I need patience and strength"
  },
  {
   "id": "ah_seek_rizq",
@@ -1409,7 +1961,13 @@ const ahwalData = [
     "explanationEs": "“Supliquen a Dios el sustento, adórenle solo a Él y agradézcanle. Porque es ante Él que comparecerán”. (29:17) — Traducción de Isa García",
     "note": "العنكبوت ١٧",
     "noteEs": "Corán 29:17",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Demandez votre subsistance à Allah, adorez-Le seul et remerciez-Le. C’est devant Lui que vous comparaîtrez. » (29:17)",
+    "explanationEn": "“Seek your provision from Allah, worship Him alone and be grateful to Him. It is to Him that you will be brought back.” (29:17)",
+    "noteFr": "Coran 29:17",
+    "noteEn": "Quran 29:17",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1422,7 +1980,11 @@ const ahwalData = [
     "noteEs": "Corán 11:6",
     "noCounter": true,
     "explanationEn": "And no moving (living) creature is there on earth but its provision is due from Allâh. And He knows its dwelling place and its deposit (in the uterus, grave). All is in a Clear Book (Al-Lauh Al-Mahfûz - the Book of Decrees with Allâh). (11:6) — Translation by Hilali-Khan",
-    "explanationFr": "Il n’est pas de créature sur terre dont Allah n’assure la nourriture et dont Il ne connaisse le repaire et la dernière demeure. Tout ceci est consigné dans un livre parfaitement clair. (11:6) — Traduction de Rashid Maash"
+    "explanationFr": "Il n’est pas de créature sur terre dont Allah n’assure la nourriture et dont Il ne connaisse le repaire et la dernière demeure. Tout ceci est consigné dans un livre parfaitement clair. (11:6) — Traduction de Rashid Maash",
+    "noteFr": "Coran 11:6",
+    "noteEn": "Quran 11:6",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1433,7 +1995,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande la guidance, la piété, la chasteté et la suffisance qui me permette de me passer des autres.",
+    "explanationEn": "O Allah! I ask You for guidance, piety, chastity and self-sufficiency that lets me do without others.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1444,7 +2012,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, pardonne-moi, aie pitié de moi, guide-moi, accorde-moi la santé et pourvois à ma subsistance.",
+    "explanationEn": "O Allah, forgive me, have mercy on me, guide me, grant me health and provide for me.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1459,7 +2033,13 @@ const ahwalData = [
     "noteBeforeEs": "Tras terminar la oración del alba:",
     "noCounter": true,
     "noteBeforeFr": "Après avoir terminé la prière de l’aube :",
-    "noteBeforeEn": "After finishing the dawn prayer:"
+    "noteBeforeEn": "After finishing the dawn prayer:",
+    "explanationFr": "« Ô Allah ! Je Te demande une science bénéfique, une subsistance bonne et des œuvres acceptées. »",
+    "explanationEn": "“O Allah! I ask You for beneficial knowledge, good provision and accepted deeds.”",
+    "noteFr": "Ibn Majah 925 · authentique",
+    "noteEn": "Ibn Majah 925 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1470,7 +2050,13 @@ const ahwalData = [
     "explanationEs": "«A quien le alegre que se le ensanche el sustento y se le prolongue la vida, que mantenga los lazos de parentesco».",
     "note": "البخاري ٢٠٦٧",
     "noteEs": "Bujari 2067",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Que celui qui aime qu’on lui élargisse sa subsistance et qu’on prolonge sa vie maintienne les liens de parenté. »",
+    "explanationEn": "“Whoever is pleased to have his provision widened and his life prolonged, let him maintain the ties of kinship.”",
+    "noteFr": "Boukhari 2067",
+    "noteEn": "Bukhari 2067",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1479,7 +2065,11 @@ const ahwalData = [
     "latin": "Allāhumma in kāna rizqī fis-samāʾi fa-anzilhu, wa in kāna fil-arḍi fa-akhrijhu, wa in kāna baʿīdan fa-qarribhu, wa in kāna qarīban fa-yassirhu, wa in kāna qalīlan fa-kaththirhu, wa in kāna kathīran fa-bārik lī fīh.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, si ma subsistance est dans le ciel, fais-la descendre ; si elle est sur la terre, fais-la sortir ; si elle est lointaine, rapproche-la ; si elle est proche, facilite-la ; si elle est faible, multiplie-la ; et si elle est abondante, bénis-la pour moi.",
+    "explanationEn": "O Allah, if my provision is in the heavens, bring it down; if it is in the earth, bring it out; if it is far, bring it near; if it is near, make it easy; if it is little, multiply it; and if it is much, bless it for me.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1488,7 +2078,11 @@ const ahwalData = [
     "latin": "Allāhummar-zuqnā rizqan ḥalālan ṭayyiban mubārakan fīhi kamā tuḥibbu wa tarḍā yā Rabbal-ʿālamīn. Ḥasbunallāhu sayuʾtīnallāhu min faḍlih, innā ilallāhi rāghibūn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, accorde-nous une subsistance licite, pure et bénie, telle que Tu l’aimes et qu’elle Te plaît, ô Seigneur des mondes ! Allah nous suffit ; Allah nous donnera de Sa faveur, et c’est vers Allah que nous tournons nos désirs. »",
+    "explanationEn": "“O Allah, grant us a lawful, pure and blessed provision, as You love and as pleases You, O Lord of the worlds! Allah is sufficient for us; Allah will give us of His bounty, and to Allah we direct our desires.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1497,7 +2091,11 @@ const ahwalData = [
     "latin": "Yā Razzāqu, yā Karīmu, yā Wahhābu, yā wāsiʿal-faḍli wal-ʿaṭāʾ, lakal-ḥamdu kulluh, wa lakal-mulku kulluh, wa ilayka yurjaʿul-amru kulluh. Anta alladhī khalaqtanī wa qasamta lī rizqī bi-ḥikmatik, wa amartanī bis-saʿyi wal-akhdhi bil-asbāb, wa ana aʿlamu annal-asbāba lā tanfaʿu wa lā taḍurru illā bi-idhnik, wa anna mā katabtahu lī sa-yaʾtīnī, wa mā lam taktubhu lī lan yablughanī. Asʾaluka yā Rabbi rizqan ḥalālan ṭayyiban mubārakā, tughnīnī bihi ʿanil-ḥarām, wa takfīnī bihi ʿan suʾālin-nās, wa tuʿīnunī bihi ʿalā ṭāʿatika wal-iḥsāni ilā khalqik. Allāhumma-kfinī bi-ḥalālika ʿan ḥarāmik, wa aghninī bi-faḍlika ʿamman siwāk. Wajʿal qalbī mutaʿalliqan bika waḥdak, lā bi-waẓīfatin wa lā bi-mālin wa lā bi-aḥadin min khalqik, fal-ʿaṭāʾu wal-manʿu kilāhumā bi-idhnika wa ḥikmatik, lā māniʿa limā aʿṭayta wa lā muʿṭiya limā manaʿta. Wajʿalnī shākiran idhā aʿṭayta, ṣābiran idhā ibtalayta, rāḍiyan bi-qaḍāʾika fīl-ḥālayn. Warzuqnīl-ʿāfiyata fī badanī was-sakīnata fī baytī, fa-humā min tamāmin-niʿmah. Wa lā ḥawla wa lā quwwata illā bik, wa lakash-shukru ʿalā kulli ḥāl.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Pourvoyeur, ô Généreux, ô Donateur, ô Détenteur de la vaste grâce et du vaste don ! À Toi toute la louange, à Toi toute la souveraineté et vers Toi retourne toute l’affaire. Tu m’as créé et réparti ma subsistance avec Ta sagesse ; Tu m’as ordonné de m’efforcer et de prendre les moyens, et je sais que les moyens ne profitent ni ne nuisent que par Ta permission, que ce que Tu as écrit pour moi me parviendra et que ce que Tu n’as pas écrit pour moi ne m’atteindra jamais. Je Te demande, mon Seigneur, une subsistance licite, pure et bénie, par laquelle Tu me libères de l’interdit, qui me suffise pour ne pas demander aux gens et qui m’aide dans Ton obéissance et dans la bienveillance envers Tes créatures. Ô Allah ! Que me suffise ce que Tu as rendu licite face à ce que Tu as interdit, et enrichis-moi par Ta faveur pour que je me passe de tout hormis Toi. Fais que mon cœur ne dépende que de Toi, et non d’un emploi, d’un bien ni d’aucune de Tes créatures, car tant le don que la privation sont par Ta permission et Ta sagesse : nul n’empêche ce que Tu accordes et nul n’accorde ce que Tu empêches. Rends-moi reconnaissant quand Tu donnes, patient quand Tu éprouves et satisfait de Ton décret dans les deux cas. Accorde-moi le bien-être dans mon corps et la sérénité dans mon foyer, qui font partie de l’achèvement du bienfait. Il n’y a de force ni de puissance qu’en Toi, et à Toi revient la gratitude en toute circonstance.",
+    "explanationEn": "O Provider, O Generous, O Giver, O Possessor of vast grace and bestowal! Yours is all praise, Yours is all dominion and to You the whole matter returns. You created me and apportioned my provision with Your wisdom; You commanded me to strive and take the means, and I know that the means neither benefit nor harm except by Your permission, that what You have written for me will reach me and what You have not written for me will never reach me. I ask You, my Lord, for a lawful, pure and blessed provision, by which You free me from the forbidden, which suffices me so that I do not ask people, and which helps me in obeying You and in kindness toward Your creatures. O Allah! Let what You have made lawful suffice me against what You have forbidden, and enrich me by Your favor so that I need nothing besides You. Make my heart depend on You alone, and not on a job, on wealth or on any of Your creatures, for both giving and withholding are by Your permission and Your wisdom: none prevents what You grant and none grants what You prevent. Make me grateful when You give, patient when You test and content with Your decree in both cases. Grant me well-being in my body and serenity in my home, which are part of the completion of the blessing. There is no strength or power except in You, and Yours is the thanks in every circumstance.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1506,9 +2104,15 @@ const ahwalData = [
     "latin": "Yā Rabbi, yā Fattāḥu yā ʿAlīm, iftaḥ lī abwābal-khayri min ḥaythu aḥtasibu wa min ḥaythu lā aḥtasib, fa-innaka idhā fataḥta bāban fa-lā mughliqa lah, wa idhā aghlaqta bāban fa-lā fātiḥa lah. Wa bārik lī fīmā razaqtanī min mālin wa waqtin wa ṣiḥḥatin wa ʿilm, wa ʿallimnī ḥusnat-tadbīr, fa-lā unfiqu illā fīmā yurḍīk, wa lā addakhiru illā mā taḥtāju ilayhi usratī. Wa abʿidnī ʿanil-isrāfi wat-tabdhīr, wa ʿanil-bukhli wat-taqtīr, wajʿalnī minal-ladhīna idhā anfaqū lam yusrifū wa lam yaqturū wa kāna bayna dhālika qawāmā. Warzuqnī qanāʿatan taḥfaẓu qalbī minaṭ-ṭamaʿi wal-ḥasad, wa himmatan tadfaʿunī ilāl-ʿamal wa tubʿidunī ʿanil-kasali wal-ʿajz, wa ḥikmatan turshidunī ilāl-qarāriṣ-ṣāliḥ. Warzuqnī an asʾalaka min faḍlika waḥdak, fa-antal-Ghaniyyul-Karīmul-ladhī lā yakhību man rajāk. Wajʿal fī kulli mā ataʿallamuhu wa aʿmaluhu nafʿan li-ʿibādik, wajʿalnī mimman yanfaʿun-nāsa wa lā yaḍurruhum. Wagh-fir lī dhunūbī kullahā, diqqahā wa jillahā, wa atmim ʿalayya niʿmataka, wa lā tajʿalnī minal-ghāfilīna ʿan shukrik, innaka antal-Wahhābul-Karīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur, ô Ouvreur, ô Connaisseur ! Ouvre-moi les portes du bien d’où je compte et d’où je ne compte pas, car lorsque Tu ouvres une porte nul ne la ferme, et lorsque Tu fermes une porte nul ne l’ouvre. Bénis pour moi ce que Tu m’as accordé en biens, en temps, en santé et en savoir, et enseigne-moi la bonne gestion, afin que je ne dépense que pour ce qui Te plaît et n’épargne que ce dont ma famille a besoin. Éloigne-moi de l’excès et du gaspillage, ainsi que de l’avarice et de la mesquinerie, et fais de moi l’un de ceux qui, lorsqu’ils dépensent, ne gaspillent ni ne lésinent, mais tiennent un juste milieu. Accorde-moi un contentement qui protège mon cœur de la convoitise et de l’envie, une détermination qui me pousse au travail et m’éloigne de la paresse et de l’incapacité, et une sagesse qui me guide vers la bonne décision. Accorde-moi de ne demander que de Ta faveur, car Tu es le Riche et le Généreux qui ne déçoit pas celui qui T’attend avec espoir. Fais que tout ce que j’apprends et fais soit bénéfique à Tes serviteurs, et fais de moi l’un de ceux qui sont utiles aux gens et ne leur nuisent pas. Pardonne-moi tous mes péchés, petits et grands, achève Ta bénédiction sur moi et ne fais pas de moi l’un des négligents à Te remercier ; en vérité, Tu es le Donateur, le Généreux.",
+    "explanationEn": "O Lord, O Opener, O Knower! Open for me the doors of good from where I reckon and from where I do not reckon, for when You open a door no one closes it, and when You close a door no one opens it. Bless for me what You have provided me in possessions, time, health and knowledge, and teach me good management, so that I spend only on what pleases You and save only what my family needs. Keep me away from excess and waste, and also from miserliness and stinginess, and make me one of those who, when they spend, are neither wasteful nor stingy, but keep a middle course. Grant me a contentment that protects my heart from greed and envy, a determination that drives me to work and keeps me from laziness and incapacity, and a wisdom that guides me to the right decision. Grant me to ask only of Your favor, for You are the Rich and Generous who does not disappoint whoever waits for You with hope. Let everything I learn and do bring benefit to Your servants, and make me one of those who benefit people and do not harm them. Forgive me all my sins, small and great, complete Your blessing upon me and do not make me one of the negligent in thanking You; indeed, You are the Giver, the Generous.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je cherche ma subsistance et à sortir de la pauvreté",
+  "titleEn": "I seek provision and a way out of poverty"
  },
  {
   "id": "ah_job",
@@ -1529,7 +2133,11 @@ const ahwalData = [
     "noteEs": "Corán 62:10",
     "noCounter": true,
     "explanationEn": "Then when the (Jumu‘ah) Salât (prayer) is ended, you may disperse through the land, and seek the Bounty of Allâh (by working, etc.), and remember Allâh much: that you may be successful. (62:10) — Translation by Hilali-Khan",
-    "explanationFr": "Une fois la prière terminée, vous pouvez retourner à vos occupations en quête des faveurs d’Allah. Invoquez fréquemment le nom d’Allah dans l’espoir de faire votre bonheur et votre salut. (62:10) — Traduction de Rashid Maash"
+    "explanationFr": "Une fois la prière terminée, vous pouvez retourner à vos occupations en quête des faveurs d’Allah. Invoquez fréquemment le nom d’Allah dans l’espoir de faire votre bonheur et votre salut. (62:10) — Traduction de Rashid Maash",
+    "noteFr": "Coran 62:10",
+    "noteEn": "Quran 62:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1542,7 +2150,11 @@ const ahwalData = [
     "noteEs": "Corán 67:15",
     "noCounter": true,
     "explanationEn": "He it is Who has made the earth subservient to you (i.e. easy for you to walk, to live and to do agriculture on it); so walk in the path thereof and eat of His provision. And to Him will be the Resurrection. (67:15) — Translation by Hilali-Khan",
-    "explanationFr": "C’est Lui qui vous a facilité la vie sur terre. Parcourez donc ses contrées et nourrissez-vous des dons du Seigneur. C’est vers Lui que vous serez rassemblés. (67:15) — Traduction de Rashid Maash"
+    "explanationFr": "C’est Lui qui vous a facilité la vie sur terre. Parcourez donc ses contrées et nourrissez-vous des dons du Seigneur. C’est vers Lui que vous serez rassemblés. (67:15) — Traduction de Rashid Maash",
+    "noteFr": "Coran 67:15",
+    "noteEn": "Quran 67:15",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1557,7 +2169,13 @@ const ahwalData = [
     "noteBeforeEs": "Al salir de la mezquita para ir en busca del sustento:",
     "noCounter": true,
     "noteBeforeFr": "En sortant de la mosquée pour aller chercher sa subsistance :",
-    "noteBeforeEn": "When leaving the mosque to go out in search of provision:"
+    "noteBeforeEn": "When leaving the mosque to go out in search of provision:",
+    "explanationFr": "« Ô Allah ! Je Te demande de Ta faveur. »",
+    "explanationEn": "“O Allah! I ask You for Your favor.”",
+    "noteFr": "Muslim 713",
+    "noteEn": "Muslim 713",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1572,7 +2190,13 @@ const ahwalData = [
     "noteBeforeEs": "Madrugar al trabajo es causa de bendición:",
     "noCounter": true,
     "noteBeforeFr": "Partir tôt au travail est cause de bénédiction :",
-    "noteBeforeEn": "Setting out early for work is a cause of blessing:"
+    "noteBeforeEn": "Setting out early for work is a cause of blessing:",
+    "explanationFr": "« Ô Allah ! Bénis ma communauté dans ses levers matinaux. »",
+    "explanationEn": "“O Allah! Bless my community in their early mornings.”",
+    "noteFr": "Tirmidhi 1212 · hasan",
+    "noteEn": "Tirmidhi 1212 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1583,7 +2207,13 @@ const ahwalData = [
     "explanationEs": "«Nadie ha comido jamás un alimento mejor que el que come del trabajo de sus manos».",
     "note": "البخاري ٢٠٧٢",
     "noteEs": "Bujari 2072",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Nul n’a jamais mangé de nourriture meilleure que celle qu’il mange du travail de ses mains. »",
+    "explanationEn": "“No one has ever eaten better food than what he eats from the work of his own hands.”",
+    "noteFr": "Boukhari 2072",
+    "noteEn": "Bukhari 2072",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1594,7 +2224,13 @@ const ahwalData = [
     "explanationEs": "«Que uno tome su cuerda, cargue leña a su espalda y la venda es mejor para él que pedir a alguien, que le dé o se lo niegue».",
     "note": "البخاري ١٤٧٠",
     "noteEs": "Bujari 1470",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Qu’un homme prenne sa corde, charge du bois sur son dos et le vende est meilleur pour lui que de demander à quelqu’un, qui lui donnera ou le lui refusera. »",
+    "explanationEn": "“For one of you to take his rope, carry firewood on his back and sell it is better for him than to ask someone, who may give to him or refuse him.”",
+    "noteFr": "Boukhari 1470",
+    "noteEn": "Bukhari 1470",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1603,7 +2239,11 @@ const ahwalData = [
     "latin": "Yā Muqīlal-ʿatharāt, yā Qāḍiyal-ḥājāt, iqḍi ḥājatī, wa farrij kurbatī, war-zuqnī min ḥaythu lā aḥtasib.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Toi qui passes sur les faux pas, ô Toi qui combles les besoins, comble mon besoin, soulage mon angoisse et pourvois à ma subsistance d’où je ne m’y attends pas.",
+    "explanationEn": "O You who overlook slips, O You who fulfil needs, fulfil my need, relieve my anguish and provide for me from where I do not expect.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1612,7 +2252,11 @@ const ahwalData = [
     "latin": "Allāhumma yā Rāziqas-sāʾilīn, yā Rāḥimal-masākīn, wa yā Dhal-quwwatil-matīn, wa yā Khayran-nāṣirīn, yā Waliyyal-muʾminīn, yā Ghiyāthal-mustaghīthīn, iyyāka naʿbudu wa iyyāka nastaʿīn, Allāhumma innī asʾaluka rizqan wāsiʿan ṭayyiban min rizqik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, ô Pourvoyeur de ceux qui Te demandent, ô Miséricordieux envers les nécessiteux, ô Détenteur de la force inébranlable, ô le Meilleur des secoureurs, ô Protecteur des croyants, ô Soutien de ceux qui cherchent secours, c’est Toi seul que nous adorons et c’est de Toi seul que nous demandons l’aide. Ô Allah, je Te demande une subsistance ample et pure de Ta provision. »",
+    "explanationEn": "“O Allah, O Provider of those who ask You, O Merciful to the needy, O Possessor of unshakable strength, O Best of helpers, O Protector of the believers, O Aid of those who seek aid, You alone we worship and You alone we ask for help. O Allah, I ask You for a wide and pure provision from Your provision.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1621,7 +2265,11 @@ const ahwalData = [
     "latin": "Allāhumma innaka taʿlamu ḥājatī wa mā akhfaytuhu wa mā aʿlantuh, wa taʿlamu mā athqala kāhilī min masʾūliyyāt, wa mā fī ṣadrī min āmālin wa makhāwif, wa mā akhshāhu min ḍīqil-ḥāli wa taqallubil-ayyām, wa lā yakhfā ʿalayka min amrī shayʾ. Fa-lā takilnī ilā nafsī ṭarfata ʿayn, wa lā ilā aḥadin min khalqik, wa aṣliḥ lī shaʾnī kullah. Allāhumma innī abdhulu juhdī wa anta waliyyut-tawfīq, fa-lā tajʿal saʿyī khāliyan minal-barakah, wa lā ʿamalī maḥjūban ʿanil-qabūl. Wa lā tajʿalid-dunyā akbara hammī wa lā mablagha ʿilmī, wa lā tajʿalil-māla ghāyatiyal-latī tunsīnī ḥaqqaka wa ḥuqūqa ʿibādik, wa lā tushghilnī bil-kasbi ʿanaṣ-ṣalāti wa dhikrika wa birri wālidayya wa riʿāyati ahlī. Allāhumma arzuqnī ḥusnat-tawakkuli ʿalayka maʿal-akhdhi bil-asbāb, fa-lā attakilu ʿalā juhdī wa lā atrukul-ʿamal, warzuqniṣ-ṣabra ʿalā mashaqqatiṭ-ṭalabi wa ṭūlil-intiẓār. Wa dhakkirnī anna maʿal-ʿusri yusrā, wa annal-faraja maʿal-karb. Wagh-fir lī mā qaṣṣartu fīhi min ḥaqqik, waqbal duʿāʾī, wa aṣliḥ lī mā baynī wa baynak wa mā baynī wa baynan-nās, innaka samīʿud-duʿāʾ.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Tu connais mon besoin, ce que j’ai caché et ce que j’ai manifesté ; Tu connais ce que mes épaules portent de responsabilités, ce que ma poitrine contient d’espoirs et de craintes, et ce qui m’inquiète dans l’étroitesse de ma situation et les vicissitudes des jours ; et rien de mon affaire ne T’est caché. Ne me laisse pas à moi-même, ne serait-ce que le temps d’un clin d’œil, ni à la merci d’aucune de Tes créatures, et arrange pour moi toutes mes affaires. Ô Allah ! Je mets tout mon effort et Tu es le Maître de la réussite (tawfiq) ; ne fais pas que mon effort soit privé de bénédiction ni que mon œuvre soit privée d’acceptation. Ne fais pas de ce monde ma plus grande préoccupation ni la limite de mon savoir, ne fais pas de l’argent mon but ultime qui me ferait oublier Ton droit et les droits de Tes serviteurs, et ne me distrais pas par l’empressement à gagner de la prière, de Ton rappel, du bon traitement de mes parents et du soin de ma famille. Ô Allah ! Accorde-moi la bonne confiance en Toi (tawakkul) en même temps que l’usage des moyens, de sorte que je ne m’appuie pas sur mon effort ni n’abandonne le travail, et accorde-moi la patience face à la dureté de la recherche et la longueur de l’attente. Rappelle-moi qu’avec la difficulté vient la facilité et que le soulagement accompagne l’affliction. Pardonne-moi ce que j’ai négligé de Ton droit, accepte mon invocation et arrange ce qui est entre Toi et moi et ce qui est entre les gens et moi ; en vérité, Tu entends l’invocation.",
+    "explanationEn": "O Allah! You know my need, what I have hidden and what I have shown; You know what weighs on my shoulders of responsibilities, what is in my chest of hopes and fears, and what troubles me of the tightness of my situation and the ups and downs of the days; and nothing of my affair is hidden from You. Do not leave me to myself for the blink of an eye, nor at the mercy of any of Your creatures, and set right for me all my affairs. O Allah! I put in all my effort and You are the Master of success (tawfiq); do not let my effort lack blessing nor my work lack acceptance. Do not make this world my greatest concern nor the limit of my knowledge, do not make money my final goal that makes me forget Your right and the rights of Your servants, and do not distract me with the eagerness to earn from prayer, Your remembrance, good treatment of my parents and care for my family. O Allah! Grant me good trust in You (tawakkul) together with the use of means, so that I neither rely on my effort nor abandon work, and grant me patience before the hardness of the search and the length of the wait. Remind me that with hardship comes ease and that relief accompanies affliction. Forgive me what I neglected of Your right, accept my supplication and set right what is between You and me and what is between people and me; indeed, You hear supplication.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1630,9 +2278,15 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka khayra hādhā al-yawm: fatḥahu wa naṣrah, wa nūrahu wa barakatahu wa hudāh, wa aʿūdhu bika min sharri mā fīhi wa sharri mā baʿdah. Allāhumma innī kharajtu aṭlubu rizqī kamā amartanī, fa-jʿal saʿyī mashkūrā, wa kasbī ḥalālā, wa ʿamalī mutqanā, wa yadī amīnatan ʿalā mā istuʾmintu ʿalayh. Wa lā tajʿalnī atawakkalu ʿalā shahādatī aw khibratī aw maʿārifī, fa-inna ar-rizqa bi-yadika waḥdak, tabsuṭuhu li-man tashāʾu wa taqdir. Wa idhā rajaʿtu ilā ahlī fa-arjiʿnī bi-khayrin wa sakīnah, wa bārik lanā fī al-qalīli wal-kathīr, wajʿal mā nunfiquhu ʿalā anfusinā wa ahlīnā ṣadaqatan najiduhā ʿindaka yawma nalqāk. Allāhumma innī aʿūdhu bika an aksiba mālan min ḥarām, aw unfiqahu fī ḥarām, aw aẓlima fīhi aḥadā, wa asʾaluka an tajʿala ʿamalī ʿibādatan ataqarrabu bihā ilayk, wa niyyatī fīhi iʿfāfa nafsī wa ahlī ʿan suʾāli an-nās.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, je Te demande le bien de ce jour : son ouverture et sa victoire, sa lumière, sa bénédiction et sa guidance ; et je me réfugie auprès de Toi contre le mal qu’il contient et le mal qui vient après. Ô Allah, je suis sorti chercher ma subsistance comme Tu me l’as ordonné : fais que mon effort soit accepté, mon gain licite, mon travail bien fait et mes mains fidèles à ce qui m’a été confié. Ne me laisse pas m’appuyer sur mes diplômes, mon expérience ou mes contacts, car la subsistance n’est que dans Ta main : Tu l’élargis pour qui Tu veux et Tu la restreins. Quand je reviendrai auprès de ma famille, fais-moi revenir avec bien et sérénité ; bénis-nous dans le peu et dans le beaucoup, et fais que ce que nous dépensons pour nous et pour les nôtres soit une aumône que nous retrouvions auprès de Toi le jour où nous Te rencontrerons. Ô Allah, je me réfugie auprès de Toi contre le fait de gagner de l’argent de façon illicite, de le dépenser dans l’illicite ou de nuire à quelqu’un par lui ; et je Te demande de faire de mon travail une adoration par laquelle je me rapproche de Toi, avec l’intention de me préserver, moi et ma famille, de devoir demander aux gens.",
+    "explanationEn": "O Allah, I ask You for the good of this day: its opening and its victory, its light, its blessing and its guidance; and I seek refuge in You from the evil it contains and the evil that comes after. O Allah, I have gone out to seek my provision as You commanded me: make my effort accepted, my earnings lawful, my work well done and my hands faithful to what has been entrusted to me. Do not let me rely on my degrees, my experience or my contacts, for provision is only in Your hand: You widen it for whom You will and You restrict it. When I return to my family, let me return with good and calm; bless us in little and in much, and make what we spend on ourselves and our own a charity that we find with You on the day we meet You. O Allah, I seek refuge in You from earning money unlawfully, spending it on the unlawful or harming anyone with it; and I ask You to make my work an act of worship by which I draw near to You, with the intention of preserving myself and my family from having to ask people.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je cherche du travail",
+  "titleEn": "I am looking for work"
  },
  {
   "id": "ah_lose_job",
@@ -1651,7 +2305,13 @@ const ahwalData = [
     "explanationEs": "“Es posible que les disguste algo y sea un bien para ustedes, y es posible que amen algo y sea un mal para ustedes. Dios conoce [todo], pero ustedes no”. (2:216) — Traducción de Isa García",
     "note": "البقرة ٢١٦",
     "noteEs": "Corán 2:216",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Il se peut que vous détestiez une chose alors qu’elle est un bien pour vous, et il se peut que vous aimiez une chose alors qu’elle est un mal pour vous. Allah sait, et vous ne savez pas. » (2:216)",
+    "explanationEn": "“It may be that you dislike something and it is good for you, and it may be that you love something and it is bad for you. Allah knows, and you do not know.” (2:216)",
+    "noteFr": "Coran 2:216",
+    "noteEn": "Quran 2:216",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1664,7 +2324,11 @@ const ahwalData = [
     "noteEs": "Corán 11:123",
     "noCounter": true,
     "explanationEn": "And to Allâh belongs the Ghaib (Unseen) of the heavens and the earth, and to Him return all affairs (for decision). So worship Him (O Muhammad صلى الله عليه و سلم) and put your trust in Him. And your Lord is not unaware of what you (people) do. (11:123) — Translation by Hilali-Khan",
-    "explanationFr": "Allah seul connaît les mystères des cieux et de la terre, et c’est à Lui que tout fera retour. Voue-Lui donc un culte exclusif et sincère, et place ta confiance en Lui. Ton Seigneur n’est certainement pas inattentif à ce que vous faites. (11:123) — Traduction de Rashid Maash"
+    "explanationFr": "Allah seul connaît les mystères des cieux et de la terre, et c’est à Lui que tout fera retour. Voue-Lui donc un culte exclusif et sincère, et place ta confiance en Lui. Ton Seigneur n’est certainement pas inattentif à ce que vous faites. (11:123) — Traduction de Rashid Maash",
+    "noteFr": "Coran 11:123",
+    "noteEn": "Quran 11:123",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1675,7 +2339,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود والنسائي",
     "noteEs": "Abu Dawud y Nasai",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi contre la pauvreté, le manque et l’humiliation, et je me réfugie auprès de Toi contre le fait d’opprimer ou d’être opprimé.",
+    "explanationEn": "O Allah! I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from oppressing or being oppressed.",
+    "noteFr": "Abu Dawud et Nasai",
+    "noteEn": "Abu Dawud and Nasai",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1686,7 +2356,13 @@ const ahwalData = [
     "explanationEs": "«Conténtate con lo que Dios te ha repartido y serás la persona más rica».",
     "note": "الترمذي ٢٣٠٥ · حسن",
     "noteEs": "Tirmidhi 2305 · hasan",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Contente-toi de ce qu’Allah t’a réparti et tu seras la personne la plus riche. »",
+    "explanationEn": "“Be content with what Allah has allotted to you and you will be the richest of people.”",
+    "noteFr": "Tirmidhi 2305 · hasan",
+    "noteEn": "Tirmidhi 2305 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1697,7 +2373,13 @@ const ahwalData = [
     "note": "البخاري ٦٤٦٠ ومسلم",
     "noteEs": "Bujari 6460 y Muslim",
     "latin": "Allāhumma ʾjʿal rizqa āli Muḥammadin qūtā.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que la subsistance de la famille de Muhammad soit suffisante. »",
+    "explanationEn": "“O Allah! Make the provision of the family of Muhammad sufficient.”",
+    "noteFr": "Boukhari 6460 et Muslim",
+    "noteEn": "Bukhari 6460 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1708,7 +2390,13 @@ const ahwalData = [
     "explanationEs": "«Si confiarais en Dios como se debe, os daría sustento como se lo da a las aves: salen por la mañana con el buche vacío y regresan por la tarde llenas».",
     "note": "الترمذي ٢٣٤٤ وابن ماجه ٤١٦٤ · صحيح",
     "noteEs": "Tirmidhi 2344 e Ibn Mayah 4164 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Si vous placiez votre confiance en Allah comme il se doit, Il vous pourvoirait comme Il pourvoit aux oiseaux : ils sortent le matin le jabot vide et reviennent le soir rassasiés. »",
+    "explanationEn": "“If you relied on Allah as He ought to be relied upon, He would provide for you as He provides for the birds: they go out in the morning empty and return in the evening full.”",
+    "noteFr": "Tirmidhi 2344 et Ibn Majah 4164 · authentique",
+    "noteEn": "Tirmidhi 2344 and Ibn Majah 4164 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1717,7 +2405,11 @@ const ahwalData = [
     "latin": "Ilāhī adʿūka duʿāʾa manishtaddat fāqatuh, waḍaʿufat quwwatuh, waqallat ḥīlatuh.\nDuʿāʾal-gharīq, al-muḍṭarr, al-bāʾis, al-faqīr, alladhī lā yajidu likashfi mā huwa fīhi minadh-dhunūbi illā ant.\nYā ḥayyu yā qayyūm, biraḥmatika astaghīth, aṣliḥ lī shaʾnī kullah, walā takilnī ilā nafsī ṭarfata ʿayn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Dieu ! Je Te supplie de la supplication de celui qui se trouve dans un besoin extrême, dont la force s’est affaiblie et dont les ressources sont rares ;\nde la supplication de celui qui se noie, désespéré, affligé et pauvre, et ne trouve personne sauf Toi pour le libérer de la situation dans laquelle il se trouve.\nÔ Vivant, ô Subsistant par Lui-même ! C’est dans Ta miséricorde que je cherche secours : arrange toutes mes affaires et ne me laisse pas à moi-même, ne serait-ce que le temps d’un clin d’œil.",
+    "explanationEn": "My God! I beseech You with the supplication of one in extreme need, whose strength has weakened and whose resources are scarce;\nwith the supplication of one who is drowning, despairing, afflicted and poor, and finds no one but You to free him from the situation he is in.\nO Ever-Living, O Self-Sustaining! In Your mercy I seek relief: set right all my affairs and do not leave me to myself for the blink of an eye.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1726,7 +2418,11 @@ const ahwalData = [
     "latin": "Allāhumma aghninā bi-ḥalālika ʿan ḥarāmik, wa tawallanā fa-Anta Arḥamar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, fais que nous suffise le licite que Tu nous accordes afin de ne pas recourir à l’interdit, et prends soin de nous, car Tu es le plus miséricordieux des miséricordieux.",
+    "explanationEn": "O Allah, let the lawful that You grant us suffice so that we do not resort to the forbidden, and take care of us, for You are the Most Merciful of the merciful.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1735,7 +2431,11 @@ const ahwalData = [
     "latin": "Allāhumma yā dhar-raḥmati al-wāsiʿati, yā muṭṭaliʿan ʿalā al-sarāʾiri waḍ-ḍamāʾiri wal-hawājisi wal-khawāṭiri, lā yaʿzubu ʿanka shayʾun, nasʾaluka min wāsiʿi faḍlika wa raḥmatika, wa unsan wa farajan min baḥri karamika, anta biyadika al-amru kulluhu wa maqālīdu kulli shayʾin, fahab lanā mā taqarru bihi aʿyununā wa tughnīnā ʿan suʾāli ghayrika, fa-innaka wāsiʿu al-karami, kathīru al-jūdi, fa-bibābika wāqifūna wa lijūdika al-wāsiʿi al-maʿrūfi muntaẓirūna, yā Karīmu yā Raḥīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Ô Maître de l’immense miséricorde ! Ô Toi qui connais tous les secrets, les intentions cachées, les pensées et les inquiétudes du cœur ! Rien ne T’est caché.\nNous Te demandons de Ta faveur immense et de Ta miséricorde, ainsi que consolation et soulagement issus de l’océan de Ta bonté.\nTu tiens entre Tes mains toutes les affaires et les clés de toutes choses. Accorde-nous ce qui réjouisse nos yeux et nous rende inutile de demander à quiconque autre que Toi.\nEn vérité, Tu es immense en générosité et abondant en dons.\nNous nous tenons devant Ta porte, dans l’attente de Ta générosité immense et bien connue.\nÔ Généreux ! Ô Miséricordieux !",
+    "explanationEn": "O Allah! O Owner of immense mercy! O You who know all secrets, hidden intentions, thoughts and the worries of the heart! Nothing is hidden from You.\nWe ask You for Your immense favor and Your mercy, and for comfort and relief from the ocean of Your goodness.\nIn Your hands are all affairs and the keys to all things. Grant us what will delight our eyes and make it unnecessary to ask anyone but You.\nTruly, You are immense in generosity and abundant in gifts.\nWe stand at Your door, awaiting Your immense and well-known generosity.\nO Generous One! O Merciful One!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1744,9 +2444,15 @@ const ahwalData = [
     "text": "الحَمْدُ للَّهِ الَّذِي لَا يَنْسَى مَنْ ذَكَرَهُ.\n الحَمْدُ للَّهِ الَّذِي لَا يَخِيبُ مَنْ رَجَاهُ.\n الحَمْدُ للَّهِ الَّذِي مَنْ تَوَكَّلَ عَلَيْهِ كَفَاهُ\n الحَمْدُ للَّهِ الَّذِي مَنْ وَثِقَ بِهِ لَمْ يَكِلْهُ إِلَى غَيْرِهِ.\n الحَمْدُ للَّهِ الَّذِي هُوَ ثِقَتُنَا حِينَ تَسُوءُ ظُنُونُنَا بِأَعْمَالِنَا.\n الحَمْدُ للَّهِ الَّذِي هُوَ رَجَاؤُنَا حِينَ يَنْقَطِعُ الحِيَلُ وَالحَبْلُ مِنَّا.",
     "explanationEs": "Alabado sea Allah, Quien no olvida a quien Le recuerda.\nAlabado sea Allah, Quien no decepciona a quien deposita en Él su esperanza.\nAlabado sea Allah, Quien basta a quien confía en Él.\nAlabado sea Allah, Quien no abandona a quien confía en Él en manos de nadie más.\nAlabado sea Allah, Quien es nuestro apoyo cuando tenemos una mala opinión de nuestras propias obras.\nAlabado sea Allah, Quien es nuestra esperanza cuando se agotan nuestros recursos y se rompen todos nuestros vínculos.",
     "latin": "Al-ḥamdu llahi alladhī lā yansā man dhakarah.\nAl-ḥamdu llahi alladhī lā yakhību man rajāh.\nAl-ḥamdu llahi alladhī man tawakkala ʿalayhi kafāh\nAl-ḥamdu llahi alladhī man wathiqa bihi lam yakilhu ilā ghayrih.\nAl-ḥamdu llahi alladhī huwa thiqatunā ḥīna tasūʾu ẓunūnunā bi-aʿmālinā.\nAl-ḥamdu llahi alladhī huwa rajāʾunā ḥīna yanqaṭiʿul-ḥiyalu wal-ḥablu minnā.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Louange à Allah, qui n’oublie pas celui qui se souvient de Lui.\nLouange à Allah, qui ne déçoit pas celui qui place en Lui son espoir.\nLouange à Allah, qui suffit à celui qui se confie à Lui.\nLouange à Allah, qui n’abandonne entre les mains de personne d’autre celui qui se confie à Lui.\nLouange à Allah, qui est notre soutien lorsque nous avons une mauvaise opinion de nos propres œuvres.\nLouange à Allah, qui est notre espoir lorsque nos ressources s’épuisent et que tous nos liens se rompent.",
+    "explanationEn": "Praise be to Allah, who does not forget the one who remembers Him.\nPraise be to Allah, who does not disappoint the one who places his hope in Him.\nPraise be to Allah, who suffices whoever relies on Him.\nPraise be to Allah, who does not leave in the hands of anyone else whoever relies on Him.\nPraise be to Allah, who is our support when we have a poor opinion of our own deeds.\nPraise be to Allah, who is our hope when our resources run out and all our ties are broken.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je crains de perdre mon travail",
+  "titleEn": "I fear losing my job"
  },
  {
   "id": "ah_business",
@@ -1767,7 +2473,11 @@ const ahwalData = [
     "noteEs": "Corán 35:29-30",
     "noCounter": true,
     "explanationEn": "Verily, those who recite the Book of Allâh (this Qur’ân), and perform As-Salât (Iqâmat-as-Salât), and spend (in charity) out of what We have provided for them, secretly and openly, they hope for a (sure) trade-gain that will never perish. That He may pay them their wages in full, and give them (even) more, out of His Grace. Verily He is Oft-Forgiving, Most Ready to appreciate (good deeds and to recompense). (35:29-30) — Translation by Hilali-Khan",
-    "explanationFr": "Ceux qui récitent le Livre d’Allah, qui accomplissent la prière et qui, discrètement ou publiquement, offrent par charité une partie de ce qu’Il leur a accordé, peuvent espérer des gains impérissables par lesquels Allah les récompensera pleinement pour leurs œuvres tout en leur ajoutant de Ses faveurs. Il est Très Clément et Très Reconnaissant. (35:29-30) — Traduction de Rashid Maash"
+    "explanationFr": "Ceux qui récitent le Livre d’Allah, qui accomplissent la prière et qui, discrètement ou publiquement, offrent par charité une partie de ce qu’Il leur a accordé, peuvent espérer des gains impérissables par lesquels Allah les récompensera pleinement pour leurs œuvres tout en leur ajoutant de Ses faveurs. Il est Très Clément et Très Reconnaissant. (35:29-30) — Traduction de Rashid Maash",
+    "noteFr": "Coran 35:29-30",
+    "noteEn": "Quran 35:29-30",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1780,7 +2490,11 @@ const ahwalData = [
     "noteEs": "Corán 24:37",
     "noCounter": true,
     "explanationEn": "Men whom neither trade nor sale (business) diverts from the Remembrance of Allâh (with heart and tongue), nor from performing As-Salât (Iqâmat-as-Salât), nor from giving the Zakât. They fear a Day when hearts and eyes will be overturned (out of the horror of the torment of the Day of Resurrection). (24:37) — Translation by Hilali-Khan",
-    "explanationFr": "des hommes que ni négoce, ni transaction ne saurait détourner de l’invocation d’Allah, de l’accomplissement de la prière et du versement de l’aumône, et qui redoutent le Jour où les cœurs et les regards seront bouleversés de terreur, (24:37) — Traduction de Rashid Maash"
+    "explanationFr": "des hommes que ni négoce, ni transaction ne saurait détourner de l’invocation d’Allah, de l’accomplissement de la prière et du versement de l’aumône, et qui redoutent le Jour où les cœurs et les regards seront bouleversés de terreur, (24:37) — Traduction de Rashid Maash",
+    "noteFr": "Coran 24:37",
+    "noteEn": "Quran 24:37",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1791,7 +2505,13 @@ const ahwalData = [
     "explanationEs": "«Que Dios tenga misericordia del hombre generoso cuando vende, cuando compra y cuando reclama».",
     "note": "البخاري ٢٠٧٦",
     "noteEs": "Bujari 2076",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Qu’Allah fasse miséricorde à l’homme généreux lorsqu’il vend, lorsqu’il achète et lorsqu’il réclame. »",
+    "explanationEn": "“May Allah have mercy on the generous man when he sells, when he buys and when he claims what is due.”",
+    "noteFr": "Boukhari 2076",
+    "noteEn": "Bukhari 2076",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1802,7 +2522,13 @@ const ahwalData = [
     "explanationEs": "«Si ambos son sinceros y aclaran [los defectos], su venta será bendecida; si ocultan y mienten, se les borra la bendición de su venta».",
     "note": "البخاري ٢٠٧٩ ومسلم",
     "noteEs": "Bujari 2079 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« S’ils sont tous deux sincères et exposent [les défauts], leur vente sera bénie ; s’ils cachent et mentent, la bénédiction de leur vente est effacée. »",
+    "explanationEn": "“If both are truthful and make clear [the defects], their sale will be blessed; if they conceal and lie, the blessing of their sale is erased.”",
+    "noteFr": "Boukhari 2079 et Muslim",
+    "noteEn": "Bukhari 2079 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1817,7 +2543,13 @@ const ahwalData = [
     "noteBeforeEs": "Al entrar en el mercado:",
     "noCounter": true,
     "noteBeforeFr": "En entrant au marché :",
-    "noteBeforeEn": "When entering the market:"
+    "noteBeforeEn": "When entering the market:",
+    "explanationFr": "« Il n’y a de dieu qu’Allah, Unique, sans associé. À Lui la royauté et à Lui la louange ; Il donne la vie et donne la mort, et Il est le Vivant qui ne meurt pas. Le bien est dans Sa main et Il est capable de toute chose. »",
+    "explanationEn": "“There is no god but Allah, alone, with no partner. His is the dominion and His is the praise; He gives life and gives death, and He is the Ever-Living who does not die. In His hand is all good and He has power over all things.”",
+    "noteFr": "Tirmidhi 3428 · hasan",
+    "noteEn": "Tirmidhi 3428 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1828,7 +2560,13 @@ const ahwalData = [
     "explanationEs": "«El juramento [en la venta] da salida a la mercancía pero borra la bendición».",
     "note": "البخاري ٢٠٨٧ ومسلم",
     "noteEs": "Bujari 2087 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Le serment [dans la vente] écoule la marchandise mais efface la bénédiction. »",
+    "explanationEn": "“Swearing [in selling] moves the merchandise but erases the blessing.”",
+    "noteFr": "Boukhari 2087 et Muslim",
+    "noteEn": "Bukhari 2087 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1837,7 +2575,11 @@ const ahwalData = [
     "latin": "Allāhumma arzuqnī min faḍlika rizqan ṭayyiban wāsiʿā, waftaḥ lī abwābal-ḥalāl, wa bārik lī fī waqtī wa juhdī wa ʿamalī, waktub lī wa li-ahlī ḥayātan karīmatan muṭmaʾinnah. Astaghfiruka yā Rabbi min kulli dhanbin ḥāla baynī wa bayna barakati rizqī, fa-qad waʿadta manistaghfaraka bil-maghfirati wal-khayr, wa anta lā tukhlifu-l-mīʿād. Wa atūbu ilayka min taqṣīrī fī shukri niʿamika wa fī adāʾi ḥaqqik. Wajʿalnī minal-muttaqīnal-ladhīna waʿadtahum bil-makhraji war-rizqi min ḥaythu lā yaḥtasibūn. Allāhummaghfir lī wa li-wālidayya wa lil-muʾminīna wal-muʾmināt, wajʿalnā minash-shākirīna li-niʿamik, muthnīna bihā ʿalayka, qābilīna lahā, wa atimmahā ʿalaynā. Wajʿal khātimata amrī khayrā, warzuqnī ḥusnal-ʿamali qablal-ajal, wa lā tajʿal ʿumrī fī mā lā yurḍīk. Rabbanā ātinā fid-dunyā ḥasanatan wa fil-ākhirati ḥasanatan wa qinā ʿadhāban-nār. Wajʿalnī min ʿibādikaṣ-ṣāliḥīn, wajʿal ākhira kalāmī minad-dunyā shahādata an lā ilāha illal-Lāh. Wa ṣalli Allāhumma wa sallim ʿalā sayyidinā Muḥammadin wa ʿalā ālihi wa ṣaḥbihi ajmaʿīn, wal-ḥamdu lillāhi Rabbil-ʿālamīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Gratifie-moi de Ta faveur par une subsistance pure et ample, ouvre-moi les portes du licite, bénis mon temps, mon effort et mon travail, et décrète pour moi et pour ma famille une vie honorable et tranquille. Je Te demande pardon, mon Seigneur, pour tout péché qui s’est interposé entre moi et la bénédiction de ma subsistance, car Tu as promis le pardon et le bien à celui qui Te demande pardon, et Tu ne manques pas à la promesse. Je me repens devant Toi de ma négligence à remercier Tes bienfaits et à accomplir Ton droit. Fais de moi l’un des pieux à qui Tu as promis une issue et une subsistance d’où ils ne comptent pas. Ô Allah ! Pardonne-moi, ainsi qu’à mes parents et aux croyants et croyantes ; fais de nous des reconnaissants de Tes bienfaits, que nous proclamons en Te louant, que nous acceptons, et parachève-les pour nous. Fais que la fin de mon affaire soit bonne, accorde-moi les bonnes œuvres avant mon terme et ne fais pas que ma vie s’épuise dans ce qui ne Te plaît pas. Notre Seigneur, donne-nous en ce monde un bien et dans l’au-delà un bien, et protège-nous du châtiment du Feu. Fais de moi l’un de Tes serviteurs vertueux et fais que mes dernières paroles en ce monde soient le témoignage qu’il n’y a de dieu qu’Allah. Et prie, ô Allah, sur notre maître Muhammad, sur sa famille et sur tous ses compagnons, et accorde-leur la paix. Et la louange est à Allah, Seigneur des mondes.",
+    "explanationEn": "O Allah! Favor me with Your grace through a pure and ample provision, open for me the doors of the lawful, bless my time, my effort and my work, and decree for me and my family an honorable and tranquil life. I ask Your forgiveness, my Lord, for every sin that stood between me and the blessing of my provision, for You have promised forgiveness and good to whoever asks Your forgiveness, and You do not break the promise. I repent before You for my negligence in thanking You for Your blessings and in fulfilling Your right. Make me one of the pious whom You promised a way out and provision from where they do not reckon. O Allah! Forgive me, my parents and the believing men and women; make us among those grateful for Your blessings, which we proclaim by praising You, which we accept, and complete them for us. Make the end of my affair good, grant me good deeds before my term and do not let my life be spent in what does not please You. Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. Make me one of Your righteous servants and make my last words in this world the testimony that there is no god but Allah. And send blessings, O Allah, and grant peace upon our master Muhammad, his family and all his companions. And praise be to Allah, Lord of the worlds.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1846,7 +2588,11 @@ const ahwalData = [
     "latin": "Allāhumma in taʾakhkhara ʿannī rizqun arjūhu fa-lā tajʿalnī aṭlubuhu bi-maʿṣiyatik, fa-inna mā ʿindaka lā yunālu illā bi-ṭāʿatik. Wa lā tajʿalnī aljaʾu ilā ghishshin aw kadhibin aw rishwatin aw muʿāmalatin muḥarramatin li-astaʿjila mā qasamtahu lī, fa-inna rizqī lan yafūtanī wa law ṭāla intiẓārī. Wa in ʿalimta annī asʿā fī ṭarīqin lā khayra lī fīhi fī dīnī wa lā fī dunyāya fa-ṣrifnī ʿanhu bi-luṭfik, wahdinī ilāṭ-ṭarīqil-ladhī fīhi ṣalāḥu dīnī wa dunyāya wa ākhiratī. Wajʿal taʾakhkhurar-rizqi tahdhīban li-nafsī lā qaswatan fī qalbī, wa sababan li-qurbī minka lā li-buʿdī ʿank. Wa lā tajʿalnī mimman yuqārinu nafsahu bi-ghayrihi fa-yansā niʿamaka ʿalayh, wajʿalnī anẓuru ilā man huwa dūnī fīd-dunyā, wa ilā man huwa fawqī fīd-dīn. Wa thabbit qalbī ʿalal-īmāni bi-annakal-Ḥakīmul-Khabīr, tuʿṭī li-ḥikmatin wa tamnaʿu li-ḥikmah, wa anna ʿaṭāʾaka faḍlun wa manʿaka ḥikmah. Wajʿalnī adʿūka mūqinan bil-ijābah, wa lā tajʿalnī mimman yastaʿjilu fa-yaqūl: daʿawtu fa-lam yustajab lī. Warzuqnīr-riḍā bimā qasamta lī ḥattā akūna min aghnan-nās, yā Arḥamar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Si une subsistance que j’espère tarde à me parvenir, ne fais pas que je la cherche par Ta désobéissance, car ce qui est auprès de Toi ne s’obtient que par Ton obéissance. Ne me pousse pas à recourir à la tromperie, au mensonge, à la corruption ou à une transaction interdite pour hâter ce que Tu as réparti pour moi, car ma subsistance ne m’échappera pas, même si mon attente se prolonge. Si Tu sais que je m’efforce dans une voie où il n’y a pas de bien pour moi, ni pour ma religion ni pour ma vie terrestre, détourne-moi-en par Ta subtilité et guide-moi vers la voie où se trouve le bien de ma religion, de ma vie terrestre et de mon au-delà. Fais que le retard de la subsistance soit une éducation pour mon âme et non une dureté dans mon cœur, et une cause de mon rapprochement de Toi et non de mon éloignement. Ne fais pas de moi l’un de ceux qui se comparent aux autres et oublient Tes bienfaits envers eux ; fais que je regarde celui qui a moins que moi en ce monde et celui qui est au-dessus de moi en religion. Affermis mon cœur dans la foi que Tu es le Sage, le Parfaitement Informé, qui donnes avec sagesse et refuses avec sagesse ; que Ton don est faveur et Ta privation, sagesse. Fais que je T’invoque avec la certitude de la réponse, et ne fais pas de moi l’un de ceux qui s’impatientent et disent : « J’ai invoqué et je n’ai pas été exaucé. » Accorde-moi le contentement de ce que Tu as réparti pour moi, jusqu’à être parmi les plus riches des gens, ô le plus Miséricordieux des miséricordieux !",
+    "explanationEn": "O Allah! If a provision I hope for is delayed, do not let me seek it through disobeying You, for what is with You is not attained except through obeying You. Do not drive me to resort to deceit, lying, bribery or a forbidden transaction to hasten what You have apportioned for me, for my provision will not escape me even if my wait is prolonged. If You know that I am striving on a path in which there is no good for me, neither for my religion nor for my worldly life, turn me away from it with Your subtlety and guide me to the path in which lies the good of my religion, my worldly life and my Hereafter. Make the delay of provision a discipline for my soul and not a hardness in my heart, and a cause of my nearness to You and not of my distance. Do not make me one of those who compare themselves with others and forget Your blessings upon them; make me look at the one who has less than I do in worldly matters and at the one who is above me in religion. Make my heart firm in the faith that You are the All-Wise, the All-Aware, who gives with wisdom and withholds with wisdom; that Your giving is favor and Your withholding, wisdom. Make me call upon You with certainty of the answer, and do not make me one of those who grow impatient and say: “I called and was not answered.” Grant me contentment with what You have apportioned for me, until I am among the richest of people, O Most Merciful of the merciful!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1855,7 +2601,11 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka min faḍlika wa raḥmatik, fa-innahu lā yamlikuhā illā Ant.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande de Ta faveur et de Ta miséricorde, car nul ne les possède sauf Toi.",
+    "explanationEn": "O Allah! I ask You for Your favor and Your mercy, for none possesses them but You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1864,9 +2614,15 @@ const ahwalData = [
     "latin": "Allāhummar-zuqnī rizqan wāsiʿan ḥalālan ṭayyiban min ghayri kadd, was-tajib duʿāʾī min ghayri radd, wa aʿūdhu bika minal-faqri wad-dayn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, accorde-moi une subsistance ample, licite et pure sans fatigue, accepte mon invocation sans la rejeter, et je me réfugie auprès de Toi contre la pauvreté et la dette.",
+    "explanationEn": "O Allah, grant me a wide, lawful and pure provision without toil, accept my supplication without rejection, and I seek refuge in You from poverty and debt.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux réussir dans mon commerce",
+  "titleEn": "I want success in my business"
  },
  {
   "id": "ah_barakah_money",
@@ -1887,7 +2643,11 @@ const ahwalData = [
     "noteEs": "Corán 7:96",
     "noCounter": true,
     "explanationEn": "And if the people of the towns had believed and had the Taqwâ (piety), certainly, We should have opened for them blessings from the heaven and the earth, but they belied (the Messengers). So We took them (with punishment) for what they used to earn (polytheism and crimes). (7:96) — Translation by Hilali-Khan",
-    "explanationFr": "Si les habitants de ces cités avaient cru aux Messagers et craint Allah, Nous leur aurions offert toutes les bénédictions du ciel et de la terre, mais ils ont préféré crier au mensonge. Nous les avons donc saisis pour prix de leurs agissements. (7:96) — Traduction de Rashid Maash"
+    "explanationFr": "Si les habitants de ces cités avaient cru aux Messagers et craint Allah, Nous leur aurions offert toutes les bénédictions du ciel et de la terre, mais ils ont préféré crier au mensonge. Nous les avons donc saisis pour prix de leurs agissements. (7:96) — Traduction de Rashid Maash",
+    "noteFr": "Coran 7:96",
+    "noteEn": "Quran 7:96",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -1900,7 +2660,11 @@ const ahwalData = [
     "noteEs": "Corán 34:39",
     "noCounter": true,
     "explanationEn": "Say: \"Truly, my Lord enlarges the provision for whom He wills of His slaves, and (also) restricts (it) for him, and whatsoever you spend of anything (in Allâh’s Cause), He will replace it. And He is the Best of providers.\" (34:39) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  Mon Seigneur dispense Ses faveurs à qui Il veut parmi Ses serviteurs, comblant certaines de Ses créatures, accordant aux autres avec mesure. Tout don que vous ferez par charité vous sera remplacé par votre Seigneur, le plus généreux des pourvoyeurs. (34:39) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  Mon Seigneur dispense Ses faveurs à qui Il veut parmi Ses serviteurs, comblant certaines de Ses créatures, accordant aux autres avec mesure. Tout don que vous ferez par charité vous sera remplacé par votre Seigneur, le plus généreux des pourvoyeurs. (34:39) — Traduction de Rashid Maash",
+    "noteFr": "Coran 34:39",
+    "noteEn": "Quran 34:39",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -1915,7 +2679,13 @@ const ahwalData = [
     "noteBeforeEs": "Se dice por quien te invita a comer:",
     "noCounter": true,
     "noteBeforeFr": "On le dit pour celui qui t’invite à manger :",
-    "noteBeforeEn": "Said for the one who invites you to eat:"
+    "noteBeforeEn": "Said for the one who invites you to eat:",
+    "explanationFr": "« Ô Allah ! Bénis-les dans ce que Tu leur as accordé, pardonne-leur et fais-leur miséricorde. »",
+    "explanationEn": "“O Allah! Bless them in what You have provided them, forgive them and have mercy on them.”",
+    "noteFr": "Muslim 2042",
+    "noteEn": "Muslim 2042",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -1926,7 +2696,13 @@ const ahwalData = [
     "explanationEs": "«La limosna no disminuye la riqueza».",
     "note": "مسلم ٢٥٨٨",
     "noteEs": "Muslim 2588",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« L’aumône ne diminue pas la richesse. »",
+    "explanationEn": "“Charity does not decrease wealth.”",
+    "noteFr": "Muslim 2588",
+    "noteEn": "Muslim 2588",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -1937,7 +2713,13 @@ const ahwalData = [
     "note": "البخاري ١٤٤٢ ومسلم",
     "noteEs": "Bujari 1442 y Muslim",
     "latin": "Allāhumma aʿṭi munfiqan khalafā, wa aʿṭi mumsikan talafā.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Donne à celui qui dépense [dans le bien] une compensation, et à celui qui retient, une perte. »",
+    "explanationEn": "“O Allah! Give to the one who spends [in good] a replacement, and to the one who withholds, a loss.”",
+    "noteFr": "Boukhari 1442 et Muslim",
+    "noteEn": "Bukhari 1442 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -1948,7 +2730,13 @@ const ahwalData = [
     "note": "البخاري ٢١٣٠ ومسلم",
     "noteEs": "Bujari 2130 y Muslim",
     "latin": "Allāhumma bārik lahum fī mikyālihim, wa bārik lahum fī ṣāʿihim wa muddihim.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis-les dans leur mesure, dans leur sa‘ et dans leur mudd. »",
+    "explanationEn": "“O Allah! Bless them in their measure, in their sa‘ and in their mudd.”",
+    "noteFr": "Boukhari 2130 et Muslim",
+    "noteEn": "Bukhari 2130 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -1957,7 +2745,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَكَ الْحَمْدُ عَلَى نِعَمِكَ الظَّاهِرَةِ وَالْبَاطِنَةِ، وَأَسْأَلُكَ أَنْ تُعِينَنِي عَلَى شُكْرِهَا وَحُسْنِ اسْتِعْمَالِهَا. اللَّهُمَّ لَا تَجْعَلِ النِّعْمَةَ تُنْسِينِي الْمُنْعِمَ، وَلَا تَجْعَلِ الْيُسْرَ يُبْعِدُنِي عَنْ طَاعَتِكَ. بَارِكْ لِي فِيمَا رَزَقْتَنِي، وَوَفِّقْنِي لِإِعَانَةِ الْمُحْتَاجِينَ، وَاحْفَظْنِي مِنَ الْبَطَرِ وَالْغُرُورِ. وَاجْعَلْنِي مِنَ الشَّاكِرِينَ بِقَلْبِي وَلِسَانِي وَعَمَلِي. اللَّهُمَّ اجْعَلْ نِعَمَكَ عَلَيَّ مَوْصُولَةً بِشُكْرِكَ، وَلَا تَسْلُبْنِيهَا بِذَنْبٍ أَوْ غَفْلَةٍ، وَاحْفَظْهَا عَلَيَّ مِنَ الزَّوَالِ وَالتَّحَوُّلِ. رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ. وَاجْعَلْ نِعَمَكَ عَلَيَّ عَوْنًا عَلَى طَاعَتِكَ، وَلَا تَجْعَلْهَا اسْتِدْرَاجًا، يَا ذَا الْفَضْلِ الْعَظِيمِ.",
     "explanationEs": "¡Oh Allah! Tuya es toda alabanza por Tus favores manifiestos y ocultos. Te pido que me ayudes a agradecerlos y utilizarlos correctamente. No permitas que Tus bendiciones me hagan olvidar a Quien me las concede, ni que la facilidad me aleje de Tu obediencia. Bendice aquello que me has otorgado, ayúdame a socorrer a quienes lo necesitan y protégeme de la arrogancia y la vanidad. Hazme de quienes agradecen con el corazón, la lengua y las obras. Oh Allah, haz que Tus favores sobre mí vayan siempre unidos a mi agradecimiento, no me los quites por un pecado o un descuido, y protégelos de desaparecer o de cambiar. «¡Señor! Inspírame a agradecer el favor con que me has agraciado a mí y a mis padres, y a obrar con rectitud de un modo que Te complazca; e introdúceme, por Tu misericordia, entre Tus siervos justos». Haz que Tus favores sobre mí me ayuden a obedecerte, y no permitas que sean una forma de llevarme poco a poco a la perdición, oh Poseedor del favor inmenso.",
     "latin": "Allāhumma laka al-ḥamdu ʿalā niʿamika aẓ-ẓāhirati wal-bāṭinah, wa-asʾaluka an tuʿīnanī ʿalā shukrihā wa-ḥusni istiʿmālihā. Allāhumma lā tajʿali an-niʿmata tunsīnī al-munʿim, wa-lā tajʿali al-yusra yubʿidunī ʿan ṭāʿatik. Bārik lī fīmā razaqtanī, wa-waffiqnī li-iʿānati al-muḥtājīn, wa-iḥfaẓnī mina al-baṭari wal-ghurūr. Wajʿalnī mina ash-shākirīna bi-qalbī wa-lisānī wa-ʿamalī. Allāhumma ijʿal niʿamaka ʿalayya mawṣūlatan bi-shukrik, wa lā taslubnīhā bi-dhanbin aw ghaflah, waḥfaẓhā ʿalayya mina az-zawāli wat-taḥawwul. Rabbi awziʿnī an ashkura niʿmataka allatī anʿamta ʿalayya wa ʿalā wālidayya wa an aʿmala ṣāliḥan tarḍāhu wa adkhilnī bi-raḥmatika fī ʿibādika aṣ-ṣāliḥīn. Wajʿal niʿamaka ʿalayya ʿawnan ʿalā ṭāʿatik, wa lā tajʿalhā istidrājā, yā Dhal-faḍli al-ʿaẓīm.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! À Toi toute la louange pour Tes faveurs manifestes et cachées. Je Te demande de m’aider à les remercier et à bien les utiliser. Ne permets pas que Tes bienfaits me fassent oublier Celui qui me les accorde, ni que l’aisance m’éloigne de Ton obéissance. Bénis ce que Tu m’as octroyé, aide-moi à secourir ceux qui en ont besoin et protège-moi de l’arrogance et de la vanité. Fais de moi l’un de ceux qui remercient par le cœur, la langue et les actes. Ô Allah, fais que Tes faveurs sur moi soient toujours unies à ma gratitude, ne me les ôte pas pour un péché ou une négligence, et protège-les de disparaître ou de changer. « Seigneur ! Inspire-moi de remercier le bienfait dont Tu m’as comblé, moi et mes parents, et d’accomplir une œuvre juste qui Te plaise ; et fais-moi entrer, par Ta miséricorde, parmi Tes serviteurs vertueux. » Fais que Tes faveurs sur moi m’aident à T’obéir, et ne permets pas qu’elles soient une manière de me mener peu à peu à la perdition, ô Détenteur de la faveur immense.",
+    "explanationEn": "O Allah! All praise is Yours for Your manifest and hidden favors. I ask You to help me give thanks for them and use them rightly. Do not let Your blessings make me forget the One who grants them, nor let ease distance me from obeying You. Bless what You have bestowed on me, help me aid those in need and protect me from arrogance and vanity. Make me one of those who give thanks with the heart, the tongue and deeds. O Allah, let Your favors upon me always be joined with my gratitude, do not take them from me for a sin or a lapse, and protect them from vanishing or changing. “My Lord! Inspire me to be grateful for Your favor which You have bestowed upon me and my parents, and to do righteous deeds that please You; and admit me, by Your mercy, among Your righteous servants.” Let Your favors upon me help me to obey You, and do not let them be a way of leading me gradually to ruin, O Possessor of immense favor.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -1966,7 +2758,11 @@ const ahwalData = [
     "text": "الْحَمْدُ لِلَّهِ الَّذِي أَغْدَقَ عَلَيْنَا مِنْ نِعَمِهِ، وَأَسْبَغَ عَلَيْنَا مِنْ فَضْلِهِ، وَغَمَرَنَا بِرَحْمَتِهِ وَإِحْسَانِهِ.\nيَا رَبِّ، لَكَ الْحَمْدُ عَلَى نِعَمٍ لَا نُحْصِيهَا، وَأَفْضَالٍ لَا نُحْصِيهَا، وَأَلْطَافٍ تَتَوَالَى عَلَيْنَا لَيْلًا وَنَهَارًا.\nاللَّهُمَّ مَا أَصْبَحَ بِنَا مِنْ نِعْمَةٍ فَمِنْكَ وَحْدَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ، وَلَكَ الْفَضْلُ وَالْمِنَّةُ.\nاللَّهُمَّ إِنَّا نَحْمَدُكَ عَلَى الْإِيمَانِ وَالْإِسْلَامِ، وَنَشْكُرُكَ عَلَى الْعَافِيَةِ وَالْأَمَانِ، وَنَسْأَلُكَ دَوَامَ فَضْلِكَ وَالْإِحْسَانِ.\nيَا رَبِّ، إِنْ قَصُرَتْ أَلْسِنَتُنَا عَنْ شُكْرِكَ، فَأَنْتَ تَعْلَمُ مَا فِي قُلُوبِنَا مِنْ مَحَبَّةٍ وَتَعْظِيمٍ وَامْتِنَانٍ.\nاللَّهُمَّ اجْعَلْنَا مِنْ عِبَادِكَ الشَّاكِرِينَ، وَمِنْ أَوْلِيَائِكَ الْمُخْلِصِينَ، وَمِنَ الْحَامِدِينَ لَكَ فِي السَّرَّاءِ وَالضَّرَّاءِ.\nاللَّهُمَّ لَا تَجْعَلْنَا نَغْفُلُ عَنْ نِعَمِكَ، وَلَا نَيْأَسُ مِنْ رَحْمَتِكَ، وَاجْعَلْ ذِكْرَكَ وَحَمْدَكَ نُورًا لِقُلُوبِنَا.\nاللَّهُمَّ لَكَ الْحَمْدُ عَلَى عَظِيمِ إِحْسَانِكَ وَجَزِيلِ امْتِنَانِكَ، وَصَلَّى اللَّهُ وَسَلَّمَ عَلَى نَبِيِّنَا مُحَمَّدٍ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
     "explanationEs": "Alabado sea Allah, que nos ha colmado de Sus bendiciones, nos ha concedido Su favor y nos ha envuelto con Su misericordia y generosidad.\n¡Señor mío! Tuya es la alabanza por unas bendiciones que no podemos contar, por unos favores innumerables y por las bondades con las que nos colmas noche y día.\n¡Oh Allah! Toda bendición con la que amanecemos proviene únicamente de Ti. Tuya es la alabanza, Tuyo es el agradecimiento, y Tuyos son el favor y la generosidad.\n¡Oh Allah! Te alabamos por la fe y el Islam, Te agradecemos la salud y la seguridad, y Te pedimos que Tus favores y Tu generosidad perduren sobre nosotros.\n¡Señor mío! Si nuestras lenguas no alcanzan a agradecerte como mereces, Tú conoces el amor, la veneración y la gratitud que albergan nuestros corazones.\n¡Oh Allah! Haz que seamos de Tus siervos agradecidos y de Tus allegados sinceros y de quienes Te alaban tanto en la prosperidad como en la adversidad.\n¡Oh Allah! No permitas que olvidemos Tus bendiciones ni que desesperemos de Tu misericordia. Haz que Tu recuerdo y Tu alabanza sean una luz para nuestros corazones.\n¡Oh Allah! Tuya es toda alabanza por Tu inmensa bondad y Tu abundante generosidad. Que Allah bendiga y conceda la paz a nuestro profeta Muhammad. Alabado sea Allah, Señor de los mundos.",
     "latin": "Al-ḥamdu lillāhi alladhī aghdaqa ʿalaynā min niʿamihi, wa-asbagha ʿalaynā min faḍlihi, wa-ghamaranā biraḥmatihi wa-iḥsānihi.\nYā Rabbi, laka al-ḥamdu ʿalā niʿamin lā nuḥṣīhā, wa-afḍālin lā nuḥṣīhā, wa-alṭāfin tatawālā ʿalaynā laylan wa-nahārā.\nAllāhumma mā aṣbaḥa binā min niʿmatin fa-minka waḥdaka, fa-laka al-ḥamdu wa-laka ash-shukru, wa-laka al-faḍlu wa-al-minnah.\nAllāhumma innā naḥmaduka ʿalā al-īmāni wa-al-islām, wa-nashkuruka ʿalā al-ʿāfiyati wa-al-amān, wa-nasʾaluka dawāma faḍlika wa-al-iḥsān.\nYā Rabbi, in qaṣurat alsinatunā ʿan shukrika, fa-anta taʿlamu mā fī qulūbinā min maḥabbatin wa-taʿẓīmin wa-imtinān.\nAllāhumma ijʿalnā min ʿibādika ash-shākirīn, wa-min awliyāʾika al-mukhliṣīn, wa-min al-ḥāmidīna laka fī as-sarrāʾi wa-aḍ-ḍarrāʾ.\nAllāhumma lā tajʿalnā naghfulu ʿan niʿamika, wa-lā nayʾasu min raḥmatika, wa-ijʿal dhikraka wa-ḥamdaka nūran li-qulūbinā.\nAllāhumma laka al-ḥamdu ʿalā ʿaẓīmi iḥsānika wa-jazīli imtinānika, wa-ṣallā Allāhu wa-sallama ʿalā nabiyyinā Muḥammad, wa-al-ḥamdu lillāhi Rabbi al-ʿālamīn.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Louange à Allah, qui nous a comblés de Ses bienfaits, nous a accordé Sa faveur et nous a enveloppés de Sa miséricorde et de Sa générosité.\nMon Seigneur ! À Toi la louange pour des bienfaits que nous ne pouvons compter, pour des faveurs innombrables et pour les bontés dont Tu nous combles nuit et jour.\nÔ Allah ! Tout bienfait avec lequel nous nous levons ne provient que de Toi. À Toi la louange, à Toi la gratitude, et à Toi la faveur et la générosité.\nÔ Allah ! Nous Te louons pour la foi et l’Islam, nous Te remercions pour la santé et la sécurité, et nous Te demandons que Tes faveurs et Ta générosité demeurent sur nous.\nMon Seigneur ! Si nos langues ne parviennent pas à Te remercier comme Tu le mérites, Tu connais l’amour, la vénération et la gratitude que recèlent nos cœurs.\nÔ Allah ! Fais de nous parmi Tes serviteurs reconnaissants, Tes proches sincères et ceux qui Te louent dans la prospérité comme dans l’adversité.\nÔ Allah ! Ne permets pas que nous oubliions Tes bienfaits ni que nous désespérions de Ta miséricorde. Fais que Ton rappel et Ta louange soient une lumière pour nos cœurs.\nÔ Allah ! À Toi toute la louange pour Ton immense bonté et Ta générosité abondante. Qu’Allah bénisse et salue notre prophète Muhammad. Louange à Allah, Seigneur des mondes.",
+    "explanationEn": "Praise be to Allah, who has showered us with His blessings, granted us His favor and enveloped us in His mercy and generosity.\nMy Lord! Yours is the praise for blessings we cannot count, for countless favors and for the kindnesses with which You shower us night and day.\nO Allah! Every blessing with which we rise in the morning comes from You alone. Yours is the praise, Yours is the thanks, and Yours are the favor and the generosity.\nO Allah! We praise You for faith and Islam, we thank You for health and security, and we ask You that Your favors and Your generosity remain upon us.\nMy Lord! If our tongues cannot thank You as You deserve, You know the love, the veneration and the gratitude that our hearts hold.\nO Allah! Make us among Your grateful servants, Your sincere close ones and those who praise You in prosperity as in adversity.\nO Allah! Do not let us forget Your blessings nor despair of Your mercy. Let Your remembrance and Your praise be a light for our hearts.\nO Allah! Yours is all praise for Your immense goodness and Your abundant generosity. May Allah bless and grant peace to our prophet Muhammad. Praise be to Allah, Lord of the worlds.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -1975,7 +2771,11 @@ const ahwalData = [
     "latin": "Allāhummar-zuqnī ʿilman nāfiʿan, wa rizqan wāsiʿan, wa shifāʾan min kulli dāʾin wa saqam, yā man tarzuqu man tashāʾu bi-ghayri ḥisāb. Raḥmānad-dunyā wal-ākhirati wa raḥīmahumā, Allāhumma irḥamnī raḥmatan tughnīnī bihā ʿamman siwāk.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, accorde-moi une science bénéfique, une subsistance abondante et la guérison de toute maladie et de tout mal, ô Toi qui pourvois sans compter à qui Tu veux ! Ô Compatissant de ce monde et de l’au-delà, et Miséricordieux envers les deux, ô Allah, fais-moi miséricorde d’une miséricorde qui me dispense de celle de tout autre que Toi. »",
+    "explanationEn": "“O Allah, grant me beneficial knowledge, abundant provision and the cure of every illness and ailment, O You who provide without measure for whom You will! O Compassionate of this world and the Hereafter, and Merciful to both, O Allah, have mercy on me with a mercy that spares me the mercy of anyone other than You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -1984,9 +2784,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ شُكْرَكَ نِعْمَةٌ تَسْتَحِقُّ الشُّكْرَ، فَأَعِنِّي عَلَى شُكْرِكَ، يَا مَنْ لَهُ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِهِ وَعَظِيمِ سُلْطَانِهِ",
     "explanationEs": "«Oh Allah, agradecerte es en sí un favor que merece agradecimiento; ayúdame a agradecerte, Tú, a Quien pertenece la alabanza como conviene a la majestad de su Rostro y a la grandeza de su soberanía».",
     "latin": "Allāhumma inna shukraka niʿmatun tastaḥiqqush-shukr, fa-aʿinnī ʿalā shukrik, yā man lahul-ḥamdu kamā yanbaghī lijalāli wajhihī wa ʿaẓīmi sulṭānih.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, Te remercier est en soi une faveur qui mérite remerciement ; aide-moi à Te remercier, Toi à qui appartient la louange, comme il convient à la majesté de Ton Visage et à la grandeur de Ta souveraineté. »",
+    "explanationEn": "“O Allah, thanking You is in itself a favor that deserves thanks; help me to thank You, You to whom praise belongs as befits the majesty of Your Face and the greatness of Your sovereignty.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux de la bénédiction dans mon argent",
+  "titleEn": "I want blessing in my money"
  },
  {
   "id": "ah_debt",
@@ -2007,7 +2813,11 @@ const ahwalData = [
     "noteEs": "Corán 2:280",
     "noCounter": true,
     "explanationEn": "And if the debtor is in a hard time (has no money), then grant him time till it is easy for him to repay, but if you remit it by way of charity, that is better for you if you did but know. (2:280) — Translation by Hilali-Khan",
-    "explanationFr": "Si le débiteur n’est pas en mesure de rembourser ses dettes, accordez-lui un délai jusqu’à ce qu’il redevienne solvable. Mais il est préférable pour vous de lui consentir une remise de dette, si seulement vous saviez ! (2:280) — Traduction de Rashid Maash"
+    "explanationFr": "Si le débiteur n’est pas en mesure de rembourser ses dettes, accordez-lui un délai jusqu’à ce qu’il redevienne solvable. Mais il est préférable pour vous de lui consentir une remise de dette, si seulement vous saviez ! (2:280) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:280",
+    "noteEn": "Quran 2:280",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2020,7 +2830,11 @@ const ahwalData = [
     "noteEs": "Corán 3:26-27",
     "noCounter": true,
     "explanationEn": "Say (O Muhammad صلى الله عليه وسلم): \"O Allâh! Possessor of the kingdom, You give the kingdom to whom You will, and You take the kingdom from whom You will, and You endue with honour whom You will, and You humiliate whom You will. In Your Hand is the good. Verily, You are Able to do all things. You make the night to enter into the day, and You make the day to enter into the night (i.e. increase and decrease in the hours of the night and the day during winter and summer), You bring the living out of the dead, and You bring the dead out of the living. And You give wealth and sustenance to whom You will, without limit (measure or account). (3:26-27) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  Ô Allah ! Toi qui règnes en Maître absolu sur la Création ! Tu accordes le pouvoir à qui Tu veux et arraches le pouvoir à qui Tu veux ! Tu honores qui Tu veux et rabaisses qui Tu veux. Le bien dépend entièrement de Toi. Tu as pouvoir sur toute chose. Tu fais pénétrer la nuit dans le jour et le jour dans la nuit. Tu tires le vivant du mort et le mort du vivant. Tu dispenses sans compter Tes bienfaits à qui Tu veux. (3:26-27) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  Ô Allah ! Toi qui règnes en Maître absolu sur la Création ! Tu accordes le pouvoir à qui Tu veux et arraches le pouvoir à qui Tu veux ! Tu honores qui Tu veux et rabaisses qui Tu veux. Le bien dépend entièrement de Toi. Tu as pouvoir sur toute chose. Tu fais pénétrer la nuit dans le jour et le jour dans la nuit. Tu tires le vivant du mort et le mort du vivant. Tu dispenses sans compter Tes bienfaits à qui Tu veux. (3:26-27) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:26-27",
+    "noteEn": "Quran 3:26-27",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2031,7 +2845,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Seigneur des sept cieux, Seigneur de la Terre et Seigneur du Trône grandiose, notre Seigneur et Seigneur de toute chose, Toi qui fais germer le grain et le noyau, révélateur de la Torah, de l’Évangile et du Discernement (le Coran). Je me réfugie auprès de Toi contre le mal de toute chose qui est sous Ta domination. Ô Allah ! Tu es le Premier et il n’y a rien avant Toi ; Tu es le Dernier et il n’y a rien après Toi ; Tu es l’Apparent et il n’y a rien au-dessus de Toi ; Tu es le Caché et il n’y a rien au-delà de Toi. Acquitte nos dettes et délivre-nous de la pauvreté.",
+    "explanationEn": "O Allah! Lord of the seven heavens, Lord of the Earth and Lord of the Mighty Throne, our Lord and Lord of all things, who splits the grain and the date-stone, revealer of the Torah, the Gospel and the Criterion (the Quran). I seek refuge in You from the evil of everything that is under Your dominion. O Allah! You are the First and there is nothing before You; You are the Last and there is nothing after You; You are the Manifest and there is nothing above You; You are the Hidden and there is nothing beyond You. Settle our debts and free us from poverty.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2042,7 +2862,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi contre la paresse, la décrépitude de la vieillesse, les péchés et les dettes ; je me réfugie auprès de Toi contre les épreuves de la tombe et son châtiment, contre les épreuves du Feu et son châtiment, contre le mal des tentations de la richesse et les épreuves de la pauvreté, et je me réfugie auprès de Toi contre l’épreuve du Faux Messie (Al-Masih ad-Dajjal).\n\nÔ Allah ! Lave mes péchés avec de l’eau de neige et de grêle, purifie mon cœur des fautes comme on purifie le vêtement blanc de la saleté, et éloigne entre moi et mes péchés autant que Tu as éloigné l’Orient de l’Occident.",
+    "explanationEn": "O Allah! I seek refuge in You from laziness, the decrepitude of old age, sins and debts; I seek refuge in You from the trials of the grave and its punishment, from the trials of the Fire and its punishment, from the evil of the temptations of wealth and the trials of poverty, and I seek refuge in You from the trial of the False Messiah (Al-Masih ad-Dajjal).\n\nO Allah! Wash my sins with water of snow and hail, cleanse my heart of faults as white clothing is cleansed of dirt, and put between me and my sins as much distance as You have put between the East and the West.",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2053,7 +2879,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي · حسن",
     "noteEs": "Tirmidhi · hasan",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais que Ta subsistance licite me suffise face à l’illicite, et enrichis-moi par Ta faveur en me dispensant de tout autre que Toi.",
+    "explanationEn": "O Allah! Let Your lawful provision suffice me against the unlawful, and enrich me by Your favor so that I need no one but You.",
+    "noteFr": "Tirmidhi · hasan",
+    "noteEn": "Tirmidhi · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2064,7 +2896,13 @@ const ahwalData = [
     "explanationEs": "«Quien toma dinero de la gente con intención de devolverlo, Dios lo devuelve por él; y quien lo toma con intención de arruinarlo, Dios lo arruinará».",
     "note": "البخاري ٢٣٨٧",
     "noteEs": "Bujari 2387",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Celui qui prend de l’argent aux gens avec l’intention de le rendre, Allah le rend pour lui ; et celui qui le prend avec l’intention de le dilapider, Allah le ruinera. »",
+    "explanationEn": "“Whoever takes people’s money intending to repay it, Allah will repay it for him; and whoever takes it intending to waste it, Allah will ruin him.”",
+    "noteFr": "Boukhari 2387",
+    "noteEn": "Bukhari 2387",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2073,7 +2911,11 @@ const ahwalData = [
     "latin": "Allāhumma in kāna ʿalayya daynun aw ḥaqqun li-aḥadin min ʿibādika faqḍihi ʿannī, wa yassir lī adāʾal-ḥuqūqi ilā ahlihā kāmilatan ghayra manqūṣah, wa aʿinnī ʿalal-wafāʾi bi-ʿuhūdī wa wuʿūdī. Allāhumma innī aʿūdhu bika minal-maʾthami wal-maghram, wa min ghalabatid-dayni wa qahrir-rijāl. Wa lā tajʿalnī sababan fī ẓulmi aḥad, wa lā fī akli ḥaqqihi bil-bāṭil, wa lā fī maṭlin wa taswīfin li-man lahu ʿindī ḥaqqun wa ana qādir. Wa bāʿid baynī wa baynar-ribā wa kulli muʿāmalatin tuskhiṭuk, wak-finī bi-ḥalālika ʿan ḥarāmik. Wa man kāna lī ʿindahu ḥaqqun fa-yassir lahul-adāʾ, wa alhimnīr-rifqa bihi waṣ-ṣabra ʿalayh, wajʿalnī mimman yatajāwazu ʿanil-muʿsiri ibtighāʾa marḍātik. Wajʿal rizqī ʿawnan lī ʿalā ṣilati raḥimī, wa ikrāmi ahlī, wa musāʿadatil-muḥtājīn, wa fiʿlil-khayr. Wa lā tajʿalnī astadīnu illā li-ḥājatin mashrūʿatin maʿa ʿazmin ṣādiqin ʿalas-sadād, wa yassir lī an aktuba mā ʿalayya wa mā lī ḥifẓan lil-ḥuqūqi wa dafʿan lin-nizāʿ. Yā Fārijal-hamm, yā Kāshifal-ghamm, farrij hammī wak-shif ghammī, wajʿal lī min kulli ḍīqin makhrajā, wa min kulli hammin farajā, innaka ʿalā kulli shayʾin qadīr.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Si pèse sur moi une dette ou un droit de l’un de Tes serviteurs, acquitte cela pour moi ; facilite-moi la restitution des droits à leurs ayants droit, complets et sans diminution, et aide-moi à tenir mes engagements et mes promesses. Ô Allah ! Je me réfugie auprès de Toi contre le péché et la dette, l’oppression de la dette et la domination des hommes. Ne fais pas de moi une cause d’oppression envers quiconque, ni de dépouiller quiconque de son droit par le mensonge, ni de retarder et de différer le paiement à celui qui a un droit sur moi alors que je peux m’en acquitter. Éloigne-moi de l’usure et de toute transaction qui Te déplaît, et que me suffise ce que Tu as rendu licite face à ce que Tu as interdit. À celui qui me doit quelque droit, facilite le paiement ; inspire-moi l’amabilité envers lui et la patience à son égard, et fais de moi l’un de ceux qui pardonnent au débiteur en difficulté en recherchant Ton agrément. Fais que ma subsistance soit une aide pour fortifier mes liens familiaux, honorer ma famille, secourir les nécessiteux et faire le bien. Ne fais pas que je m’endette si ce n’est pour un besoin licite et avec la ferme intention de rembourser, et facilite-moi la consignation de ce que je dois et de ce qu’on me doit, afin de préserver les droits et d’éviter les litiges. Ô Toi qui soulages le souci, ô Toi qui dissipes l’angoisse ! Soulage mon souci, dissipe mon angoisse, et fais pour moi de toute étroitesse une issue et de tout souci un soulagement ; en vérité, Tu es capable de toute chose.",
+    "explanationEn": "O Allah! If any debt or right of one of Your servants rests upon me, settle it for me; make it easy for me to return the rights to their owners in full and without deduction, and help me fulfil my commitments and my promises. O Allah! I seek refuge in You from sin and debt, from the oppression of debt and the domination of men. Do not make me a cause of oppression toward anyone, nor of depriving anyone of their right through falsehood, nor of delaying and postponing payment to whoever has a right over me when I am able to pay. Keep me away from usury and from every transaction that displeases You, and let what You have made lawful suffice me against what You have forbidden. To whoever owes me any right, make payment easy; inspire me with kindness toward him and patience with him, and make me one of those who forgive the debtor in difficulty seeking Your pleasure. Let my provision be a help to strengthen my family ties, honor my family, aid the needy and do good. Do not let me fall into debt except for a lawful need and with a firm intention to repay, and make it easy for me to record what I owe and what is owed to me, to preserve rights and avoid disputes. O You who relieve worry, O You who dispel anguish! Relieve my worry, dispel my anguish, and make for me of every tightness a way out and of every worry a relief; indeed, You have power over all things.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2082,7 +2924,11 @@ const ahwalData = [
     "latin": "Allāhumma Mālikal-mulki tuʾtil-mulka man tashāʾu wa tanziʿul-mulka mimman tashāʾu wa tuʿizzu man tashāʾu wa tudhillu man tashāʾu biyadikal-khayru innaka ʿalā kulli shayʾin qadīr. Raḥmānad-dunyā wal-ākhirati tuʿṭīhimā man tashāʾu wa tamnaʿu minhumā man tashāʾu, irḥamnī raḥmatan tughnīnī bihā ʿan raḥmati man siwāk.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, Souverain de la royauté ! Tu accordes la royauté à qui Tu veux et Tu la retires à qui Tu veux ; Tu honores qui Tu veux et Tu humilies qui Tu veux. Dans Ta main est tout bien. En vérité, Tu es capable de toute chose. Miséricordieux de cette vie et de l’autre ! Tu accordes les deux à qui Tu veux et Tu les refuses à qui Tu veux. Fais-moi miséricorde d’une miséricorde qui me dispense de la miséricorde de quiconque en dehors de Toi.",
+    "explanationEn": "O Allah, Sovereign of dominion! You grant dominion to whom You will and take it from whom You will; You honor whom You will and humble whom You will. In Your hand is all good. Indeed, You have power over all things. Merciful in this life and the next! You grant both to whom You will and withhold both from whom You will. Have mercy on me with a mercy that makes me independent of the mercy of anyone besides You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2091,7 +2937,11 @@ const ahwalData = [
     "latin": "Yā Dhal-Jalāli wal-Ikrām, yā Qāḍiyal-ḥājāt, yā Arḥamar-rāḥimīn, yā Ḥayyu yā Qayyūm, lā ilāha illā Antal-Malikul-Ḥaqqul-Mubīn. Allāhumma innī aḥmaduka ḥamdan kathīrā, wa ashkuruka shukran kathīrā, yalīqu bi-jalāli wajhika wa ʿaẓīmi sulṭānik. Allāhummak-finī bi-ḥalālika ʿan ḥarāmika wa aghninī bi-faḍlika ʿamman siwāk. Yā Allāh, yā Rabb, yā Ḥayyu yā Qayyūm, yā Dhal-Jalāli wal-Ikrām, asʾaluka bis-mikal-ʿaẓīmil-aʿẓam an tarzuqanī rizqan wāsiʿan ḥalālan ṭayyiban, bi-raḥmatika yā Arḥamar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Détenteur de la Majesté et de la Générosité ! Ô Toi qui combles les besoins ! Ô le plus Miséricordieux des miséricordieux ! Ô Vivant, ô Subsistant par Lui-même ! Il n’y a de divinité que Toi, le Roi, la Vérité manifeste.\n\nÔ Allah, je Te loue d’une louange abondante et je Te remercie d’une gratitude abondante, comme il sied à la majesté de Ton Visage et à la grandeur de Ta souveraineté.\n\nÔ Allah, fais que me suffise le licite que Tu m’accordes afin de ne pas recourir à l’illicite, et enrichis-moi par Ta faveur afin de n’avoir besoin de personne d’autre que Toi.\n\nÔ Allah, ô Seigneur, ô Vivant, ô Subsistant par Lui-même ! Ô Détenteur de la Majesté et de la Générosité ! Je Te demande par Ton Nom Grandiose, le plus Grand, de m’accorder une subsistance ample, licite et pure, par Ta miséricorde, ô le plus Miséricordieux des miséricordieux ! »",
+    "explanationEn": "“O Possessor of Majesty and Generosity! O Fulfiller of needs! O Most Merciful of the merciful! O Ever-Living, O Self-Sustaining! There is no deity but You, the King, the Evident Truth.\n\nO Allah, I praise You with abundant praise and thank You with abundant thanks, as befits the majesty of Your Face and the greatness of Your sovereignty.\n\nO Allah, let the lawful that You grant me suffice so that I do not resort to the unlawful, and enrich me by Your favor so that I need no one but You.\n\nO Allah, O Lord, O Ever-Living, O Self-Sustaining! O Possessor of Majesty and Generosity! I ask You by Your Mighty Name, the Greatest, to grant me a wide, lawful and pure provision, by Your mercy, O Most Merciful of the merciful!”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2100,9 +2950,15 @@ const ahwalData = [
     "latin": "Yā Rabbī, anā taʿibtu wa mā lī ghayruk, farrij hammī, wa yassir amrī, waftaḥ lī bāban min ʿindika mā kuntu atawaqqaʿuh.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Je suis épuisé et je n’ai personne d’autre que Toi. Soulage mes soucis, facilite mes affaires et ouvre-moi de Ta part une porte que je n’aurais jamais imaginée.",
+    "explanationEn": "My Lord! I am weary and I have no one but You. Relieve my worries, make my affairs easy and open for me from You a door I would never have imagined.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’ai des dettes et je ne peux pas les payer",
+  "titleEn": "I have debts and cannot pay them"
  },
  {
   "id": "ah_house",
@@ -2123,7 +2979,11 @@ const ahwalData = [
     "noteEs": "Corán 16:80",
     "noCounter": true,
     "explanationEn": "And Allâh has made for you in your homes an abode, and made for you out of the hides of the cattle (tents for) dwelling, which you find so light (and handy) when you travel and when you stay (in your travels); and of their wool, fur, and hair (sheep wool, camel fur, and goat hair), furnishings and articles of convenience (e.g. carpets, blankets), comfort for a while. (16:80) — Translation by Hilali-Khan",
-    "explanationFr": "Allah a fait de vos maisons le lieu de votre séjour habituel et de votre repos, de même qu’Il a fait de vos tentes, confectionnées à partir des peaux de vos bêtes, des habitations légères à transporter et faciles à dresser. A partir de leur laine, de leur crin et de leur poil, vous confectionnez également des objets dont vous faites usage un certain temps. (16:80) — Traduction de Rashid Maash"
+    "explanationFr": "Allah a fait de vos maisons le lieu de votre séjour habituel et de votre repos, de même qu’Il a fait de vos tentes, confectionnées à partir des peaux de vos bêtes, des habitations légères à transporter et faciles à dresser. A partir de leur laine, de leur crin et de leur poil, vous confectionnez également des objets dont vous faites usage un certain temps. (16:80) — Traduction de Rashid Maash",
+    "noteFr": "Coran 16:80",
+    "noteEn": "Quran 16:80",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2136,7 +2996,11 @@ const ahwalData = [
     "noteEs": "Corán 23:29",
     "noCounter": true,
     "explanationEn": "And say: \"My Lord! Cause me to land at a blessed landing-place, for You are the Best of those who bring to land.\" (23:29) — Translation by Hilali-Khan",
-    "explanationFr": "Tu diras aussi :  Seigneur ! Fais-nous débarquer en une terre bénie. Car Toi seul peux nous faire arriver à bon port ! (23:29) — Traduction de Rashid Maash"
+    "explanationFr": "Tu diras aussi :  Seigneur ! Fais-nous débarquer en une terre bénie. Car Toi seul peux nous faire arriver à bon port ! (23:29) — Traduction de Rashid Maash",
+    "noteFr": "Coran 23:29",
+    "noteEn": "Quran 23:29",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2147,7 +3011,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "ابن ماجه ٣٨٤٦ · صحيح",
     "noteEs": "Ibn Mayah 3846 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande tout le bien, présent et futur, ce que je connais et ce que j’ignore. Je me réfugie auprès de Toi contre tout le mal, présent et futur, ce que je connais et ce que j’ignore. Je Te demande le meilleur de ce que T’a demandé Ton serviteur et Prophète, et je me réfugie auprès de Toi contre le mal dont Ton serviteur et Prophète s’est réfugié. Je Te demande le Paradis et ce qui en rapproche en paroles ou en actes, et je me réfugie auprès de Toi contre le Feu et ce qui en rapproche. Et je Te demande de faire que chaque décret que Tu as décrété pour moi soit un bien.",
+    "explanationEn": "O Allah! I ask You for all good, present and future, what I know and what I do not know. I seek refuge in You from all evil, present and future, what I know and what I do not know. I ask You for the best of what Your servant and Prophet asked You, and I seek refuge in You from the evil from which Your servant and Prophet sought refuge. I ask You for Paradise and whatever brings one near it of words or deeds, and I seek refuge in You from the Fire and whatever brings one near it. And I ask You to make every decree You have decreed for me a good.",
+    "noteFr": "Ibn Majah 3846 · authentique",
+    "noteEn": "Ibn Majah 3846 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2158,7 +3028,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Guide-moi et accorde-moi la justesse.",
+    "explanationEn": "O Allah! Guide me and grant me what is right.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2169,7 +3045,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ٥٠٩٥ · صحيح",
     "noteEs": "Abu Dawud 5095 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Au nom d’Allah, je m’en remets à Allah ; il n’y a de force ni de puissance qu’en Allah.",
+    "explanationEn": "In the name of Allah, I place my trust in Allah; there is no might and no power except with Allah.",
+    "noteFr": "Abu Dawud 5095 · authentique",
+    "noteEn": "Abu Dawud 5095 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2180,7 +3062,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ٥٠٩٤ · صحيح",
     "noteEs": "Abu Dawud 5094 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi pour ne pas m’égarer ni être égaré, ne pas glisser (commettre une faute) ni être fait glisser, ne pas opprimer ni être opprimé, et ne pas agir par ignorance ni être traité avec ignorance.",
+    "explanationEn": "O Allah! I seek refuge in You from going astray or being led astray, from slipping (committing a fault) or being made to slip, from wronging or being wronged, and from acting ignorantly or being treated ignorantly.",
+    "noteFr": "Abu Dawud 5094 · authentique",
+    "noteEn": "Abu Dawud 5094 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2189,7 +3077,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَرْضِنَا بِقَضَائِكَ وَبِمَا قَسَمْتَهُ لَنَا، وَاجْعَلْنَا مِنَ الْحَامِدِينَ لَكَ فِي السَّرَّاءِ وَالضَّرَّاءِ، اللَّهُمَّ يَا مَنْ لُطْفُهُ بِخَلْقِهِ شَامِلٌ، وَخَيْرُهُ لِعَبْدِهِ وَاصِلٌ، لَا تُخْرِجْنِي وَذُرِّيَّتِي وَأَهْلِي وَأَحِبَّائِي مِنْ دَائِرَةِ أَلْطَافِكَ، وَآمِنَّا مِنْ كُلِّ مَا نَخَافُ، وَكُنْ لَنَا بِلُطْفِكَ الْخَفِيِّ",
     "explanationEs": "«Oh Allah, haznos conformes con tu decreto y con lo que nos has repartido, y haznos de quienes te alaban en la prosperidad y en la adversidad. Oh Allah, Aquel cuya bondad abarca a su creación y cuyo bien llega a su siervo: no me excluyas, ni a mi descendencia, mi familia y mis seres queridos, del círculo de tus favores; protégenos de todo lo que tememos y está con nosotros con tu bondad sutil».",
     "latin": "Allāhumma arḍinā biqaḍāʾik wa bimā qasamtahū lanā, wajʿalnā minal-ḥāmidīna laka fis-sarrāʾi waḍ-ḍarrāʾ. Allāhumma yā man luṭfuhū bikhalqihī shāmil, wa khayruhū liʿabdihī wāṣil, lā tukhrijnī wa dhurriyyatī wa ahlī wa aḥibbāʾī min dāʾirati alṭāfik, wa āminnā min kulli mā nakhāf, wa kun lanā biluṭfikal-khafiyy.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, rends-nous satisfaits de Ton décret et de ce que Tu nous as réparti, et fais de nous ceux qui Te louent dans la prospérité et dans l’adversité. Ô Allah, Toi dont la bonté embrasse Sa création et dont le bien parvient à Son serviteur : ne m’exclus pas, ni ma descendance, ma famille et mes proches, du cercle de Tes faveurs ; protège-nous de tout ce que nous craignons et qui est avec nous par Ta bonté subtile. »",
+    "explanationEn": "“O Allah, make us content with Your decree and with what You have apportioned to us, and make us among those who praise You in prosperity and in adversity. O Allah, You whose goodness embraces His creation and whose good reaches His servant: do not exclude me, nor my offspring, my family and my loved ones, from the circle of Your favors; protect us from all that we fear and that is with us, by Your subtle kindness.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2198,7 +3090,11 @@ const ahwalData = [
     "latin": "Allāhumma alhimnā fī amrināṣ-ṣawāb, wa yassir lanā fī kulli masʾalatin jawābā, wa najjinā min kulli alwānil-ʿadhāb, wa bayyiḍ wujūhanā yawma yashtaddul-ḥisāb, wa zayyin majlisanā bi-khayril-aṣḥāb, waj-ʿal duʿāʾanā duʿāʾan mustajābā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Inspire-nous ce qui est juste dans nos affaires, facilite-nous de trouver une réponse à chaque question, sauve-nous de toutes les formes de châtiment, illumine nos visages le jour où le Jugement sera difficile, orne nos réunions des meilleurs compagnons et fais que nos invocations soient exaucées.",
+    "explanationEn": "O Allah! Inspire us with what is right in our affairs, make it easy for us to find an answer to every question, save us from all forms of punishment, illuminate our faces on the day when the Judgment is hard, adorn our gatherings with the best companions and let our supplications be answered.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2207,7 +3103,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَتَوَكَّلُ عَلَيْكَ فِي أُمُورِي كُلِّهَا، وَأُفَوِّضُ إِلَيْكَ شَأْنِي، فَأَنْتَ رَبِّي وَمَالِكُ أَمْرِي. اللَّهُمَّ لَا تَكِلْنِي إِلَى نَفْسِي، وَأَعِنِّي عَلَى الْأَخْذِ بِالْأَسْبَابِ الْمَشْرُوعَةِ، مَعَ صِدْقِ الِاعْتِمَادِ عَلَيْكَ. إِنْ تَيَسَّرَ لِي أَمْرٌ فَلَكَ الْحَمْدُ، وَإِنْ تَعَسَّرَ فَارْزُقْنِي الصَّبْرَ وَحُسْنَ التَّصَرُّفِ. وَاجْعَلْ قَلْبِي مُطْمَئِنًّا بِقَضَائِكَ، وَاثِقًا بِحِكْمَتِكَ وَرَحْمَتِكَ. حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ. اللَّهُمَّ إِنِّي بَرِئْتُ مِنْ حَوْلِي وَقُوَّتِي إِلَى حَوْلِكَ وَقُوَّتِكَ، وَاعْتَصَمْتُ بِكَ فِي أَمْرِي كُلِّهِ، فَأَنْتَ ثِقَتِي إِذَا انْقَطَعَتِ الْأَسْبَابُ، وَرَجَائِي إِذَا ضَاقَتِ الْأَبْوَابُ، فَكُنْ لِي وَكِيلًا وَنَصِيرًا، فَإِنَّكَ نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ. وَأَنْتَ حَسْبِي، وَكَفَى بِكَ وَكِيلًا.",
     "explanationEs": "¡Oh Allah! Confío en Ti en todos mis asuntos y Te encomiendo mi situación, pues Tú eres mi Señor y Quien tiene el dominio de mis asuntos. No me abandones a mí mismo y ayúdame a utilizar los medios lícitos, manteniendo una confianza sincera en Ti. Si algo se facilita para mí, a Ti pertenece toda alabanza; y si se dificulta, concédeme paciencia y buen juicio. Haz que mi corazón encuentre tranquilidad en Tu decreto y confíe en Tu sabiduría y misericordia. «Allah me basta; no hay más dios que Él. En Él confío, y Él es el Señor del Trono grandioso». Oh Allah, me desentiendo de mi propia fuerza y capacidad y me acojo a Tu fuerza y Tu capacidad; me aferro a Ti en todos mis asuntos, pues Tú eres mi confianza cuando se agotan los medios y mi esperanza cuando se cierran las puertas. Sé, pues, mi Guardián y mi Auxiliador, porque Tú eres el mejor Protector y el mejor Auxiliador. Tú me bastas, y Tú eres suficiente como Guardián.",
     "latin": "Allāhumma innī atawakkalu ʿalayka fī umūrī kullihā, wa-ufawwiḍu ilayka shaʾnī, fa-Anta rabbī wa-māliku amrī. Allāhumma lā takilnī ilā nafsī, wa-aʿinnī ʿalā al-akhdhi bil-asbābi al-mashrūʿah, maʿa ṣidqi al-iʿtimādi ʿalayk. In tayassara lī amrun fa-laka al-ḥamd, wa-in taʿassara farzuqnī aṣ-ṣabra wa-ḥusna at-taṣarruf. Wajʿal qalbī muṭmaʾinnan bi-qaḍāʾika, wāthiqan bi-ḥikmatika wa-raḥmatik. Ḥasbiya Allāhu lā ilāha illā huwa, ʿalayhi tawakkaltu wa huwa Rabbu al-ʿarshi al-ʿaẓīm. Allāhumma innī bariʾtu min ḥawlī wa quwwatī ilā ḥawlika wa quwwatik, waʿtaṣamtu bika fī amrī kullih, fa-Anta thiqatī idhā inqaṭaʿat al-asbāb, wa rajāʾī idhā ḍāqat al-abwāb; fa-kun lī wakīlan wa naṣīrā, fa-innaka niʿma al-Mawlā wa niʿma an-Naṣīr. Wa Anta ḥasbī, wa kafā bika wakīlā.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je place ma confiance en Toi pour toutes mes affaires et je Te confie ma situation, car Tu es mon Seigneur et Celui qui détient l’autorité sur mes affaires. Ne m’abandonne pas à moi-même et aide-moi à utiliser les moyens licites, en gardant une confiance sincère en Toi. Si quelque chose m’est facilité, à Toi toute la louange ; et si cela se complique, accorde-moi patience et bon jugement. Fais que mon cœur trouve la tranquillité dans Ton décret et se fie à Ta sagesse et à Ta miséricorde. « Allah me suffit ; il n’y a de dieu que Lui. En Lui je place ma confiance, et Il est le Seigneur du Trône grandiose. » Ô Allah, je me dégage de ma propre force et capacité et je me place sous Ta force et Ta capacité ; je m’attache à Toi dans toutes mes affaires, car Tu es ma confiance quand les moyens s’épuisent et mon espoir quand les portes se ferment. Sois donc mon Gardien et mon Soutien, car Tu es le meilleur Protecteur et le meilleur Soutien. Tu me suffis, et Tu suffis comme Gardien.",
+    "explanationEn": "O Allah! I place my trust in You for all my affairs and entrust my situation to You, for You are my Lord and the One who holds authority over my affairs. Do not abandon me to myself and help me use lawful means, keeping a sincere trust in You. If something is made easy for me, to You belongs all praise; and if it becomes difficult, grant me patience and good judgment. Let my heart find tranquility in Your decree and trust in Your wisdom and mercy. “Allah is sufficient for me; there is no god but Him. In Him I place my trust, and He is the Lord of the Mighty Throne.” O Allah, I disown my own strength and ability and take refuge in Your strength and Your ability; I hold fast to You in all my affairs, for You are my trust when the means run out and my hope when the doors close. Be then my Guardian and my Helper, for You are the best Protector and the best Helper. You suffice me, and You suffice as Guardian.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2216,9 +3116,15 @@ const ahwalData = [
     "latin": "Allāhumma innī aḥtāju ilā hidāyatika fī kulli waqt, fa-lā taḥrimnī nūra al-ʿilmi wa-ṣawāba al-ʿamal. Allāhumma ʿallimnī mā yanfaʿunī, wanfaʿnī bimā ʿallamtanī, wa-zidnī ʿilman nāfiʿan. Lā tajʿalnī aghtarru bi-maʿrifatī, wa-dhakkirnī bi-ḥudūdi ʿilmī wa-ḍaʿfi fahmī. Warzuqnī at-tawāḍuʿa lil-ḥaqq, wal-ʿamala bimā aʿlam, wal-ikhlāṣa fī ṭalabi riḍāk. Allāhumma innī aʿūdhu bika min ʿilmin lā yanfaʿ, wa min qalbin lā yakhshaʿ, wa min nafsin lā tashbaʿ, wa min daʿwatin lā yustajābu lahā. Allāhumma faqqihnī fī ad-dīn, wajʿal ʿilmī ḥujjatan lī lā ʿalayya, wajʿalhu sababan li-khashyatika wal-qurbi mink, fa-innamā yakhshāka min ʿibādika al-ʿulamāʾ. Wajʿalnī mimman yastamiʿūna al-qawla fa-yattabiʿūna aḥsanah, wa ʿallimnī mā jahilt, wa dhakkirnī minhu mā nasīt.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! J’ai besoin de Ta guidance à tout moment ; ne me prive pas de la lumière de la connaissance ni de la droiture dans mes actes. Enseigne-moi ce qui m’est bénéfique, fais que je profite de ce que Tu m’as enseigné et augmente ma science bénéfique. Ne permets pas que je m’enorgueillisse de ce que je sais ; fais-moi prendre conscience des limites de mon savoir et des limitations de ma compréhension. Accorde-moi l’humilité devant la vérité, la capacité d’agir selon ce que je connais et la sincérité en recherchant Ton agrément. Ô Allah, je me réfugie auprès de Toi contre une science qui ne profite pas, un cœur qui ne s’humilie pas, une âme qui ne se rassasie pas et une invocation qui n’est pas exaucée. Ô Allah, donne-moi une compréhension profonde de la religion, fais que mon savoir soit un argument en ma faveur et non contre moi, et qu’il soit cause de Te craindre et de me rapprocher de Toi, car parmi Tes serviteurs seuls ceux qui savent Te craignent vraiment. Fais de moi l’un de ceux qui écoutent la parole et en suivent le meilleur, enseigne-moi ce que j’ignore et rappelle-moi ce que j’ai oublié.",
+    "explanationEn": "O Allah! I need Your guidance at every moment; do not deprive me of the light of knowledge nor of rectitude in my deeds. Teach me what benefits me, make me benefit from what You have taught me and increase my beneficial knowledge. Do not let me become vain over what I know; make me aware of the limits of my knowledge and the limitations of my understanding. Grant me humility before the truth, the ability to act on what I know and sincerity in seeking Your pleasure. O Allah, I seek refuge in You from knowledge that does not benefit, a heart that is not humbled, a soul that is not satisfied and a supplication that is not answered. O Allah, give me deep understanding of the religion, make my knowledge an argument in my favor and not against me, and a cause of fearing You and drawing near to You, for of Your servants only those with knowledge truly fear You. Make me one of those who listen to the word and follow the best of it, teach me what I do not know and remind me of what I have forgotten.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je cherche un logement convenable",
+  "titleEn": "I am looking for suitable housing"
  },
  {
   "id": "ah_new_country",
@@ -2239,7 +3145,11 @@ const ahwalData = [
     "noteEs": "Corán 2:126",
     "noCounter": true,
     "explanationEn": "And (remember) when Ibrâhîm (Abraham) said, \"My Lord, make this city (Makkah) a place of security and provide its people with fruits, such of them as believe in Allâh and the Last Day.\" He (Allâh) answered: \"As for him who disbelieves, I shall leave him in contentment for a while, then I shall compel him to the torment of the Fire, and worst indeed is that destination!\" (2:126) — Translation by Hilali-Khan",
-    "explanationFr": "Abraham implora :  Veuille, Seigneur, faire de ce pays un sanctuaire et accorder des produits de la terre à ceux de ses habitants qui croient en Allah et au Jour dernier !  Allah dit :  Quant à ceux qui rejetteront la foi, Je les laisserai jouir quelque temps de cette vie avant de leur imposer les tourments de l’Enfer. Et quelle horrible demeure ! (2:126) — Traduction de Rashid Maash"
+    "explanationFr": "Abraham implora :  Veuille, Seigneur, faire de ce pays un sanctuaire et accorder des produits de la terre à ceux de ses habitants qui croient en Allah et au Jour dernier !  Allah dit :  Quant à ceux qui rejetteront la foi, Je les laisserai jouir quelque temps de cette vie avant de leur imposer les tourments de l’Enfer. Et quelle horrible demeure ! (2:126) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:126",
+    "noteEn": "Quran 2:126",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2252,7 +3162,11 @@ const ahwalData = [
     "noteEs": "Corán 17:80",
     "noCounter": true,
     "explanationEn": "And say (O Muhammad صلى الله عليه و سلم): My Lord! Let my entry (to the city of Al-Madinah) be good, and (likewise) my exit (from the city of Makkah) be good. And grant me from You an authority to help me (or a firm sign or a proof). (17:80) — Translation by Hilali-Khan",
-    "explanationFr": "Dis :  Assure-moi, Seigneur, une entrée des plus dignes et une sortie tout aussi digne. Et accorde-moi une force et des arguments que je puisse opposer à mes adversaires. (17:80) — Traduction de Rashid Maash"
+    "explanationFr": "Dis :  Assure-moi, Seigneur, une entrée des plus dignes et une sortie tout aussi digne. Et accorde-moi une force et des arguments que je puisse opposer à mes adversaires. (17:80) — Traduction de Rashid Maash",
+    "noteFr": "Coran 17:80",
+    "noteEn": "Quran 17:80",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2263,7 +3177,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ٢٦٠٠ · صحيح",
     "noteEs": "Abu Dawud 2600 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Je confie à Allah ta religion, ta fidélité et les dernières de tes œuvres.",
+    "explanationEn": "I entrust to Allah your religion, your trustworthiness and the last of your deeds.",
+    "noteFr": "Abu Dawud 2600 · authentique",
+    "noteEn": "Abu Dawud 2600 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2274,7 +3194,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي ٣٤٤٤ · حسن صحيح",
     "noteEs": "Tirmidhi 3444 · hasan sahih",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Qu’Allah te pourvoie de piété, pardonne ton péché et te facilite le bien où que tu sois.",
+    "explanationEn": "May Allah provide you with piety, forgive your sin and make good easy for you wherever you are.",
+    "noteFr": "Tirmidhi 3444 · hasan sahih",
+    "noteEn": "Tirmidhi 3444 · hasan sahih",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2285,7 +3211,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "ابن ماجه ٢٨٢٥ · صحيح",
     "noteEs": "Ibn Mayah 2825 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Je vous confie à Allah, Celui auprès de qui les dépôts confiés ne se perdent jamais.",
+    "explanationEn": "I entrust you to Allah, with whom entrusted deposits are never lost.",
+    "noteFr": "Ibn Majah 2825 · authentique",
+    "noteEn": "Ibn Majah 2825 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2296,7 +3228,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, mets dans mon cœur une lumière, dans ma langue une lumière, dans mon ouïe une lumière, dans ma vue une lumière, au-dessus de moi une lumière, au-dessous de moi une lumière, à ma droite une lumière, à ma gauche une lumière, devant moi une lumière, derrière moi une lumière, mets dans mon âme une lumière, et augmente ma lumière. »",
+    "explanationEn": "“O Allah, place light in my heart, light in my tongue, light in my hearing, light in my sight, light above me, light below me, light on my right, light on my left, light before me, light behind me, place light in my soul, and increase my light.”",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2305,7 +3243,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِذَا نَزَلَتْ بِي الشَّدَائِدُ فَاجْعَلْ قَلْبِي ثَابِتًا عَلَى الْإِيمَانِ، وَاجْعَلْنِي أَرْجُو رَحْمَتَكَ وَأَحْسِنُ الظَّنَّ بِكَ. اللَّهُمَّ لَا تَجْعَلِ الْبَلَاءَ سَبَبًا لِبُعْدِي عَنْ طَاعَتِكَ، بَلِ اجْعَلْهُ سَبَبًا لِرُجُوعِي إِلَيْكَ وَتَجْدِيدِ تَوْبَتِي. إِذَا ضَاقَ صَدْرِي فَذَكِّرْنِي بِذِكْرِكَ، وَإِذَا أَحْزَنَنِي أَمْرٌ فَأَلْهِمْنِي الصَّبْرَ وَحُسْنَ الِاحْتِسَابِ، وَإِذَا عَجَزْتُ عَنْ فَهْمِ مَا يَحْدُثُ فَارْزُقْنِي التَّسْلِيمَ لِحُكْمِكَ. اللَّهُمَّ إِنِّي أُحِبُّ رِضَاكَ، فَلَا تَجْعَلْنِي أَعْتَرِضُ عَلَى قَدَرِكَ، وَأَعِنِّي عَلَى الصَّبْرِ وَالدُّعَاءِ وَالْعَمَلِ بِالْأَسْبَابِ. وَاجْعَلْ عَاقِبَةَ أَمْرِي خَيْرًا، وَارْزُقْنِي فَرَجًا وَعَافِيَةً وَقَلْبًا مُطْمَئِنًّا. وَأَسْأَلُكَ أَنْ تَجْعَلَ بَلَائِي كَفَّارَةً لِذُنُوبِي، وَرِفْعَةً لِدَرَجَتِي، وَتَطْهِيرًا لِقَلْبِي.",
     "explanationEs": "¡Oh, Allah! Cuando me sobrevengan las dificultades, haz que mi corazón permanezca firme en la fe, que espere Tu misericordia y tenga una buena opinión de Ti. No permitas que las pruebas me alejen de Tu obediencia; haz que sean una ocasión para regresar a Ti y renovar mi arrepentimiento. Cuando mi pecho se estreche, recuérdame Tu recuerdo; cuando algo me entristezca, inspírame paciencia y la esperanza de recibir recompensa; y cuando no comprenda lo que sucede, concédeme aceptar Tu decreto. Amo aquello que Te complace, así que no permitas que me oponga a Tu decreto. Ayúdame a ser paciente, a suplicarte y a tomar los medios necesarios. Haz que el desenlace de mis asuntos sea bueno y concédeme alivio, bienestar y un corazón sereno. Y Te pido que hagas de mi prueba una expiación de mis pecados, una elevación de mi rango y una purificación de mi corazón.",
     "latin": "Allāhumma idhā nazalat bī ash-shadāʾidu fajʿal qalbī thābitan ʿalā al-īmān, wajʿalnī arjū raḥmataka wa-uḥsinu aẓ-ẓanna bik. Allāhumma lā tajʿali al-balāʾa sababan li-buʿdī ʿan ṭāʿatik, bal ijʿalhu sababan li-rujūʿī ilayka wa-tajdīdi tawbatī. Idhā ḍāqa ṣadrī fa-dhakkirnī bi-dhikrik, wa-idhā aḥzananī amrun fa-alhimnī aṣ-ṣabra wa-ḥusna al-iḥtisāb, wa-idhā ʿajaztu ʿan fahmi mā yaḥduthu farzuqnī at-taslīma li-ḥukmik. Allāhumma innī uḥibbu riḍāk, fa-lā tajʿalnī aʿtariḍu ʿalā qadarik, wa-aʿinnī ʿalā aṣ-ṣabri wad-duʿāʾi wal-ʿamali bil-asbāb. Wajʿal ʿāqibata amrī khayran, warzuqnī farajan wa-ʿāfiyatan wa-qalban muṭmaʾinnan. Wa asʾaluka an tajʿala balāʾī kaffāratan li-dhunūbī, wa rifʿatan li-darajatī, wa taṭhīran li-qalbī.",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Quand les difficultés m’atteignent, fais que mon cœur demeure ferme dans la foi, qu’il espère Ta miséricorde et ait une bonne opinion de Toi. Ne permets pas que les épreuves m’éloignent de Ton obéissance ; fais qu’elles soient une occasion de revenir à Toi et de renouveler mon repentir. Quand ma poitrine se resserre, rappelle-moi Ton rappel ; quand quelque chose m’attriste, inspire-moi patience et espoir de recevoir une récompense ; et quand je ne comprends pas ce qui arrive, accorde-moi d’accepter Ton décret. J’aime ce qui Te plaît, ne permets donc pas que je m’oppose à Ton décret. Aide-moi à être patient, à T’invoquer et à prendre les moyens nécessaires. Fais que l’issue de mes affaires soit bonne et accorde-moi soulagement, bien-être et un cœur serein. Et je Te demande de faire de mon épreuve une expiation de mes péchés, une élévation de mon rang et une purification de mon cœur.",
+    "explanationEn": "O Allah! When difficulties befall me, keep my heart firm in faith, hoping for Your mercy and holding a good opinion of You. Do not let trials distance me from obeying You; make them an occasion to return to You and renew my repentance. When my chest tightens, remind me of Your remembrance; when something saddens me, inspire me with patience and hope of reward; and when I do not understand what is happening, grant me acceptance of Your decree. I love what pleases You, so do not let me oppose Your decree. Help me to be patient, to supplicate You and to take the necessary means. Make the outcome of my affairs good and grant me relief, well-being and a serene heart. And I ask You to make my trial an expiation for my sins, a raising of my rank and a purification of my heart.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2314,7 +3256,11 @@ const ahwalData = [
     "latin": "Allāhumma innaka taʿlamu wa lā aʿlamu, wa taqdiru wa lā aqdiru, wa Anta ʿAllāmul-ghuyūb, fakhtar lī mā fīhi ṣalāḥu dīnī wa dunyāya wa ʿāqibatu amrī, wa yassirhu lī thumma bārik lī fīh, waṣrifnī ʿammā fīhi sharrun lī waṣrifhu ʿannī, wa arḍinī bi-mā qaddart. Allāhumma innī aʿtaṣimu bika wa atawakkalu ʿalayka wa ufawwiḍu amrī ilayk, fa-lā takilnī ilā nafsī wa lā ilā aḥadin min khalqik. Wa aṣliḥ lī shaʾnī kullah, washraḥ lī ṣadrī, wa yassir lī amrī, waftaḥ lī abwāba raḥmatik, warzuqnil-fahma was-sadāda wat-tawfīq, wahdinī ilā mā tuḥibbu wa tarḍā minal-aqwāli wal-aʿmāl, wajʿal ʿāqibata amrī ilā khayr. Allāhumma lā sahla illā mā jaʿaltahū sahlan, wa Anta tajʿalul-ḥazna idhā shiʾta sahlan. Wa lā tajʿal ʿajzī aw kasalī sababan li-ḥirmānī min faḍlik, wa aʿinnī ʿalā istishārati ahlil-ʿilmi wan-nuṣḥ, waḥfaẓnī minal-ʿujbi bi-raʾyī, wa qinin-nadama ʿalā mā fāt. Wajʿal qaḍāʾaka fiyya khayran, warzuqnī baʿdal-qaḍāʾi bardal-ʿaysh, wa ladhdhatan-naẓari ilā wajhikal-karīm, wa shawqan ilā liqāʾika fī ghayri ḍarrāʾa muḍirrah wa lā fitnatin muḍillah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Tu sais et je ne sais pas, Tu peux et je ne peux pas, et Tu es le Connaisseur de l’invisible. Choisis pour moi ce qui contient le bien de ma religion, de mon monde et l’issue de mon affaire ; facilite-le-moi et bénis-le-moi ; écarte de moi ce qui est un mal pour moi et écarte ce mal de moi, et fais que je sois satisfait de ce que Tu as décrété. Ô Allah ! Je m’accroche à Toi, je place ma confiance en Toi et je Te confie mon affaire ; ne me confie ni à moi-même ni à aucune de Tes créatures. Redresse toute ma condition, ouvre ma poitrine, facilite mon affaire, ouvre-moi les portes de Ta miséricorde, accorde-moi compréhension, justesse et réussite, et guide-moi vers ce que Tu aimes et qui Te plaît en paroles et en actes ; fais que l’issue de mon affaire soit bonne. Ô Allah ! Rien n’est facile sauf ce que Tu rends facile, et Toi, si Tu le veux, Tu aplanis l’âpre. Ne fais pas que mon incapacité ou ma paresse soient cause que Tu me prives de Ta faveur ; aide-moi à consulter les gens de science et de bon conseil, préserve-moi de la vanité de ma propre opinion et du regret de ce qui est déjà passé. Fais que Ton décret sur moi soit un bien, accorde-moi après le décret une vie sereine, le délice de contempler Ton noble Visage et le désir ardent de Te rencontrer, sans mal qui nuise ni tentation qui égare.",
+    "explanationEn": "O Allah! You know and I do not know, You are able and I am not, and You are the Knower of the unseen. Choose for me what contains the good of my religion, my world and the outcome of my affair; make it easy for me and bless it for me; keep away from me what is evil for me and keep that evil away from me, and make me content with what You have decreed. O Allah! I cling to You, I trust in You and I entrust my affair to You; do not entrust me to myself nor to any of Your creatures. Set right my whole condition, expand my chest, ease my affair, open for me the doors of Your mercy, grant me understanding, right judgment and success, and guide me to what You love and what pleases You in words and deeds; make the outcome of my affair good. O Allah! Nothing is easy except what You make easy, and You, if You will, make the rough smooth. Do not let my incapacity or my laziness be a reason for You to deprive me of Your favor; help me to consult people of knowledge and good counsel, preserve me from the vanity of my own opinion and from regret over what has already passed. Make Your decree upon me a good, grant me after the decree a serene life, the delight of gazing upon Your noble Face and the longing to meet You, without a harm that harms or a temptation that misleads.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2323,7 +3269,11 @@ const ahwalData = [
     "latin": "Ilāhī, ilayka aljaʾu idhā ḍāqat biyal-arḍu bimā raḥubat, wa bika aʿtaṣimu idhash-taddat ʿalayyal-fitan, fa-innahu lā maljaʾa wa lā manjā minka illā ilayk. Aʿūdhu bika min sharri nafsiyal-ammārati bis-sūʾ, wa min sharrish-shayṭāni wa hamazātih, wa min sharri kulli dhī sharrin anta ākhidhun bi-nāṣiyatih. Wa aʿūdhu bika min qalbin lā yakhshaʿ, wa min ʿaynin lā tadmaʿ, wa min duʿāʾin lā yusmaʿ, wa min ʿilmin lā yanfaʿ. Allāhumma-ḥfaẓnī bil-islāmi qāʾimā, waḥfaẓnī bil-islāmi qāʿidā, waḥfaẓnī bil-islāmi rāqidā, wa lā tushmit bī ʿaduwwan wa lā ḥāsidā, wa kun lī ḥāfiẓan wa nāṣiran wa muʿīnā, fa-innaka niʿmal-mawlā wa niʿman-naṣīr. Allāhumma innī aʿūdhu bika min jahdil-balāʾ, wa darakish-shaqāʾ, wa sūʾil-qaḍāʾ, wa shamātatil-aʿdāʾ, yā Rabbal-ʿālamīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Dieu ! Je me réfugie en Toi quand la terre, malgré toute son ampleur, me devient étroite, et je m’accroche à Toi quand les épreuves deviennent dures, car il n’y a de refuge ni de salut face à Toi, sinon en Toi. Je me réfugie auprès de Toi contre le mal de mon âme, qui incite au mal ; contre le mal de Shaytan et de ses incitations, et contre le mal de tout être nuisible que Tu tiens par le toupet. Je me réfugie auprès de Toi contre un cœur qui ne s’humilie pas, un œil qui ne pleure pas, une invocation qui n’est pas entendue et une science qui ne profite pas. Ô Allah ! Protège-moi par l’Islam debout, protège-moi par l’Islam assis et protège-moi par l’Islam couché ; ne permets pas qu’ennemi ni envieux se réjouisse de mon malheur, et sois pour moi Protecteur, Soutien et Aide, car Tu es le meilleur Protecteur et le meilleur Soutien. Ô Allah ! Je me réfugie auprès de Toi contre les épreuves épuisantes, la chute dans le malheur, le mauvais décret et la joie des ennemis devant mon malheur, ô Seigneur des mondes !",
+    "explanationEn": "My God! I take refuge in You when the earth, with all its vastness, becomes narrow for me, and I cling to You when trials grow hard, for there is no refuge or deliverance from You except in You. I seek refuge in You from the evil of my soul, which incites to evil; from the evil of Shaytan and his incitements, and from the evil of every harmful creature whom You hold by the forelock. I seek refuge in You from a heart that is not humbled, an eye that does not weep, a supplication that is not heard and knowledge that does not benefit. O Allah! Protect me with Islam while standing, protect me with Islam while sitting and protect me with Islam while lying down; do not let any enemy or envier rejoice at my misfortune, and be for me Protector, Helper and Aid, for You are the best Protector and the best Helper. O Allah! I seek refuge in You from exhausting trials, from falling into misery, from an evil decree and from the gloating of enemies at my misfortune, O Lord of the worlds!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2332,9 +3282,15 @@ const ahwalData = [
     "latin": "Allāhumma-jʿalnā mimman tawakkala ʿalayka fa-kafaytahu, wa-stahdāka fa-hadaytahu, wa-staghfaraka fa-ghafarta lahu, wa-stanṣaraka fa-naṣartahu, wa daʿāka fa-ajabtahu.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, fais de nous ceux qui se fient à Toi et auxquels Tu suffis, qui Te demandent la guidance et que Tu guides, qui Te demandent pardon et que Tu pardonnes, qui Te demandent secours et que Tu secours, et qui T’invoquent et auxquels Tu réponds.",
+    "explanationEn": "O Allah, make us among those who rely on You and whom You suffice, who ask You for guidance and whom You guide, who ask You for forgiveness and whom You forgive, who ask You for aid and whom You aid, and who call upon You and whom You answer.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux m’installer dans un nouveau pays",
+  "titleEn": "I want to settle in a new country"
  },
  {
   "id": "ah_blessed_home",
@@ -2355,7 +3311,11 @@ const ahwalData = [
     "noteEs": "Corán 24:36",
     "noCounter": true,
     "explanationEn": "In houses (mosques) which Allâh has ordered to be raised (to be cleaned, and to be honoured), in them His Name is remembered [i.e. Adhan, Iqamah, Salât (prayers), invocations, recitation of the Qur’ân etc.]. Therein glorify Him (Allah) in the mornings and in the afternoons or the evenings, (24:36) — Translation by Hilali-Khan",
-    "explanationFr": "Dans des temples qu’Allah a permis d’élever afin que Son nom y soit invoqué, Lui rendent gloire matin et soir (24:36) — Traduction de Rashid Maash"
+    "explanationFr": "Dans des temples qu’Allah a permis d’élever afin que Son nom y soit invoqué, Lui rendent gloire matin et soir (24:36) — Traduction de Rashid Maash",
+    "noteFr": "Coran 24:36",
+    "noteEn": "Quran 24:36",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2368,7 +3328,11 @@ const ahwalData = [
     "noteEs": "Corán 10:87",
     "noCounter": true,
     "explanationEn": "And We revealed to Mûsâ (Moses) and his brother (saying): \"Provide dwellings for your people in Egypt, and make your dwellings as places for your worship, and perform As-Salât (Iqâmat-as-Salât ), and give glad tidings to the believers.\" (10:87) — Translation by Hilali-Khan",
-    "explanationFr": "Nous avons révélé à Moïse et son frère :  Faites dresser en Egypte, pour votre peuple, des tentes orientées vers la direction de la prière que vous accomplirez assidûment. Et fais heureuse annonce aux croyants ! (10:87) — Traduction de Rashid Maash"
+    "explanationFr": "Nous avons révélé à Moïse et son frère :  Faites dresser en Egypte, pour votre peuple, des tentes orientées vers la direction de la prière que vous accomplirez assidûment. Et fais heureuse annonce aux croyants ! (10:87) — Traduction de Rashid Maash",
+    "noteFr": "Coran 10:87",
+    "noteEn": "Quran 10:87",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2379,7 +3343,13 @@ const ahwalData = [
     "explanationEs": "«Shaitán huye de la casa donde se recita la sura de La Vaca».",
     "note": "مسلم ٧٨٠",
     "noteEs": "Muslim 780",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Shaytan fuit la maison où l’on récite la sourate de la Vache. »",
+    "explanationEn": "“Shaytan flees from the house in which Surat al-Baqarah is recited.”",
+    "noteFr": "Muslim 780",
+    "noteEn": "Muslim 780",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2390,7 +3360,13 @@ const ahwalData = [
     "explanationEs": "«Haced parte de vuestras oraciones en vuestras casas y no las convirtáis en tumbas».",
     "note": "البخاري ٤٣٢ ومسلم",
     "noteEs": "Bujari 432 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Faites une partie de vos prières dans vos maisons et n’en faites pas des tombes. »",
+    "explanationEn": "“Perform some of your prayers in your homes and do not make them graves.”",
+    "noteFr": "Boukhari 432 et Muslim",
+    "noteEn": "Bukhari 432 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2403,7 +3379,13 @@ const ahwalData = [
     "explanationEs": "«Cuando alguien entra en su casa y menciona a Dios al entrar y al comer, Shaitán dice: “No tenéis aquí dónde pasar la noche ni cenar”».",
     "note": "مسلم ٢٠١٨",
     "noteEs": "Muslim 2018",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Lorsque quelqu’un entre chez lui et mentionne Allah en entrant et en mangeant, Shaytan dit : “Vous n’avez ici ni où passer la nuit ni où dîner.” »",
+    "explanationEn": "“When someone enters his house and mentions Allah on entering and while eating, Shaytan says: ‘You have no place here to spend the night or to have dinner.’”",
+    "noteFr": "Muslim 2018",
+    "noteEn": "Muslim 2018",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2414,7 +3396,13 @@ const ahwalData = [
     "explanationEs": "«Cuando te acuestes, recita Ayat al-Kursi: tendrás un protector de Dios hasta la mañana y ningún demonio se te acercará».",
     "note": "البخاري ٢٣١١",
     "noteEs": "Bujari 2311",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Quand tu te couches, récite Ayat al-Kursi : tu auras un protecteur d’Allah jusqu’au matin et aucun démon ne s’approchera de toi. »",
+    "explanationEn": "“When you go to bed, recite Ayat al-Kursi: you will have a protector from Allah until morning and no devil will come near you.”",
+    "noteFr": "Boukhari 2311",
+    "noteEn": "Bukhari 2311",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2423,7 +3411,11 @@ const ahwalData = [
     "latin": "Allāhumma yā Raḥmānu yā Raḥīm, yā Ḥafīẓu yā Wakīl, astawdiʿuka ahlī wa abnāʾī wa man uḥibb, wa astawdiʿuka dīnahum wa amānatahum wa khawātīma aʿmālihim, fa-anta khayrul-ḥāfiẓīna wa arḥamur-rāḥimīn. Anta arḥamu bihim minnī, wa aʿlamu bimā yuṣliḥu qulūbahum wa aḥwālahum wa mustaqbalahum, wa lā taḍīʿu wadīʿatun ustūdiʿat ʿindak. Wa innī aʿlamu anna ḥirṣī ʿalayhim lā yanfaʿuhum illā bi-tawfīqik, wa anna ḥifẓī lahum lā yughnī ʿan ḥifẓik, fa-aʿinnī ʿalā adāʾi mā ḥammaltanī min ḥuqūqihim, wa lā takilhum ilā anfusihim wa lā ilā aḥadin min khalqik. Allāhummaḥfaẓhum bi-ḥifẓik, wak-laʾhum bi-riʿāyatik, wajʿal lahum min ladunka waliyyan wa naṣīrā. Allāhummastur ʿuyūbahum wa ʿuyūbī, wa aṣliḥ niyyātinā wa aʿmālanā, wajʿalnā jamīʿan mimman yakhāfuka wa yarjūk, wa yatawakkalu ʿalayka wa yuḥsinuẓ-ẓanna bik, wa lā tufarriq baynanā illā ʿalā khayr. Allāhumma innī astawdiʿuka salāmatahum wa ṣiḥḥatahum, wa astawdiʿuka ghaybatī ʿanhum wa ghaybatahum ʿannī, wa mā lā tablughuhu ʿaynī wa lā yadī min shaʾnihim. Wajʿalnī amīnan ʿalā mā istawdaʿtanī minhum, lā ufarriṭu wa lā ataʿaddā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Ô Clément, ô Miséricordieux, ô Gardien, ô Garant : je confie à Ta garde ma famille, mes enfants et ceux que j’aime ; je Te confie leur religion, leur intégrité et la fin de leurs œuvres, car Tu es le Meilleur des gardiens et le plus Miséricordieux des miséricordieux. Tu es plus miséricordieux envers eux que moi et Tu sais mieux ce qui redresse leurs cœurs, leurs états et leur avenir, et un dépôt confié à Toi ne se perd pas. Je sais que mon zèle pour eux ne leur profite que par Ta réussite et que ma protection ne remplace pas la Tienne ; aide-moi à accomplir les droits que Tu m’as confiés à leur égard, et ne les laisse pas à eux-mêmes ni à aucune de Tes créatures. Ô Allah ! Protège-les par Ta garde, abrite-les par Ta sollicitude et place pour eux, de Ta part, un protecteur et un soutien. Ô Allah ! Couvre leurs fautes et les miennes, redresse nos intentions et nos œuvres, et fais de nous tous de ceux qui Te craignent, espèrent en Toi, se confient à Toi et ont une bonne opinion de Toi ; et ne nous sépare que pour un bien. Ô Allah ! Je Te confie leur sécurité et leur santé, je Te confie mon absence auprès d’eux et la leur auprès de moi, et tout ce de leur affaire que mes yeux et mes mains n’atteignent pas. Rends-moi digne de confiance à l’égard de ce que Tu m’as confié d’eux, sans négliger ni excéder.",
+    "explanationEn": "O Allah! O Clement, O Merciful, O Guardian, O Guarantor: I entrust to Your keeping my family, my children and those I love; I entrust to You their religion, their integrity and the end of their deeds, for You are the Best of guardians and the Most Merciful of the merciful. You are more merciful to them than I am and You know better what sets right their hearts, their states and their future, and a deposit entrusted to You is not lost. I know that my zeal for them benefits them only through Your success and that my protection does not replace Yours; help me fulfil the rights You have entrusted to me toward them, and do not leave them to themselves nor to any of Your creatures. O Allah! Protect them with Your keeping, shelter them with Your care and appoint for them, from You, a protector and a helper. O Allah! Cover their faults and mine, set right our intentions and our deeds, and make us all among those who fear You, hope in You, rely on You and think well of You; and do not separate us except for a good. O Allah! I entrust to You their safety and health, I entrust to You my absence from them and theirs from me, and everything of their affairs that my eyes and my hands do not reach. Make me trustworthy with regard to what You have entrusted to me of them, without neglect or excess.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2432,7 +3424,11 @@ const ahwalData = [
     "latin": "Allāhummaḥfaẓhum min kulli sūʾin wa makrūh, wa min sharri mā khalaqta, wa min sharri shayāṭīnil-insi wal-jinn, waṣrif ʿanhum rufaqāʾas-sūʾi wa man yuzayyinu lahumul-bāṭil, wa yassir lahum ṣuḥbataṣ-ṣāliḥīn. Wahdihim ilāṣ-ṣirāṭil-mustaqīm, fa-innal-hidāyata hidāyatuk, wat-tawfīqa tawfīquk, wa mā ana illā sababun ḍaʿīfun lā yamliku lahum hudan wa lā ḍalāl. Wa ḥabbib ilayhimul-īmāna wa zayyinhu fī qulūbihim, wa karrih ilayhimul-kufra wal-fusūqa wal-ʿiṣyān, wajʿalhum minar-rāshidīn. Wa zayyin nufūsahum biṣ-ṣidqi wal-amānati wal-ḥayāʾi war-raḥmati wal-ʿiffati wash-shajāʿati fī qawlil-ḥaqq. Wa ʿallimhum kitābaka wa sunnata nabiyyik, wa ḥabbib ilayhimuṣ-ṣalāta wadh-dhikr, wajʿalhum mimman yuqīmuṣ-ṣalāta wa yuʾtiz-zakāh. Wa aʿidhhum min fitnatish-shahawāti wa fitnatish-shubuhāt, wa min fitnatil-maḥyā wal-mamāt. Wajʿalhum duʿāta khayrin bi-ḥikmatihim wa akhlāqihim, yuqarribūnan-nāsa minka wa yadullūnahum ʿalayk, wa lā yakūnūna sababan fī nufūri aḥadin ʿan dīnik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Protège-les de tout mal et de tout ce qui est détestable, du tort de ce que Tu as créé et des démons parmi les humains et les djinns ; éloigne d’eux les mauvaises compagnies et celui qui leur embellit le mensonge, et facilite-leur la compagnie des gens vertueux. Guide-les vers le Droit Chemin, car la guidance est Ta guidance et la réussite est Ta réussite ; je ne suis qu’un faible moyen qui ne possède pour eux ni guidance ni égarement. Fais qu’ils aiment la foi et embellis-la dans leurs cœurs, fais-leur détester la mécréance, la perversion et la désobéissance, et fais d’eux des bien guidés. Embellis leurs âmes par la véracité, l’honnêteté, la pudeur, la miséricorde, la chasteté et le courage de dire la vérité. Enseigne-leur Ton Livre et la Sunna de Ton Prophète, fais qu’ils aiment la prière et Ton rappel, et fais d’eux de ceux qui accomplissent la prière et s’acquittent de la zakat. Et préserve-les de l’épreuve des désirs, de l’épreuve des doutes et de l’épreuve de la vie et de la mort. Fais d’eux des appelants au bien par leur sagesse et leur conduite, qui rapprochent les gens de Toi et les guident vers Toi, et qui ne soient cause d’éloignement de Ta religion pour personne.",
+    "explanationEn": "O Allah! Protect them from all evil and everything detestable, from the harm of what You have created and from the devils among humans and jinn; keep bad company away from them, and whoever makes falsehood appear fair to them, and make easy for them the company of the righteous. Guide them to the Straight Path, for guidance is Your guidance and success is Your success; I am only a weak means who possesses for them neither guidance nor misguidance. Make them love faith and beautify it in their hearts, make them hate disbelief, perversion and disobedience, and make them among the rightly guided. Beautify their souls with truthfulness, honesty, modesty, mercy, chastity and the courage to speak the truth. Teach them Your Book and the Sunnah of Your Prophet, make them love prayer and Your remembrance, and make them among those who establish prayer and pay zakat. And preserve them from the trial of desires, the trial of doubts and the trial of life and death. Make them callers to good through their wisdom and conduct, who bring people closer to You and guide them to You, and who are not a cause of anyone turning away from Your religion.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2441,7 +3437,11 @@ const ahwalData = [
     "latin": "Allāhumma yā man lā yuraddu amruh, wa lā yuhzamu junduh, astajīru bika min kulli mā akhāfu wa aḥdhar, fī dīnī wa nafsī wa ahlī wa mālī. Aʿūdhu bi-kalimātikat-tāmmāti min sharri mā khalaqt, wa min sharri mā yanzilu minas-samāʾi wa mā yaʿruju fīhā, wa min sharri mā dharaʾta fil-arḍi wa mā yakhruju minhā, wa min sharri fitanil-layli wan-nahār. Ilāhī, antal-Ḥafīẓu fa-lā yaḍīʿu man ḥafiẓt, wa antal-ʿAzīzu fa-lā yadhillu man aʿzazt, wa antal-Qawiyyu fa-lā yughlabu man naṣart. Fa-jʿalnī fī ḥifẓika wa kanafika wa jiwārik, wakfinī mā ahammanī wa mā lā ahtammu bih, wa lā takilnī ilā nafsī ṭarfata ʿayn, wa lā ilā aḥadin min khalqik, fa-innaka ḥasbī wa niʿmal-wakīl. Wa ṣalli-llāhumma ʿalā nabiyyinā Muḥammadin wa ʿalā ālihi wa ṣaḥbihi wa sallim taslīman kathīrā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, Celui dont l’ordre ne peut être rejeté et dont l’armée ne peut être vaincue ! Je cherche Ton asile contre tout ce que je crains et dont je me garde, dans ma religion, ma personne, ma famille et mes biens. Je me réfugie dans Tes paroles parfaites contre le mal de ce que Tu as créé, le mal de ce qui descend du ciel et de ce qui y monte, le mal de ce que Tu as répandu sur la terre et de ce qui en sort, et le mal des épreuves de la nuit et du jour. Mon Dieu ! Tu es le Gardien : ne se perd pas celui que Tu protèges ; Tu es le Puissant : n’est pas humilié celui que Tu honores ; Tu es le Fort : n’est pas vaincu celui que Tu secours. Place-moi sous Ta garde, Ton asile et Ta protection ; suffis-moi dans ce qui me préoccupe et dans ce qui ne me préoccupe pas, et ne m’abandonne pas à moi-même, ne serait-ce que le temps d’un clin d’œil, ni à aucune de Tes créatures, car Tu me suffis et Tu es le meilleur Garant. Ô Allah ! Exalte la mention de notre Prophète Muhammad, de sa famille et de ses compagnons, et accorde-leur abondamment la paix.",
+    "explanationEn": "O Allah, You whose command cannot be rejected and whose army cannot be defeated! I seek Your shelter from everything I fear and guard against, in my religion, my person, my family and my possessions. I seek refuge in Your perfect words from the evil of what You have created, the evil of what descends from the sky and what ascends to it, the evil of what You have spread on the earth and what comes out of it, and the evil of the trials of night and day. My God! You are the Guardian: whoever You protect is not lost; You are the Mighty: whoever You honor is not humiliated; You are the Strong: whoever You help is not defeated. Place me under Your keeping, Your shelter and Your protection; suffice me in what concerns me and what does not concern me, and do not leave me to myself even for the blink of an eye, nor to any of Your creatures, for You suffice me and You are the best Guarantor. O Allah! Exalt the mention of our Prophet Muhammad, his family and his companions, and grant them abundant peace.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2450,9 +3450,15 @@ const ahwalData = [
     "latin": "Allāhumma lakal-ḥamd, Anta Qayyimus-samāwāti wal-arḍi wa man fīhinn, wa lakal-ḥamd, Anta Nūrus-samāwāti wal-arḍi wa man fīhinn. Antal-Ḥaqq, wa waʿdukal-ḥaqq, wa liqāʾuka ḥaqq, wal-jannatu ḥaqq, wan-nāru ḥaqq, was-sāʿatu ḥaqq. Allāhumma laka aslamt, wa bika āmant, wa ʿalayka tawakkalt, wa ilayka anabt. Faghfir lī mā qaddamtu wa mā akhkhart, wa mā asrartu wa mā aʿlant, wa mā Anta aʿlamu bihī minnī, Antal-Muqaddimu wa Antal-Muʾakhkhir, Anta Ilāhī lā ilāha illā Ant, wa lā ḥawla wa lā quwwata illā billāh. Allāhumma Rabba Jibrāʾīla wa Mīkāʾīla wa Isrāfīl, Fāṭiras-samāwāti wal-arḍ, ʿĀlimal-ghaybi wash-shahādah, Anta taḥkumu bayna ʿibādika fīmā kānū fīhi yakhtalifūn. Allāhumma-hdinī limā-khtulifa fīhi minal-ḥaqqi bi-idhnik, innaka tahdī man tashāʾu ilā ṣirāṭin mustaqīm. Alḥamdu lillāhil-ladhī aḥyānā baʿda mā amātanā wa ilayhin-nushūr.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! À Toi la louange : Tu es Celui qui soutient les cieux et la terre et tout ce qu’ils contiennent ; et à Toi la louange : Tu es la Lumière des cieux et de la terre et de tout ce qu’ils contiennent. Tu es la Vérité, Ta promesse est vérité, la rencontre avec Toi est vérité, le Paradis est vérité, le Feu est vérité et l’Heure est vérité. Ô Allah ! À Toi je me suis soumis, en Toi j’ai cru, en Toi j’ai placé ma confiance et vers Toi je me suis tourné repentant. Pardonne-moi ce que j’ai fait auparavant et ce que j’ai fait après, ce que j’ai caché et ce que j’ai manifesté, et ce que Tu connais mieux que moi. Tu es Celui qui avance et Celui qui retarde ; Tu es mon Dieu, il n’y a de dieu que Toi, et il n’y a de force ni de puissance qu’en Allah. Ô Allah, Seigneur de Jibril, Mikail et Israfil, Créateur des cieux et de la terre, Connaisseur de l’invisible et du visible ! Tu juges entre Tes serviteurs de ce sur quoi ils divergeaient. Guide-moi, avec Ta permission, vers la vérité dans ce sur quoi on a divergé ; en vérité, Tu guides qui Tu veux vers un chemin droit. Louange à Allah, qui nous a rendu la vie après nous avoir fait mourir, et c’est vers Lui que sera la résurrection.",
+    "explanationEn": "O Allah! Yours is the praise: You are the One who sustains the heavens and the earth and all that is in them; and Yours is the praise: You are the Light of the heavens and the earth and all that is in them. You are the Truth, Your promise is true, the meeting with You is true, Paradise is true, the Fire is true and the Hour is true. O Allah! To You I have submitted, in You I have believed, in You I have placed my trust and to You I have turned in repentance. Forgive me what I did before and what I did after, what I concealed and what I made manifest, and what You know better than I. You are the One who brings forward and the One who delays; You are my God, there is no god but You, and there is no might or power except with Allah. O Allah, Lord of Jibril, Mikail and Israfil, Creator of the heavens and the earth, Knower of the unseen and the seen! You judge between Your servants concerning that over which they differed. Guide me, by Your permission, to the truth in that over which there has been difference; indeed You guide whom You will to a straight path. Praise be to Allah, who gave us life after having made us die, and to Him is the resurrection.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux un foyer béni et protégé",
+  "titleEn": "I want a blessed and protected home"
  },
  {
   "id": "ah_righteous_offspring",
@@ -2473,7 +3479,11 @@ const ahwalData = [
     "noteEs": "Corán 3:38",
     "noCounter": true,
     "explanationEn": "At that time Zakariyâ (Zachariya) invoked his Lord, saying: \"O my Lord! Grant me from You, a good offspring. You are indeed the All-Hearer of invocation.\" (3:38) — Translation by Hilali-Khan",
-    "explanationFr": "Zacharie invoqua alors son Seigneur :  Accorde-moi Seigneur, par un effet de Ta grâce, une descendance vertueuse. Tu exauces toujours les prières ! (3:38) — Traduction de Rashid Maash"
+    "explanationFr": "Zacharie invoqua alors son Seigneur :  Accorde-moi Seigneur, par un effet de Ta grâce, une descendance vertueuse. Tu exauces toujours les prières ! (3:38) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:38",
+    "noteEn": "Quran 3:38",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2486,7 +3496,11 @@ const ahwalData = [
     "noteEs": "Corán 25:74",
     "noCounter": true,
     "explanationEn": "And those who say: \"Our Lord! Bestow on us from our wives and our offspring the comfort of our eyes, and make us leaders of the Muttaqûn(the pious. See [2:2]).\" (25:74) — Translation by Hilali-Khan",
-    "explanationFr": "ceux qui disent :  Veuille, Seigneur, faire de nos épouses et de nos enfants une source de joie pour nous et faire de nous des modèles de piété. (25:74) — Traduction de Rashid Maash"
+    "explanationFr": "ceux qui disent :  Veuille, Seigneur, faire de nos épouses et de nos enfants une source de joie pour nous et faire de nous des modèles de piété. (25:74) — Traduction de Rashid Maash",
+    "noteFr": "Coran 25:74",
+    "noteEn": "Quran 25:74",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2497,7 +3511,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ١٤١ ومسلم",
     "noteEs": "Bujari 141 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Au nom d’Allah. Ô Allah ! Éloigne de nous Shaytan et éloigne Shaytan de la descendance que Tu nous accorderas.",
+    "explanationEn": "In the name of Allah. O Allah! Keep Shaytan away from us and keep Shaytan away from the offspring You grant us.",
+    "noteFr": "Boukhari 141 et Muslim",
+    "noteEn": "Bukhari 141 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2508,7 +3528,13 @@ const ahwalData = [
     "explanationEs": "«Cuando muere el ser humano se corta su obra salvo en tres casos: una limosna continua, un conocimiento del que se beneficien o un hijo piadoso que suplique por él».",
     "note": "مسلم ١٦٣١",
     "noteEs": "Muslim 1631",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Lorsque l’être humain meurt, son œuvre est interrompue sauf en trois cas : une aumône continue, une science dont on tire profit ou un enfant pieux qui invoque pour lui. »",
+    "explanationEn": "“When a human being dies, his deeds are cut off except in three cases: ongoing charity, knowledge from which people benefit, or a righteous child who supplicates for him.”",
+    "noteFr": "Muslim 1631",
+    "noteEn": "Muslim 1631",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2519,7 +3545,13 @@ const ahwalData = [
     "explanationEs": "«Todo recién nacido nace en la fitra [la naturaleza original]; son sus padres quienes lo hacen judío, cristiano o mago».",
     "note": "البخاري ١٣٥٨",
     "noteEs": "Bujari 1358",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Tout nouveau-né naît sur la fitra [la nature originelle] ; ce sont ses parents qui font de lui un juif, un chrétien ou un mage. »",
+    "explanationEn": "“Every newborn is born upon the fitrah [the original nature]; it is his parents who make him a Jew, a Christian or a Magian.”",
+    "noteFr": "Boukhari 1358",
+    "noteEn": "Bukhari 1358",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2530,7 +3562,13 @@ const ahwalData = [
     "explanationEs": "«No es de los nuestros quien no tiene compasión de nuestros pequeños ni conoce el derecho de nuestros mayores».",
     "note": "الترمذي ١٩١٩ · صحيح",
     "noteEs": "Tirmidhi 1919 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« N’est pas des nôtres celui qui n’a pas de compassion pour nos petits ni ne connaît le droit de nos aînés. »",
+    "explanationEn": "“He is not one of us who has no compassion for our young ones nor knows the right of our elders.”",
+    "noteFr": "Tirmidhi 1919 · authentique",
+    "noteEn": "Tirmidhi 1919 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2539,7 +3577,11 @@ const ahwalData = [
     "latin": "Allāhumma innī adʿūka bis-mikal-Wāḥidil-Aḥadil-Fardis-Ṣamad, wa adʿūka bis-mikal-Aʿẓamil-ladhī idhā duʿīta bihī ajabt, wa idhā suʾilta bihī aʿṭayt, an tamunna ʿalayya bi-ṣalāḥi aḥwāli ahlī wa dhurriyyatī.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je T’invoque par Ton nom, l’Un, l’Unique, le Singulier, l’Autosuffisant, et je T’invoque par Ton Nom Suprême, par lequel, lorsqu’on T’invoque, Tu réponds et, lorsqu’on Te demande, Tu accordes. Je Te demande de me favoriser en accordant droiture et bien-être à ma famille et à ma descendance.",
+    "explanationEn": "O Allah! I call upon You by Your name, the One, the Unique, the Singular, the Self-Sufficient, and I call upon You by Your Supreme Name, by which, when You are invoked, You answer and, when You are asked, You give. I ask You to favor me by granting rectitude and well-being to my family and my offspring.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2548,7 +3590,11 @@ const ahwalData = [
     "latin": "Allāhumma-jʿalhum mina as-suʿadāʾil-atqiyāʾil-anqiyāʾil-aghniyāʾil-askhiyāʾil-ḥulamāʾir-ruḥamāʾil-ʿulamāʾil-aṣiḥḥāʾ. Allāhumma-jʿal makhāfataka fī qulūbihim, wajʿal murāqabata samʿika wa baṣarika amāma aʿyunihim wa fī aqwālihim wa afʿālihim wa ḥarakātihim wa sakanātihim. Rabbi āti kullan minhum mā yatamannāhu wa mā yashtahīhi mimmā tuḥibbuhu wa tarḍāh.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais qu’ils soient heureux, pieux, purs, riches, généreux, indulgents, miséricordieux, sages et en bonne santé. Mets la crainte de Toi dans leurs cœurs et fais qu’ils aient toujours présent à l’esprit que Tu les entends et les vois, dans leurs paroles, leurs actes, leurs mouvements et leur repos. Mon Seigneur, accorde à chacun d’eux ce qu’il désire et souhaite, pourvu que ce soit de ce que Tu aimes et qui Te plaît.",
+    "explanationEn": "O Allah! Make them happy, pious, pure, rich, generous, forbearing, merciful, wise and healthy. Place fear of You in their hearts and make them always aware that You hear and see them, in their words, actions, movement and rest. My Lord, grant each of them what he desires and longs for, provided it is among what You love and what pleases You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2557,7 +3603,11 @@ const ahwalData = [
     "latin": "Allāhumma ḥabbib ilayhimul-īmāna wa zayyinhu fī qulūbihim, wa karrih ilayhimul-kufra wal-fusūqa wal-ʿiṣyān, waj-ʿalhum minar-rāshidīn, faḍlan minka wa niʿmatan wa Anta Khayrur-rāziqīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais qu’ils aiment la foi et embellis-la dans leurs cœurs ; fais qu’ils détestent la mécréance, l’immoralité et la désobéissance, et fais qu’ils soient parmi les bien guidés. Tout cela comme faveur et bénédiction de Ta part, car Tu es le meilleur des pourvoyeurs.",
+    "explanationEn": "O Allah! Make them love faith and beautify it in their hearts; make them hate disbelief, immorality and disobedience, and let them be among the rightly guided. All of this as a favor and blessing from You, for You are the best of providers.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2566,9 +3616,15 @@ const ahwalData = [
     "latin": "Allāhumma ijʿalhum qurrata ʿaynin lanā fīd-dunyā, wa sababan fīl-khayri baʿda mawtinā, wajʿalhum minal-ladhīna yadʿūna lanā wa yataṣaddaqūna ʿannā, warzuqnā wa iyyāhum ʿilman yuntafaʿu bihi wa ṣadaqatan jāriyah. Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyunin wajʿalnā lil-muttaqīna imāmā. Wa waffiqnā jamīʿan limā tuḥibbu wa tarḍā, wa thabbitnā ʿalal-īmāni fīl-ḥayāti wa ʿindal-mawti wa yawmal-qiyāmah, wajʿal khayra ayyāminā yawma nalqāk. Wajʿalnā minal-ladhīna yuʾtawna kutubahum bi-aymānihim, wa yamurrūna ʿalaṣ-ṣirāṭi bi-salām, wa yadkhulūnal-jannata bilā ḥisābin wa lā ʿadhāb. Allāhumma lā taḥrimnā ajra hādhad-duʿāʾ, wa lā taftinnā baʿda idh hadaytanā, wa hab lanā min ladunka raḥmatan innaka antal-Wahhāb. Wajʿal fī usarinā man yaʾkhudhu bi-aydīnā ilayka idhā ghafalnā, wajʿalnā lahum kadhālik. Allāhummagh-fir lanā wa li-ābāʾinā wa ummahātinā wa azwājinā wa dhurriyyātinā wa li-jamīʿil-muʾminīna wal-muʾmināt, wa ṣalli Allāhumma wa sallim ʿalā nabiyyinā Muḥammadin wa ālihi wa ṣaḥbih, wal-ḥamdu lillāhi Rabbil-ʿālamīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais qu’ils soient la joie de nos yeux en ce monde et une cause de bien après notre mort ; fais d’eux de ceux qui invoquent pour nous et font l’aumône en notre nom, et accorde-nous, à nous et à eux, une science dont on tire profit et une aumône continue. Notre Seigneur, accorde-nous en nos conjoints et nos descendants la joie des yeux et fais de nous un guide pour les pieux. Guide-nous tous vers ce que Tu aimes et qui Te plaît, affermis-nous dans la foi pendant la vie, à l’heure de la mort et le Jour de la Résurrection, et fais que le meilleur de nos jours soit le jour où nous Te rencontrerons. Fais de nous de ceux qui reçoivent leur registre dans la main droite, traversent le Sirat en paix et entrent au Paradis sans compte ni châtiment. Ô Allah ! Ne nous prive pas de la récompense de cette invocation, ne nous éprouve pas après nous avoir guidés et accorde-nous, de Ta part, une miséricorde ; Tu es le Donateur. Place dans nos familles quelqu’un qui nous prenne par la main vers Toi lorsque nous sommes négligents, et fais de nous cela pour eux. Ô Allah ! Pardonne-nous, à nous, à nos pères et mères, à nos conjoints et descendants et à tous les croyants et croyantes ; prie, ô Allah, et accorde la paix à notre Prophète Muhammad, à sa famille et à ses compagnons. Et la louange est à Allah, Seigneur des mondes.",
+    "explanationEn": "O Allah! Make them the comfort of our eyes in this world and a cause of good after our death; make them among those who pray for us and give charity in our name, and grant us, and them, knowledge from which people benefit and ongoing charity. Our Lord, grant us in our spouses and offspring the comfort of our eyes and make us a leader for the righteous. Guide us all to what You love and what pleases You, make us firm in faith in life, at the hour of death and on the Day of Resurrection, and let the best of our days be the day we meet You. Make us among those who receive their record in the right hand, cross the Sirat in peace and enter Paradise without reckoning or punishment. O Allah! Do not deprive us of the reward of this supplication, do not test us after You have guided us and grant us, from You, a mercy; You are the Giver. Place in our families someone who takes us by the hand toward You when we are heedless, and make us that for them. O Allah! Forgive us, our fathers and mothers, our spouses and offspring and all the believing men and women; send blessings, O Allah, and grant peace to our Prophet Muhammad, his family and his companions. And praise be to Allah, Lord of the worlds.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande une descendance pieuse",
+  "titleEn": "I ask for righteous offspring"
  },
  {
   "id": "ah_guide_children",
@@ -2589,7 +3645,11 @@ const ahwalData = [
     "noteEs": "Corán 14:40",
     "noCounter": true,
     "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation. (14:40) — Translation by Hilali-Khan",
-    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash"
+    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. (14:40) — Traduction de Rashid Maash",
+    "noteFr": "Coran 14:40",
+    "noteEn": "Quran 14:40",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2602,7 +3662,11 @@ const ahwalData = [
     "noteEs": "Corán 46:15",
     "noCounter": true,
     "explanationEn": "And We have enjoined on man to be dutiful and kind to his parents. His mother bears him with hardship. And she brings him forth with hardship, and the bearing of him, and the weaning of him is thirty months, till when he attains full strength and reaches forty years, he says: \"My Lord! Grant me the power and ability that I may be grateful for Your Favour which You have bestowed upon me and upon my parents, and that I may do righteous good deeds, such as please You, and make my offspring good. Truly, I have turned to You in repentance, and truly, I am one of the Muslims (submitting to Your Will).\" (46:15) — Translation by Hilali-Khan",
-    "explanationFr": "Nous avons ordonné à l’homme de bien traiter ses père et mère. Sa mère le porte dans la douleur et l’enfante dans la douleur. Sa gestation et son allaitement s’étalent sur une période de trente mois jusqu’à son sevrage. Lorsque, à l’âge de quarante ans, il atteint sa pleine maturité, il dit :  Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Accorde-moi une descendance vertueuse. Je reviens à Toi repentant et suis de ceux qui Te sont entièrement soumis. (46:15) — Traduction de Rashid Maash"
+    "explanationFr": "Nous avons ordonné à l’homme de bien traiter ses père et mère. Sa mère le porte dans la douleur et l’enfante dans la douleur. Sa gestation et son allaitement s’étalent sur une période de trente mois jusqu’à son sevrage. Lorsque, à l’âge de quarante ans, il atteint sa pleine maturité, il dit :  Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Accorde-moi une descendance vertueuse. Je reviens à Toi repentant et suis de ceux qui Te sont entièrement soumis. (46:15) — Traduction de Rashid Maash",
+    "noteFr": "Coran 46:15",
+    "noteEn": "Quran 46:15",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2613,7 +3677,13 @@ const ahwalData = [
     "explanationEs": "«Todos sois pastores y todos seréis preguntados por vuestro rebaño… El hombre es pastor en su familia y responsable de ella».",
     "note": "البخاري ٨٩٣ ومسلم",
     "noteEs": "Bujari 893 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Vous êtes tous des bergers et vous serez tous interrogés sur votre troupeau… L’homme est berger dans sa famille et responsable d’elle. »",
+    "explanationEn": "“All of you are shepherds and all of you will be asked about your flock… A man is a shepherd in his family and responsible for it.”",
+    "noteFr": "Boukhari 893 et Muslim",
+    "noteEn": "Bukhari 893 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2624,7 +3694,13 @@ const ahwalData = [
     "explanationEs": "«Ordenad a vuestros hijos la oración a los siete años y corregidlos por ella a los diez, y separadlos en las camas».",
     "note": "أبو داود ٤٩٥ · حسن صحيح",
     "noteEs": "Abu Dawud 495 · hasan sahih",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ordonnez à vos enfants la prière à sept ans, corrigez-les à ce sujet à dix ans, et séparez-les dans les lits. »",
+    "explanationEn": "“Command your children to pray at the age of seven, discipline them for it at ten, and separate them in their beds.”",
+    "noteFr": "Abu Dawud 495 · hasan sahih",
+    "noteEn": "Abu Dawud 495 · hasan sahih",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2639,7 +3715,13 @@ const ahwalData = [
     "noteAfterEs": "Procura suplicar por tus hijos y nunca contra ellos.",
     "noCounter": true,
     "noteAfterFr": "Efforce-toi d’invoquer en faveur de tes enfants et jamais contre eux.",
-    "noteAfterEn": "Make an effort to supplicate for your children and never against them."
+    "noteAfterEn": "Make an effort to supplicate for your children and never against them.",
+    "explanationFr": "« Trois invocations sont exaucées sans aucun doute : celle du père, celle du voyageur et celle de l’opprimé. »",
+    "explanationEn": "“Three supplications are answered without doubt: that of the father, that of the traveler and that of the oppressed.”",
+    "noteFr": "Tirmidhi 1905 · hasan",
+    "noteEn": "Tirmidhi 1905 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2650,7 +3732,13 @@ const ahwalData = [
     "explanationEs": "«Temed a Dios y sed justos con vuestros hijos».",
     "note": "البخاري ٢٥٨٧ ومسلم",
     "noteEs": "Bujari 2587 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Craignez Allah et soyez justes envers vos enfants. »",
+    "explanationEn": "“Fear Allah and be just to your children.”",
+    "noteFr": "Boukhari 2587 et Muslim",
+    "noteEn": "Bukhari 2587 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2659,7 +3747,11 @@ const ahwalData = [
     "latin": "Rabbiṣ-rif ʿanhumus-sūʾa wal-faḥshāʾ, waj-ʿalhum min ʿibādikal-mukhlaṣīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur, éloigne d’eux le mal et l’immoralité, et fais d’eux de Tes serviteurs sincères.",
+    "explanationEn": "My Lord, keep evil and immorality away from them, and make them among Your sincere servants.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2668,7 +3760,11 @@ const ahwalData = [
     "latin": "Allāhumma innī astawdiʿuka dhurriyyatī wa ahlī, yā man lā taḍīʿu ʿindahul-wadāʾiʿ. Faḥfaẓhum wa ʿāfihim min kulli āfatin wa ʿāhah, wa min sūʾil-asqāmi wal-amrāḍ, wa min sharri ṭawāriqil-layli wan-nahār, wa min sharri ʿayni kulli ḥāsidin wa ghilli kulli ḥāqid, wa min aṣdiqāʾis-sūʾ. Allāhummaḥfaẓhum min bayni aydīhim wa min khalfihim wa ʿan aymānihim wa ʿan shamāʾilihim wa min fawqihim wa min taḥtihim.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te confie ma descendance et ma famille, ô Celui auprès de qui les dépôts confiés ne se perdent jamais ! Protège-les et accorde-leur le bien-être face à toute calamité et tout mal, face aux maladies et à leurs maux, face aux dangers qui surviennent pendant la nuit et le jour, face au mauvais œil de tout envieux, à la rancune de tout rancunier et aux mauvaises fréquentations. Ô Allah ! Protège-les par devant et par derrière, par la droite et par la gauche, par au-dessus et par en dessous.",
+    "explanationEn": "O Allah! I entrust to You my offspring and my family, O You with whom entrusted deposits are never lost! Protect them and grant them well-being against every calamity and ailment, against illnesses and their harms, against the dangers that befall by night and day, against the evil eye of every envier, the resentment of every resentful person and bad company. O Allah! Protect them from in front and from behind, from the right and from the left, from above and from below.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2677,7 +3773,11 @@ const ahwalData = [
     "latin": "Allāhumma arzuqniyal-ḥikmata fī tarbiyatihim, war-rifqa fī muʿāmalatihim, wal-ʿadla baynahum fīl-ʿaṭāʾi wal-maḥabbati wal-kalām, wal-qudrata ʿalā fahmi ḥājātihim. Wa lā tajʿalnī aqsū ʿalayhim ḥaythu yaḥtājūna ilār-raḥmah, wa lā atahāwanu fīmā yaḥtājūna fīhi ilāt-tawjīhi wan-nuṣḥ. Allāhumma ijʿalnī qudwatan ṣāliḥatan lahum bi-afʿālī qabla aqwālī, wa lā tajʿalnī anhāhum ʿan shayʾin wa ana ātīh, wa lā adʿuwahum ilā khayrin wa ana ghāfilun ʿanh. Warzuqniṣ-ṣabra idhā akhṭaʾū, wal-ḥilma idhā ghaḍibtu, wal-inṣāfa idhākh-talafū, wa aʿinnī ʿalā an astamiʿa ilayhim kamā uḥibbu an yastamiʿū ilayy. Allāhumma alhimnī an adʿuwa lahum fī sujūdī wa khalawātī, wa an adhkurahum bil-khayri wa ashkura lahum ṣaghīra iḥsānihim qabla kabīrih. Wajʿal baytanā mawḍiʿa amānin lā yukhshā fīhi ẓulmun wa lā ihānah. Wa lā tajʿal taqṣīrī aw shiddatī sababan fī ʿuqūqihim aw buʿdihim ʿank, wagh-fir lī mā farraṭtu fīhi min ḥuqūqihim, wa aʿinhum ʿalā birrī wa aʿinnī ʿalā birrihim, wa aṣliḥ lī fī dhurriyyatī, innī tubtu ilayka wa innī minal-muslimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi la sagesse dans leur éducation, l’amabilité dans mon comportement envers eux, la justice entre eux dans le don, l’affection et la parole, et la capacité de comprendre leurs besoins. Ne me laisse pas être dur avec eux lorsqu’ils ont besoin de miséricorde, ni négligent en ce qui requiert orientation et conseil. Ô Allah ! Fais que je sois pour eux un bon exemple par mes actes avant mes paroles ; ne fais pas de moi quelqu’un qui leur interdit une chose et la fait lui-même, ni qui les appelle à un bien dont il est négligent. Accorde-moi la patience lorsqu’ils se trompent, la douceur lorsque je m’irrite, l’équité lorsqu’ils divergent, et aide-moi à les écouter comme je veux qu’on m’écoute. Ô Allah ! Inspire-moi d’invoquer pour eux dans mes prosternations et dans mon intimité, de les mentionner en bien et de remercier leur petite faveur avant la grande. Fais de notre maison un lieu de sécurité où l’on ne craint ni l’injustice ni l’humiliation. Que ma négligence ou ma dureté ne soient pas cause de leur désobéissance envers moi ni de leur éloignement de Toi ; pardonne-moi ce que j’ai négligé de leurs droits, aide-les à être bons envers moi et aide-moi à être bon envers eux, et arrange pour moi ma descendance ; je me repens devant Toi et je suis de ceux qui se soumettent.",
+    "explanationEn": "O Allah! Grant me wisdom in raising them, kindness in my dealings with them, justice among them in giving, in affection and in speech, and the ability to understand their needs. Do not let me be harsh with them when they need mercy, nor negligent in what requires guidance and advice. O Allah! Let me be a good example for them through my deeds before my words; do not make me one who forbids them something and does it himself, nor one who calls them to a good which he himself neglects. Grant me patience when they err, gentleness when I am angry, fairness when they disagree, and help me listen to them as I want to be listened to. O Allah! Inspire me to pray for them in my prostrations and in my privacy, to mention them with good and to be grateful for their small favor before the great one. Make our home a place of safety where neither injustice nor humiliation is feared. Let my negligence or my harshness not be a cause of their disobedience to me nor of their distance from You; forgive me what I neglected of their rights, help them to be good to me and help me to be good to them, and set right for me my offspring; I repent to You and I am of those who submit.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2686,9 +3786,15 @@ const ahwalData = [
     "latin": "Allāhumma lā tajʿalid-dunyā akbara hammihim wa lā mablagha ʿilmihim, wa lā tajʿalin-najāḥal-māddiyya ghāyatahumul-waḥīdah, balir-zuqhum ṣalāḥad-dīni wad-dunyā, wa ḥusnal-khuluq, wa nafʿan-nās, wa birral-wālidayn, war-raḥmata biḍ-ḍuʿafāʾ. Wajʿalhum yarawnal-qīmata fīt-taqwā wal-ʿilmi wal-amānati lā fīl-maẓāhiri wal-arqām, wa lā yaqīsūna anfusahum bimā yamlikūn, wa lā yaqīsūna ghayrahum bimā yamliku ghayruhum. Wa in fataḥta ʿalayhim bābar-rizq, fajʿalhum shākirīna munfiqīna mutawāḍiʿīn, wa in ḍayyaqta ʿalayhim fajʿalhum ṣābirīna qāniʿīna lā yudhillūna anfusahum li-makhlūq. Wa aʿidhhum minal-kibri wal-ʿujbi wal-ḥasadi wa ḥubbish-shuhrati war-riyāʾ, wajʿal niyyātihim khāliṣatan laka waḥdak. Wajʿalhum aʿwānan ʿalal-khayr, ruḥamāʾa bil-muʾminīn, thābitīna ʿalal-ḥaqq, yanfaʿūna mujtamaʿahum wa ummatahum wal-insāniyyah. Wajʿal fīhim minal-ʿizzati mā yamnaʿuhum minat-tabaʿiyyatil-ʿamyāʾ, wa minat-tawāḍuʿi mā yaḥmīhim minal-ghurūr, wajʿalhum lā taʾkhudhuhum fīka lawmatu lāʾim.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Ne fais pas de ce monde leur plus grande préoccupation ni la limite de leur savoir, ni du succès matériel leur unique objectif ; accorde-leur au contraire la droiture dans la religion et dans la vie terrestre, le bon caractère, le bénéfice pour les gens, la piété envers les parents et la compassion envers les faibles. Fais qu’ils voient la valeur dans la piété, le savoir et l’honnêteté, et non dans les apparences ni dans les chiffres ; qu’ils ne se mesurent pas à ce qu’ils possèdent ni ne mesurent les autres à ce qu’ils possèdent. Si Tu leur ouvres la porte de la subsistance, fais d’eux des reconnaissants, des généreux et des humbles ; et si Tu la leur resserres, fais d’eux des patients et des satisfaits, sans s’humilier devant aucune créature. Préserve-les de l’orgueil, de la vantardise, de l’envie, de la soif de renommée et de l’ostentation, et fais que leurs intentions soient sincères pour Toi seul. Fais qu’ils soient une aide dans le bien, compatissants envers les croyants, fermes dans la vérité, et qu’ils profitent à leur société, à leur communauté et à l’humanité. Mets en eux la dignité qui leur évite le suivisme aveugle et l’humilité qui les protège de la vanité, et fais qu’en Ton chemin ne les intimide le blâme d’aucun blâmeur.",
+    "explanationEn": "O Allah! Do not make this world their greatest concern nor the limit of their knowledge, nor material success their only goal; rather, grant them rectitude in religion and in worldly life, good character, benefit to people, piety toward parents and compassion for the weak. Let them see value in piety, knowledge and honesty, and not in appearances or numbers; let them not measure themselves by what they own nor measure others by what they own. If You open for them the door of provision, make them grateful, generous and humble; and if You narrow it for them, make them patient and content, without humbling themselves before any creature. Preserve them from pride, boasting, envy, the craving for fame and ostentation, and make their intentions sincere for You alone. Let them be a help in good, compassionate toward the believers, firm in truth, and beneficial to their society, their community and humanity. Place in them the dignity that keeps them from blind following and the humility that protects them from vanity, and let the blame of no blamer intimidate them on Your path.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux la guidance de mes enfants et je crains pour eux",
+  "titleEn": "I want guidance for my children and I fear for them"
  },
  {
   "id": "ah_marriage",
@@ -2709,7 +3815,11 @@ const ahwalData = [
     "noteEs": "Corán 30:21",
     "noCounter": true,
     "explanationEn": "And among His Signs is this, that He created for you wives from among yourselves, that you may find repose in them, and He has put between you affection and mercy. Verily, in that are indeed signs for a people who reflect. (30:21) — Translation by Hilali-Khan",
-    "explanationFr": "Un autre signe de Sa toute-puissance est d’avoir créé pour vous des épouses de votre espèce auprès desquelles vous goûtez au repos et d’avoir fait naître entre vous affection et tendresse. Voilà bien des signes pour des hommes capables de les méditer. (30:21) — Traduction de Rashid Maash"
+    "explanationFr": "Un autre signe de Sa toute-puissance est d’avoir créé pour vous des épouses de votre espèce auprès desquelles vous goûtez au repos et d’avoir fait naître entre vous affection et tendresse. Voilà bien des signes pour des hommes capables de les méditer. (30:21) — Traduction de Rashid Maash",
+    "noteFr": "Coran 30:21",
+    "noteEn": "Quran 30:21",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2722,7 +3832,11 @@ const ahwalData = [
     "noteEs": "Corán 4:19",
     "noCounter": true,
     "explanationEn": "O you who believe! You are forbidden to inherit women against their will; and you should not treat them with harshness, that you may take away part of the Mahr you have given them, unless they commit open illegal sexual intercourse; and live with them honourably. If you dislike them, it may be that you dislike a thing and Allâh brings through it a great deal of good. (4:19) — Translation by Hilali-Khan",
-    "explanationFr": "Vous qui croyez ! Il ne vous est pas permis de recevoir les femmes en héritage contre leur gré, ni de porter préjudice à vos épouses dans le but de récupérer une partie des biens que vous leur avez accordés, à moins qu’elles ne commettent une abomination prouvée. Veillez, au contraire, à vous comporter convenablement envers vos épouses. Et si vous éprouvez de l’aversion pour elles, sachez que vous pouvez avoir en aversion une chose dans laquelle Allah a placé une grande bénédiction. (4:19) — Traduction de Rashid Maash"
+    "explanationFr": "Vous qui croyez ! Il ne vous est pas permis de recevoir les femmes en héritage contre leur gré, ni de porter préjudice à vos épouses dans le but de récupérer une partie des biens que vous leur avez accordés, à moins qu’elles ne commettent une abomination prouvée. Veillez, au contraire, à vous comporter convenablement envers vos épouses. Et si vous éprouvez de l’aversion pour elles, sachez que vous pouvez avoir en aversion une chose dans laquelle Allah a placé une grande bénédiction. (4:19) — Traduction de Rashid Maash",
+    "noteFr": "Coran 4:19",
+    "noteEn": "Quran 4:19",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2733,7 +3847,13 @@ const ahwalData = [
     "explanationEs": "«El mejor de vosotros es el mejor con su familia, y yo soy el mejor de vosotros con la mía».",
     "note": "الترمذي ٣٨٩٥ · صحيح",
     "noteEs": "Tirmidhi 3895 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Le meilleur d’entre vous est le meilleur envers sa famille, et je suis le meilleur d’entre vous envers la mienne. »",
+    "explanationEn": "“The best of you is the best to his family, and I am the best of you to mine.”",
+    "noteFr": "Tirmidhi 3895 · authentique",
+    "noteEn": "Tirmidhi 3895 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2744,7 +3864,13 @@ const ahwalData = [
     "explanationEs": "«Recomendaos mutuamente buen trato hacia las mujeres».",
     "note": "البخاري ٥١٨٥ ومسلم",
     "noteEs": "Bujari 5185 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Recommandez-vous mutuellement de bien traiter les femmes. »",
+    "explanationEn": "“Advise one another to treat women well.”",
+    "noteFr": "Boukhari 5185 et Muslim",
+    "noteEn": "Bukhari 5185 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2755,7 +3881,13 @@ const ahwalData = [
     "explanationEs": "«Los creyentes de fe más completa son los de mejor carácter, y los mejores de vosotros son los mejores con sus esposas».",
     "note": "الترمذي ١١٦٢ · حسن صحيح",
     "noteEs": "Tirmidhi 1162 · hasan sahih",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Les croyants à la foi la plus complète sont ceux qui ont le meilleur caractère, et les meilleurs d’entre vous sont les meilleurs envers leurs épouses. »",
+    "explanationEn": "“The believers with the most complete faith are those with the best character, and the best of you are the best to their wives.”",
+    "noteFr": "Tirmidhi 1162 · hasan sahih",
+    "noteEn": "Tirmidhi 1162 · hasan sahih",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2766,7 +3898,13 @@ const ahwalData = [
     "explanationEs": "«Que un creyente no aborrezca a una creyente: si le disgusta un rasgo suyo, estará satisfecho con otro».",
     "note": "مسلم ١٤٦٩",
     "noteEs": "Muslim 1469",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Qu’un croyant ne déteste pas une croyante : s’il n’aime pas un de ses traits, il sera satisfait d’un autre. »",
+    "explanationEn": "“A believing man should not hate a believing woman: if he dislikes one trait in her, he will be pleased with another.”",
+    "noteFr": "Muslim 1469",
+    "noteEn": "Muslim 1469",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2775,7 +3913,11 @@ const ahwalData = [
     "latin": "Allāhumma bārik lī fī zawjī, wa bārik lahu fiyya, wajmaʿ baynanā fī khayr, wajʿal baynanā mawaddatan wa raḥmatan kamā waʿadta fī kitābik. Allāhumma ijʿal kullan minnā sakanan li-ṣāḥibih, yasturu ʿaybah, wa yaḥfaẓu ghaybah, wa yuʿīnuhu ʿalā ṭāʿatik, wa yaṣbiru ʿalā taqṣīrih. Wa idhā waqaʿa baynanā khilāfun fa-alhimnā al-ḥilma wal-inṣāf, wal-kalimata aṭ-ṭayyibah, wa lā tajʿal lish-shayṭāni baynanā sabīlā. Allāhumma urzuqnā al-qanāʿata bimā qasamt, wash-shukra ʿalā mā aʿṭayt, wajʿal baytanā bayta dhikrin wa ṣalāh, wajʿalnā qudwatan ṣāliḥatan li-awlādinā, wajmaʿnā fī al-jannati kamā jamaʿtanā fī ad-dunyā ʿalā ṭāʿatik. Allāhumma urzuqnā dhurriyyatan ṣāliḥatan taʿbuduk, wa tabarrunā, wa tadʿū lanā baʿda mawtinā, wajʿal kulla mā nataʿāwanu ʿalayhi fī baytinā khāliṣan li-wajhik, maqbūlan ʿindak.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, bénis-moi en mon conjoint et bénis mon conjoint en moi ; réunis-nous dans le bien et mets entre nous affection et miséricorde, comme Tu l’as promis dans Ton Livre. Ô Allah, fais que chacun de nous soit un apaisement pour l’autre : qu’il couvre ses défauts, garde son honneur en son absence, l’aide à T’obéir et soit patient avec ses fautes. Quand un désaccord surgit entre nous, inspire-nous la douceur, l’équité et la bonne parole, et ne donne à Satan aucun chemin entre nous. Ô Allah, accorde-nous le contentement de ce que Tu as réparti et la gratitude pour ce que Tu as donné ; fais de notre maison une maison de rappel et de prière, fais de nous un bon exemple pour nos enfants et réunis-nous au Paradis comme Tu nous as réunis en ce monde dans Ton obéissance. Ô Allah, accorde-nous une descendance droite qui T’adore, nous traite avec bonté et invoque pour nous après notre mort, et fais que tout ce en quoi nous nous entraidons dans notre foyer soit sincère pour Ton Visage et accepté par Toi.",
+    "explanationEn": "O Allah, bless me in my spouse and bless my spouse in me; gather us in good and place between us affection and mercy, as You promised in Your Book. O Allah, make each of us a tranquility for the other: covering his faults, guarding his honor in his absence, helping him to obey You and being patient with his shortcomings. When a disagreement arises between us, inspire us with gentleness, fairness and the good word, and give Satan no way between us. O Allah, grant us contentment with what You have apportioned and gratitude for what You have given; make our home a home of remembrance and prayer, make us a good example for our children and gather us in Paradise as You gathered us in this world in obedience to You. O Allah, grant us righteous offspring who worship You, treat us with kindness and pray for us after our death, and make everything in which we help each other in our home sincere for Your Face and accepted by You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2784,7 +3926,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَلِّفْ بَيْنَ قَلْبِي وَقَلْبِ زَوْجِي، وَأَصْلِحْ مَا بَيْنَنَا، وَاجْعَلْ بَيْنَنَا مَوَدَّةً وَرَحْمَةً، وَأَذْهِبْ عَنَّا الْجَفَاءَ وَالْخِصَامَ، وَارْزُقْنَا حُسْنَ الْإِصْغَاءِ وَلِينَ الْكَلَامِ، وَاجْعَلْ بَيْتَنَا سَكَنًا يَسُرُّنَا وَيُرْضِيكَ عَنَّا.",
     "latin": "Allāhumma allif bayna qalbī waqalbi zawjī, wa-aṣliḥ mā baynanā, wajʿal baynanā mawaddatan waraḥmatā, wa-adhhib ʿannal-jafāʾa wal-khiṣām, warzuqnā ḥusnal-iṣghāʾi walīnal-kalām, wajʿal baytanā sakanan yasurrunā wayurḍīka ʿannā.",
     "explanationEs": "«¡Oh Dios! Une mi corazón y el de mi pareja, arregla lo que hay entre nosotros, pon entre nosotros cariño y misericordia, aparta de nosotros la frialdad y la disputa, concédenos saber escucharnos y suavidad al hablar, y haz de nuestro hogar un lugar de sosiego que nos alegre y que Te complazca».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Unis mon cœur et celui de mon conjoint, arrange ce qui est entre nous, mets entre nous tendresse et miséricorde, écarte de nous la froideur et la querelle, accorde-nous de savoir nous écouter et la douceur dans la parole, et fais de notre foyer un lieu de quiétude qui nous réjouisse et qui Te plaise. »",
+    "explanationEn": "“O Allah! Unite my heart and my spouse’s, set right what is between us, place between us tenderness and mercy, keep coldness and quarrel away from us, grant us the ability to listen to each other and gentleness in speech, and make our home a place of tranquility that gladdens us and pleases You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2793,7 +3939,11 @@ const ahwalData = [
     "text": "رَبِّ إِنَّ بَيْنَنَا مَا لَا يَعْلَمُهُ إِلَّا أَنْتَ، فَأَعِنِّي عَلَى الصَّبْرِ وَالْعَفْوِ وَالتَّغَافُلِ، وَافْتَحْ لِي بَابَ الْحِوَارِ الْهَادِئِ مَعَ شَرِيكِ حَيَاتِي، وَاحْفَظْ بَيْتَنَا مِنْ كَيْدِ الشَّيْطَانِ الَّذِي يَسْعَى لِلتَّفْرِيقِ بَيْنَ الْمَرْءِ وَزَوْجِهِ.",
     "latin": "Rabbi inna baynanā mā lā yaʿlamuhu illā ant, fa-aʿinnī ʿalaṣ-ṣabri wal-ʿafwi wat-taghāful, waftaḥ lī bābal-ḥiwāril-hādiʾi maʿa sharīki ḥayātī, waḥfaẓ baytanā min kaydish-shayṭāni alladhī yasʿā lil-tafrīqi baynal-marʾi wazawjih.",
     "explanationEs": "«Señor mío, entre nosotros hay cosas que solo Tú conoces: ayúdame a tener paciencia, a perdonar y a pasar por alto, ábreme la puerta de un diálogo sereno con mi pareja y protege nuestro hogar de la artimaña de Shaitán, que procura separar al hombre de su esposa».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, il y a entre nous des choses que Toi seul connais : aide-moi à être patient, à pardonner et à passer sur les torts, ouvre-moi la porte d’un dialogue serein avec mon conjoint et protège notre foyer de la ruse de Shaytan, qui cherche à séparer l’homme de son épouse. »",
+    "explanationEn": "“My Lord, there are things between us that only You know: help me to be patient, to forgive and to overlook, open for me the door of a calm dialogue with my spouse and protect our home from the scheme of Shaytan, who seeks to separate a man from his wife.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2802,9 +3952,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَصْلِحْنِي لِزَوْجِي وَأَصْلِحْهُ لِي، وَأَلْهِمْنَا أَدَاءَ حُقُوقِ بَعْضِنَا بِإِحْسَانٍ، وَارْزُقْنَا الرِّضَا بِمَا قَسَمْتَ، وَاجْعَلْنَا لِبَعْضِنَا سَنَدًا فِي الشِّدَّةِ وَأُنْسًا فِي الرَّخَاءِ، وَاجْمَعْنَا عَلَى الْخَيْرِ فِي الدُّنْيَا وَالْآخِرَةِ.",
     "latin": "Allāhumma aṣliḥnī lizawjī wa-aṣliḥhu lī, wa-alhimnā adāʾa ḥuqūqi baʿḍinā bi-iḥsān, warzuqnar-riḍā bimā qasamt, wajʿalnā libaʿḍinā sanadan fish-shiddati wa-unsan fir-rakhāʾ, wajmaʿnā ʿalal-khayri fid-dunyā wal-ākhirat.",
     "explanationEs": "«¡Oh Dios! Hazme apto para mi pareja y hazla apta para mí, inspíranos a cumplir con excelencia nuestros derechos mutuos, concédenos conformidad con lo que has repartido, haznos apoyo el uno del otro en la dificultad y compañía en la bonanza, y reúnenos en el bien en esta vida y en la otra».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Rends-moi apte à mon conjoint et rends-le apte à moi, inspire-nous d’accomplir avec excellence nos droits mutuels, accorde-nous le contentement de ce que Tu as réparti, fais de nous un soutien l’un pour l’autre dans la difficulté et une compagnie dans l’aisance, et réunis-nous dans le bien en cette vie et dans l’autre. »",
+    "explanationEn": "“O Allah! Make me suited to my spouse and make my spouse suited to me, inspire us to fulfil our mutual rights with excellence, grant us contentment with what You have apportioned, make us a support for one another in hardship and a companion in ease, and gather us in good in this life and the next.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux réparer mon mariage",
+  "titleEn": "I want to mend my marriage"
  },
  {
   "id": "ah_family_problems",
@@ -2825,7 +3981,11 @@ const ahwalData = [
     "noteEs": "Corán 49:10",
     "noCounter": true,
     "explanationEn": "The believers are nothing else than brothers (in Islâmic religion). So make reconciliation between your brothers, and fear Allâh, that you may receive mercy. (49:10) — Translation by Hilali-Khan",
-    "explanationFr": "En réalité, les croyants sont des frères. Réconciliez donc vos frères ! Craignez Allah de manière à être touchés par Sa grâce ! (49:10) — Traduction de Rashid Maash"
+    "explanationFr": "En réalité, les croyants sont des frères. Réconciliez donc vos frères ! Craignez Allah de manière à être touchés par Sa grâce ! (49:10) — Traduction de Rashid Maash",
+    "noteFr": "Coran 49:10",
+    "noteEn": "Quran 49:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2838,7 +3998,11 @@ const ahwalData = [
     "noteEs": "Corán 4:128",
     "noCounter": true,
     "explanationEn": "And if a woman fears cruelty or desertion on her husband’s part, there is no sin on them both if they make terms of peace between themselves; and making peace is better. And human inner-selves are swayed by greed. But if you do good and keep away from evil, verily, Allâh is Ever Well-Acquainted with what you do. (4:128) — Translation by Hilali-Khan",
-    "explanationFr": "Si une femme se sent dédaignée ou délaissée par son époux, l’un et l’autre ne commettent aucun péché s’ils parviennent à un arrangement. Il est d’ailleurs toujours préférable de trouver un compromis, bien que l’homme soit par nature égoïste. Mais si, redoutant d’être injustes, vous vous montrez bienveillants, sachez qu’Allah est parfaitement informé de votre comportement. (4:128) — Traduction de Rashid Maash"
+    "explanationFr": "Si une femme se sent dédaignée ou délaissée par son époux, l’un et l’autre ne commettent aucun péché s’ils parviennent à un arrangement. Il est d’ailleurs toujours préférable de trouver un compromis, bien que l’homme soit par nature égoïste. Mais si, redoutant d’être injustes, vous vous montrez bienveillants, sachez qu’Allah est parfaitement informé de votre comportement. (4:128) — Traduction de Rashid Maash",
+    "noteFr": "Coran 4:128",
+    "noteEn": "Quran 4:128",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2851,7 +4015,13 @@ const ahwalData = [
     "explanationEs": "«¿Os informo de algo mejor que el ayuno, la oración y la limosna? —Sí. —Reconciliar a la gente».",
     "note": "أبو داود ٤٩١٩ · صحيح",
     "noteEs": "Abu Dawud 4919 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Vous informerai-je de quelque chose de meilleur que le jeûne, la prière et l’aumône ? — Oui. — Réconcilier les gens. »",
+    "explanationEn": "“Shall I tell you of something better than fasting, prayer and charity? — Yes. — Reconciling people.”",
+    "noteFr": "Abu Dawud 4919 · authentique",
+    "noteEn": "Abu Dawud 4919 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2862,7 +4032,13 @@ const ahwalData = [
     "explanationEs": "«No es quien mantiene los lazos aquel que corresponde, sino quien, cuando le cortan los suyos, los une».",
     "note": "البخاري ٥٩٩١",
     "noteEs": "Bujari 5991",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Celui qui maintient les liens n’est pas celui qui rend la pareille, mais celui qui, lorsqu’on coupe les siens, les renoue. »",
+    "explanationEn": "“The one who maintains ties is not the one who reciprocates, but the one who, when his ties are cut, reconnects them.”",
+    "noteFr": "Boukhari 5991",
+    "noteEn": "Bukhari 5991",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2873,7 +4049,13 @@ const ahwalData = [
     "explanationEs": "«No entrará en el Paraíso quien corta los lazos de parentesco».",
     "note": "البخاري ٥٩٨٤ ومسلم",
     "noteEs": "Bujari 5984 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« N’entrera pas au Paradis celui qui coupe les liens de parenté. »",
+    "explanationEn": "“The one who severs the ties of kinship will not enter Paradise.”",
+    "noteFr": "Boukhari 5984 et Muslim",
+    "noteEn": "Bukhari 5984 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -2884,7 +4066,13 @@ const ahwalData = [
     "explanationEs": "«No os envidiéis, no os odiéis, no os deis la espalda y sed siervos de Dios, hermanos».",
     "note": "مسلم ٢٥٦٣",
     "noteEs": "Muslim 2563",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ne vous enviez pas, ne vous haïssez pas, ne vous tournez pas le dos et soyez serviteurs d’Allah, frères. »",
+    "explanationEn": "“Do not envy one another, do not hate one another, do not turn your backs on one another, and be servants of Allah, brothers.”",
+    "noteFr": "Muslim 2563",
+    "noteEn": "Muslim 2563",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -2893,7 +4081,11 @@ const ahwalData = [
     "latin": "Allāhummaj-maʿ qulūbanā ʿalal-maḥabbati wal-khayr, wa allif baynanā kamā allafta bayna qulūbi ʿibādikaṣ-ṣāliḥīn, wa aṣliḥ mā baynanā idhākh-talafnā, wa azil min buyūtinā asbāban-nizāʿi wal-khiṣām, wa alhimnā kalimatan ṭayyibatan tuṭfiʾul-ghaḍab, wa qalban yaʿfū wa yaṣfaḥ. Warzuqnī mawaddatan wa raḥmatan maʿa rafīqi darbī, wa aʿinnā ʿalā an nakūna sakanan li-baʿḍinā, nasturu ʿuyūba baʿḍinā wa nuʿīnu ʿalā ṭāʿatik. Rabbij-ʿalnī muqīmaṣ-ṣalāti wa min dhurriyyatī, Rabbanā wa taqabbal duʿāʾ. Wajʿal majālisanā majālisa khayrin wa dhikr, wa naqqi alsinatanā minal-ghībati wan-namīmah, wa ṭahhir ṣudūranā minash-shaḥnāʾ. Wajʿalnā ahla baytin yajtamiʿūna ʿalaṣ-ṣalāti wa ʿalaṭ-ṭaʿāmi wa ʿalal-ḥadīthiṭ-ṭayyib. Wajʿal fī buyūtinā sunanan mubārakah: salāman idhā dakhalnā, wa basmalatan ʿindaṭ-ṭaʿām, wa shukran ʿalan-niʿmah, wa ṣalātan fī jamāʿah, wa dhikran ʿindaṣ-ṣabāḥi wal-masāʾ. Allāhummarḥam wālidayya kamā rabbayānī ṣaghīrā, wagh-fir lahumā wa akrim nuzulahumā, wa aʿinnī ʿalā birrihimā wa humā ḥayyāni wa baʿdal-mamāt, wajʿal birrī bihimā sababan li-riḍāka ʿannī.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Réunis nos cœurs dans l’amour et le bien, unis nos affections comme Tu as uni celles de Tes serviteurs vertueux, réconcilie ce qui est entre nous lorsque nous divergeons et élimine de nos foyers les causes de querelle et de conflit ; inspire-nous une bonne parole qui éteigne la colère et un cœur qui pardonne et passe sur les torts. Accorde-moi affection et miséricorde envers celui qui partage ma vie, et aide-nous à être un apaisement l’un pour l’autre, en couvrant nos fautes mutuelles et en nous aidant dans Ton obéissance. Mon Seigneur, fais que j’accomplisse la prière, ainsi que ma descendance ; notre Seigneur, accepte mon invocation. Fais que nos réunions soient des réunions de bien et de rappel, purifie nos langues de la médisance et de la calomnie, et purifie nos poitrines de la rancune. Fais de nous des gens de maison qui se rassemblent pour la prière, pour le repas et pour la bonne conversation. Fais qu’il y ait dans nos foyers des habitudes bénies : saluer en entrant, dire « au nom d’Allah » avant de manger, remercier pour le bienfait, prier en communauté et invoquer Allah le matin et le soir. Ô Allah ! Fais miséricorde à mes parents comme ils m’ont élevé tout petit, pardonne-leur, honore leur demeure, aide-moi à être bon envers eux de leur vivant et après leur mort, et fais que mon bon traitement envers eux soit cause de Ton agrément envers moi.",
+    "explanationEn": "O Allah! Join our hearts in love and good, unite our affections as You united those of Your righteous servants, reconcile what is between us when we differ and remove from our homes the causes of dispute and conflict; inspire us with a good word that extinguishes anger and a heart that forgives and overlooks. Grant me affection and mercy toward the one who shares my life, and help us be a tranquility for one another, covering each other’s faults and helping each other in obeying You. My Lord, make me one who establishes prayer, and my offspring too; our Lord, accept my supplication. Make our gatherings gatherings of good and remembrance, cleanse our tongues of backbiting and slander, and purify our chests of resentment. Make us a household that gathers for prayer, for meals and for good conversation. Let there be in our homes blessed customs: greeting on entering, saying “in the name of Allah” before eating, giving thanks for blessings, praying in congregation and remembering Allah morning and evening. O Allah! Have mercy on my parents as they raised me when I was small, forgive them, honor their abode, help me to be good to them in their lifetime and after their death, and make my good treatment of them a cause of Your pleasure with me.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -2902,7 +4094,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَا مُصْلِحَ الْقُلُوبِ، أَصْلِحْ ذَاتَ بَيْنِنَا فِي أُسْرَتِنَا، وَاجْمَعْ شَمْلَنَا بَعْدَ الْفُرْقَةِ، وَانْزِعْ مِنْ صُدُورِنَا كُلَّ غِلٍّ وَحِقْدٍ، وَاجْعَلْنَا إِخْوَةً مُتَحَابِّينَ نَتَسَامَحُ وَنَتَعَاوَنُ وَلَا يَنْقَطِعُ بَيْنَنَا الْوُدُّ.",
     "latin": "Allāhumma yā muṣliḥal-qulūb, aṣliḥ dhāta bayninā fī usratinā, wajmaʿ shamlanā baʿdal-furqat, wanziʿ min ṣudūrinā kulla ghillin waḥiqd, wajʿalnā ikhwatan mutaḥābbīna natasāmaḥu wanataʿāwanu walā yanqaṭiʿu baynanal-wudd.",
     "explanationEs": "«¡Oh Dios, que reconcilias los corazones! Arregla lo que hay entre nosotros en nuestra familia, reúne lo que se dispersó, arranca de nuestros pechos todo rencor y resentimiento y haznos hermanos que se quieren, se perdonan, se ayudan y no pierden nunca el afecto».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, Toi qui réconcilies les cœurs ! Arrange ce qui est entre nous dans notre famille, rassemble ce qui s’est dispersé, arrache de nos poitrines toute rancune et tout ressentiment et fais de nous des frères qui s’aiment, se pardonnent, s’entraident et ne perdent jamais l’affection. »",
+    "explanationEn": "“O Allah, who reconciles hearts! Set right what is between us in our family, gather what has scattered, pull out of our chests all rancor and resentment and make us brothers who love one another, forgive one another, help one another and never lose affection.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -2911,7 +4107,11 @@ const ahwalData = [
     "text": "رَبِّ هَوِّنْ عَلَيَّ مَا أَلْقَاهُ مِنْ أَهْلِي، وَأَعِنِّي عَلَى أَنْ أَصِلَ مَنْ قَطَعَنِي وَأُعْطِيَ مَنْ حَرَمَنِي وَأَعْفُوَ عَمَّنْ ظَلَمَنِي، وَلَا تَجْعَلْ خِلَافَاتِنَا تَهْدِمُ مَا بَنَيْنَاهُ، وَاحْفَظْ لِسَانِي مِنْ كَلِمَةٍ تُؤْذِي وَقَلْبِي مِنْ قَسْوَةٍ.",
     "latin": "Rabbi hawwin ʿalayya mā alqāhu min ahlī, wa-aʿinnī ʿalā an aṣila man qaṭaʿanī wa-uʿṭiya man ḥaramanī wa-aʿfuwa ʿamman ẓalamanī, walā tajʿal khilāfātinā tahdimu mā banaynāh, waḥfaẓ lisānī min kalimatin tuʾdhī waqalbī min qaswat.",
     "explanationEs": "«Señor mío, alivia lo que me toca vivir con mi familia; ayúdame a unir a quien me corta, a dar a quien me priva y a perdonar a quien me perjudica; que nuestras diferencias no destruyan lo que hemos construido, y guarda mi lengua de la palabra que hiere y mi corazón de la dureza».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, allège ce que je vis avec ma famille ; aide-moi à unir celui qui me coupe, à donner à celui qui me prive et à pardonner à celui qui me lèse ; que nos différences ne détruisent pas ce que nous avons construit, et garde ma langue de la parole qui blesse et mon cœur de la dureté. »",
+    "explanationEn": "“My Lord, ease what I live through with my family; help me reconnect with whoever cuts me off, give to whoever deprives me and forgive whoever wrongs me; let our differences not destroy what we have built, and guard my tongue from the word that wounds and my heart from hardness.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -2920,9 +4120,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْحِكْمَةَ فِي التَّعَامُلِ مَعَ أَهْلِي، وَالصَّبْرَ عَلَى طِبَاعِهِمْ، وَالْعَدْلَ فِيمَا بَيْنَنَا، فَاهْدِهِمْ إِلَى الْحَقِّ وَاهْدِنِي، وَاجْعَلْ مَا بَيْنَنَا مُصَالَحَةً تُرْضِيكَ، وَاحْفَظْ أُسْرَتَنَا مِنْ نَزَغَاتِ الشَّيْطَانِ وَوَسَاوِسِهِ.",
     "latin": "Allāhumma innī asʾalukal-ḥikmata fit-taʿāmuli maʿa ahlī, waṣ-ṣabra ʿalā ṭibāʿihim, wal-ʿadla fīmā baynanā, fahdihim ilal-ḥaqqi wahdinī, wajʿal mā baynanā muṣālaḥatan turḍīk, waḥfaẓ usratanā min nazaghātish-shayṭāni wawasāwisih.",
     "explanationEs": "«¡Oh Dios! Te pido sabiduría para tratar con mi familia, paciencia con sus temperamentos y justicia entre nosotros; guíalos hacia la verdad y guíame a mí, haz que lo que hay entre nosotros sea una reconciliación que Te complazca y protege a nuestra familia de los incitamientos y susurros de Shaitán».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande la sagesse pour traiter avec ma famille, la patience envers leurs tempéraments et la justice entre nous ; guide-les vers la vérité et guide-moi, fais que ce qui est entre nous soit une réconciliation qui Te plaise et protège notre famille des incitations et des murmures de Shaytan. »",
+    "explanationEn": "“O Allah! I ask You for wisdom in dealing with my family, patience with their temperaments and justice among us; guide them to the truth and guide me, make what is between us a reconciliation that pleases You and protect our family from the incitements and whispers of Shaytan.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’ai des problèmes familiaux",
+  "titleEn": "I have family problems"
  },
  {
   "id": "ah_tawba",
@@ -2943,7 +4149,11 @@ const ahwalData = [
     "noteEs": "Corán 7:23",
     "noCounter": true,
     "explanationEn": "They said: \"Our Lord! We have wronged ourselves. If You forgive us not, and bestow not upon us Your Mercy, we shall certainly be of the losers.\" (7:23) — Translation by Hilali-Khan",
-    "explanationFr": "Ils dirent :  Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. (7:23) — Traduction de Rashid Maash"
+    "explanationFr": "Ils dirent :  Seigneur ! Nous avons été injustes envers nous-mêmes. Si Tu nous refuses Ton pardon et nous prives de Ta miséricorde, nous serons à jamais perdus. (7:23) — Traduction de Rashid Maash",
+    "noteFr": "Coran 7:23",
+    "noteEn": "Quran 7:23",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -2956,7 +4166,11 @@ const ahwalData = [
     "noteEs": "Corán 3:147",
     "noCounter": true,
     "explanationEn": "And they said nothing but: \"Our Lord! Forgive us our sins and our transgressions (in keeping our duties to You), establish our feet firmly, and give us victory over the disbelieving folk.\" (3:147) — Translation by Hilali-Khan",
-    "explanationFr": "Ces hommes n’avaient que ces mots à la bouche :  Veuille, Seigneur, nous pardonner nos péchés et nos excès, raffermir nos pas et nous faire triompher des impies ! (3:147) — Traduction de Rashid Maash"
+    "explanationFr": "Ces hommes n’avaient que ces mots à la bouche :  Veuille, Seigneur, nous pardonner nos péchés et nos excès, raffermir nos pas et nous faire triompher des impies ! (3:147) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:147",
+    "noteEn": "Quran 3:147",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -2967,7 +4181,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ٦٣٠٦",
     "noteEs": "Bujari 6306",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Tu es mon Seigneur, il n’y a de divinité digne d’adoration que Toi. Tu m’as créé et je suis Ton serviteur. Je demeure fidèle à Ton pacte et à Ta promesse autant que je le peux.\n\nJe me réfugie auprès de Toi contre le mal de ce que j’ai fait. Je reconnais devant Toi Tes bienfaits envers moi et je reconnais mes péchés. Pardonne-moi donc, car nul ne peut pardonner les péchés sauf Toi.",
+    "explanationEn": "O Allah! You are my Lord, there is no deity worthy of worship except You. You created me and I am Your servant. I remain faithful to Your covenant and Your promise as much as I can.\n\nI seek refuge in You from the evil of what I have done. I acknowledge before You Your blessings upon me and I acknowledge my sins. So forgive me, for none can forgive sins except You.",
+    "noteFr": "Boukhari 6306",
+    "noteEn": "Bukhari 6306",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -2978,7 +4198,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ٦٣٩٩ ومسلم",
     "noteEs": "Bujari 6399 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Pardonne mes erreurs et mon ignorance, mes excès dans mes affaires et ce que Tu sais mieux que moi.\nÔ Allah ! Pardonne ce que je fais sérieusement et en plaisantant, mes méprises et mes actes intentionnels, car tout cela fait partie de moi.\nÔ Allah ! Pardonne ce que j’ai fait auparavant et ce que je ferai après, ce que j’ai caché et ce que j’ai manifesté, et ce que Tu sais mieux que moi.\nTu es Celui qui avance et Celui qui retarde, et Tu es capable de toute chose.",
+    "explanationEn": "O Allah! Forgive my mistakes and my ignorance, my excesses in my affairs and what You know better than I.\nO Allah! Forgive what I do in earnest and in jest, my errors and my intentional acts, for all of that is part of me.\nO Allah! Forgive what I have done before and what I will do after, what I have concealed and what I have made manifest, and what You know better than I.\nYou are the One who brings forward and the One who delays, and You have power over all things.",
+    "noteFr": "Boukhari 6399 et Muslim",
+    "noteEn": "Bukhari 6399 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -2993,7 +4219,13 @@ const ahwalData = [
     "noteBeforeEs": "Se dice en la postración:",
     "noCounter": true,
     "noteBeforeFr": "On le dit en prosternation :",
-    "noteBeforeEn": "Said in prostration:"
+    "noteBeforeEn": "Said in prostration:",
+    "explanationFr": "« Ô Allah ! Pardonne-moi tous mes péchés, les petits et les grands, les premiers et les derniers, les publics et les cachés. »",
+    "explanationEn": "“O Allah! Forgive me all my sins, the small and the great, the first and the last, the public and the hidden.”",
+    "noteFr": "Muslim 483",
+    "noteEn": "Muslim 483",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -3004,7 +4236,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ١٥١٦ · صحيح",
     "noteEs": "Abu Dawud 1516 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! Pardonne-moi et accepte mon repentir, car en vérité Tu es Celui qui accepte le repentir, le Miséricordieux.",
+    "explanationEn": "My Lord! Forgive me and accept my repentance, for indeed You are the One who accepts repentance, the Merciful.",
+    "noteFr": "Abu Dawud 1516 · authentique",
+    "noteEn": "Abu Dawud 1516 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -3013,7 +4251,11 @@ const ahwalData = [
     "latin": "Allāhumma urzuqnī tawbatan ṣādiqatan qabla fawāti al-awān, wa-aṣliḥ lī dīnī wa-dunyāya wa-ākhiratī. Allāhumm-aghfir lī dhunūbī kullahā, mā ʿalimtu minhā wa-mā lam aʿlam, wa-mā asrartu wa-mā aʿlantu. Wa-aʿinnī ʿalā adāʾi al-ḥuqūqi wa-tarki al-maẓālimi wa-iṣlāḥi mā astaṭīʿu iṣlāḥah. Allāhumm-ajʿal khayra ayyāmī ākhirahā, wa-khayra aʿmālī khawātīmahā, wajʿal liqāʾaka ghāyata rajāʾī, warzuqnī ḥusna al-khātimah. Allāhumma innī asʾaluka khayra al-masʾalah, wa khayra ad-duʿāʾ, wa khayra an-najāḥ, wa khayra al-ʿamal, wa khayra ath-thawāb, wa khayra al-ḥayāh, wa khayra al-mamāt, wa thabbitnī, wa thaqqil mawāzīnī, wa ḥaqqiq īmānī, wa-rfaʿ darajatī, wa taqabbal ṣalātī, wa-ghfir khaṭīʾatī, wa asʾaluka ad-darajāti al-ʿulā mina al-jannah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi un repentir sincère avant qu’il ne soit trop tard, et redresse ma religion, ma vie d’ici-bas et ma vie future. Pardonne tous mes péchés, ceux que je connais et ceux que j’ignore, ceux que j’ai cachés et ceux que j’ai rendus publics. Aide-moi à accomplir les droits des autres, à abandonner les injustices et à réparer tout ce qui est à ma portée. Fais que mes derniers jours soient les meilleurs de ma vie et que mes dernières œuvres soient les meilleures. Fais que la rencontre avec Toi soit l’aboutissement de mon espoir et accorde-moi une bonne fin. Ô Allah, je Te demande le meilleur de ce qui peut être demandé, la meilleure invocation, la meilleure réussite, la meilleure œuvre, la meilleure récompense, la meilleure vie et la meilleure mort. Donne-moi la fermeté, alourdis ma balance, réalise ma foi, élève mon rang, accepte ma prière et pardonne ma faute ; et je Te demande les degrés les plus élevés du Paradis.",
+    "explanationEn": "O Allah! Grant me a sincere repentance before it is too late, and set right my religion, my worldly life and my future life. Forgive all my sins, those I know and those I do not, those I have concealed and those I have made public. Help me fulfil the rights of others, abandon injustices and repair everything within my reach. Make my last days the best of my life and my last deeds the best. Make the meeting with You the culmination of my hope and grant me a good ending. O Allah, I ask You for the best that can be asked, the best supplication, the best achievement, the best deed, the best reward, the best life and the best death. Give me steadfastness, make my scale heavy, realize my faith, raise my rank, accept my prayer and forgive my fault; and I ask You for the highest degrees of Paradise.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3022,7 +4264,11 @@ const ahwalData = [
     "latin": "Ilāhī, in lam taghfir lī fa-man yaghfir lī? Wa in lam tarḥamnī fa-man yarḥamunī? Wa in lam taqbal tawbatī fa-biman aʿūdhu wa ilā man aljaʾu? Antal-Ghafūrur-Raḥīm, wa Antat-Tawwābul-Karīm, wa Anta alladhī tadʿū ʿibādaka ilat-tawbati wa taftaḥu lahum abwābar-raḥmah. Jiʾtuka biqalbin yaʿrifu taqṣīrah, wa nafsin tarjū ʿafwak, wa ʿaynin tasʾaluka an taghfira lahā mā naẓarat ilayhi min ḥarām, wa lisānin yastaghfiruka mimmā qāla min bāṭil. Faqbal inābatī, wa aṣliḥ mā fasada min amrī, wa aʿinnī ʿalā an lā aʿūda iladh-dhanbi baʿda an ʿaraftu qubḥah. In akhṭaʾtu fa-anā ʿabdun ḍaʿīf, wa in aḥsantu fa-bifaḍlika wa tawfīqik, fa-lakal-ḥamdu fil-ḥālayn. Lā tajʿalnī astakhiffu bil-maʿṣiyah, wa lā aghtarru biṭ-ṭāʿah, wa lā aqnaṭu minal-maghfirah. Wa idhā daʿawtuka fajʿal duʿāʾī khāliṣā, wa idhā istaghfartuka fajʿal istighfārī ṣādiqā, wa idhā waʿadtuka bit-tawbati fa-aʿinnī ʿalal-wafāʾ. Warzuqnī qalban salīmā, wa ʿamalan mutaqabbalā, wa rizqan ṭayyibā, wa khātimatan ḥasanah, wa raḥmatan tasʿanī yawma alqāk.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Dieu ! Si Tu ne me pardonnes pas, qui pourra me pardonner ? Si Tu n’as pas pitié de moi, qui l’aura ? Et si Tu n’acceptes pas mon repentir, auprès de qui me réfugier et vers qui aller ? Tu es le Pardonneur, le Miséricordieux ; Tu es Celui qui accepte le repentir, le Généreux ; Tu es Celui qui appelle Ses serviteurs au repentir et leur ouvre les portes de la miséricorde. Je suis venu à Toi avec un cœur qui reconnaît sa faute, une âme qui espère Ton pardon, des yeux qui Te demandent pardon pour ce qu’ils ont regardé d’illicite et une langue qui Te demande pardon pour ce qu’elle a dit de faux. Accepte mon retour, redresse ce qui s’est corrompu dans mon affaire et aide-moi à ne pas retomber dans le péché après en avoir connu la laideur. Si je fais une erreur, je suis un faible serviteur ; et si je fais le bien, c’est par Ta faveur et Ta réussite, à Toi donc la louange dans les deux cas. Ne permets pas que je méprise la désobéissance, ni que je m’enorgueillisse de l’obéissance, ni que je désespère du pardon. Quand je T’invoque, rends mon invocation sincère ; quand je Te demande pardon, rends ma demande véridique ; et quand je Te promets le repentir, aide-moi à l’accomplir. Accorde-moi un cœur sain, des œuvres acceptées, une subsistance pure, une bonne fin et une miséricorde qui m’embrasse le jour où je Te rencontrerai.",
+    "explanationEn": "My God! If You do not forgive me, who can forgive me? If You do not have mercy on me, who will? And if You do not accept my repentance, in whom shall I take refuge and to whom shall I go? You are the Forgiver, the Merciful; You are the One who accepts repentance, the Generous; You are the One who calls His servants to repentance and opens for them the doors of mercy. I have come to You with a heart that acknowledges its fault, a soul that hopes for Your forgiveness, eyes that ask You forgiveness for what they looked at of the unlawful and a tongue that asks You forgiveness for the falsehood it spoke. Accept my return, set right what has become corrupted in my affair and help me not to return to sin after having known its ugliness. If I err, I am a weak servant; and if I do good, it is by Your favor and Your success, so Yours is the praise in both cases. Do not let me belittle disobedience, nor become vain over obedience, nor despair of forgiveness. When I call upon You, make my supplication sincere; when I ask Your forgiveness, make my request truthful; and when I promise You repentance, help me fulfil it. Grant me a sound heart, accepted deeds, pure provision, a good ending and a mercy that encompasses me on the day I meet You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3031,7 +4277,11 @@ const ahwalData = [
     "latin": "Ilāhī, ʿalimta ḍaʿfanā fa-fataḥta lanā bāba at-tawbah, wa ʿalimta taqṣīranā fa-waʿadta at-tāʾibīna bil-maghfirah, wa amhaltanā li-narjiʿa ilayk, wa satarta ʿalaynā li-nastaḥyiya mink, wa daʿawtanā ilā bābika li-taghfira lanā, wa qābalta isāʾatanā bil-iḥsān. Ilāhī, mā amartanā bil-istighfāri illā wa Anta turīdul-maghfirah, wa lawlā karamuka mā alhamtanāl-maʿdhirah. Antal-mubtadiʾu bin-nawāli qablas-suʾāl, wal-muʿṭī minal-ifḍāli fawqal-āmāl. Innā lā narjū illā ghufrānak, wa lā naṭlubu illā iḥsānak. Ilāhī, qad waʿadta man tāba ilayka bil-qabūl, wa man daʿāka bil-ijābah, wa mani istaghfaraka bil-maghfirah, wa hā naḥnu bi-bābika tāʾibūna dāʿūna mustaghfirūn, fa-anjiz lanā mā waʿadtanā, fa-innaka lā tukhlifu al-mīʿād.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Tu as connu notre faiblesse et Tu nous as ouvert la porte du repentir ; Tu as connu nos fautes et Tu as promis le pardon à ceux qui se repentent ; Tu nous as donné un délai pour que nous revenions à Toi, Tu nous as couverts pour que nous ressentions de la pudeur devant Toi, Tu nous as appelés à Ta porte pour nous pardonner et Tu as répondu à notre mal par la bonté. Ô mon Dieu ! Tu ne nous as ordonné de demander pardon que parce que Tu désires pardonner, et sans Ta générosité Tu ne nous aurais pas inspiré l’excuse. Tu es Celui qui commence le don avant qu’on Te le demande, et Celui qui accorde des faveurs au-delà des espérances. Nous n’espérons que Ton pardon et ne cherchons que Ta bonté. Mon Dieu, Tu as promis d’accepter celui qui se repent devant Toi, de répondre à celui qui Te supplie et de pardonner à celui qui Te demande pardon ; et nous voici à Ta porte, repentants, suppliants et demandant pardon. Accomplis donc ce que Tu nous as promis, car Tu ne manques pas à la promesse.",
+    "explanationEn": "O my God! You knew our weakness and opened for us the door of repentance; You knew our faults and promised forgiveness to those who repent; You gave us a respite so that we would return to You, You covered us so that we would feel modesty before You, You called us to Your door to forgive us and You answered our evil with kindness. O my God! You only commanded us to ask forgiveness because You wish to forgive, and were it not for Your generosity You would not have inspired us with the excuse. You are the One who begins the giving before being asked, and who grants favors beyond hopes. We hope for nothing but Your forgiveness and seek nothing but Your kindness. My God, You have promised to accept whoever repents before You, to answer whoever beseeches You and to forgive whoever asks Your forgiveness; and here we are at Your door, repentant, beseeching and asking forgiveness. Fulfil, then, what You promised us, for You do not break the promise.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3040,9 +4290,15 @@ const ahwalData = [
     "latin": "Ilāhī, Antal-Muḥsinu wa anal-musīʾ, wa min shaʾnil-muḥsini itmāmu iḥsānih, wa min shaʾnil-musīʾil-iʿtirāfu bi-ʿudwānih. Yā man amhala wa mā ahmala, wa satara ḥattā ka-annahu ghafara, Antal-Ghaniyyu wa anal-faqīr, wa Antal-ʿAzīzu wa anal-dhalīl. Ilāhī, man siwāka aṭmaʿanā fī ʿafwika wa jūdika wa karamik? Wa alhamanā shukra naʿmāʾik, wa atā binā ilā bābik, wa ragghabanā fīmā aʿdadtahu li-aḥbābik? Hal dhālika kulluhu illā mink? Dalaltanā ʿalayk, wa jiʾta binā ilayk. Wā khaybata man ṭaradtahu ʿan bābik! Wā ḥasrata man abʿadtahu ʿan ṭarīqi aḥbābik! Ilāhī, fa-kamā jiʾta binā ilā bābika fa-lā taruddanā ʿanh, wa kamā hadaytanā ilayka fa-lā taḥjubnā ʿan raḥmatik, wajʿalnā min aḥbābika alladhīna qarrabtahum wa raḍīta ʿanhum wa raḍū ʿank.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Tu es le Bienfaiteur et je suis le malfaiteur ; il appartient au bienfaiteur de parachever sa faveur, et il appartient au malfaiteur de reconnaître sa transgression. Ô Toi qui as accordé un répit et n’as pas négligé, qui as couvert les fautes au point de sembler pardonner. Tu es le Riche et je suis le pauvre, Tu es le Puissant et moi l’humilié. Ô mon Dieu ! Qui, sinon Toi, nous a fait désirer Ton pardon, Ta générosité et Ta noblesse ? Qui nous a inspiré la gratitude pour Tes bienfaits, nous a amenés à Ta porte et nous a fait désirer ce que Tu as préparé pour Tes bien-aimés ? N’est-ce pas tout cela grâce à Toi ? Tu nous as guidés vers Toi et nous as amenés devant Toi. Quel échec que celui de celui que Tu chasses de Ta porte, et quelle peine que celle de celui que Tu éloignes du chemin de Tes bien-aimés ! Mon Dieu, de même que Tu nous as amenés jusqu’à Ta porte, ne nous en éloigne pas ; et de même que Tu nous as guidés vers Toi, ne nous voile pas Ta miséricorde. Fais de nous Tes bien-aimés, ceux que Tu as rapprochés, dont Tu es satisfait et qui sont satisfaits de Toi.",
+    "explanationEn": "O my God! You are the Doer of good and I am the evildoer; it is for the doer of good to complete his favor, and for the evildoer to acknowledge his transgression. O You who granted respite and did not neglect, who covered faults to the point of seeming to forgive. You are the Rich and I am the poor, You are the Mighty and I the humbled. O my God! Who but You made us long for Your forgiveness, Your generosity and Your nobility? Who inspired us with gratitude for Your blessings, brought us to Your door and made us desire what You have prepared for Your beloved? Is not all of this thanks to You? You guided us to You and brought us before You. What a failure is that of the one whom You drive from Your door, and what a sorrow that of the one whom You distance from the path of Your beloved! My God, just as You have brought us to Your door, do not drive us away from it; and just as You have guided us to You, do not veil Your mercy from us. Make us among Your beloved, whom You drew near, with whom You were pleased and who were pleased with You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux me repentir et abandonner les péchés",
+  "titleEn": "I want to repent and leave sins behind"
  },
  {
   "id": "ah_prayer_steadfast",
@@ -3063,7 +4319,11 @@ const ahwalData = [
     "noteEs": "Corán 14:40-41",
     "noCounter": true,
     "explanationEn": "\"O my Lord! Make me one who performs As-Salât (Iqâmat-as-Salât ), and (also) from my offspring, our Lord! And accept my invocation. \"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:40-41) — Translation by Hilali-Khan",
-    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. (14:40-41) — Traduction de Rashid Maash"
+    "explanationFr": "Rends-moi, Seigneur, assidu à la prière, ainsi qu’une partie de ma descendance. Veuille, Seigneur, exaucer mon invocation. Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. (14:40-41) — Traduction de Rashid Maash",
+    "noteFr": "Coran 14:40-41",
+    "noteEn": "Quran 14:40-41",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3076,7 +4336,11 @@ const ahwalData = [
     "noteEs": "Corán 2:127",
     "noCounter": true,
     "explanationEn": "And (remember) when Ibrâhîm (Abraham) and (his son) Ismâ‘îl (Ishmael) were raising the foundations of the House (the Ka‘bah at Makkah), (saying), \"Our Lord! Accept (this service) from us. Verily! You are the All-Hearer, the All-Knower.\" (2:127) — Translation by Hilali-Khan",
-    "explanationFr": "Au moment où ils établissaient les fondations du Sanctuaire, Abraham et Ismaël priaient :  Veuille, Seigneur, accepter cette œuvre de notre part ! Tu es, en vérité, Celui qui entends tout et sais tout. (2:127) — Traduction de Rashid Maash"
+    "explanationFr": "Au moment où ils établissaient les fondations du Sanctuaire, Abraham et Ismaël priaient :  Veuille, Seigneur, accepter cette œuvre de notre part ! Tu es, en vérité, Celui qui entends tout et sais tout. (2:127) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:127",
+    "noteEn": "Quran 2:127",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3087,7 +4351,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Me refugio en Ti de un conocimiento que no beneficia, de un corazón que no se humilla, de un alma que nunca se sacia y de una súplica que no es respondida».",
     "note": "مسلم ٢٧٢٢",
     "noteEs": "Muslim 2722",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre une science qui ne profite pas, un cœur qui ne s’humilie pas, une âme qui ne se rassasie jamais et une invocation qui n’est pas exaucée. »",
+    "explanationEn": "“O Allah! I seek refuge in You from knowledge that does not benefit, a heart that is not humbled, a soul that is never satisfied and a supplication that is not answered.”",
+    "noteFr": "Muslim 2722",
+    "noteEn": "Muslim 2722",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3102,7 +4372,13 @@ const ahwalData = [
     "noteBeforeEs": "Súplica de apertura, tras el takbir inicial de la oración:",
     "noCounter": true,
     "noteBeforeFr": "Invocation d’ouverture, après le takbir initial de la prière :",
-    "noteBeforeEn": "The opening supplication, after the initial takbir of the prayer:"
+    "noteBeforeEn": "The opening supplication, after the initial takbir of the prayer:",
+    "explanationFr": "« Ô Allah ! Éloigne entre moi et mes fautes comme Tu as éloigné l’orient de l’occident ; ô Allah ! Purifie-moi des fautes comme on nettoie de sa saleté le vêtement blanc. »",
+    "explanationEn": "“O Allah! Put distance between me and my faults as You have put distance between the east and the west; O Allah! Cleanse me of faults as a white garment is cleansed of dirt.”",
+    "noteFr": "Boukhari 744 et Muslim 598",
+    "noteEn": "Bukhari 744 and Muslim 598",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -3113,7 +4389,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ٣٣٧٠ ومسلم",
     "noteEs": "Bujari 3370 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde Tes bénédictions à Muhammad et à la famille de Muhammad, comme Tu les as accordées à Ibrahim et à la famille d’Ibrahim. En vérité, Tu es Digne de louange et Glorieux. Ô Allah ! Bénis Muhammad et la famille de Muhammad, comme Tu as béni Ibrahim et la famille d’Ibrahim. En vérité, Tu es Digne de louange et Glorieux.",
+    "explanationEn": "O Allah! Send Your blessings upon Muhammad and the family of Muhammad, as You sent them upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious. O Allah! Bless Muhammad and the family of Muhammad, as You blessed Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.",
+    "noteFr": "Boukhari 3370 et Muslim",
+    "noteEn": "Bukhari 3370 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -3124,7 +4406,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Pon luz en mi corazón, luz en mi vista y luz en mi oído».",
     "note": "البخاري ٦٣١٦ ومسلم ٧٦٣",
     "noteEs": "Bujari 6316 y Muslim 763",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Mets une lumière dans mon cœur, une lumière dans ma vue et une lumière dans mon ouïe. »",
+    "explanationEn": "“O Allah! Place light in my heart, light in my sight and light in my hearing.”",
+    "noteFr": "Boukhari 6316 et Muslim 763",
+    "noteEn": "Bukhari 6316 and Muslim 763",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 7,
@@ -3133,7 +4421,11 @@ const ahwalData = [
     "latin": "Allāhumma ḥabbib ilayya al-īmāna waṭ-ṭāʿah, wa-zayyin-humā fī qalbī, wa-karrih ilayya al-kufra wal-fusūqa wal-ʿiṣyān. Allāhumm-ajʿalnī ajidu rāḥatī fī aṣ-ṣalāh, wa-unsī fī tilāwati kitābik, wa-faraḥī fī dhikrika wa-shukrik. Lā tajʿali al-ʿibādata ʿādatan khāliyyatan mina al-khushūʿ, bal urzuqnī ḥuḍūra al-qalbi wa-ṣidqa an-niyyati wa-ḥusna al-mutābaʿah. Allāhumma aʿinnī ʿalā al-qiyāmi idhā kasiltu, wa-ʿalā aṣ-ṣiyāmi idhā ḍaʿuftu, wa-ʿalā aṣ-ṣadaqati idhā amsaktu, wa-ʿalā al-ʿafwi idhā ghaḍibtu. Wajʿal aʿmālī kullahā ṣāliḥatan, wa-li-wajhika khāliṣatan, wa-ʿalā hadyi nabiyyika muwāfiqah. Allāhumma ijʿal qurrata ʿaynī fī aṣ-ṣalāti kamā jaʿaltahā qurrata ʿayni nabiyyika ṣallā Allāhu ʿalayhi wa sallam, wajʿalnī mimman yuḥāfiẓūna ʿalayhā fī awqātihā, wa yuqīmūnahā bi-khushūʿihā wa arkānihā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais que j’aime la foi et l’obéissance, embellis les deux dans mon cœur et fais que je déteste la mécréance, la perversité et la désobéissance. Permets-moi de trouver le repos dans la prière, la sérénité dans la récitation de Ton Livre et la joie dans Ton rappel et Ta gratitude. Ne permets pas que mon adoration soit une habitude vide d’humilité et de concentration ; accorde-moi la présence du cœur, la sincérité dans l’intention et la fidélité à l’exemple prophétique. Aide-moi à me lever pour T’adorer quand je ressens de la paresse, à jeûner quand c’est difficile pour moi, à faire l’aumône quand j’ai tendance à retenir mes biens et à pardonner quand je suis en colère. Fais que toutes mes œuvres soient droites, sincères pour Toi et conformes à la guidance de Ton Prophète. Ô Allah, fais que la joie de mes yeux soit dans la prière, comme Tu l’as faite joie des yeux de Ton Prophète ﷺ, et fais de moi l’un de ceux qui la soignent dans ses horaires et l’accomplissent avec son humilité et ses piliers.",
+    "explanationEn": "O Allah! Make me love faith and obedience, beautify both in my heart and make me hate disbelief, wickedness and disobedience. Let me find rest in prayer, tranquility in reciting Your Book and joy in remembering and thanking You. Do not let my worship be an empty habit without humility and concentration; grant me presence of heart, sincerity in intention and fidelity to the prophetic example. Help me rise to worship You when I feel lazy, to fast when it is difficult for me, to give charity when I tend to hold on to my wealth and to forgive when I am angry. Make all my deeds upright, sincere for You and in line with the guidance of Your Prophet. O Allah, let the delight of my eyes be in prayer, as You made it the delight of the eyes of Your Prophet ﷺ, and make me one of those who take care of it in its times and establish it with its humility and its pillars.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3142,7 +4434,11 @@ const ahwalData = [
     "latin": "Ilāhī, asʾaluka qalban yaskunu ilā dhikrik, wa lisānan yaṣduqu fī shukrik, wa ʿamalan taqbaluhu bi-faḍlik. Ilāhī, idhā tazāḥamat fī ṣadrī al-humūmu faftaḥ lī bāba al-rajāʾ, wa idhā athqalatnī al-dhunūbu fa-dhakkirnī bi-saʿati ʿafwik. Lā tajʿalnī anẓuru ilā qillati ʿamalī fa-ayʾas, wa lā ilā saʿati raḥmatika fa-aghtar, bal ijmaʿ lī bayna khawfin yuṣliḥunī wa rajāʾin yuqarribunī mink. Yā Rabbi, bārik lī fī waqtī, wa aṣliḥ lī niyyatī, wa aʿinnī ʿalā adāʾi al-ḥuqūqi wa tarki mā lā yurḍīk. In mariḍtu fa-kun lī shāfiyā, wa in ḥazintu fa-kun lī muʾnisā, wa in taḥayyartu fahdinī ilā arshadi amrī. Wajʿalnī raḥīman bi-ʿibādik, ṣādiqan fī waʿdī, mutawāḍiʿan ʿinda al-khayr, ṣābiran ʿinda al-balāʾ. Allāhumma lā taḥrimnī ladhdhata munājātik, wa lā taqṭaʿ ʿannī unsa qurbik, wa-khtim lī bi-riḍāka wa ḥusni liqāʾik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Je Te demande un cœur qui trouve la quiétude dans Ton rappel, une langue sincère dans Ta gratitude et des œuvres que Tu acceptes par Ta générosité. Quand les soucis s’entassent dans ma poitrine, ouvre-moi la porte de l’espoir ; et quand les péchés me pèsent, rappelle-moi l’immensité de Ton pardon. Ne permets pas que la rareté de mes œuvres me mène au désespoir ni que l’ampleur de Ta miséricorde me rende présomptueux. Réunis en moi une crainte qui me corrige et un espoir qui me rapproche de Toi. Bénis mon temps, redresse mon intention et aide-moi à accomplir les droits et à abandonner ce qui ne Te plaît pas. Si je tombe malade, sois mon guérisseur ; si je m’attriste, sois ma compagnie ; et si je m’égare, guide-moi vers ce qui est le plus droit. Fais de moi quelqu’un de miséricordieux envers Tes serviteurs, fidèle à ma parole, humble dans le bien et patient dans les épreuves. Ne me prive ni du délice de T’invoquer ni de la proximité qui réconforte. Conclus ma vie par Ton agrément et une belle rencontre avec Toi.",
+    "explanationEn": "O my God! I ask You for a heart that finds tranquility in Your remembrance, a tongue sincere in thanking You and deeds that You accept by Your generosity. When worries crowd my chest, open for me the door of hope; and when sins weigh on me, remind me of the immensity of Your forgiveness. Do not let the scarcity of my deeds lead me to despair nor the vastness of Your mercy make me presumptuous. Unite in me a fear that corrects me and a hope that draws me near to You. Bless my time, set right my intention and help me fulfil rights and abandon what does not please You. If I fall ill, be my healer; if I grow sad, be my companion; and if I become confused, guide me to what is most upright. Make me merciful toward Your servants, faithful to my word, humble in good and patient in trials. Do not deprive me of the delight of calling upon You nor of the nearness that comforts. Conclude my life with Your pleasure and a good meeting with You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3151,7 +4447,11 @@ const ahwalData = [
     "latin": "Allāhumm-ajʿalnī mimman yadhkurūnaka fī khalwatihim wa-jalwatihim, wa-yakhāfūnaka fī as-sirri wal-ʿalāniyah, wa-yarjūna raḥmataka fī kulli ḥāl. Allāhumma idhā kuntu waḥīdan fa-lā tajʿal waḥdatī sababan lil-maʿṣiyah, bal waffiqnī li-dhikrika wa-qirāʾati kitābika wa-muḥāsabati nafsī. Wa-idhā kuntu bayna an-nāsi fajʿalnī ḥasana al-khuluq, ṣādiqa al-lisān, munṣifan fī al-ḥaqq. Allāhumma lā tajʿalnī uẓhiru aṣ-ṣalāḥa wa-ukhfī al-fasād, bal aṣliḥ bāṭinī wa-ẓāhirī, wajʿalnī muttaqiyan laka fī kulli makān. Warzuqnī unsan bi-ṭāʿatik, wa-sakīnatan bi-dhikrik, wa-ḥayāʾan minka yamnaʿunī mina al-maʿāṣī. Allāhumma ijʿalnī akhshāka ka-annī arāk, wa asʿidnī bi-taqwāk, wa lā tushqinī bi-maʿṣiyatik, wajʿal khalwatī maʿmūratan bi-murāqabatik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais de moi l’un de ceux qui se souviennent de Toi quand ils sont seuls et quand ils sont en compagnie, Te craignent en privé et en public et espèrent Ta miséricorde en toute circonstance. Quand je suis seul, ne permets pas que ma solitude soit une cause de désobéissance ; accorde-moi de me souvenir de Toi, de lire Ton Livre et d’examiner mes propres actes. Quand je suis parmi les gens, fais que j’aie de bonnes manières, que je parle avec sincérité et que je sois juste en défendant la vérité. Ne permets pas que je montre une droiture extérieure tout en cachant une corruption intérieure. Redresse mon intérieur et mon extérieur et rends-moi conscient de Toi en tout lieu. Accorde-moi la quiétude dans Ton obéissance, la sérénité par Ton rappel et une pudeur révérencielle devant Toi qui m’empêche de commettre des péchés. Ô Allah, fais que je Te craigne comme si je Te voyais, rends-moi heureux par Ta crainte, ne me rends pas malheureux par la désobéissance envers Toi et remplis ma solitude de la conscience de Ta présence.",
+    "explanationEn": "O Allah! Make me one of those who remember You when alone and when in company, fear You in private and in public and hope for Your mercy in every circumstance. When I am alone, do not let my solitude be a cause of disobedience; grant me to remember You, read Your Book and examine my own deeds. When I am among people, let me have good manners, speak sincerely and be just in defending the truth. Do not let me show outward uprightness while hiding inner corruption. Set right my inner and outer self and make me aware of You in every place. Grant me tranquility in obeying You, serenity through Your remembrance and a reverent modesty before You that keeps me from committing sins. O Allah, make me fear You as if I saw You, make me happy with fear of You, do not make me wretched through disobeying You and fill my solitude with awareness of Your presence.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3160,9 +4460,15 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka al-ikhlāṣa fī qawlī wa-ʿamalī, waṣ-ṣidqa fī maḥabbatī lak, wa-th-thabāta ʿalā dīnik. Allāhumma naqqi qalbī min ṭalabi madḥi an-nāsi, wa-min ḥubbi aẓ-ẓuhūri wal-manzilah, wajʿal qaṣdī fī ʿamalī ibtighāʾa marḍātik. Idhā ʿamiltu ṣāliḥan fa-lā tajʿalnī uʿjabu bi-nafsī, wa-idhā akhṭaʾtu fa-lā tajʿalnī uṣirru ʿalā dhanbī. Allāhumma ʿallimnī an ukhfiya min ʿamalī mā kāna aṣlaḥa li-qalbī, wa-an uḥsina fī ʿamalī mā istaṭaʿt. Wajʿalnī uḥibbuka fī as-sirri wal-ʿalāniyah, wa-aṭlubu riḍāka fī kulli ḥāl. Waghfir lī mā dakhala ʿalā niyyatī min khalal, warzuqnī qalban salīman wa-ʿamalan maqbūlā. Allāhumma innī aʿūdhu bika mina ash-shirki al-khafiyy, wa min an atazayyana lin-nāsi bimā taʿlamu minnī khilāfah, wa Anta ʿallāmu al-ghuyūb.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande la sincérité dans mes paroles et mes actes, la véracité dans mon amour pour Toi et la fermeté dans Ta religion. Purifie mon cœur du désir de recevoir des éloges des gens, d’aimer la notoriété et de rechercher une position élevée. Fais que mon intention en agissant soit d’atteindre Ton agrément. Quand j’accomplis une bonne œuvre, ne permets pas que je m’admire moi-même ; et quand je commets une erreur, ne permets pas que je persiste dans mon péché. Enseigne-moi à cacher de mes œuvres ce qui est meilleur pour la sincérité de mon cœur et à m’efforcer de bien faire tout ce que je peux. Fais que je T’aime en privé et en public et que je cherche Ton agrément en toute circonstance. Pardonne tout défaut qui a affecté mon intention et accorde-moi un cœur sain et des œuvres acceptées. Ô Allah, je me réfugie auprès de Toi contre l’association cachée et contre le fait de paraître devant les gens ce que Tu sais ne pas être en moi, car Tu es le Connaisseur de l’invisible.",
+    "explanationEn": "O Allah! I ask You for sincerity in my words and deeds, truthfulness in my love for You and steadfastness in Your religion. Purify my heart of the desire to receive praise from people, to love prominence and to seek high position. Make my intention in acting to attain Your pleasure. When I do a good deed, do not let me admire myself; and when I make a mistake, do not let me persist in my sin. Teach me to hide from my deeds whatever is best for the sincerity of my heart and to strive to do well everything I can. Make me love You in private and in public and seek Your pleasure in every circumstance. Forgive any flaw that has affected my intention and grant me a sound heart and accepted deeds. O Allah, I seek refuge in You from hidden shirk and from appearing before people as what You know I am not, for You are the Knower of the unseen.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux de la constance et du recueillement dans la prière",
+  "titleEn": "I want steadfastness and humility in prayer"
  },
  {
   "id": "ah_guidance",
@@ -3183,7 +4489,11 @@ const ahwalData = [
     "noteEs": "Corán 1:6-7",
     "noCounter": true,
     "explanationEn": "Guide us to the Straight Way. The Way of those on whom You have bestowed Your Grace, not (the way) of those who earned Your Anger (i.e. those who knew the Truth, but did not follow it) nor of those who went astray (i.e. those who did not follow the Truth out of ignorance and error)., (1:6-7) — Translation by Hilali-Khan",
-    "explanationFr": "Guide-nous dans le droit chemin, chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés, ni celui des égarés. (1:6-7) — Traduction de Rashid Maash"
+    "explanationFr": "Guide-nous dans le droit chemin, chemin de ceux que Tu as comblés de Tes grâces, non celui des réprouvés, ni celui des égarés. (1:6-7) — Traduction de Rashid Maash",
+    "noteFr": "Coran 1:6-7",
+    "noteEn": "Quran 1:6-7",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3196,7 +4506,11 @@ const ahwalData = [
     "noteEs": "Corán 3:8",
     "noCounter": true,
     "explanationEn": "(They say): \"Our Lord! Let not our hearts deviate (from the truth) after You have guided us, and grant us mercy from You. Truly, You are the Bestower.\" (3:8) — Translation by Hilali-Khan",
-    "explanationFr": "Ils disent :  Seigneur ! Ne détourne pas nos cœurs de la foi après nous avoir guidés, mais accorde-nous, par un effet de Ta miséricorde, de Tes faveurs en nous maintenant fermement attachés à la foi. C’est Toi le Grand Donateur ! (3:8) — Traduction de Rashid Maash"
+    "explanationFr": "Ils disent :  Seigneur ! Ne détourne pas nos cœurs de la foi après nous avoir guidés, mais accorde-nous, par un effet de Ta miséricorde, de Tes faveurs en nous maintenant fermement attachés à la foi. C’est Toi le Grand Donateur ! (3:8) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:8",
+    "noteEn": "Quran 3:8",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3207,7 +4521,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم ٧٧٠",
     "noteEs": "Muslim 770",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Seigneur de Jibril, Mikail et Israfil. Créateur des cieux et de la terre, Connaisseur de l’invisible et du visible. Tu juges entre Tes serviteurs de ce sur quoi ils divergeaient. Guide-moi, avec Ta permission, vers la vérité dans ce sur quoi on diverge.",
+    "explanationEn": "O Allah! Lord of Jibril, Mikail and Israfil. Creator of the heavens and the earth, Knower of the unseen and the seen. You judge between Your servants concerning that over which they differed. Guide me, by Your permission, to the truth in that over which there is difference.",
+    "noteFr": "Muslim 770",
+    "noteEn": "Muslim 770",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3216,7 +4536,11 @@ const ahwalData = [
     "latin": "Allāhumma ihdinī ilā aṣ-ṣirāṭi al-mustaqīm, wa-waffiqnī li-ittibāʿi al-ḥaqqi fī aqwālī wa-aʿmālī. Allāhumma lā takilnī ilā raʾyī waḥdahu, wa-aʿinnī ʿalā ṭalabi al-ʿilmi an-nāfiʿi wa-mashūrati ahli al-khayr. Idhā ikhtalafat ʿalayya al-umūru fa-baṣṣirnī biṣ-ṣawāb, wa-idhā ẓahara lī al-ḥaqqu fa-aʿinnī ʿalā qabūlihi wal-ʿamali bih. Waṣrif ʿannī subula aḍ-ḍalāl. Allāhumma innī asʾaluka al-hudā was-sadād, wa aʿūdhu bika mina al-ḥayrati baʿda al-bayān, wa mina aḍ-ḍalāli baʿda al-hudā, wa mina az-zayghi baʿda al-istiqāmah. Allāhumma idhā ishtabahat ʿalayya as-subulu fa-hdinī ilā aqwamihā, wa idhā taʿāraḍat ʿalayya al-ārāʾu fa-alhimnī aṣwabahā, wa idhā daʿatnī nafsī ilā al-hawā fa-ruddanī ilā kitābika wa sunnati nabiyyika ṣallā Allāhu ʿalayhi wa sallam, wa lā tajʿal lish-shayṭāni ʿalā qalbī sabīlā. Innaka tahdī man tashāʾu ilā ṣirāṭin mustaqīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Guide-moi sur le droit chemin et aide-moi à suivre la vérité dans mes paroles et mes œuvres. Ne me laisse pas dépendre uniquement de mon propre jugement ; aide-moi à rechercher la science bénéfique et le conseil des gens droits. Quand les affaires deviennent confuses pour moi, montre-moi ce qui est juste ; et quand la vérité m’apparaît, aide-moi à l’accepter et à agir conformément à elle. Éloigne de moi les chemins de l’égarement. Ô Allah, je Te demande la guidance et la justesse, et je me réfugie auprès de Toi contre la confusion après la clarté, l’égarement après la guidance et la déviation après la rectitude. Ô Allah, quand les chemins se confondent pour moi, guide-moi vers le plus droit ; quand les opinions se contredisent pour moi, inspire-moi la plus juste ; et quand mon âme m’appelle à suivre la passion, fais-moi revenir à Ton Livre et à la Sunna de Ton Prophète ﷺ, et ne donne à Satan aucun chemin sur mon cœur. En vérité, Tu guides qui Tu veux vers un chemin droit.",
+    "explanationEn": "O Allah! Guide me on the straight path and help me follow the truth in my words and deeds. Do not let me depend solely on my own judgment; help me seek beneficial knowledge and the counsel of upright people. When matters become confusing to me, show me what is right; and when the truth becomes clear to me, help me accept it and act in accordance with it. Keep the paths of misguidance away from me. O Allah, I ask You for guidance and right judgment, and I seek refuge in You from confusion after clarity, from misguidance after guidance and from deviation after uprightness. O Allah, when the paths become confused for me, guide me to the most upright; when opinions contradict one another for me, inspire me with the most correct; and when my soul calls me to follow whim, bring me back to Your Book and the Sunnah of Your Prophet ﷺ, and give Satan no way over my heart. Indeed You guide whom You will to a straight path.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3225,7 +4549,11 @@ const ahwalData = [
     "latin": "Allāhumma innī faqīrun ilā raḥmatika, muḥtājun ilā hidāyatika, ḍaʿīfun illā bi-ʿawnik. Lā astaghnī ʿan faḍlik, wa-lā astaṭīʿu ath-thabāta ʿalā ṭāʿatika illā bi-tawfīqik. Allāhumma aṣliḥ qalbī ḥattā yuḥibbaka ḥubban ṣādiqan, wa-yakhshāka khashyatan taḥmiluhu ʿalā tarki al-maʿāṣī, wa-yarjū raḥmataka rajāʾan yamnaʿuhu mina al-qunūṭ. Allāhumma lā tajʿalnī aghtarru bi-ʿamalī, wa-lā aʿtamidu ʿalā quwwatī, bal ijʿali iʿtimādī ʿalayka waḥdak, maʿa al-akhdhi bil-asbābi wal-ʿamali bimā amart. Warzuqnī qalban mutawāḍiʿan, wa-lisānan dhākiran, wa-nafsan tāʾibatan, wa-ʿamalan mukhliṣan li-wajhik. Ilāhī, kayfa aʿtamidu ʿalā nafsī wa hiya aḍʿafu mā amlik, am kayfa arkanu ilā ʿamalī wa huwa aqallu mā uqaddim? Fa-aghninī bika ʿan kulli aḥad, wa ʿallimnī min ladunka ʿilman nāfiʿā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je suis pauvre et dans le besoin de Ta miséricorde, j’ai besoin de Ta guidance et je suis faible sans Ton aide. Je ne puis me passer de Ta faveur ni demeurer ferme dans Ton obéissance sans Ton secours. Redresse mon cœur pour que je T’aime sincèrement, que je Te craigne d’une crainte révérencielle qui m’éloigne des péchés et que j’espère Ta miséricorde d’un espoir qui me protège du désespoir. Ne permets pas que je m’enorgueillisse de mes œuvres ni que je dépende de ma propre force. Fais que ma confiance soit placée en Toi seul, sans cesser de prendre les moyens licites et d’accomplir ce que Tu as ordonné. Accorde-moi un cœur humble, une langue qui se souvienne de Toi, une âme repentante et des œuvres accomplies avec sincérité pour Toi. Mon Dieu, comment m’appuierais-je sur moi-même, alors que je suis ce que je possède de plus faible ? Ou comment compterais-je sur mes œuvres, alors qu’elles sont le moins que je puisse offrir ? Fais-moi donc suffire avec Toi face à tous et enseigne-moi de Ta part une science bénéfique.",
+    "explanationEn": "O Allah! I am poor and in need of Your mercy, I need Your guidance and I am weak without Your help. I cannot do without Your favor nor stand firm in obeying You without Your aid. Set right my heart so that I love You sincerely, fear You with a reverent fear that keeps me from sins and hope for Your mercy with a hope that protects me from despair. Do not let me become vain over my deeds nor depend on my own strength. Place my trust in You alone, without ceasing to take lawful means and to do what You have commanded. Grant me a humble heart, a tongue that remembers You, a repentant soul and deeds done sincerely for Your sake. My God, how could I rely on myself, when I am the weakest thing I possess? Or how could I count on my deeds, when they are the least I can offer? Make me, then, sufficient with You against all, and teach me from You beneficial knowledge.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3234,7 +4562,11 @@ const ahwalData = [
     "latin": "Allāhumm-arzuqnī ḥubbaka wa-ḥubba anbiyāʾika wa-rusulika wa-ʿibādika aṣ-ṣāliḥīn, wajʿalnī attabiʿu al-ḥaqqa wa-uḥibbu ahlah. Allāhumma ṭahhir qalbī mina al-ḥasadi wal-ḥiqdi wa-sūʾi aẓ-ẓann, wa-lā tajʿalnī afraḥu bi-zallāti an-nāsi aw atamannā zawāla niʿamihim. ʿAllimnī an uḥibba al-khayra li-ikhwānī, wa-an anṣaḥahum bi-rifqin, wa-an atajāwaza ʿan zallātihim mā istaṭaʿt. Allāhumm-ajʿal maḥabbatī laka tadfaʿunī ilā al-ʿadli war-raḥmati wal-iḥsān, wa-lā tajʿalhā sababan lil-kibri awi al-iḥtiqāri li-ghayrī. Wajmaʿnī bi-ʿibādika aṣ-ṣāliḥīna ʿalā al-īmāni wal-khayr, warzuqnā ṣidqa al-maḥabbati wa-ḥusna al-akhlāq. Fa-inna awthaqa ʿurā al-īmāni al-ḥubbu fīka wal-bughḍu fīk, fa-jʿal ḥubbī wa bughḍī laka waḥdak, lā li-hawan wa lā li-dunyā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Accorde-moi Ton amour, l’amour de Tes prophètes et messagers et l’amour de Tes serviteurs vertueux. Fais que je suive la vérité et que j’aime ceux qui la suivent. Purifie mon cœur de l’envie, de la rancune et des mauvais soupçons. Ne permets pas que je me réjouisse des erreurs des gens ni que je souhaite qu’ils perdent les bienfaits qu’ils possèdent. Enseigne-moi à désirer le bien pour mes frères, à les conseiller avec amabilité et à passer sur leurs erreurs autant que je le peux. Fais que mon amour pour Toi me pousse à la justice, à la miséricorde et à l’excellence dans le comportement, et ne permets pas qu’il devienne une cause d’arrogance ou de mépris envers les autres. Réunis mon chemin avec celui de Tes serviteurs vertueux dans la foi et le bien, et accorde-nous la sincérité dans l’amour et les bonnes manières. Car le lien le plus ferme de la foi est d’aimer pour Toi et de détester pour Toi ; fais donc que mon amour et mon rejet soient pour Toi seul, et non par caprice ni pour des intérêts mondains.",
+    "explanationEn": "O Allah! Grant me Your love, the love of Your prophets and messengers and the love of Your righteous servants. Make me follow the truth and love those who follow it. Purify my heart of envy, rancor and evil suspicions. Do not let me rejoice at people’s errors nor wish that they lose the blessings they possess. Teach me to wish good for my brothers, to advise them kindly and to overlook their errors as much as I can. Let my love for You drive me to justice, mercy and excellence in conduct, and do not let it become a cause of arrogance or contempt toward others. Join my path with that of Your righteous servants in faith and good, and grant us sincerity in love and good manners. For the firmest bond of faith is to love for You and to hate for You; so let my love and my rejection be for You alone, and not for whim or worldly interests.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3243,7 +4575,11 @@ const ahwalData = [
     "latin": "Allāhumma kamā aḥsanta khalqī fa-aḥsin khuluqī, wahdinī li-aḥsanil-akhlāq, lā yahdī li-aḥsanihā illā Ant, waṣrif ʿannī sayyiʾahā, lā yaṣrifu ʿannī sayyiʾahā illā Ant. Allāhumma-jʿalnī layyinan hayyinan maʿa ʿibādik, raḥīman biḍ-ḍuʿafāʾ, ṣabūran ʿalal-adhā, ʿafuwwan ʿindal-maqdirah, ṣādiqan fil-ḥadīth, amīnan idhāʾtumintu, wafiyyan idhā ʿāhadt. Wa naqqi qalbī minal-kibri wal-ʿujbi wal-ḥiqdi wal-ḥasad, wa lisānī minal-ghībati wan-namīmati wa fuḥshil-qawl. Wa allif bayna qalbī wa qulūbi ikhwānī, wajʿal fī ṣadrī salāmatan li-kulli muslim, warzuqnī birra wālidayya wa ṣilata raḥimī wa ḥusnal-jiwār. Allāhumma innaka waṣafta nabiyyaka bi-annahū ʿalā khuluqin ʿaẓīm, farzuqnī ḥusnal-iqtidāʾi bihī fī akhlāqihī wa sunnatih. Waḥfaẓnī minal-ghaḍab, wajʿalnī ḥalīman ʿindal-ghaḍab, shākiran ʿindan-niʿmah, ṣābiran ʿindal-muṣībah, wajʿalnī min aḥabbi ʿibādika ilayka wa aqrabihim manzilatan yawmal-qiyāmah. Warzuqnīl-ḥayāʾ, fa-innal-ḥayāʾa minal-īmān, war-rifqa fil-amri kullih, wal-kalimataṭ-ṭayyibah, wajʿal tabassumī fī wajhi akhī ṣadaqah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! De même que Tu as embelli ma création, embellis mon caractère. Guide-moi vers les meilleures manières, nul ne guide vers les meilleures sinon Toi, et éloigne de moi les mauvaises, nul n’éloigne de moi les mauvaises sinon Toi. Ô Allah ! Rends-moi doux et facile envers Tes serviteurs, compatissant envers les faibles, patient face à l’offense, indulgent quand j’ai le pouvoir, véridique dans la parole, digne de confiance quand on me confie quelque chose et fidèle quand je m’engage. Purifie mon cœur d’orgueil, de vanité, de rancune et d’envie, et ma langue de médisance, de calomnie et de paroles obscènes. Réconcilie mon cœur avec les cœurs de mes frères, mets dans ma poitrine la paix envers tout musulman et accorde-moi le bon traitement de mes parents, le soin de mes proches et le bon voisinage. Ô Allah ! Tu as décrit Ton Prophète comme doté d’un caractère sublime ; accorde-moi de le suivre bien dans son caractère et dans sa Sunna. Préserve-moi de la colère, rends-moi clément quand je m’irrite, reconnaissant devant le bienfait, patient devant le malheur, et fais de moi l’un des serviteurs les plus aimés de Toi et les plus proches en rang le Jour de la Résurrection. Accorde-moi la pudeur, car la pudeur fait partie de la foi, l’amabilité en toute affaire et la bonne parole, et fais que mon sourire à mon frère soit une aumône.",
+    "explanationEn": "O Allah! Just as You have made my creation beautiful, make my character beautiful. Guide me to the best manners, none guides to the best but You, and keep the bad ones away from me, none keeps the bad away from me but You. O Allah! Make me gentle and easygoing with Your servants, compassionate to the weak, patient under offense, forbearing when I have power, truthful in speech, trustworthy when something is entrusted to me and faithful when I make a pact. Cleanse my heart of pride, vanity, rancor and envy, and my tongue of backbiting, slander and obscene words. Reconcile my heart with the hearts of my brothers, place in my chest peace toward every Muslim and grant me good treatment of my parents, care for my relatives and good neighborliness. O Allah! You have described Your Prophet as one of sublime character; grant me to follow him well in his character and his Sunnah. Preserve me from anger, make me forbearing when I am angry, grateful before blessing, patient before misfortune, and make me one of the servants most beloved to You and closest in rank on the Day of Resurrection. Grant me modesty, for modesty is part of faith, kindness in every matter and the good word, and make my smile to my brother a charity.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3252,7 +4588,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, yā Laṭīfu yā Raḥīm, yā Shāfī yā Kāfī, lā takhfā ʿalayka awjāʿul-ʿibādi wa lā dumūʿuhum, wa lā shifāʾa illā shifāʾuk, wa lā ʿāfiyata illā ʿāfiyatuk. Asʾalukal-ʿāfiyata fī badanī, was-sakīnata fī nafsī, war-rāḥata fī qalbī, wal-barakata fī ʿumrī. Allāhumma ʿāfinī fī badanī, Allāhumma ʿāfinī fī samʿī, Allāhumma ʿāfinī fī baṣarī. Allāhumma innī asʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wa dunyāya wa ahlī wa mālī. Wa mattiʿnī bi-ṣiḥḥatī mā aḥyaytanī, wajʿalhā ʿawnan lī ʿalā ṭāʿatika lā sababan li-ghaflatī, wa lā tajʿalnī mimman lā yaʿrifu qadral-ʿāfiyati illā idhā faqadahā. Waḥfaẓnī min bayni yadayya wa min khalfī, wa ʿan yamīnī wa ʿan shimālī wa min fawqī, wa aʿūdhu bi-ʿaẓamatika an ughtāla min taḥtī. Allāhumma arzuqnī nawman hāniʾan wa ṭaʿāman ṭayyiban wa quwwatan fī jasadī astaʿīnu bihā ʿalā ʿibādatika wa ʿalā khidmati ahlī wan-nās, wajʿal lī min kulli saqamin amānan wa min kulli ḍaʿfin sanadā, wa aʿūdhu bika minal-barasi wal-junūni wal-judhāmi wa sayyiʾil-asqām. Wa mattiʿnī bi-samʿī wa baṣarī wajʿalhumal-wārith minnī, wa qinī sharra mā akhshā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur, ô Subtil, ô Miséricordieux, ô Guérisseur, ô Suffisant ! Ne Te sont cachées ni les douleurs des serviteurs ni leurs larmes ; il n’y a de guérison que Ta guérison ni de bien-être que Ton bien-être. Je Te demande le bien-être dans mon corps, la sérénité dans mon âme, le repos dans mon cœur et la bénédiction dans ma vie. Ô Allah ! Donne-moi le bien-être dans mon corps, dans mon ouïe et dans ma vue. Ô Allah ! Je Te demande le pardon et le bien-être dans ma religion, ma vie terrestre, ma famille et mes biens. Fais que je jouisse de ma santé tant que Tu me donnes la vie, fais qu’elle soit une aide dans Ton obéissance et non une cause de ma négligence, et ne fais pas de moi l’un de ceux qui ne connaissent la valeur du bien-être qu’une fois qu’ils l’ont perdu. Protège-moi par devant et par derrière, par ma droite et par ma gauche et par au-dessus de moi, et je me réfugie dans Ta grandeur contre le fait d’être surpris par en dessous. Ô Allah ! Accorde-moi un sommeil tranquille, une nourriture pure et une force dans mon corps par laquelle je sois aidé dans Ton adoration et dans le service de ma famille et des gens ; fais que de toute maladie vienne pour moi la sécurité et de toute faiblesse un soutien, et je me réfugie auprès de Toi contre la lèpre blanche, la folie, la lèpre et les mauvaises maladies. Fais-moi jouir de mon ouïe et de ma vue, fais qu’elles durent en moi jusqu’à la fin et préserve-moi du mal que je crains.",
+    "explanationEn": "O Lord, O Subtle, O Merciful, O Healer, O Sufficient! The pains of Your servants and their tears are not hidden from You; there is no healing but Your healing nor well-being but Your well-being. I ask You for well-being in my body, serenity in my soul, rest in my heart and blessing in my life. O Allah! Give me well-being in my body, in my hearing and in my sight. O Allah! I ask You for forgiveness and well-being in my religion, my worldly life, my family and my possessions. Let me enjoy my health as long as You give me life, make it a help in obeying You and not a cause of my heedlessness, and do not make me one of those who do not know the value of well-being until they lose it. Protect me from in front and behind, from my right and my left and from above me, and I seek refuge in Your greatness from being taken unawares from beneath me. O Allah! Grant me tranquil sleep, pure food and a strength in my body by which I am helped in worshipping You and in serving my family and people; let every illness bring me safety and every weakness a support, and I seek refuge in You from leprosy, madness, elephantiasis and evil diseases. Let me enjoy my hearing and my sight, make them last in me until the end and preserve me from the evil I fear.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3261,7 +4601,11 @@ const ahwalData = [
     "latin": "Allāhumma in massanī taʿabun fa-anta taʿlamuh, wa in aṣābanī alamun fa-lā yakhfā ʿalayk, wa in ʿajaztu ʿan waṣfi mā ashʿuru bihi fa-anta aʿlamu bi-ḥālī min nafsī. Asʾaluka an tukhaffifa ʿannī mā ajid, wa an tarzuqaniṣ-ṣabra wa ḥusnat-taʿāmuli maʿal-balāʾ, wa an taftaḥa lī abwābal-ʿilājin-nāfiʿi wal-asbābil-mashrūʿati lish-shifāʾ. Aʿūdhu bi-ʿizzatika wa qudratika min sharri mā ajidu wa uḥādhir. Allāhumma Rabban-nās, adhhibil-baʾs, washfi antash-Shāfī, lā shifāʾa illā shifāʾuk, shifāʾan lā yughādiru saqamā. Wajʿal lī fīmā uʿālijuhu barakatan wa nafʿā, wa waffiqnī ilā ṭabībin amīnin ḥādhiq, wajʿal mā ākhudhuhu min dawāʾin sababan lish-shifāʾi bi-idhnik, fa-innad-dawāʾa lā yanfaʿu illā bi-amrik, wal-asbāba kullahā khalquka wa taḥta taqdīrik. Warzuqnī an aḍaʿa yadī ʿalā mawḍiʿil-alami fa-aqūla: bismillāhi thalāthā, wa uʿīdat-taʿawwudha sabʿā. Wa lā tajʿalnī ashkū ilan-nāsi shakwā tūrithut-tasakhkhuṭ, wa lākin ashkū baththī wa ḥuznī ilayk. Waktub lī bi-hādhal-alami ajraṣ-ṣābirīn, wa lā tajʿalhu ḥijāban baynī wa bayna dhikrik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Si la fatigue me touche, Tu le sais ; si la douleur m’afflige, elle ne T’est pas cachée ; et si je suis incapable de décrire ce que je ressens, Tu connais mon état mieux que moi-même. Je Te demande de soulager ce que j’endure, de m’accorder la patience et la bonne conduite face à l’affliction, et de m’ouvrir les portes du traitement bénéfique et des moyens légitimes de guérison. Je me réfugie dans Ta puissance et Ton autorité contre le mal de ce que je ressens et crains. Ô Allah, Seigneur des gens ! Éloigne le mal et guéris, car Tu es le Guérisseur ; il n’y a de guérison que Ta guérison, une guérison qui ne laisse aucune trace de maladie. Mets bénédiction et bénéfice dans le traitement que je suis, facilite-moi un médecin fidèle et compétent, et fais que le médicament que je prends soit cause de guérison avec Ta permission, car le médicament ne profite que par Ton ordre, et toutes les causes sont Ta création et sont sous Ton décret. Accorde-moi de poser la main sur l’endroit de la douleur et de dire « au nom d’Allah » trois fois, et de répéter le refuge sept fois. Ne fais pas que je me plaigne aux gens d’une plainte qui mène au mécontentement, mais que j’expose mon angoisse et ma tristesse à Toi seul. Inscris pour moi, pour cette douleur, la récompense des patients, et ne fais pas qu’elle soit un voile entre moi et Ton rappel.",
+    "explanationEn": "O Allah! If fatigue touches me, You know it; if pain afflicts me, it is not hidden from You; and if I am unable to describe what I feel, You know my state better than I myself. I ask You to relieve what I suffer, to grant me patience and good conduct in affliction, and to open for me the doors of beneficial treatment and legitimate means of healing. I seek refuge in Your might and Your authority from the evil of what I feel and fear. O Allah, Lord of mankind! Remove the harm, and heal, for You are the Healer; there is no healing but Your healing, a healing that leaves no trace of illness. Place blessing and benefit in the treatment I follow, make easy for me a faithful and competent doctor, and let the medicine I take be a cause of healing by Your permission, for medicine benefits only by Your command, and all causes are Your creation and under Your decree. Grant me to place my hand on the place of pain and say “in the name of Allah” three times, and to repeat the refuge seven times. Do not let me complain to people with a complaint that leads to discontent, but let me present my distress and sadness to You alone. Write for me, for this pain, the reward of the patient, and do not let it be a veil between me and Your remembrance.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3270,9 +4614,15 @@ const ahwalData = [
     "latin": "Yā Rabbi, ishfi marḍānā wa marḍal-muslimīn, warḥamiḍ-ḍuʿafāʾ, wa khaffif ālāmal-mutaʾallimīn, wa alhim ahlal-balāʾiṣ-ṣabra was-sakīnah, warzuq kulla muḥtājin man yuʿīnuhu wa yarfuqu bih. Allāhummashfihim shifāʾan lā yughādiru saqamā, waktub lahum bi-kulli alamin ajrā, wa bi-kulli ṣabrin rifʿah, wajʿal maraḍahum ṭuhran lahum. Wa waffiqil-aṭibbāʾa wal-mumarriḍīna wa kulla man yarʿal-marḍā lil-itqāni war-raḥmah, wa aʿinil-ahla wal-murāfiqīna ʿalaṣ-ṣabri wa ṭūlin-nafas, wa lā taḥrimhum ajral-iḥsān. Wagh-fir li-man māta min marḍānā, wajʿal mā qāsawhu kaffāratan li-khaṭāyāhum, wa laqqinhum ḥujjatahum, wa akrim nuzulahum, wa wassiʿ mudkhalahum, wa ʿawwiḍ ahlahum khayrā. Wa man lam yajid fī hādhal-waqti yadan tamtaddu ilayhi fa-jʿal lahu min ladunka waliyyan wa naṣīrā. Waḥfaẓ man kāna bil-khaṭari min ḥawādithin wa awbiʾatin wa ḥurūb, wajʿal lil-makrūbīna farajan qarībā, wa lil-maẓlūmīna minal-marḍā naṣran mubīnā, wa lil-aytāmi wal-arāmili wal-musinnīna luṭfan wa riʿāyah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur ! Guéris nos malades et les malades des musulmans, aie pitié des faibles, soulage les douleurs de ceux qui souffrent, inspire patience et sérénité aux affligés, et accorde à chaque nécessiteux quelqu’un qui l’aide et soit aimable avec lui. Ô Allah ! Guéris-les d’une guérison qui ne laisse aucune trace de maladie, inscris pour eux une récompense pour chaque douleur et une élévation pour chaque patience, et fais de leur maladie une purification. Accorde la justesse aux médecins, aux infirmiers et à tous ceux qui prennent soin des malades pour l’excellence et la compassion ; aide les familles et les accompagnants par la patience et l’endurance, et ne les prive pas de la récompense de faire le bien. Pardonne à celui de nos malades qui est mort, fais de ce qu’ils ont enduré une expiation de leurs fautes, aide-les à répondre, honore leur demeure, élargis leur entrée et compense leur famille par quelque chose de meilleur. Et à celui qui en ce moment ne trouve aucune main tendue vers lui, place de Ta part un protecteur et un soutien. Protège ceux qui sont en danger à cause des accidents, des épidémies et des guerres ; donne aux angoissés un soulagement proche, aux opprimés parmi les malades une victoire évidente, et aux orphelins, aux veuves et aux personnes âgées, bienveillance et soin.",
+    "explanationEn": "O Lord! Heal our sick and the sick among the Muslims, have mercy on the weak, relieve the pains of those who suffer, inspire patience and serenity in the afflicted, and grant every needy person someone who helps and is kind to him. O Allah! Heal them with a healing that leaves no trace of illness, write for them a reward for every pain and a raising for every patience, and make their illness a purification. Grant right judgment to doctors, nurses and all who care for the sick for excellence and compassion; help families and companions with patience and endurance, and do not deprive them of the reward of doing good. Forgive whoever of our sick has died, make what they endured an expiation of their faults, help them to answer, honor their abode, widen their entrance and compensate their family with something better. And for whoever at this moment finds no hand stretched out to him, appoint from You a protector and a helper. Protect those in danger from accidents, epidemics and wars; give the distressed a near relief, the oppressed among the sick a clear victory, and orphans, widows and the elderly kindness and care.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux la guidance",
+  "titleEn": "I want guidance"
  },
  {
   "id": "ah_strong_iman",
@@ -3293,7 +4643,11 @@ const ahwalData = [
     "noteEs": "Corán 3:53",
     "noCounter": true,
     "explanationEn": "Our Lord! We believe in what You have sent down, and we follow the Messenger [‘Îsâ (Jesus)]; so write us down among those who bear witness (to the truth i.e. Lâ ilâha illallâh - none has the right to be worshipped but Allâh). (3:53) — Translation by Hilali-Khan",
-    "explanationFr": "Seigneur ! Nous avons foi en Ta révélation et suivons la voie de Ton Messager. Place-nous donc au nombre de ceux qui témoignent de la vérité. (3:53) — Traduction de Rashid Maash"
+    "explanationFr": "Seigneur ! Nous avons foi en Ta révélation et suivons la voie de Ton Messager. Place-nous donc au nombre de ceux qui témoignent de la vérité. (3:53) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:53",
+    "noteEn": "Quran 3:53",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3306,7 +4660,11 @@ const ahwalData = [
     "noteEs": "Corán 3:16",
     "noCounter": true,
     "explanationEn": "Those who say: \"Our Lord! We have indeed believed, so forgive us our sins and save us from the punishment of the Fire.\" (3:16) — Translation by Hilali-Khan",
-    "explanationFr": "qui disent :  Nous croyons en Toi, Seigneur ! Veuille effacer nos péchés et nous préserver du châtiment de l’Enfer , (3:16) — Traduction de Rashid Maash"
+    "explanationFr": "qui disent :  Nous croyons en Toi, Seigneur ! Veuille effacer nos péchés et nous préserver du châtiment de l’Enfer , (3:16) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:16",
+    "noteEn": "Quran 3:16",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3317,7 +4675,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم ٢٦٥٤",
     "noteEs": "Muslim 2654",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Toi qui orientes les cœurs, oriente nos cœurs vers Ton obéissance.",
+    "explanationEn": "O Allah! You who turn hearts, turn our hearts toward obedience to You.",
+    "noteFr": "Muslim 2654",
+    "noteEn": "Muslim 2654",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3328,7 +4692,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي ٣٢٣٥ · صحيح",
     "noteEs": "Tirmidhi 3235 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande de faire le bien, d’abandonner le blâmable et d’aimer les pauvres ; que Tu me pardonnes et me fasses miséricorde ; et si Tu veux soumettre un peuple à une épreuve, emporte-moi auprès de Toi sans que j’y sois tombé. Je Te demande Ton amour, l’amour de celui qui T’aime et l’amour de toute œuvre qui rapproche de Ton amour.",
+    "explanationEn": "O Allah! I ask You to do good, to abandon the blameworthy and to love the poor; that You forgive me and have mercy on me; and if You intend to subject a people to a trial, take me to You without my having fallen into it. I ask You for Your love, the love of those who love You and the love of every deed that brings one closer to Your love.",
+    "noteFr": "Tirmidhi 3235 · authentique",
+    "noteEn": "Tirmidhi 3235 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -3337,7 +4707,11 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka an tamlaʾa qalbī shawqan ilā riḍāk, wa-raghbatan fīmā yuqarribunī min raḥmatika wa-jannatik. Allāhumma lā tajʿal shawqī mujarrada kalimātin aqūluhā, bal ijʿalhu dāfiʿan lī ilā al-ʿamali aṣ-ṣāliḥi wat-tawbati waṭ-ṭāʿah. Idhā ḍaʿufat himmatī fa-qawwihā, wa-idhā ghafila qalbī fa-nabbihhu bi-dhikrik, wa-idhā miltu ilā mā lā yurḍīka fa-ruddnī ilā ṭarīqik. Allāhumm-ajʿal amalī fī faḍlik, wa-rajāʾī fī raḥmatik, wa-saʿyī fī marḍātik. Wa-lā tajʿalnī anshaghilu bi-zīnati ad-dunyā ʿan dhikrika wal-ʿamali lil-ākhirah. Urzuqnī qalban yashtāqu ilā ṭāʿatik, wa-nafsan tastabshiru bi-raḥmatik, wa-ʿamalan ṣāliḥan arjū bihi riḍāk. Allāhumma ijʿal ḥubbaka aḥabba ilayya min nafsī wa ahlī wa mina al-māʾi al-bārid, wajʿal liqāʾaka aḥabba ghāʾibin ilayy.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande de remplir mon cœur d’aspiration à Ton agrément et de désir pour ce qui me rapproche de Ta miséricorde et de Ton Paradis. Ne permets pas que mon aspiration se limite aux paroles, mais fais qu’elle me pousse à accomplir de bonnes œuvres, à me repentir et à T’obéir. Quand ma détermination faiblit, fortifie-la ; quand mon cœur tombe dans la négligence, réveille-le par Ton rappel ; et quand je penche vers ce qui ne Te plaît pas, ramène-moi à Ton chemin. Fais que mon espoir soit placé en Ta faveur, ma confiance en Ta miséricorde et mes efforts dans ce qui Te plaît. Ne permets pas que les parures de cette vie me distraient de Ton rappel et du travail pour l’au-delà. Accorde-moi un cœur qui aspire à T’obéir, une âme qui se réjouit dans l’espoir de Ta miséricorde et des œuvres droites par lesquelles j’espère atteindre Ton agrément. Ô Allah, fais que Ton amour me soit plus cher que ma propre âme, que ma famille et que l’eau fraîche, et fais que la rencontre avec Toi soit ce que j’aime le plus de tout ce que j’espère.",
+    "explanationEn": "O Allah! I ask You to fill my heart with longing for Your pleasure and desire for what brings me closer to Your mercy and Your Paradise. Do not let my longing be limited to words, but make it drive me to do good deeds, to repent and to obey You. When my resolve weakens, strengthen it; when my heart falls into heedlessness, awaken it through Your remembrance; and when I incline toward what does not please You, return me to Your path. Let my hope rest on Your favor, my trust on Your mercy and my efforts on what pleases You. Do not let the adornments of this life distract me from remembering You and working for the next life. Grant me a heart that longs to obey You, a soul that rejoices in hope of Your mercy and righteous deeds by which I hope to attain Your pleasure. O Allah, make Your love dearer to me than my own soul, my family and cool water, and make the meeting with You the most beloved of all I hope for.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3348,7 +4722,11 @@ const ahwalData = [
     "latinEn": "Allāhumma innī asʾaluka maḥabbatan taskunu fī qalbī wa-taẓharu fī aʿmālī, maḥabbatan taḥmilunī ʿalā ṭāʿatika wa-tubʿidunī ʿan maʿṣiyatik. Allāhumma lā tajʿalnī mimman yaddaʿūna al-maḥabbata wa-tukhālifu aʿmāluhum aqwālahum, bal aṣliḥ sarīratī wa-ʿalāniyatī, wajʿal ʿamalī muwāfiqan limā tuḥibbuhu wa-tarḍāh. Allāhumma innī uḥibbu an akūna min ʿibādika aṣ-ṣāliḥīn, fa-aʿinnī ʿalā tarki al-kibri wal-ʿujbi war-riyāʾ, wa-ʿallimnī at-tawāḍuʿa wal-ikhlāṣa wa-ḥusna al-khuluq. Wajʿal maḥabbatī laka sababan li-raḥmatī bi-khalqik, wa-ṣilati raḥimī, wal-iḥsāni ilā ʿibādik. Waghfir lī mā maḍā, wa-aṣliḥ lī mā baqiya min ʿumrī. For Your Prophet ﷺ said: al-marʾu maʿa man aḥabb; fa-jʿalnī mimman yuḥibbuka wa yuḥibbu rasūlaka wa ʿibādaka aṣ-ṣāliḥīn, waḥshurnī maʿahum.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande un amour qui habite mon cœur et se manifeste dans mes œuvres ; un amour qui me pousse à T’obéir et m’éloigne de Te désobéir. Ne permets pas que je sois de ceux qui prétendent T’aimer alors que leurs actes contredisent leurs paroles. Redresse mon intérieur et mon extérieur, et fais que mes œuvres soient en accord avec ce que Tu aimes et qui Te plaît. Je désire être de Tes serviteurs vertueux ; aide-moi à abandonner l’arrogance, la vanité et l’ostentation, et enseigne-moi l’humilité, la sincérité et les bonnes manières. Fais que mon amour pour Toi me pousse à traiter Tes créatures avec miséricorde, à maintenir les liens familiaux et à faire du bien à Tes serviteurs. Pardonne mes fautes passées et améliore le reste de ma vie. Car Ton Prophète ﷺ a dit : « Chacun sera avec celui qu’il aime » ; fais donc de moi l’un de ceux qui T’aiment, Toi, Ton Messager et Tes serviteurs justes, et ressuscite-moi avec eux.",
+    "explanationEn": "O Allah! I ask You for a love that dwells in my heart and shows in my deeds; a love that drives me to obey You and keeps me from disobeying You. Do not let me be among those who claim to love You while their actions contradict their words. Set right my inner and outer self, and make my deeds accord with what You love and what pleases You. I wish to be among Your righteous servants; help me abandon arrogance, vanity and showing off, and teach me humility, sincerity and good manners. Let my love for You drive me to treat Your creatures with mercy, maintain family ties and do good to Your servants. Forgive my past faults and improve the rest of my life. For Your Prophet ﷺ said: “Each person will be with whom he loves”; so make me among those who love You, Your Messenger and Your righteous servants, and resurrect me with them.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3357,7 +4735,11 @@ const ahwalData = [
     "latin": "Allāhumma yā Muqalliba al-qulūb, thabbit qalbī ʿalā dīnik, wajʿal maḥabbatika wa-ṭāʿataka aḥabba ilayya min kulli mā yashghalunī ʿank. Allāhumma lā tajʿal īmānī yaḍʿufu maʿa taqallubi al-ayyām, wa-lā tajʿal maḥabbatī laka tanquṣu bi-sababi ghaflatī wa-taqṣīrī. Jaddid fī qalbī at-tawbata wal-inābah, warzuqnī ṣidqa al-iftiqāri ilayka wa-ḥusna at-tawakkuli ʿalayk. Allāhumm-ajʿal ayyāmī mamluʾatan bi-dhikrik, wa-aʿmālī mabniyyatan ʿalā al-ikhlāṣ, wa-qalbī mutaʿalliqan bimā yurḍīk. Wa-idhā iqtaraba ajalī fakhtim lī bil-īmāni wat-tawbati wal-ʿamali aṣ-ṣāliḥ, waghfir lī dhunūbī, warḥam ḍaʿfī, wajʿal lī naṣīban min jannatika bi-faḍlika wa-raḥmatik. Wa adkhilnī fī ʿibādika alladhīna tuḥibbuhum wa yuḥibbūnak, yā Wadūd, yā Dhal-ʿarshi al-majīd.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah, Toi qui fais que les cœurs demeurent fermes ou changent ! Affermis mon cœur dans Ta religion et fais que Ton amour et Ton obéissance me soient plus chers que tout ce qui me distrait de Toi. Ne permets pas que ma foi s’affaiblisse avec le passage des jours ni que mon amour pour Toi diminue à cause de ma négligence et de mes fautes. Renouvelle dans mon cœur le repentir et le retour sincère vers Toi. Accorde-moi de reconnaître profondément mon besoin de Toi et de me fier correctement à Toi. Fais que mes jours soient remplis de Ton rappel, que mes œuvres reposent sur la sincérité et que mon cœur soit attaché à ce qui Te plaît. Quand mon heure approchera, accorde-moi une bonne fin avec foi, repentir et bonnes œuvres. Pardonne mes péchés, aie pitié de ma faiblesse et accorde-moi une part de Ton Paradis par Ta faveur et Ta miséricorde. Et inclus-moi parmi Tes serviteurs que Tu aimes et qui T’aiment, ô Affectueux, ô Maître du Trône glorieux.",
+    "explanationEn": "O Allah, You who make hearts stand firm or change! Make my heart firm in Your religion and make Your love and obedience dearer to me than anything that distracts me from You. Do not let my faith weaken with the passing of days nor my love for You diminish because of my heedlessness and my faults. Renew in my heart repentance and sincere return to You. Grant me to recognize deeply my need of You and to rely on You rightly. Let my days be filled with Your remembrance, my deeds rest on sincerity and my heart be attached to what pleases You. When my hour draws near, grant me a good ending with faith, repentance and good deeds. Forgive my sins, have mercy on my weakness and grant me a share of Your Paradise by Your favor and Your mercy. And include me among Your servants whom You love and who love You, O Most Loving, O Owner of the Glorious Throne.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3366,7 +4748,11 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka maḥabbatan taḥmilunī ʿalā tarki mā yughḍibuk, wa-tushajjiʿunī ʿalā fiʿli mā yurḍīk. Allāhumma idhā daʿatnī nafsī ilā al-maʿṣiyati fa-dhakkirnī bi-ʿaẓamati ḥaqqik, wa-idhā zayyana lī ash-shayṭānu al-khaṭaʾa fa-baṣṣirnī bi-ʿāqibatih. Wa-idhā waqaʿtu fī adh-dhanbi fa-lā tatruknī lil-qunūṭ, bal waffiqnī lit-tawbati an-naṣūḥi wal-ʿawdati ilā ṭāʿatik. Allāhumma lā tajʿal ḥubba ad-dunyā yusayṭiru ʿalā qalbī, wa-lā tajʿal shahawātī taqūdunī ilā mā lā tuḥibbuh. Ijʿalnī uqaddimu marḍātaka ʿalā hawāya, wa-akhtāru al-ḥalāla ʿalā al-ḥarāmi, wa-astaʿīnu bika ʿalā mujāhadati nafsī. Warzuqnī thabātan wa-ikhlāṣan wa-ḥusna khātimah. Wajʿal ḥubbī laka ḥiṣnan lī mina adh-dhunūb, fa-inna al-muḥibba li-man yuḥibbu muṭīʿ, yā Arḥama ar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande un amour qui me pousse à abandonner ce qui Te déplaît et à accomplir ce qui Te plaît. Quand mon âme m’invite à Te désobéir, fais que je me souvienne de la grandeur de Tes droits ; et quand Satan embellit l’erreur devant moi, permets-moi d’en reconnaître les conséquences. Si je tombe dans un péché, ne m’abandonne pas au désespoir, mais accorde-moi un repentir sincère et la possibilité de revenir à Ton obéissance. Ne permets pas que l’amour de cette vie domine mon cœur ni que mes désirs me conduisent vers ce que Tu n’aimes pas. Fais que je place Ton agrément avant mes penchants, que je choisisse le licite plutôt que l’illicite et que je cherche Ton aide pour lutter contre ma propre âme. Accorde-moi fermeté, sincérité et une bonne fin. Fais que mon amour pour Toi soit une forteresse qui me protège des péchés, car celui qui aime obéit à celui qu’il aime, ô le plus Miséricordieux des miséricordieux.",
+    "explanationEn": "O Allah! I ask You for a love that drives me to abandon what displeases You and to do what pleases You. When my soul invites me to disobey You, make me remember the greatness of Your rights; and when Satan makes error look fair to me, let me recognize its consequences. If I fall into sin, do not abandon me to despair, but grant me sincere repentance and the possibility to return to obeying You. Do not let love of this life dominate my heart nor my desires lead me to what You do not love. Make me put Your pleasure before my inclinations, choose the lawful over the unlawful and seek Your help in struggling against my own soul. Grant me steadfastness, sincerity and a good ending. Make my love for You a fortress that protects me from sins, for one who loves obeys the one he loves, O Most Merciful of the merciful.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3375,7 +4761,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ زِدْنِي إِيمَانًا وَيَقِينًا، وَاجْعَلْ حُسْنَ ظَنِّي بِكَ أَقْوَى مِنْ كُلِّ خَوْفٍ.",
     "latin": "Allāhumma zidnī īmānan wayaqīnā, wajʿal ḥusna ẓannī bika aqwā min kulli khawf.",
     "explanationEs": "«¡Oh Dios! Aumenta mi fe y mi certeza, y haz que mi buena opinión de Ti sea más fuerte que cualquier miedo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Augmente ma foi et ma certitude, et fais que ma bonne opinion de Toi soit plus forte que toute peur. »",
+    "explanationEn": "“O Allah! Increase my faith and my certainty, and make my good opinion of You stronger than any fear.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3384,9 +4774,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، ارْزُقْنِي قَلْبًا مُطْمَئِنًّا بِوَعْدِكَ، وَنَفْسًا رَاضِيَةً بِقَضَائِكَ، وَيَقِينًا لَا يَتَزَعْزَعُ.",
     "latin": "Yā rabb, urzuqnī qalban muṭmaʾinnan biwaʿdik, wanafsan rāḍiyatan biqaḍāʾik, wayaqīnan lā yatazaʿzaʿ.",
     "explanationEs": "«Señor mío, concédeme un corazón sereno con Tu promesa, un alma conforme con Tu decreto y una certeza que no vacile».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, accorde-moi un cœur serein avec Ta promesse, une âme satisfaite de Ton décret et une certitude qui ne vacille pas. »",
+    "explanationEn": "“My Lord, grant me a heart at peace with Your promise, a soul content with Your decree and a certainty that does not waver.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux fortifier ma foi et ma bonne opinion d’Allah",
+  "titleEn": "I want to strengthen my faith and my good opinion of Allah"
  },
  {
   "id": "ah_good_ending",
@@ -3407,7 +4803,11 @@ const ahwalData = [
     "noteEs": "Corán 12:101",
     "noCounter": true,
     "explanationEn": "\"My Lord! You have indeed bestowed on me of the sovereignty, and taught me something of the interpretation of dreams - the (Only) Creator of the heavens and the earth! You are my Walî (Protector, Helper, Supporter, Guardian, God, Lord.) in this world and in the Hereafter. Cause me to die as a Muslim (the one submitting to Your Will), and join me with the righteous.\" (12:101) — Translation by Hilali-Khan",
-    "explanationFr": "Seigneur ! Tu m’as investi d’une part d’autorité et m’as appris à interpréter les rêves. Toi, Créateur des cieux et de la terre, Tu es mon Maître ici-bas et dans l’au-delà. Fais-moi rejoindre, à ma mort, les croyants vertueux en homme entièrement soumis à Ta volonté ! (12:101) — Traduction de Rashid Maash"
+    "explanationFr": "Seigneur ! Tu m’as investi d’une part d’autorité et m’as appris à interpréter les rêves. Toi, Créateur des cieux et de la terre, Tu es mon Maître ici-bas et dans l’au-delà. Fais-moi rejoindre, à ma mort, les croyants vertueux en homme entièrement soumis à Ta volonté ! (12:101) — Traduction de Rashid Maash",
+    "noteFr": "Coran 12:101",
+    "noteEn": "Quran 12:101",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3420,7 +4820,11 @@ const ahwalData = [
     "noteEs": "Corán 3:193",
     "noCounter": true,
     "explanationEn": "\"Our Lord! Verily, we have heard the call of one (Muhammad صلى الله عليه وسلم) calling to Faith: ‘Believe in your Lord,’ and we have believed. Our Lord! Forgive us our sins and expiate from us our evil deeds, and make us die (in the state of righteousness) along with Al-Abrâr (the pious believers of Islamic Monotheism). (3:193) — Translation by Hilali-Khan",
-    "explanationFr": "Nous avons, Seigneur, entendu un homme appeler à la foi et à croire en Toi, et avons répondu à son appel. Veuille, Seigneur, pardonner nos péchés, effacer nos fautes et nous faire rejoindre, à notre mort, les pieux croyants. (3:193) — Traduction de Rashid Maash"
+    "explanationFr": "Nous avons, Seigneur, entendu un homme appeler à la foi et à croire en Toi, et avons répondu à son appel. Veuille, Seigneur, pardonner nos péchés, effacer nos fautes et nous faire rejoindre, à notre mort, les pieux croyants. (3:193) — Traduction de Rashid Maash",
+    "noteFr": "Coran 3:193",
+    "noteEn": "Quran 3:193",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3435,7 +4839,13 @@ const ahwalData = [
     "noteBeforeEs": "Se dice en el último tashahhud, antes del saludo final:",
     "noCounter": true,
     "noteBeforeFr": "On le dit dans le dernier tachahhoud, avant le salut final :",
-    "noteBeforeEn": "Said in the final tashahhud, before the closing salam:"
+    "noteBeforeEn": "Said in the final tashahhud, before the closing salam:",
+    "explanationFr": "« Ô Allah ! Je me réfugie auprès de Toi contre le châtiment de l’Enfer, le châtiment de la tombe, l’épreuve de la vie et de la mort et le mal de l’épreuve du Faux Messie. »",
+    "explanationEn": "“O Allah! I seek refuge in You from the punishment of Hell, the punishment of the grave, the trial of life and death and the evil of the trial of the False Messiah.”",
+    "noteFr": "Muslim 588",
+    "noteEn": "Muslim 588",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3446,7 +4856,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ٥٦٧٤ ومسلم",
     "noteEs": "Bujari 5674 y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Pardonne-moi, fais-moi miséricorde et réunis-moi avec la compagnie la plus élevée. Le Prophète ﷺ l’a dit à la fin de sa vie, appuyé sur Aïcha. La compagnie la plus élevée, ce sont les prophètes, les véridiques, les martyrs et les justes (Coran 4:69). On le dit lorsqu’on sait que c’est la maladie finale, non par désir de la mort.",
+    "explanationEn": "O Allah! Forgive me, have mercy on me and join me with the highest company. The Prophet ﷺ said it at the end of his life, leaning on Aisha. The highest company are the prophets, the truthful, the martyrs and the righteous (Quran 4:69). It is said when one knows it is the final illness, not out of wishing for death.",
+    "noteFr": "Boukhari 5674 et Muslim",
+    "noteEn": "Bukhari 5674 and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -3455,7 +4871,11 @@ const ahwalData = [
     "latin": "Allāhumma innī asʾaluka ath-thabāta ʿalā al-īmān, wal-istiqāmata ʿalā ṭāʿatika, wa-ḥusna al-khātimah. Allāhumm-ajʿal tawakkulī ʿalayka ṣādiqan, wa-ʿamalī laka khāliṣan, wa-qalbī mutaʿalliqan bi-raḥmatik. Aʿinnī ʿalā iṣlāḥi mā baqiya min ʿumrī, wa-tadāruki mā fātanī mina al-khayri bimā astaṭīʿu. Waghfir lī warḥamnī, wa-tawaffanī ʿalā al-īmāni wal-ʿamali aṣ-ṣāliḥ. Allāhumma aḥsin ʿāqibatanā fī al-umūri kullihā, wa ajirnā min khizyi ad-dunyā wa ʿadhābi al-ākhirah. Yā Waliyya al-islāmi wa ahlih, thabbitnī bihi ḥattā alqāk. Allāhumma ijʿal ākhira ʿumurī khayrah, wajʿal ākhira kalāmī shahādata at-tawḥīd, wajʿal qabrī rawḍah, wa liqāʾaka aḥabba ilayya min kulli shayʾ. Wa tawaffanī wa Anta rāḍin ʿannī ghayru ghaḍbān, yā Rabba al-ʿālamīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande la fermeté dans la foi, la constance dans Ton obéissance et une bonne fin. Fais que ma confiance en Toi soit sincère, que mes œuvres soient exclusivement pour Toi et que mon cœur espère Ta miséricorde. Aide-moi à redresser ce qui reste de ma vie et à rattraper, dans la mesure de mes possibilités, les occasions de faire le bien que j’ai perdues. Pardonne-moi, fais-moi miséricorde et accorde-moi de mourir avec la foi et de bonnes œuvres. Ô Allah, fais que l’issue de toutes nos affaires soit bonne et protège-nous de l’humiliation en ce monde et du châtiment dans l’au-delà. Ô Protecteur de l’Islam et de ses gens, maintiens-moi ferme en lui jusqu’à ce que je Te rencontre. Ô Allah, fais que la dernière étape de ma vie soit la meilleure, que mes dernières paroles soient le témoignage de Ton unicité, que ma tombe soit un jardin, et que Te rencontrer me soit plus cher que toute autre chose. Et fais-moi mourir alors que Tu es satisfait de moi et non courroucé, ô Seigneur des mondes.",
+    "explanationEn": "O Allah! I ask You for firmness in faith, constancy in obeying You and a good ending. Make my trust in You sincere, my deeds exclusively for You and my heart hopeful of Your mercy. Help me set right what remains of my life and to make up, as far as I can, the opportunities for good that I have lost. Forgive me, have mercy on me and grant me to die with faith and good deeds. O Allah, make the outcome of all our affairs good and protect us from humiliation in this world and punishment in the Hereafter. O Protector of Islam and its people, keep me firm in it until I meet You. O Allah, make the last stage of my life the best, my last words the testimony of Your oneness, my grave a garden, and meeting You dearer to me than anything else. And make me die while You are pleased with me and not angry, O Lord of the worlds.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3464,7 +4884,11 @@ const ahwalData = [
     "latin": "Ilāhī, naʾtīka wa qulūbunā muthqalatun bimā ḥamalat min khaṭāyā, wa anfusunā taʿlamu taqṣīrahā wa taʿtarifu biḍaʿfihā, wa lākinnahā lā taʿrifu bāban taqṣiduhu ghayra bābik, wa lā raḥmatan tarjūhā ghayra raḥmatik. Kayfa nastaghnī ʿan suʾālika wa naḥnu al-fuqarāʾu ilayka fī kulli nafas, wa kayfa naqnaṭu min faḍlika wa Anta alladhī fataḥta lanā bāba ad-duʿāʾi wa dalaltanā ʿalā ṭarīqi ar-rajāʾ? Yā man taṭmaʾinnu bi-dhikrihi al-qulūb, idhā ḍāqat binā al-arḍu wattasaʿat ʿalaynā al-humūm, fa-ilayka nafirru, wa bi-dhikrika taṭmaʾinnu arwāḥunā, wa bi-luṭfika taskunu awjāʿunā. Wa idhā aẓlamat ṭuruqunā fa-nūru hidāyatika dalīlunā, wa idhā tafarraqat ʿannā al-asbābu fa-ḥabluka al-matīnu maljaʾunā. Rabbanā, lā takilnā ilā anfusinā ṭarfata ʿayn, wa lā taḥrimnā ḥalāwata al-qurbi mink, wajʿal aʿmālanā khāliṣatan li-wajhik, wa alsinatanā raṭbatan bi-dhikrik, wa qulūbanā munībatan ilayk. Lā quwwata lanā ʿalā ṭāʿatika illā bi-iʿānatik, wa lā najāta lanā min zalalinā illā bi-maghfiratik, fa-khudh bi-aydīnā ilā mā tuḥibbu wa tarḍā, wa-khtim lanā bil-qabūli war-riḍwān, yā Arḥama al-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Nous venons à Toi avec des cœurs chargés des péchés qu’ils ont portés ; nos âmes connaissent leur faute, reconnaissent leur faiblesse, mais ne connaissent d’autre porte où aller que la Tienne ni d’autre miséricorde à espérer que la Tienne. Comment nous passerions-nous de Te demander, alors que nous sommes pauvres devant Toi à chaque souffle ? Comment désespérerions-nous de Ta faveur, alors que Tu nous as ouvert la porte de l’invocation et nous as montré le chemin de l’espoir ? Ô Toi par le rappel de qui les cœurs s’apaisent ! Quand la terre se resserre sur nous et que les soucis s’élargissent, c’est vers Toi que nous fuyons ; par Ton rappel nos âmes se tranquillisent et par Ta subtilité nos douleurs s’apaisent. Quand nos chemins s’obscurcissent, la lumière de Ta guidance est notre guide ; et quand les causes se dispersent loin de nous, Ta corde ferme est notre refuge. Notre Seigneur, ne nous laisse pas à nous-mêmes, ne serait-ce que le temps d’un clin d’œil, ne nous prive pas de la douceur d’être proches de Toi ; fais nos œuvres sincères pour Ton Visage, nos langues humides de Ton rappel et nos cœurs repentants devant Toi. Nous n’avons de force pour Ton obéissance qu’avec Ton aide, ni de salut face à nos faux pas qu’avec Ton pardon. Prends nos mains vers ce que Tu aimes et qui Te plaît, et scelle pour nous par l’acceptation et l’agrément, ô le plus Miséricordieux des miséricordieux !",
+    "explanationEn": "O my God! We come to You with hearts burdened by the sins they have borne; our souls know their fault, acknowledge their weakness, but know no other door to go to than Yours and no other mercy to hope for than Yours. How could we do without asking You, when we are poor before You with every breath? How could we despair of Your favor, when You opened for us the door of supplication and showed us the path of hope? O You by whose remembrance hearts find peace! When the earth grows narrow upon us and worries widen, it is to You that we flee; by Your remembrance our souls grow calm and by Your subtlety our pains are soothed. When our paths grow dark, the light of Your guidance is our guide; and when the causes scatter away from us, Your firm rope is our refuge. Our Lord, do not leave us to ourselves even for the blink of an eye, do not deprive us of the sweetness of being close to You; make our deeds sincere for Your Face, our tongues moist with Your remembrance and our hearts repentant before You. We have no strength for obeying You except with Your help, nor deliverance from our slips except with Your forgiveness. Take our hands toward what You love and what pleases You, and seal for us with acceptance and pleasure, O Most Merciful of the merciful!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3473,7 +4897,11 @@ const ahwalData = [
     "latin": "Ilāhī: kayfa natajāsaru ʿalās-suʾāli maʿal-khaṭāyā waz-zallāt? Am kayfa nastaghnī ʿanis-suʾāli maʿal-faqri wal-fāqāt? Yā man tuḥibbuhu qulūbu awliyāʾih, ayna aḥbābuk? Yā man yaʾnasu bi-dhikrihi al-munfaridūn, ayna ṭullābuk? Manil-ladhī ʿāmalaka fa-lam yarbaḥ? Manil-ladhī-ltajaʾa ilayka fa-lam yafraḥ? Wa man dhāqa ḥalāwata al-qurbi minka washtahā an yabraḥ? Lā quwwata ʿalā ṭāʿatika illā bi-iʿānatik, wa lā ḥawla ʿan maʿṣiyatika illā bi-ʿiṣmatik, wa lā maljaʾa minka illā ilayk, wa lā khayra yurjā illā fī yadayk. Ilāhī: in lam nakun ahlan lil-ʿaṭāʾ fa-Anta ahlu al-jūdi wal-karam, wa in lam nastaḥiqqa al-ijābata fa-qad amartanā bid-duʿāʾi wa waʿadtanā bil-ijābah, wa Anta akramu man suʾila wa awfā man waʿad. Fa-lā tajʿalnā min raḥmatika maḥrūmīn, wa lā ʿan bābika maṭrūdīn, yā Arḥama ar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Comment oserions-nous demander avec nos péchés et nos faux pas ? Ou comment nous passerions-nous de demander avec notre pauvreté et nos besoins ? Ô Toi que les cœurs de Tes proches aiment ! Où sont Tes bien-aimés ? Ô Toi par le rappel de qui les solitaires trouvent compagnie ! Où sont ceux qui Te cherchent ? Qui a traité avec Toi sans gagner ? Qui s’est réfugié en Toi sans se réjouir ? Et qui a goûté la douceur d’être proche de Toi et a désiré s’en écarter ? Il n’y a de force pour T’obéir qu’avec Ton aide, ni de capacité de s’écarter de Ta désobéissance qu’avec Ta protection, ni de refuge contre Toi sinon en Toi, ni de bien à espérer sinon entre Tes mains. Mon Dieu : si nous ne sommes pas dignes de recevoir, Tu es digne de générosité et de noblesse ; et si nous ne méritons pas d’être exaucés, Tu nous as ordonné de supplier et promis de répondre, et Tu es le plus généreux de ceux à qui l’on demande et le plus fidèle de ceux qui promettent. Ne fais donc pas de nous des privés de Ta miséricorde ni des chassés de Ta porte, ô le plus Miséricordieux des miséricordieux.",
+    "explanationEn": "O my God! How dare we ask with our sins and slips? Or how could we do without asking with our poverty and needs? O You whom the hearts of Your close ones love! Where are Your beloved? O You by whose remembrance the lonely find company! Where are those who seek You? Who has dealt with You and not gained? Who has taken refuge in You and not rejoiced? And who has tasted the sweetness of being near You and wished to turn away? There is no strength to obey You except with Your help, no ability to turn away from disobeying You except with Your protection, no refuge from You except in You, and no good to be hoped for except in Your hands. My God: if we are not worthy of receiving, You are worthy of generosity and nobility; and if we do not deserve to be answered, You commanded us to supplicate and promised to answer, and You are the most generous of those who are asked and the most faithful of those who promise. So do not make us among those deprived of Your mercy nor those driven from Your door, O Most Merciful of the merciful.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3482,7 +4910,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ خَيْرَ عُمُرِي آخِرَهُ، وَخَيْرَ عَمَلِي خَوَاتِمَهُ، وَخَيْرَ أَيَّامِي يَوْمَ أَلْقَاكَ.",
     "latin": "Allāhummajʿal khayra ʿumurī ākhirah, wakhayra ʿamalī khawātimah, wakhayra ayyāmī yawma alqāk.",
     "explanationEs": "«¡Oh Dios! Haz que lo mejor de mi vida sea su final, lo mejor de mis obras sus últimas y el mejor de mis días el que Te encuentre».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que le meilleur de ma vie soit sa fin, le meilleur de mes œuvres les dernières et le meilleur de mes jours celui où je Te rencontrerai. »",
+    "explanationEn": "“O Allah! Make the best of my life its end, the best of my deeds the last ones and the best of my days the one on which I meet You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3491,7 +4923,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ثَبِّتْنِي عِنْدَ سُؤَالِ الْقَبْرِ، وَآنِسْ وَحْشَتِي، وَاجْعَلْ قَبْرِي رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ.",
     "latin": "Allāhumma thabbitnī ʿinda suʾālil-qabr, wānis waḥshatī, wajʿal qabrī rawḍatan min riyāḍil-jannat.",
     "explanationEs": "«¡Oh Dios! Afírmame en el interrogatorio de la tumba, consuela mi soledad y haz de mi tumba un jardín del Paraíso».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Affermis-moi lors de l’interrogatoire de la tombe, console ma solitude et fais de ma tombe un jardin du Paradis. »",
+    "explanationEn": "“O Allah! Make me firm at the questioning in the grave, comfort my loneliness and make my grave a garden of Paradise.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3500,9 +4936,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَقْبِضْنِي وَأَنَا فِي غَفْلَةٍ، وَارْزُقْنِي تَوْبَةً قَبْلَ الْمَوْتِ وَنُطْقًا بِالشَّهَادَةِ عِنْدَهُ.",
     "latin": "Yā rabb, lā taqbiḍnī wa-anā fī ghaflat, warzuqnī tawbatan qablal-mawti wanuṭqan bish-shahādati ʿindah.",
     "explanationEs": "«Señor mío, no me recojas estando distraído; concédeme el arrepentimiento antes de morir y pronunciar el testimonio de fe en ese momento».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, ne me prends pas alors que je suis distrait ; accorde-moi le repentir avant de mourir et de prononcer le témoignage de foi à ce moment-là. »",
+    "explanationEn": "“My Lord, do not take me while I am distracted; grant me repentance before I die and the pronouncing of the testimony of faith at that moment.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande une bonne fin et je crains le châtiment de la tombe",
+  "titleEn": "I ask for a good ending and I fear the punishment of the grave"
  },
  {
   "id": "ah_memorize_quran",
@@ -3523,7 +4965,11 @@ const ahwalData = [
     "noteEs": "Corán 20:114",
     "noCounter": true,
     "explanationEn": "Then High above all be Allâh, the True King. And be not in haste (O Muhammad صلى الله عليه وسلم) with the Qur’ân before its revelation is completed to you, and say: \"My Lord! Increase me in knowledge.\" (20:114) — Translation by Hilali-Khan",
-    "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis :  Veuille, Seigneur, accroître mon savoir ! (20:114) — Traduction de Rashid Maash"
+    "explanationFr": "Exalté soit Allah, le seul et véritable Souverain. Ne répète pas avec empressement le Coran qui t’est révélé avant que sa récitation ne soit achevée. Et dis :  Veuille, Seigneur, accroître mon savoir ! (20:114) — Traduction de Rashid Maash",
+    "noteFr": "Coran 20:114",
+    "noteEn": "Quran 20:114",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3532,7 +4978,11 @@ const ahwalData = [
     "latin": "Allāhumm-ajʿali al-Qurʾāna ḥabība qalbī, wa-nūra ṣadrī, wa-hudan li-ṭarīqī, wa-sababan li-qurbī min ṭāʿatik. Allāhumm-arzuqnī tilāwatahu bi-tadabburin, wa-ḥifẓahu bi-ikhlāṣin, wal-ʿamala bimā fīhi mina al-hudā wal-ḥikmah. Lā tajʿal qirāʾatī mujarrada ḥarakatin lil-lisān, bal ijʿalhā sababan li-iṣlāḥi qalbī wa-tazkiyati nafsī wa-tahdhībi akhlāqī. Allāhumma idhā samiʿtu āyāti raḥmatika farzuqnī rajāʾan ṣādiqan, wa-idhā samiʿtu āyāti waʿīdika farzuqnī khawfan yaruddunī ilā at-tawbah. Wa-idhā talawtu āyātika faftaḥ lī abwāba al-fahmi wal-ittiʿāẓ. Wajʿalnī mimman yattabiʿūna al-ḥaqqa wa-yaʿmalūna bih. Wajʿalhu ḥujjatan lī lā ʿalayy, wa shafīʿan lī yawma alqāk, warzuqnī tilāwatahu ʿalā al-wajhi alladhī yurḍīka ʿannī, yā Karīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais que le Coran soit aimé de mon cœur, lumière pour ma poitrine, guide pour mon chemin et moyen de me rapprocher de Ton obéissance. Accorde-moi de le réciter en méditant sur ses significations, de le mémoriser avec sincérité et d’agir conformément à la guidance et à la sagesse qu’il contient. Ne permets pas que ma récitation soit un simple mouvement de la langue ; fais qu’elle contribue à redresser mon cœur, à purifier mon âme et à améliorer mon caractère. Quand j’entends Tes versets sur la miséricorde, accorde-moi un espoir sincère ; et quand j’entends les versets d’avertissement, accorde-moi une crainte révérencielle qui me ramène au repentir. Quand je récite Tes versets, ouvre-moi les portes de la compréhension et de la réflexion. Fais de moi l’un de ceux qui suivent la vérité et agissent conformément à elle. Fais qu’il soit un argument en ma faveur et non contre moi, un intercesseur pour moi le jour où je Te rencontrerai, et accorde-moi de le réciter de la manière qui Te rende satisfait de moi, ô Généreux.",
+    "explanationEn": "O Allah! Make the Quran beloved to my heart, light for my chest, guide for my path and a means of drawing closer to obeying You. Grant me to recite it reflecting on its meanings, to memorize it with sincerity and to act in accordance with the guidance and wisdom it contains. Do not let my recitation be a mere movement of the tongue; let it contribute to setting right my heart, purifying my soul and improving my character. When I hear Your verses of mercy, grant me sincere hope; and when I hear the verses of warning, grant me a reverent fear that brings me back to repentance. When I recite Your verses, open for me the doors of understanding and reflection. Make me one of those who follow the truth and act in accordance with it. Make it an argument in my favor and not against me, an intercessor for me on the day I meet You, and grant me to recite it in the manner that makes You pleased with me, O Generous.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 3,
@@ -3541,7 +4991,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, lā tajʿal dhunūbī ḥijāban baynī wa bayna raḥmatik, wa lā tajʿal khawfī minhā yufqidunī ḥusna al-rajāʾi fīk. Aʿrifu taqṣīrī wa aʿlamu annanī lā uḥsinu al-wafāʾa bi-ḥaqqi niʿamik, wa lākinnī aʿlamu aydan anna bāba ʿafwika awsaʿu min khaṭaʾī, wa anna karamaka akbaru min ḍaʿfī, wa anna raḥmataka tasiʿu man aqbala ʿalayka ṣādiqan nādimā. Fajʿalnī bayna al-khawfi wal-rajāʾ, lā aghtarru bi-ʿamalī wa lā ayʾasu min raḥmatik, wa lā arā li-nafsī faḍlan wa lā aẓunnu bika illā al-khayr. Allāhumma idhā dhakartu dhanbī faftaḥ lī bāba al-tawbah, wa idhā tadhakkartu niʿmataka faftaḥ lī bāba al-shukr, wa idhā raʾaytu ḍaʿfī faftaḥ lī bāba al-istiʿānati bik. Lā tadaʿnī uṣirru ʿalā khaṭaʾin wa anā aʿlam, wa lā taḥrimnī ladhdhata al-istighfāri wa ṣidqa al-inābah. Ṭahhir qalbī mina al-riyāʾi wal-kibri wal-ḥasad, wa zayyinhu bil-ikhlāṣi wat-tawāḍuʿi war-raḥmah, wajʿal lisānī ṣādiqā, wa ʿamalī ṣāliḥā, wa sarīratī aṭhara min ʿalāniyatī. Wa-khtim yā Rabbi ayyāmī bi-ʿamalin tuḥibbuh, wajʿal ākhira ʿahdī bil-dunyā qalban muqbilan ʿalayk, rājiyan li-ʿafwik, muṭmaʾinnan biwaʿdik.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Seigneur ! Ne fais pas que mes péchés soient un voile entre moi et Ta miséricorde, ni que ma peur d’eux me fasse perdre le bon espoir en Toi. Je reconnais ma négligence et je sais que je n’accomplis pas dûment le droit de Tes bienfaits ; mais je sais aussi que la porte de Ton pardon est plus large que mon erreur, que Ta générosité est plus grande que ma faiblesse et que Ta miséricorde embrasse celui qui s’approche de Toi sincèrement repentant. Place-moi entre la crainte et l’espoir : que je ne m’enorgueillisse pas de mes œuvres ni ne désespère de Ta miséricorde, que je ne voie en moi-même aucun mérite et que je ne pense de Toi que du bien. Ô Allah ! Quand je me rappelle mon péché, ouvre-moi la porte du repentir ; quand je me rappelle Ton bienfait, ouvre-moi la porte de la gratitude ; et quand je vois ma faiblesse, ouvre-moi la porte de l’aide en Toi. Ne me laisse pas persister dans une erreur en connaissance de cause, ni me prive de la douceur du pardon et de la sincérité du retour. Purifie mon cœur de l’ostentation, de l’orgueil et de l’envie ; embellis-le de sincérité, d’humilité et de miséricorde ; fais que ma langue soit véridique, mon œuvre droite et mon intérieur plus pur que mon extérieur. Scelle mes jours par une œuvre que Tu aimes, et fais que mon dernier lien avec ce monde soit un cœur qui se tourne vers Toi, espérant Ton pardon et se fiant à Ta promesse.",
+    "explanationEn": "Lord! Do not let my sins be a veil between me and Your mercy, nor my fear of them make me lose good hope in You. I acknowledge my negligence and I know that I do not properly fulfil the right of Your blessings; but I also know that the door of Your forgiveness is wider than my error, that Your generosity is greater than my weakness and that Your mercy embraces whoever approaches You sincerely repentant. Place me between fear and hope: let me not become vain over my deeds nor despair of Your mercy, let me see no merit in myself and think of You nothing but good. O Allah! When I remember my sin, open for me the door of repentance; when I remember Your blessing, open for me the door of gratitude; and when I see my weakness, open for me the door of help in You. Do not let me persist in an error knowingly, nor deprive me of the sweetness of forgiveness and the sincerity of return. Purify my heart of showing off, pride and envy; beautify it with sincerity, humility and mercy; make my tongue truthful, my work upright and my inner self purer than my outer. Seal my days with a deed that You love, and make my last tie with this world a heart that turns to You, hoping for Your forgiveness and trusting Your promise.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -3550,7 +5004,11 @@ const ahwalData = [
     "latin": "Ilāhī: taʿarraḍa laka al-mutaʿarriḍūn, wa qaṣadakal-qāṣidūn, wa ammala faḍlaka wa maʿrūfakaṭ-ṭālibūn, wa laka nafaḥātun wa jawāʾiz, wa ʿaṭāyā wa mawāhib, tamunnu bihā ʿalā man tashāʾu min ʿibādik, wa tamnaʿuhā mimman lam tasbiq lahul-ʿināyatu mink, wa hā anadhā ʿabdukal-faqīru ilayk, al-muʾammilu faḍlaka wa maʿrūfak, lā astanidu ilā ʿamalī, fa-innahu qalīl, wa lā ilā quwwatī, fa-innahā ḍaʿīfah, wa lākinnī astanidu ilā faḍlika alladhī lā yaḥudduhu ḥadd. Fa-aṣliḥ qalbī, wa naqqi niyyatī, wajʿal saʿyī fīmā yurḍīk, warzuqnī shukra niʿamika wa ḥusna ʿibādatik. Ilāhī, in kānat lī zallātun faghsilhā bimaghfiratik, wa in kāna fī ṣadrī ḍīqun fa-wassiʿhu binūri dhikrik, wa in ḍalaltu ʿani al-ṭarīqi fa-ruddanī ilayka raddan jamīlā. Wajʿalnī mimman yadhkurūnaka fī al-sarrāʾi wal-ḍarrāʾ, wa yarjiʿūna ilayka fī kulli ḥāl.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Ceux qui la recherchent se sont exposés à Ta grâce, ceux qui Te cherchent ont dirigé leurs pas vers Toi, et les solliciteurs ont aspiré à Ta faveur et à Ta bonté. Tu possèdes des brises de grâce, des récompenses, des dons et des faveurs que Tu accordes à qui Tu veux de Tes serviteurs et dont Tu prives celui que Ta sollicitude n’a pas précédé. Me voici, Ton serviteur qui a besoin de Toi, qui aspire à Ta faveur et à Ta bonté. Je ne m’appuie ni sur mes œuvres, car elles sont peu nombreuses, ni sur ma force, car elle est faible ; je m’appuie sur Ta faveur, qui n’a pas de limite. Redresse mon cœur, purifie mon intention, fais que mon effort soit dans ce qui Te plaît et accorde-moi de remercier Tes bienfaits et de T’adorer de la meilleure manière. Mon Dieu ! Si j’ai des fautes, lave-les par Ton pardon ; s’il y a de l’étroitesse dans ma poitrine, élargis-la par la lumière de Ton rappel ; et si je m’égare du chemin, ramène-moi à Toi d’un beau retour. Fais de moi l’un de ceux qui se souviennent de Toi dans l’aisance et dans la difficulté, et reviennent à Toi en toute circonstance.",
+    "explanationEn": "O my God! Those who seek it have exposed themselves to Your grace, those who seek You have directed their steps toward You, and petitioners have longed for Your favor and Your kindness. You have breezes of grace, rewards, gifts and favors that You grant to whom You will among Your servants and withhold from whomever Your care has not preceded. Here I am, Your servant in need of You, longing for Your favor and Your kindness. I do not lean on my deeds, for they are few, nor on my strength, for it is weak; I lean on Your favor, which has no limit. Set right my heart, purify my intention, make my effort be in what pleases You and grant me to thank You for Your blessings and worship You in the best way. My God! If I have faults, wash them away with Your forgiveness; if there is tightness in my chest, widen it with the light of Your remembrance; and if I stray from the path, return me to You with a beautiful return. Make me among those who remember You in ease and in hardship, and return to You in every circumstance.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3559,7 +5017,11 @@ const ahwalData = [
     "latin": "Ilāhī, mā alṭafaka bī maʿa ʿaẓīmi jahlī! Wa mā arḥamaka bī maʿa qabīḥi fiʿlī! Ilāhī, kullamā akhrasanī luʾmī wa ẓulmī, anṭaqanī karamuk, wa kullamā ayʾasatnī awṣāfī, aṭmaʿatnī minanuk. Ilāhī, mādhā wajada man faqadak? Wa mādhā faqada man wajadak? Ilāhī, kayfa yurjā siwāka wa Anta mā qaṭaʿtal-iḥsān? Wa kayfa yuṭlabu min ghayrika wa Anta mā baddalta ʿādatal-imtinān? Ilāhī, kayfa akhību wa Anta amalī? Am kayfa uhānu wa ʿalayka muttakalī? Fa-lā taṣrifnī ʿan bābik, wa lā taḥrimnī ḥusna aẓ-ẓanni bik. Ilāhī, in ḍaʿufat quwwatī fa-Anta sanadī, wa in qalla zādī fa-faḍluka mawridī, wa in ṭāla ṭarīqī fa-hudāka dalīlī. Aṣliḥ lī dīnī wa dunyāya, waghfir lī mā ʿalimtu wa mā lam aʿlam, wajʿalnī arā niʿmataka fī kulli yawm, fa-ashkuruhā biqalbī wa lisānī wa ʿamalī.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Que Tu es bienveillant envers moi malgré ma grande ignorance ! Et que Tu es miséricordieux envers moi malgré mes mauvaises actions ! Ô mon Dieu, chaque fois que ma bassesse et mon injustice me laissent sans voix, Ta générosité me rend la parole ; et chaque fois que mes propres défauts me remplissent de désespoir, Tes faveurs ravivent mon aspiration. Ô mon Dieu, qu’a trouvé celui qui T’a perdu ? Et qu’a perdu celui qui T’a trouvé ? Ô mon Dieu, comment espérer en un autre que Toi alors que Tu n’as jamais interrompu Ta bienveillance ? Ou comment demander à un autre alors que Tu n’as pas changé Ton habitude d’accorder des faveurs ? Ô mon Dieu, comment échouerais-je si Tu es mon espoir ? Ou comment serais-je humilié si ma confiance est placée en Toi ? Ne m’éloigne pas de Ta porte et ne me prive pas de la bonne opinion de Toi. Mon Dieu ! Si ma force faiblit, Tu es mon soutien ; si ma provision est maigre, Ta faveur est mon recours ; et si mon chemin s’allonge, Ta guidance est mon guide. Redresse ma religion et ma vie, pardonne-moi ce que je sais et ce que je ne sais pas, et fais-moi voir Ton bienfait chaque jour pour le remercier de mon cœur, de ma langue et de mes œuvres.",
+    "explanationEn": "O my God! How kind You are to me despite my great ignorance! And how merciful You are to me despite my base deeds! O my God, every time my vileness and injustice leave me silent, Your generosity gives me back speech; and every time my own faults fill me with despair, Your favors revive my longing. O my God, what has he found who has lost You? And what has he lost who has found You? O my God, how could one hope in anyone other than You when You have never interrupted Your kindness? Or how could one ask anyone else when You have not changed Your habit of granting favors? O my God, how could I fail if You are my hope? Or how could I be humiliated if my trust is placed in You? Do not drive me from Your door nor deprive me of a good opinion of You. My God! If my strength weakens, You are my support; if my provision is little, Your favor is my resort; and if my road grows long, Your guidance is my guide. Set right my religion and my life, forgive me what I know and what I do not know, and let me see Your blessing each day so that I thank it with my heart, my tongue and my deeds.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3568,7 +5030,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَسِّرْ لِي حِفْظَ كِتَابِكَ، وَثَبِّتْهُ فِي صَدْرِي حَتَّى لَا يَتَفَلَّتَ مِنِّي.",
     "latin": "Allāhumma yassir lī ḥifẓa kitābik, wathabbithu fī ṣadrī ḥattā lā yatafallata minnī.",
     "explanationEs": "«¡Oh Dios! Facilítame memorizar Tu Libro y afírmalo en mi pecho para que no se me escape».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Facilite-moi la mémorisation de Ton Livre et affermis-le dans ma poitrine afin qu’il ne m’échappe pas. »",
+    "explanationEn": "“O Allah! Make it easy for me to memorize Your Book and make it firm in my chest so that it does not slip away from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3577,7 +5043,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، قَوِّ حِفْظِي، وَافْتَحْ عَلَيَّ فَهْمَ مَعَانِيهِ، وَارْزُقْنِي صَبْرًا عَلَى الْمُرَاجَعَةِ.",
     "latin": "Yā rabb, qawwi ḥifẓī, waftaḥ ʿalayya fahma maʿānīh, warzuqnī ṣabran ʿalal-murājaʿat.",
     "explanationEs": "«Señor mío, fortalece mi memoria, ábreme la comprensión de sus significados y dame paciencia para repasar».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, fortifie ma mémoire, ouvre-moi la compréhension de ses significations et donne-moi la patience de réviser. »",
+    "explanationEn": "“My Lord, strengthen my memory, open for me the understanding of its meanings and give me patience to review.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3586,7 +5056,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلِ الْقُرْآنَ شَفِيعًا لِي لَا خَصْمًا عَلَيَّ، وَنُورًا فِي قَبْرِي وَيَوْمَ أَلْقَاكَ.",
     "latin": "Allāhummajʿalil-qurāna shafīʿan lī lā khaṣman ʿalayy, wanūran fī qabrī wayawma alqāk.",
     "explanationEs": "«¡Oh Dios! Haz del Corán un intercesor a mi favor y no un adversario en mi contra, y una luz en mi tumba y el día que Te encuentre».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais du Coran un intercesseur en ma faveur et non un adversaire contre moi, et une lumière dans ma tombe et le jour où je Te rencontrerai. »",
+    "explanationEn": "“O Allah! Make the Quran an intercessor in my favor and not an adversary against me, and a light in my grave and on the day I meet You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3595,7 +5069,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ حِفْظِي لِكِتَابِكَ خَالِصًا لِوَجْهِكَ، وَاحْفَظْنِي مِنَ الْكَسَلِ وَالتَّسْوِيفِ.",
     "latin": "Allāhummajʿal ḥifẓī likitābika khāliṣan liwajhik, waḥfaẓnī minal-kasali wat-taswīf.",
     "explanationEs": "«¡Oh Dios! Haz que memorizar Tu Libro sea sincero para Ti, y presérvame de la pereza y de dejarlo para después».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que la mémorisation de Ton Livre soit sincère pour Toi, et préserve-moi de la paresse et de la remettre à plus tard. »",
+    "explanationEn": "“O Allah! Make memorizing Your Book sincere for You, and preserve me from laziness and from putting it off.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3604,9 +5082,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، بَارِكْ لِي فِي وَقْتِي، وَاجْعَلْنِي مِنْ أَهْلِ الْقُرْآنِ الْعَامِلِينَ بِهِ لَا الْحَافِظِينَ فَقَطْ.",
     "latin": "Yā rabb, bārik lī fī waqtī, wajʿalnī min ahlil-qurānil-ʿāmilīna bihi lal-ḥāfiẓīna faqaṭ.",
     "explanationEs": "«Señor mío, bendice mi tiempo y hazme de la gente del Corán que obra según él, no solo que lo memoriza».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, bénis mon temps et fais de moi l’un des gens du Coran qui agissent selon lui, et pas seulement qui le mémorisent. »",
+    "explanationEn": "“My Lord, bless my time and make me one of the people of the Quran who act by it, not only who memorize it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux mémoriser le Coran",
+  "titleEn": "I want to memorize the Quran"
  },
  {
   "id": "ah_gratitude",
@@ -3627,7 +5111,11 @@ const ahwalData = [
     "noteEs": "Corán 27:19",
     "noCounter": true,
     "explanationEn": "So he [Sulaimân (Solomon)] smiled, amused at her speech and said: \"My Lord! Grant me the power and ability that I may be grateful for Your Favours which You have bestowed on me and on my parents, and that I may do righteous good deeds that will please You, and admit me by Your Mercy among Your righteous slaves.\" (27:19) — Translation by Hilali-Khan",
-    "explanationFr": "Ces mots firent sourire Salomon qui dit :  Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Et veuille m’admettre, par un effet de Ta miséricorde, parmi Tes vertueux serviteurs ! (27:19) — Traduction de Rashid Maash"
+    "explanationFr": "Ces mots firent sourire Salomon qui dit :  Fais, Seigneur, que je Te rende grâce des bienfaits dont Tu m’as comblé, ainsi que mes père et mère, et que j’accomplisse les œuvres qui Te sont agréables. Et veuille m’admettre, par un effet de Ta miséricorde, parmi Tes vertueux serviteurs ! (27:19) — Traduction de Rashid Maash",
+    "noteFr": "Coran 27:19",
+    "noteEn": "Quran 27:19",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3638,7 +5126,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, à Toi la louange : Tu es la lumière des cieux et de la terre et de tous ceux qui s’y trouvent. À Toi la louange : Tu es Celui qui soutient les cieux et la terre et tous ceux qui s’y trouvent. À Toi la louange : Tu es la Vérité ; Ta promesse est vérité, Ta parole est vérité, la rencontre avec Toi est vérité, le Paradis est vérité, le Feu est vérité, l’Heure est vérité, les Prophètes sont vérité et Muhammad ﷺ est vérité. Ô Allah, à Toi je me suis soumis, en Toi j’ai placé ma confiance, en Toi j’ai cru, vers Toi je me suis tourné repentant, par Toi j’ai disputé et à Toi j’ai eu recours pour que Tu juges. Pardonne-moi ce que j’ai fait auparavant et ce que je ferai après, ce que j’ai caché et ce que j’ai manifesté. Tu es Celui qui avance et Celui qui retarde ; il n’y a de dieu que Toi. »",
+    "explanationEn": "“O Allah, to You belongs the praise: You are the light of the heavens and the earth and all who are in them. To You belongs the praise: You are the One who sustains the heavens and the earth and all who are in them. To You belongs the praise: You are the Truth; Your promise is true, Your word is true, the meeting with You is true, Paradise is true, the Fire is true, the Hour is true, the Prophets are true and Muhammad ﷺ is true. O Allah, to You I have submitted, in You I have placed my trust, in You I have believed, to You I have turned in repentance, by You I have argued and to You I have turned for judgment. Forgive me what I did before and what I will do after, what I concealed and what I made manifest. You are the One who brings forward and the One who delays; there is no god but You.”",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -3649,7 +5143,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "النسائي وابن حبان",
     "noteEs": "Nasai e Ibn Hibban",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Louange à Allah autant que le nombre de ce qu’Il a créé ; louange à Allah à la mesure de la plénitude de ce qu’Il a créé ; louange à Allah autant que le nombre de ce qui est sur terre et dans le ciel ; louange à Allah à la mesure de la plénitude de ce qui est sur terre et dans le ciel ; louange à Allah autant que le nombre de ce que Son Livre a consigné ; louange à Allah à la mesure de la plénitude de ce que Son Livre a consigné ; louange à Allah autant que le nombre de toutes choses ; louange à Allah à la mesure de la plénitude de toutes choses. »",
+    "explanationEn": "“Praise be to Allah, as many as what He has created; praise be to Allah, filling what He has created; praise be to Allah, as many as what is on earth and in the heavens; praise be to Allah, filling what is on earth and in the heavens; praise be to Allah, as many as what His Book has recorded; praise be to Allah, filling what His Book has recorded; praise be to Allah, as many as all things; praise be to Allah, filling all things.”",
+    "noteFr": "Nasai et Ibn Hibban",
+    "noteEn": "Nasai and Ibn Hibban",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3658,7 +5158,11 @@ const ahwalData = [
     "latin": "Ilāhī, mahmā ḥamidtuka fa-ḥamdī qalīlun fī janbi niʿamik, wa mahmā shakartuka fa-shukrī niʿmatun ukhrā minka tastawjibu minnī shukran jadīdā. Antal-ladhī aʿṭayta qabla an asʾal, wa satarta qabla an aʿtadhir, wa ḥafiẓtanī wa anā ghāfil, wa razaqtanī wa anā muqaṣṣir. Fa-lakal-ḥamdu yā Rabbi kamā yanbaghī li-jalāli wajhika wa ʿaẓīmi sulṭānik, ʿadada khalqik, wa riḍā nafsik, wa zinata ʿarshik, wa midāda kalimātik. Allāhumma lā tuʾākhidhnī bi-taqṣīrī fī shukrik, wajʿal niʿamaka ʿawnan lī ʿalā ṭāʿatik, wa lā tajʿalhā-stidrājā, wa atmim ʿalayya faḍlaka fid-dunyā wal-ākhirah. Wa aʿidhnī min zawāli niʿmatik, wa taḥawwuli ʿāfiyatik, wa fujāʾati niqmatik, wa jamīʿi sakhaṭik, wajʿalnī min ʿibādikash-shākirīn. Yā Dhal-jalāli wal-ikrām, yā Ḥayyu yā Qayyūm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Dieu ! Si abondamment que je Te loue, ma louange est peu face à Tes bienfaits ; et si abondamment que je Te remercie, ma gratitude est un autre bienfait de Ta part qui exige de moi un nouveau remerciement. Tu m’as donné avant que je Te demande, Tu m’as couvert avant que je m’excuse, Tu m’as protégé alors que j’étais distrait et Tu m’as pourvu malgré mes fautes. À Toi, Seigneur, la louange, comme il sied à la majesté de Ton Visage et à la grandeur de Ta souveraineté : autant que le nombre de Tes créatures, à la mesure de Ton agrément, le poids de Ton Trône et l’encre de Tes paroles. Ô Allah ! Ne me tiens pas rigueur du peu dont je Te remercie ; fais que Tes bienfaits m’aident à T’obéir, n’en fais pas une tromperie graduelle, et achève Ta faveur sur moi en cette vie et dans l’autre. Protège-moi de la disparition de Tes bienfaits, du changement du bien-être que Tu me donnes, de Ton châtiment soudain et de tout ce qui provoque Ta colère, et fais de moi l’un de Tes serviteurs reconnaissants. Ô Maître de la Majesté et de la Générosité ! Ô Vivant, ô Subsistant par Lui-même !",
+    "explanationEn": "My God! However much I praise You, my praise is little before Your blessings; and however much I thank You, my gratitude is another blessing from You that requires of me a new thanks. You gave me before I asked You, You covered me before I made excuses, You protected me while I was distracted and You provided for me despite my faults. Yours, Lord, is the praise, as befits the majesty of Your Face and the greatness of Your sovereignty: as many as the number of Your creatures, to the extent of Your pleasure, the weight of Your Throne and the ink of Your words. O Allah! Do not hold against me how little I thank You; let Your blessings help me obey You, do not make of them a gradual deception, and complete Your favor upon me in this life and the next. Protect me from the disappearance of Your blessings, from the change of the well-being You give me, from Your sudden punishment and from everything that provokes Your wrath, and make me among Your grateful servants. O Owner of Majesty and Generosity! O Ever-Living, O Self-Sustaining!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3667,7 +5171,11 @@ const ahwalData = [
     "latin": "Ilāhī, fa-ayya niʿamika uḥṣī ʿadadah, wa ayya ʿaṭāʾika uqūmu bi-shukrih? A-huwa mā asbaghta ʿalayya minan-naʿmāʾ, am mā ṣarafta ʿannī minaḍ-ḍarrāʾ? Am mā satarta ʿalayya mina al-ʿuyūb, am mā ghafarta lī mina adh-dhunūb? Am mā hadaytanī ilayhi mina al-īmān, wa ḥabbabta ilayya mina al-Qurʾān? Am mā ʿāfaytanī bihi fī badanī, wa āmantanī bihi fī sirbī, wa razaqtanī min qūti yawmī? Ilāhī, law anna lī bi-kulli shaʿratin lisānan yaḥmaduk, mā waffaytu shukra niʿmatin wāḥidatin min niʿamik, fa-kayfa wa qad tawālat ʿalayya ālāʾuka laylan wa nahārā, wa sirran wa jahrā? Fa-laka al-ḥamdu ʿalā mā aʿlamu minhā wa mā lā aʿlam, wa laka ash-shukru ʿalā mā adhkuru minhā wa mā ansā, ḥamdan yalīqu bi-jalālik, wa shukran yuwāfī mazīda iḥsānik. Allāhumma aʿinnī ʿalā shukrik, wajʿalnī astaʿmilu niʿamaka fī ṭāʿatik, wa lā tajʿalnī mimman yataqallabu fī faḍlika wa huwa ghāfilun ʿank.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Laquelle de Tes faveurs vais-je dénombrer, et pour lequel de Tes dons pourrai-je donner pleine gratitude ? Est-ce les biens que Tu m’as accordés en abondance, ou l’adversité que Tu as écartée de moi ? Ou les défauts que Tu m’as couverts, ou les péchés que Tu m’as pardonnés ? Ou la foi vers laquelle Tu m’as guidé et le Coran que Tu m’as fait aimer ? Ou la santé que Tu m’as donnée dans le corps, la sécurité dans mon foyer et la subsistance de chaque jour ? Mon Dieu, même si j’avais pour chaque cheveu une langue pour Te louer, je ne parviendrais pas à remercier dûment une seule de Tes faveurs ; comment le ferais-je alors, si Tes grâces se succèdent sur moi de nuit et de jour, en secret et en public ? À Toi la louange pour celles que je connais et pour celles que j’ignore, et à Toi la gratitude pour celles dont je me souviens et pour celles que j’oublie : une louange digne de Ta majesté et une gratitude à la mesure de Ta bonté croissante. Ô Allah, aide-moi à Te remercier, fais que j’utilise Tes faveurs pour T’obéir, et ne fais pas de moi l’un de ceux qui vivent plongés dans Ta faveur tout en T’oubliant.",
+    "explanationEn": "O my God! Which of Your favors shall I count, and for which of Your gifts can I give full thanks? Is it the goods You have granted me in abundance, or the adversity You have removed from me? Or the faults You have covered for me, or the sins You have forgiven me? Or the faith to which You guided me and the Quran You made me love? Or the health You gave me in the body, the safety in my home and the daily provision? My God, even if I had a tongue for every hair to praise You, I could not properly thank for even one of Your favors; how could I, then, if Your gifts follow one another upon me by night and day, in secret and in public? Yours is the praise for those I know and for those I do not, and Yours the thanks for those I remember and for those I forget: a praise worthy of Your majesty and a thanks proportionate to Your growing kindness. O Allah, help me to thank You, let me use Your favors to obey You, and do not make me one of those who live immersed in Your favor while forgetting You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3676,7 +5184,11 @@ const ahwalData = [
     "latin": "Ilāhī, laka al-ḥamdu ʿalā luṭfika alladhī lā yanqaṭiʿ, wa laka ash-shukru ʿalā faḍlika alladhī lā yuḥadd. Yā Rabb, anta taʿlamu mā fī qalbī mina al-ḥājah, wa tarā mā fī nafsī mina aḍ-ḍaʿf, wa maʿa dhālika taghmurunī biraḥmatika wa taftaḥu lī abwāba ʿaṭāʾika. Fakam min khayrin arsaltahu ilayya dūna an aṭlubahu, wa kam min hammin azaltahu ʿannī dūna an ashʿur. ʿAllimnī an ashkuraka biqalbī qabla lisānī, wa biʿamalī qabla kalāmī. Lā tajʿalnī anẓuru ilā mā fātanī fa-ansā mā aʿṭaytanī, wa lā anshaghilu bimā atamannā fa-aghfulu ʿammā amliku min niʿamika. Ijʿalnī rāḍiyan biqaḍāʾika, muṭmaʾinnan bidhikrika, muqbilan ʿalayka fī kulli ḥāl. Wa bārik lī fī ṣiḥḥatī wa waqtī wa ahlī, wajʿal kulla niʿmatin tamnaḥunī iyyāhā sababan liqurbī minka, wa ziyādatan fī ḥamdī wa shukrī laka.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Dieu, à Toi la louange pour Ta bonté inépuisable et à Toi ma gratitude pour Ta générosité infinie. Seigneur, Tu connais mes besoins et Tu vois mes faiblesses, et pourtant Tu m’entoures de miséricorde et ouvres devant moi les portes de Tes bienfaits. Que de biens Tu m’as envoyés sans que je les demande et que de soucis Tu as écartés de moi sans même que je le sache ! Enseigne-moi à Te remercier par le cœur avant la langue, et par mes actes avant mes paroles. Ne permets pas que je regarde ce qui me manque et oublie tout ce que Tu m’as accordé. Ne laisse pas mes désirs me faire ignorer les bienfaits que je possède déjà. Fais que j’accepte Tes décisions avec sérénité, que je trouve la quiétude dans Ton rappel et que je me rapproche de Toi en toute circonstance. Bénis ma santé, mon temps et ma famille. Que chaque bienfait que je reçois soit une raison de me rapprocher davantage de Toi et d’accroître ma louange et ma gratitude.",
+    "explanationEn": "My God, Yours is the praise for Your inexhaustible kindness and Yours is my thanks for Your infinite generosity. Lord, You know my needs and see my weaknesses, and yet You surround me with mercy and open before me the doors of Your blessings. How many good things You have sent me without my asking and how many worries You have removed from me without my even knowing! Teach me to thank You with the heart before the tongue, and with my actions before my words. Do not let me look at what I lack and forget all that You have granted me. Do not let my desires make me ignore the blessings I already possess. Let me accept Your decisions with serenity, find tranquility in Your remembrance and draw near to You in every circumstance. Bless my health, my time and my family. May every blessing I receive be a reason to draw closer to You and increase my praise and gratitude.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3685,7 +5197,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, laka al-ḥamdu ʿalā mā ʿallamta wa hadayta, wa-laka ash-shukru ʿalā mā satarta wa ʿāfayta, wa-laka ath-thanāʾu ʿalā mā akramta.\nAllāhumma mā aʿẓama faḍlaka, wa-mā awsaʿa raḥmataka, wa-mā akthara niʿamaka allatī lā nuḥsinu ʿaddahā wa-lā nuḥṣī shukrahā.\nAllāhumma anta alladhī aṭʿamtanā min jūʿ, wa-āmantanā min khawf, wa-kafaytanā mā ahammanā, wa-fataḥta lanā abwāba raḥmatika wa-iḥsānika.\nYā Rabbi, law afnaynā aʿmāranā fī ḥamdika, mā waffaynā niʿmatan wāḥidatan min niʿamika, fa-laka al-ḥamdu ʿalā mā naʿlamu wa-mā lā naʿlam.\nAllāhumma ijʿal qulūbanā tafīḍu bi-maḥabbatika, wa-alsinatanā talhaju bi-ḥamdika, wa-jawāriḥanā tashkuruka bi-ṭāʿatika.\nAllāhumma adim ʿalaynā niʿamaka, wa-bārik lanā fīmā aʿṭaytanā, wa-lā taḥrimnā faḍlaka, wa-ijʿalnā mina al-ḥāmidīna ash-shākirīn ilā yawmi nalqāka.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Mon Seigneur ! À Toi la louange pour ce que Tu nous as enseigné et pour nous avoir guidés, la gratitude pour nous avoir couverts et accordé la santé, et l’éloge pour tout l’honneur dont Tu nous as favorisés.\nÔ Allah ! Que Ta faveur est immense, que Ta miséricorde est vaste et que Tes bienfaits sont nombreux, nous qui ne savons ni les compter ni les remercier comme ils le méritent !\nÔ Allah ! C’est Toi qui nous as nourris quand nous avions faim, nous as donné la sécurité face à la crainte, nous as suffi face à nos soucis et nous as ouvert les portes de Ta miséricorde et de Ta générosité.\nMon Seigneur ! Même si nous consacrions toute notre vie à Te louer, nous ne pourrions jamais Te remercier pleinement ne serait-ce que pour un seul de Tes bienfaits. À Toi la louange pour ce que nous connaissons et pour ce que nous ignorons.\nÔ Allah ! Fais que nos cœurs débordent d’amour pour Toi, que nos langues ne cessent de prononcer Ta louange et que nos membres Te remercient par l’obéissance.\nÔ Allah ! Fais que Tes bienfaits demeurent sur nous, bénis ce que Tu nous as accordé, ne nous prive pas de Ta faveur et fais que nous soyons de ceux qui Te louent et Te remercient jusqu’au jour où nous Te rencontrerons.",
+    "explanationEn": "My Lord! Yours is the praise for what You have taught us and for having guided us, the thanks for having covered us and granted us health and the commendation for all the honor with which You have favored us.\nO Allah! How immense is Your favor, how wide is Your mercy and how many are Your blessings, which we can neither count nor thank as they deserve!\nO Allah! It is You who fed us when we were hungry, gave us safety from fear, sufficed us against our worries and opened for us the doors of Your mercy and generosity.\nMy Lord! Even if we devoted our whole life to praising You, we could never fully thank You even for a single one of Your blessings. Yours is the praise for what we know and for what we do not.\nO Allah! Let our hearts overflow with love for You, our tongues keep uttering Your praise and our limbs thank You through obedience.\nO Allah! Let Your blessings remain upon us, bless what You have granted us, do not deprive us of Your favor and make us among those who praise You and thank You until the day we meet You.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3694,7 +5210,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْنِي لَكَ شَكُورًا، وَأَعِنِّي عَلَى شُكْرِ نِعَمِكَ بِقَلْبِي وَلِسَانِي وَعَمَلِي.",
     "latin": "Allāhummajʿalnī laka shakūrā, wa-aʿinnī ʿalā shukri niʿamika biqalbī walisānī waʿamalī.",
     "explanationEs": "«¡Oh Dios! Hazme muy agradecido contigo y ayúdame a agradecer Tus bendiciones con mi corazón, mi lengua y mis obras».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais de moi quelqu’un de très reconnaissant envers Toi et aide-moi à remercier Tes bienfaits par mon cœur, ma langue et mes œuvres. »",
+    "explanationEn": "“O Allah! Make me very grateful to You and help me thank Your blessings with my heart, my tongue and my deeds.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3703,7 +5223,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَجْعَلْ نِعَمَكَ عَلَيَّ سَبَبًا لِلْغَفْلَةِ، وَاجْعَلْهَا عَوْنًا لِي عَلَى طَاعَتِكَ.",
     "latin": "Yā rabb, lā tajʿal niʿamaka ʿalayya sababan lil-ghaflat, wajʿalhā ʿawnan lī ʿalā ṭāʿatik.",
     "explanationEs": "«Señor mío, no hagas de Tus bendiciones sobre mí una causa de distracción; haz que me ayuden a obedecerte».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, ne fais pas de Tes bienfaits sur moi une cause de distraction ; fais qu’ils m’aident à T’obéir. »",
+    "explanationEn": "“My Lord, do not make Your blessings upon me a cause of distraction; let them help me to obey You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3712,9 +5236,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَكَ الْحَمْدُ عَلَى مَا أَعْطَيْتَ وَمَا مَنَعْتَ، وَعَلَى مَا سَتَرْتَ وَمَا عَافَيْتَ.",
     "latin": "Allāhumma lakal-ḥamdu ʿalā mā aʿṭayta wamā manaʿt, waʿalā mā satarta wamā ʿāfayt.",
     "explanationEs": "«¡Oh Dios! Tuya es la alabanza por lo que diste y por lo que negaste, por lo que cubriste y por la salud que concediste».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! À Toi la louange pour ce que Tu as donné et pour ce que Tu as refusé, pour ce que Tu as couvert et pour la santé que Tu as accordée. »",
+    "explanationEn": "“O Allah! Yours is the praise for what You gave and what You withheld, for what You covered and for the health You granted.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux remercier Allah pour ses bienfaits",
+  "titleEn": "I want to thank Allah for His blessings"
  },
  {
   "id": "ah_oppressed",
@@ -3735,7 +5265,11 @@ const ahwalData = [
     "noteEs": "Corán 54:10",
     "noCounter": true,
     "explanationEn": "Then he invoked his Lord (saying): \"I have been overcome, so help (me)!\" (54:10) — Translation by Hilali-Khan",
-    "explanationFr": "Invoquant son Seigneur, il dit :  Venge-moi de ce peuple qui me laisse impuissant ! (54:10) — Traduction de Rashid Maash"
+    "explanationFr": "Invoquant son Seigneur, il dit :  Venge-moi de ce peuple qui me laisse impuissant ! (54:10) — Traduction de Rashid Maash",
+    "noteFr": "Coran 54:10",
+    "noteEn": "Quran 54:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3748,7 +5282,11 @@ const ahwalData = [
     "noteEs": "Corán 28:21",
     "noCounter": true,
     "explanationEn": "So he escaped from there, looking about in a state of fear. He said: \"My Lord! Save me from the people who are Zâlimûn (polytheists and wrong-doers)!\" (28:21) — Translation by Hilali-Khan",
-    "explanationFr": "Avec la même appréhension et toujours sur ses gardes, Moïse quitta la ville en implorant :  Sauve-moi, Seigneur, de ce peuple injuste. (28:21) — Traduction de Rashid Maash"
+    "explanationFr": "Avec la même appréhension et toujours sur ses gardes, Moïse quitta la ville en implorant :  Sauve-moi, Seigneur, de ce peuple injuste. (28:21) — Traduction de Rashid Maash",
+    "noteFr": "Coran 28:21",
+    "noteEn": "Quran 28:21",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3763,7 +5301,13 @@ const ahwalData = [
     "noteBeforeEs": "Lo dijo el joven creyente en la historia de la gente del foso:",
     "noCounter": true,
     "noteBeforeFr": "Le jeune croyant l’a dit dans l’histoire des gens de la fosse :",
-    "noteBeforeEn": "The believing youth said this in the story of the People of the Trench:"
+    "noteBeforeEn": "The believing youth said this in the story of the People of the Trench:",
+    "explanationFr": "« Ô Allah ! Délivre-moi d’eux comme Tu le veux. »",
+    "explanationEn": "“O Allah! Rid me of them as You will.”",
+    "noteFr": "Muslim 3005",
+    "noteEn": "Muslim 3005",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -3772,7 +5316,11 @@ const ahwalData = [
     "latin": "Ilāhī: lawlā annaka bil-faḍli tajūdu mā kāna ʿabduka ilādh-dhanbi yaʿūd. Wa lawlā maḥabbatuka lil-ghufrāni mā amhalta man yubārizuka bil-ʿiṣyān, wa asbalta sitraka ʿalā man asbala dhaylan-nisyān, wa qābalta isāʾatanā minka bil-iḥsān. Yā Rabbi, lā tajʿal imhālaka lanā sababan li-ziyādati ghaflatinā, bal ijʿalhu furṣatan li-narjiʿa wa nuṣliḥa mā fasada min aʿmālinā. ʿAllimnā an nastaḥyiya minka ḥaqqal-ḥayāʾ, wa an naḥfaẓa alsinatanā minal-kadhibi wal-ghībah, wa aydiyanā minaẓ-ẓulm, wa qulūbanā minal-ḥiqdi wal-kibr. Ilāhī, ijʿal tawbatanā ṣādiqah, wa ʿazmanā ʿalal-khayri thābitā, wajʿal mā baqiya min aʿmārinā afḍala mimmā maḍā, wa-khtim lanā biriḍāka wa maghfiratik. Warzuqnā qulūban layyinatan tarḥamuḍ-ḍaʿīf, wa taʿfū ʿamman asāʾ, wa tasʿā fīl-khayri dūna intiẓāri madḥin aw jazāʾ.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Si Tu ne prodiguais pas Ta grâce, Ton serviteur ne serait pas retourné au péché. Et sans Ton amour du pardon, Tu n’aurais pas accordé de répit à celui qui Te défie par la désobéissance, Tu n’aurais pas étendu Ton voile sur celui qui a déployé le manteau de l’oubli, et Tu n’aurais pas répondu à notre mauvaise action par Ta bienfaisance. Seigneur, ne fais pas de Ta patience envers nous une cause d’accroissement de notre négligence, mais une occasion de revenir et de réparer ce qui s’est corrompu de nos œuvres. Enseigne-nous à ressentir de la pudeur devant Toi comme il se doit, à garder nos langues du mensonge et de la médisance, nos mains de l’injustice et nos cœurs de la rancune et de l’orgueil. Mon Dieu ! Rends sincère notre repentir, ferme notre détermination dans le bien, fais que ce qui reste de nos vies soit meilleur que le passé, et scelle notre fin par Ton agrément et Ton pardon. Accorde-nous des cœurs tendres qui compatissent au faible, pardonnent à celui qui fait du mal et font le bien sans attendre ni éloge ni récompense.",
+    "explanationEn": "O my God! Were it not that You lavish grace, Your servant would not have returned to sin. And were it not for Your love of forgiveness, You would not have granted respite to the one who defies You through disobedience, nor spread Your veil over the one who spread the cloak of forgetfulness, nor answered our bad deed with Your beneficence. Lord, do not make Your patience with us a cause of increasing our heedlessness, but an opportunity to return and repair what has become corrupt in our deeds. Teach us to feel modesty before You as is due, to guard our tongues from lying and gossip, our hands from injustice and our hearts from rancor and pride. My God! Make our repentance sincere, our resolve in good firm, let what remains of our lives be better than what has passed, and seal our end with Your pleasure and Your forgiveness. Grant us soft hearts that have compassion for the weak, forgive whoever does harm and do good without expecting praise or reward.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3781,7 +5329,11 @@ const ahwalData = [
     "latin": "Ilāhī: kayfa yunājīka fīṣ-ṣalawāti man yaʿṣīka fīl-khalawāt, lawlā ḥilmuk? Am kayfa yadʿūka fīl-ḥājāti man yansāka ʿindash-shahawāt, lawlā faḍluk? Lā tajʿalnā mimman yaʿrifūnal-ḥaqqa thumma yatrukūnah, aw yasʾalūnaka ʿindash-shiddati thumma yansawnaka ʿindar-rakhāʾ. Bal ijʿalnā shākirīna fīn-niʿmah, ṣābirīna fīl-balāʾ, mukhliṣīna fīl-ʿamal, mutawāḍiʿīna maʿa ʿibādik. Waghfir lanā mā asrarnā wa mā aʿlannā, wa aṣliḥ mā baynanā wa baynaka wa mā baynanā wa bayna khalqik, wajʿal ākhira aʿmālinā khayrahā, wa ākhira ayyāminā aqrabahā ilā riḍāk. Wajʿalnā idhā adhnabnā sāraʿnā ilal-istighfār, wa idhā anʿamta ʿalaynā sābaqnā ilash-shukr, wa idhā ibtulīnā tamassaknā biṣ-ṣabri wath-thiqati biḥusni tadbīrik. Wajʿal fī buyūtinā mawaddatan wa sakīnah, wa fī aqwālinā ṣidqan wa ḥikmah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Comment celui qui Te désobéit dans l’intimité Te prierait-il dans les prières, sans Ta clémence ? Ou comment celui qui T’oublie devant les passions T’appellerait-il dans ses besoins, sans Ta faveur ? Ne fais pas de nous de ceux qui connaissent la vérité puis l’abandonnent, ou qui Te demandent dans la difficulté puis T’oublient dans l’aisance. Rends-nous reconnaissants dans le bienfait, patients dans l’épreuve, sincères dans l’œuvre et humbles envers Tes serviteurs. Pardonne-nous ce que nous cachons et ce que nous manifestons ; redresse ce qui est entre nous et Toi, et ce qui est entre nous et Ta création ; fais que nos dernières œuvres soient les meilleures et nos derniers jours les plus proches de Ton agrément. Fais que, lorsque nous péchons, nous nous hâtions vers le pardon, que lorsque Tu nous accordes, nous devancions la gratitude, et que lorsque Tu nous éprouves, nous nous attachions à la patience et à la confiance en Ton bon gouvernement. Mets dans nos foyers affection et sérénité, et dans nos paroles véracité et sagesse.",
+    "explanationEn": "O my God! How could one who disobeys You in private call upon You in prayers, were it not for Your clemency? Or how could one who forgets You before his passions call You in his needs, were it not for Your favor? Do not make us among those who know the truth and then abandon it, or who ask You in hardship and then forget You in ease. Make us grateful in blessing, patient in trial, sincere in deed and humble with Your servants. Forgive us what we conceal and what we make manifest; set right what is between us and You, and what is between us and Your creation; make our last deeds the best and our last days the nearest to Your pleasure. Let it be that when we sin we hasten to forgiveness, when You grant us we hasten to gratitude, and when You test us we hold fast to patience and to trust in Your good governance. Place in our homes affection and serenity, and in our words truthfulness and wisdom.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3790,7 +5342,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي مَظْلُومٌ فَانْصُرْنِي، وَاجْعَلْ لِي مِنْ أَمْرِي فَرَجًا وَمَخْرَجًا.",
     "latin": "Allāhumma innī maẓlūmun fanṣurnī, wajʿal lī min amrī farajan wamakhrajā.",
     "explanationEs": "«¡Oh Dios! Soy víctima de una injusticia, auxíliame y dame en mi asunto alivio y una salida».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je suis victime d’une injustice, secours-moi et accorde-moi dans mon affaire soulagement et issue. »",
+    "explanationEn": "“O Allah! I am the victim of an injustice, help me and grant me in my affair relief and a way out.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3799,7 +5355,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، احْكُمْ بَيْنِي وَبَيْنَ مَنْ ظَلَمَنِي بِالْحَقِّ، وَأَظْهِرْ حَقِّي، وَرُدَّ إِلَيَّ مَا أُخِذَ مِنِّي.",
     "latin": "Yā rabb, uḥkum baynī wabayna man ẓalamanī bil-ḥaqq, wa-aẓhir ḥaqqī, warudda ilayya mā ukhidha minnī.",
     "explanationEs": "«Señor mío, juzga con la verdad entre quien me oprimió y yo, haz evidente mi derecho y devuélveme lo que me quitaron».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, juge avec la vérité entre celui qui m’a opprimé et moi, rends mon droit évident et rends-moi ce qu’on m’a pris. »",
+    "explanationEn": "“My Lord, judge with the truth between the one who oppressed me and myself, make my right evident and return to me what was taken from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3808,7 +5368,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ احْفَظْ قَلْبِي مِنَ الْحِقْدِ وَلِسَانِي مِنَ التَّجَاوُزِ، فَلَا أَظْلِمُ كَمَا ظُلِمْتُ.",
     "latin": "Allāhummaḥfaẓ qalbī minal-ḥiqdi walisānī minat-tajāwuz, falā aẓlimu kamā ẓulimt.",
     "explanationEs": "«¡Oh Dios! Guarda mi corazón del rencor y mi lengua de excederme, para que no sea injusto como lo han sido conmigo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Garde mon cœur de la rancune et ma langue de l’excès, afin que je ne sois pas injuste comme on l’a été envers moi. »",
+    "explanationEn": "“O Allah! Guard my heart from rancor and my tongue from excess, so that I do not become unjust as others have been to me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3817,7 +5381,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي الصَّبْرَ الْجَمِيلَ، وَثَبِّتْنِي عَلَى الْحَقِّ وَإِنْ قَلَّ نَاصِرُوهُ.",
     "latin": "Allāhummarzuqniṣ-ṣabral-jamīl, wathabbitnī ʿalal-ḥaqqi wa-in qalla nāṣirūh.",
     "explanationEs": "«¡Oh Dios! Concédeme una paciencia hermosa y afírmame en la verdad aunque pocos la apoyen».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi une belle patience et affermis-moi dans la vérité même si peu la soutiennent. »",
+    "explanationEn": "“O Allah! Grant me beautiful patience and make me firm in the truth even if few support it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3826,9 +5394,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، كُنْ لِي وَلِيًّا حِينَ يَخْذُلُنِي النَّاسُ، وَعَوِّضْنِي خَيْرًا مِمَّا فَاتَنِي.",
     "latin": "Yā rabb, kun lī waliyyan ḥīna yakhdhulunin-nās, waʿawwiḍnī khayran mimmā fātanī.",
     "explanationEs": "«Señor mío, sé mi protector cuando la gente me abandone, y compénsame con algo mejor de lo que perdí».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, sois mon protecteur lorsque les gens m’abandonnent, et compense-moi par mieux que ce que j’ai perdu. »",
+    "explanationEn": "“My Lord, be my protector when people abandon me, and compensate me with better than what I lost.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je subis une injustice",
+  "titleEn": "I am suffering an injustice"
  },
  {
   "id": "ah_hard_trial",
@@ -3849,7 +5423,11 @@ const ahwalData = [
     "noteEs": "Corán 2:250",
     "noCounter": true,
     "explanationEn": "And when they advanced to meet Jâlût (Goliath) and his forces, they invoked: \"Our Lord! Pour forth on us patience, and set firm our feet and make us victorious over the disbelieving people.\" (2:250) — Translation by Hilali-Khan",
-    "explanationFr": "Lorsqu’ils firent face à Goliath et son armée, ils implorèrent :  Veuille, Seigneur, nous armer de patience, raffermir nos pas et nous faire triompher de ce peuple impie ! (2:250) — Traduction de Rashid Maash"
+    "explanationFr": "Lorsqu’ils firent face à Goliath et son armée, ils implorèrent :  Veuille, Seigneur, nous armer de patience, raffermir nos pas et nous faire triompher de ce peuple impie ! (2:250) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:250",
+    "noteEn": "Quran 2:250",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3862,7 +5440,11 @@ const ahwalData = [
     "noteEs": "Corán 7:126",
     "noCounter": true,
     "explanationEn": "\"And you take vengeance on us only because we believed in the Ayât (proofs, evidence, lessons, signs, etc.) of our Lord when they reached us! Our Lord! pour out on us patience, and cause us to die as Muslims.\" (7:126) — Translation by Hilali-Khan",
-    "explanationFr": "Le seul reproche que tu puisses d’ailleurs nous faire est d’avoir cru aux signes de notre Seigneur qui se sont manifestés à nous. Veuille, Seigneur, nous armer de patience et nous rappeler à Toi entièrement soumis à Ta volonté. (7:126) — Traduction de Rashid Maash"
+    "explanationFr": "Le seul reproche que tu puisses d’ailleurs nous faire est d’avoir cru aux signes de notre Seigneur qui se sont manifestés à nous. Veuille, Seigneur, nous armer de patience et nous rappeler à Toi entièrement soumis à Ta volonté. (7:126) — Traduction de Rashid Maash",
+    "noteFr": "Coran 7:126",
+    "noteEn": "Quran 7:126",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -3871,7 +5453,11 @@ const ahwalData = [
     "latin": "Al-ḥamdu lillāhi fis-sarrāʾi waḍ-ḍarrāʾ, wal-ḥamdu lillāhi fish-shiddati war-rakhāʾ, wal-ḥamdu lillāhi ʿalā kulli ḥāl. Ilāhī, in aʿṭaytanī fa-bi-faḍlik, wa in manaʿtanī fa-bi-ḥikmatik, wa in ibtalaytanī fa-bi-ʿadlika wa raḥmatik, wa anta aʿlamu bimā yuṣliḥunī minnī. Fa-lakal-ḥamdu ʿalā mā qaḍayt, wa lakal-ḥamdu ʿalā mā qaddart, wa lakal-ḥamdu ʿalā mā ṣarafta ʿannī minash-sharri wa anā lā aʿlam. Allāhumma-jʿalnī ṣābiran ʿindal-balāʾ, shākiran ʿindar-rakhāʾ, rāḍiyan bi-murril-qaḍāʾ, wa lā tajʿal fī qalbī-ʿtirāḍan ʿalā ḥukmik, fa-innaka antal-Ḥakīmul-ʿAlīm, wa innaka arḥamu bī min nafsī. Allāhumma-rzuqnī qalban yarā niʿmataka fil-manʿi kamā yarāhā fil-ʿaṭāʾ, wa lisānan lā yafturu ʿan ḥamdika fī kulli ḥīn, yā Arḥamar-rāḥimīn.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Louange à Allah dans la prospérité et dans l’adversité ; louange à Allah dans la difficulté et dans l’aisance ; louange à Allah en toute circonstance. Mon Dieu ! Si Tu me donnes, c’est par Ta faveur ; si Tu me refuses, c’est par Ta sagesse ; et si Tu m’éprouves, c’est par Ta justice et Ta miséricorde, et Tu sais mieux que moi ce qui me convient. À Toi la louange pour ce que Tu as décrété, à Toi la louange pour ce que Tu as disposé, et à Toi la louange pour le mal que Tu as écarté de moi sans que je le sache. Ô Allah ! Rends-moi patient dans l’épreuve, reconnaissant dans l’aisance et satisfait de l’amertume du décret, et ne mets dans mon cœur aucune objection à Ton jugement, car Tu es le Sage, l’Omniscient, et Tu es plus miséricordieux envers moi que moi-même. Ô Allah ! Accorde-moi un cœur qui voie Ton bienfait dans ce que Tu me refuses autant que dans ce que Tu me donnes, et une langue qui ne cesse de Te louer à tout moment, ô le plus Miséricordieux des miséricordieux !",
+    "explanationEn": "Praise be to Allah in prosperity and in adversity; praise be to Allah in hardship and in ease; praise be to Allah in every circumstance. My God! If You give me, it is by Your favor; if You deny me, it is by Your wisdom; and if You test me, it is by Your justice and Your mercy, and You know better than I what suits me. Yours is the praise for what You have decreed, Yours is the praise for what You have ordained, and Yours is the praise for the evil You have kept from me without my knowing. O Allah! Make me patient in trial, grateful in ease and content with the bitterness of the decree, and place in my heart no objection to Your judgment, for You are the Wise, the All-Knowing, and You are more merciful to me than I am to myself. O Allah! Grant me a heart that sees Your blessing in what You deny me as much as in what You give me, and a tongue that never ceases to praise You at every moment, O Most Merciful of the merciful!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -3880,7 +5466,11 @@ const ahwalData = [
     "latin": "Subḥānaka yā Ḥakīm, yā man waḍaʿa kulla shayʾin fī mawḍiʿih, wa-ajrā al-umūra bi-ḥikmatin lā yablughu al-ʿaqlu kunhahā. Lā takhluqu ʿabathan, wa-lā tudabbiru sudan, wa-lā yakhlū amrun min amrik min ḥikmatin wa-taqdīr. Fī ikhtilāfi al-fuṣūli āyāt, wa-fī taʿāqubi al-ayyāmi ʿibar, wa-fī daqāʾiqi al-khalqi shawāhidu ʿalā ḥusni tadbīrik. Anta al-Ḥakamu al-ʿAdl, wa-anta al-Khabīru bimā tukhfī al-ṣudūr, wa-mā taḥmilu al-azminatu min aḥdāth. Ilāhī, qad taqṣuru naẓratī ʿan fahmi mā tujrīh, wa-yaghību ʿannī sirru mā tuqaddiruh, wa-lākinnī usabbiḥuka wa-unazzihuka ʿan kulli naqṣ, wa-uqirru bi-anna ḥikmataka taʿlū fawqa fahmī. Fa-laka al-ḥamdu ʿalā tadbīrik, wa-laka al-thanāʾu ʿalā ʿadlik, wa-laka al-taqdīsu fī kulli mā qaḍayt. Wa ashhadu annaka aḥkamu al-ḥākimīn, wa annaka lā taẓlimu mithqāla dharrah.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Gloire à Toi, ô Sage, qui as mis chaque chose à sa place et conduis toutes les affaires avec une sagesse dont la profondeur échappe à la raison. Tu ne crées rien en vain et Tu ne disposes pas les événements sans but ; dans Tes décrets il y a sagesse et mesure. Dans la succession des saisons il y a des signes, dans le passage des jours il y a des leçons et dans les détails de la création apparaissent des preuves de la perfection de Ton gouvernement. Tu es le Juge juste, le Connaisseur de ce que cachent les cœurs et des événements qu’apporte le temps. Mon Dieu, mon regard peut être trop limité pour comprendre ce que Tu disposes, et le secret de Tes décrets peut me rester caché ; mais je Te glorifie au-dessus de toute imperfection et je reconnais que Ta sagesse dépasse ma compréhension. À Toi la louange pour Ton gouvernement, à Toi l’exaltation pour Ta justice et à Toi la sanctification pour tout ce que Tu as décrété. J’atteste que Tu es le plus juste des juges et que Tu ne commets d’injustice pas même du poids d’un atome.",
+    "explanationEn": "Glory be to You, O Wise, who has put everything in its place and conducts all affairs with a wisdom whose depth reason cannot reach. You create nothing in vain nor ordain events without purpose; in Your decrees there is wisdom and measure. In the succession of seasons there are signs, in the passing of days there are lessons and in the details of creation appear proofs of the perfection of Your governance. You are the just Judge, the Knower of what hearts conceal and of the events that time brings. My God, my gaze may be too limited to understand what You ordain, and the secret of Your decrees may remain hidden from me; but I glorify You above all imperfection and acknowledge that Your wisdom exceeds my understanding. Yours is the praise for Your governance, Yours the exaltation for Your justice and Yours the sanctification for all You have decreed. I bear witness that You are the most just of judges and that You do no injustice, not even the weight of an atom.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3889,7 +5479,11 @@ const ahwalData = [
     "latin": "Fa-Allāhumma, in kānat raḥmatuka lil-muḥsinīn, fa-ilā ayna tadhabu āmālul-mudhnibīn? Ilāhī, bi-bābika anakhnā, wa li-maʿrūfika taʿarraḍnā, wa bi-karamika taʿallaqnā, wa bi-taqṣīrinā iʿtarafnā, wa Anta akramu masʾūl, wa aʿẓamu maʾmūl. Allāhumma irḥam ʿibādan gharrahum ṭūlu imhālik, wa aṭmaʿahum dawāmu ifḍālik, wa maddū aydiyahum ilā karīmi nawālik, wa tayaqqanū allā ghinā lahum ʿan suʾālik. Ilāhī, ana al-faqīru fī ghināy, fa-kayfa lā akūnu faqīran fī faqrī? Ilāhī, ana al-jāhilu fī ʿilmī, fa-kayfa lā akūnu jahūlan fī jahlī? Ilāhī, minnī mā yalīqu bi-luʾmī, wa minka mā yalīqu bi-karamik. Ilāhī, mā aḥlamaka ʿannī wa qad ʿaṣaytuk! Wa mā akramaka ʿalayya wa qad qaṣṣart! Wa mā aqrabaka minnī bi-raḥmatik! Wa mā abʿadanī ʿanka bi-jahlī wa isrāfī ʿalā nafsī!",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Si Ta miséricorde n’était que pour les bienfaiteurs, où iraient les espoirs des pécheurs ? Ô mon Dieu ! À Ta porte nous nous sommes agenouillés, à Ta bonté nous nous sommes exposés, à Ta générosité nous nous sommes attachés et notre faute nous avons reconnue ; et Tu es le plus Noble à qui l’on demande et le plus grand Espoir. Ô Allah ! Fais miséricorde à Tes serviteurs que la longueur de Ta patience a trompés, que la continuité de Ta faveur a encouragés, et qui ont tendu leurs mains vers Ton noble don, convaincus qu’ils ne peuvent se passer de Te demander. Ô mon Dieu ! Je suis nécessiteux dans ma richesse, comment ne le serais-je pas dans ma pauvreté ? Je suis ignorant dans mon savoir, comment ne le serais-je pas dans mon ignorance ? Ô mon Dieu ! De moi vient ce qui correspond à ma mesquinerie, et de Toi vient ce qui correspond à Ta générosité. Ô mon Dieu ! Que Tu es indulgent avec moi bien que je T’aie désobéi, que Tu es généreux avec moi bien que je sois resté en deçà, que Tu es proche de moi par Ta miséricorde, et que je suis loin de Toi par mon ignorance et mes excès !",
+    "explanationEn": "O Allah! If Your mercy were only for the doers of good, where would the hopes of sinners go? O my God! At Your door we have knelt, to Your kindness we have exposed ourselves, to Your generosity we have clung and our fault we have acknowledged; and You are the Noblest of those who are asked and the greatest Hope. O Allah! Have mercy on Your servants whom the length of Your patience has deceived, whom the continuity of Your favor has encouraged, and who have stretched out their hands toward Your noble bestowal, convinced that they cannot do without asking You. O my God! I am needy in my wealth, how could I not be needy in my poverty? I am ignorant in my knowledge, how could I not be ignorant in my ignorance? O my God! From me comes what corresponds to my meanness, and from You comes what corresponds to Your generosity. O my God! How forbearing You are with me although I have disobeyed You, how generous You are with me although I have fallen short, how near You are to me with Your mercy, and how far I am from You through my ignorance and my excesses!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -3898,7 +5492,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَعِنِّي عَلَى حَمْلِ هَذَا الْبَلَاءِ بِصَبْرٍ لَا يَنْفَدُ وَرِضًا بِحُكْمِكَ.",
     "latin": "Allāhumma aʿinnī ʿalā ḥamli hādhal-balāʾi biṣabrin lā yanfadu wariḍan biḥukmik.",
     "explanationEs": "«¡Oh Dios! Ayúdame a llevar esta prueba con una paciencia que no se agote y conformidad con Tu decreto».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Aide-moi à porter cette épreuve avec une patience qui ne s’épuise pas et la satisfaction de Ton décret. »",
+    "explanationEn": "“O Allah! Help me bear this trial with a patience that does not run out and contentment with Your decree.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -3907,7 +5505,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، اكْشِفْ عَنِّي هَذَا الْبَلَاءَ، وَاجْعَلْ عَاقِبَتَهُ خَيْرًا فِي دِينِي وَدُنْيَايَ.",
     "latin": "Yā rabb, ikshif ʿannī hādhal-balāʾ, wajʿal ʿāqibatahu khayran fī dīnī wadunyāy.",
     "explanationEs": "«Señor mío, retira de mí esta prueba y haz que su desenlace sea un bien para mi religión y mi vida».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, retire de moi cette épreuve et fais que son issue soit un bien pour ma religion et ma vie. »",
+    "explanationEn": "“My Lord, remove this trial from me and make its outcome a good for my religion and my life.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -3916,7 +5518,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تَجْعَلْ شِدَّتِي تُبْعِدُنِي عَنْكَ، بَلِ اجْعَلْهَا بَابًا أَدْخُلُ مِنْهُ إِلَى رَحْمَتِكَ.",
     "latin": "Allāhumma lā tajʿal shiddatī tubʿidunī ʿank, balijʿalhā bāban adkhulu minhu ilā raḥmatik.",
     "explanationEs": "«¡Oh Dios! Que mi dificultad no me aleje de Ti; haz de ella una puerta por la que entre a Tu misericordia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Que ma difficulté ne m’éloigne pas de Toi ; fais-en une porte par laquelle j’entre dans Ta miséricorde. »",
+    "explanationEn": "“O Allah! Let my hardship not distance me from You; make it a door through which I enter Your mercy.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -3925,7 +5531,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ثَبِّتْ قَلْبِي وَأَنَا فِي الْبَلَاءِ، وَلَا تُشْمِتْ بِي عَدُوًّا وَلَا تُحْزِنْ بِي صَدِيقًا.",
     "latin": "Allāhumma thabbit qalbī wa-anā fil-balāʾ, walā tushmit bī ʿaduwwan walā tuḥzin bī ṣadīqā.",
     "explanationEs": "«¡Oh Dios! Afirma mi corazón en la prueba, y no alegres con mi caída a ningún enemigo ni entristezcas a ningún amigo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Affermis mon cœur dans l’épreuve, et ne réjouis aucun ennemi de ma chute ni n’attriste aucun ami. »",
+    "explanationEn": "“O Allah! Make my heart firm in the trial, and do not gladden any enemy with my fall nor sadden any friend.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -3934,9 +5544,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، ارْزُقْنِي حُسْنَ الظَّنِّ بِكَ، فَلُطْفُكَ أَقْرَبُ إِلَيَّ مِنْ ضِيقِي.",
     "latin": "Yā rabb, urzuqnī ḥusnaẓ-ẓanni bik, faluṭfuka aqrabu ilayya min ḍīqī.",
     "explanationEs": "«Señor mío, concédeme buena opinión de Ti: Tu bondad está más cerca de mí que mi angustia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, accorde-moi une bonne opinion de Toi : Ta bonté est plus proche de moi que mon angoisse. »",
+    "explanationEn": "“My Lord, grant me a good opinion of You: Your goodness is nearer to me than my anguish.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je traverse une épreuve difficile et je veux en sortir",
+  "titleEn": "I am going through a hard trial and want to come out of it"
  },
  {
   "id": "ah_no_solution",
@@ -3957,7 +5573,11 @@ const ahwalData = [
     "noteEs": "Corán 60:4",
     "noCounter": true,
     "explanationEn": "Indeed there has been an excellent example for you in Ibrâhîm (Abraham) and those with him, when they said to their people: \"Verily, we are free from you and whatever you worship besides Allâh: we have rejected you, and there has started between us and you hostility and hatred for ever until you believe in Allâh Alone\" - except the saying of Ibrâhîm (Abraham) to his father: \"Verily, I will ask forgiveness (from Allâh) for you, but I have no power to do anything for you before Allâh.\" Our Lord! In You (Alone) we put our trust, and to You (Alone) we turn in repentance, and to You (Alone) is (our) final Return. (60:4) — Translation by Hilali-Khan",
-    "explanationFr": "Vous avez un bel exemple en Abraham et en ses compagnons, lorsqu’ils dirent aux leurs :  Nous vous désavouons et vous renions, vous et les fausses divinités que vous adorez en dehors d’Allah. Inimitié et haine sont à jamais déclarées entre nous tant que vous ne croirez pas en Allah seul.  Exception faite de ces paroles adressées par Abraham à son père :  Je ne manquerai pas d’implorer le pardon d’Allah en ta faveur, bien que je ne puisse rien pour toi contre le châtiment d’Allah.  Abraham et ses compagnons implorèrent :  C’est à Toi, Seigneur, que nous nous en remettons, que nous revenons repentants et que nous retournerons ! (60:4) — Traduction de Rashid Maash"
+    "explanationFr": "Vous avez un bel exemple en Abraham et en ses compagnons, lorsqu’ils dirent aux leurs :  Nous vous désavouons et vous renions, vous et les fausses divinités que vous adorez en dehors d’Allah. Inimitié et haine sont à jamais déclarées entre nous tant que vous ne croirez pas en Allah seul.  Exception faite de ces paroles adressées par Abraham à son père :  Je ne manquerai pas d’implorer le pardon d’Allah en ta faveur, bien que je ne puisse rien pour toi contre le châtiment d’Allah.  Abraham et ses compagnons implorèrent :  C’est à Toi, Seigneur, que nous nous en remettons, que nous revenons repentants et que nous retournerons ! (60:4) — Traduction de Rashid Maash",
+    "noteFr": "Coran 60:4",
+    "noteEn": "Quran 60:4",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -3968,7 +5588,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! No hay facilidad salvo la que Tú haces fácil, y Tú, si quieres, vuelves llano lo que es escabroso».",
     "note": "ابن حبان ٩٧٤ · صحيح",
     "noteEs": "Ibn Hibban 974 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Il n’y a de facilité que celle que Tu rends facile, et Toi, si Tu le veux, Tu aplanis ce qui est escarpé. »",
+    "explanationEn": "“O Allah! There is no ease except what You make easy, and You, if You will, make smooth what is rugged.”",
+    "noteFr": "Ibn Hibban 974 · authentique",
+    "noteEn": "Ibn Hibban 974 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -3977,7 +5603,11 @@ const ahwalData = [
     "latin": "Ilāhī: law saʾaltanī ḥasanātī la-jaʿaltuhā laka maʿa shiddati ḥājatī ilayhā, wa ana ʿabd, fa-kayfa lā arjū an tahaba lī sayyiʾātī maʿa ghināka ʿanhā, wa Anta Rabbī? Fa-yā man aʿṭānā khayra mā fī khazāʾinihi —wa huwal-Īmānu bihi qablas-suʾāl— lā tamnaʿnā awsaʿa mā fī khazāʾinik, wa huwal-ʿafwu maʿas-suʾāl. Wa Anta yā Rabbi aʿlamu bifaqrinā wa ḥājatinā, fajʿal suʾālanā laka ṣādiqā, wa rajāʾanā fīka thābitā. Lā taḥrimnā ladhdhata al-īmān, wa lā tajʿalnā naghfulu ʿan shukri niʿmāʾik. In aḥsannā fa-bitawfīqik, wa in asaʾnā fa-bijahlinā wa ḍaʿfinā, fa-tub ʿalaynā wa aṣliḥ qulūbanā. Wajʿal ʿafwaka sitran li-ʿuyūbinā, wa faḍlaka zādan li-ṭarīqinā, wa raḥmataka unsan lanā fī kulli aḥwālinā. Yā Wāsiʿa al-maghfirah, yā Karīm.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô mon Dieu ! Si Tu me demandais mes bonnes actions, je Te les remettrais malgré mon extrême besoin d’elles et ma condition de serviteur ; comment alors n’espérerais-je pas que Tu me pardonnes mes mauvaises actions, puisque Tu n’en as pas besoin et que Tu es mon Seigneur ? Ô Toi qui nous as donné le meilleur de Tes trésors — la foi en Toi avant qu’elle soit sollicitée —, ne nous refuse pas le plus vaste de Tes trésors, qui est le pardon lorsque nous Te le demandons ! Toi, Seigneur, Tu connais mieux que quiconque notre pauvreté et notre besoin ; rends sincère notre demande à Toi et ferme notre espoir en Toi. Ne nous prive pas du délice de la foi et ne nous laisse pas négliger la gratitude pour Tes bienfaits. Si nous faisons le bien, c’est par Ton secours ; et si nous faisons le mal, c’est par notre ignorance et notre faiblesse ; accepte notre repentir et redresse nos cœurs. Fais de Ton pardon un voile sur nos défauts, de Ta faveur une provision pour notre chemin et de Ta miséricorde une compagnie pour nous en toutes nos circonstances. Ô Immense dans le pardon, ô Généreux !",
+    "explanationEn": "O my God! If You asked me for my good deeds, I would hand them over to You despite my extreme need of them and my being a servant; how then would I not hope that You forgive me my bad deeds, since You have no need of them and You are my Lord? O You who gave us the best of Your treasures — faith in You before it was requested —, do not deny us the vastest of Your treasures, which is forgiveness when we beg You for it! You, Lord, know better than anyone our poverty and need; make our request to You sincere and our hope in You firm. Do not deprive us of the delight of faith nor let us neglect gratitude for Your blessings. If we do good, it is by Your aid; and if we do wrong, it is by our ignorance and weakness; accept our repentance and set right our hearts. Make Your forgiveness a veil over our faults, Your favor a provision for our road and Your mercy a companion for us in all our circumstances. O Immense in forgiveness, O Generous!",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -3986,7 +5616,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ الْأَسْبَابَ ضَاقَتْ عَلَيَّ، فَافْتَحْ لِي مِنْ حَيْثُ لَا أَحْتَسِبُ.",
     "latin": "Allāhumma innal-asbāba ḍāqat ʿalayy, faftaḥ lī min ḥaythu lā aḥtasib.",
     "explanationEs": "«¡Oh Dios! Los medios se me han agotado; ábreme [una salida] desde donde no espero».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Les moyens me manquent ; ouvre-moi [une issue] d’où je ne m’y attends pas. »",
+    "explanationEn": "“O Allah! The means have run out for me; open for me [a way out] from where I do not expect.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -3995,7 +5629,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَكِلْنِي إِلَى عَقْلِي الْقَاصِرِ وَحِيلَتِي الضَّعِيفَةِ، وَأَلْهِمْنِي الصَّوَابَ.",
     "latin": "Yā rabb, lā takilnī ilā ʿaqlil-qāṣiri waḥīlatiḍ-ḍaʿīfat, wa-alhimniṣ-ṣawāb.",
     "explanationEs": "«Señor mío, no me dejes a mi razón limitada ni a mi débil ingenio, e inspírame lo acertado».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, ne me laisse pas à ma raison limitée ni à mon faible esprit, et inspire-moi ce qui est juste. »",
+    "explanationEn": "“My Lord, do not leave me to my limited reason or my weak wit, and inspire me with what is right.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4004,7 +5642,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَا مُسَبِّبَ الْأَسْبَابِ، سَخِّرْ لِي مَنْ يُعِينُنِي وَيَدُلُّنِي عَلَى الْحَلِّ.",
     "latin": "Allāhumma yā musabbibal-asbāb, sakhkhir lī man yuʿīnunī wayadullunī ʿalal-ḥall.",
     "explanationEs": "«¡Oh Dios, que dispones las causas! Pon a mi servicio a quien me ayude y me guíe hacia la solución».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah, Toi qui disposes les causes ! Mets à mon service celui qui m’aide et me guide vers la solution. »",
+    "explanationEn": "“O Allah, who arranges the causes! Place at my service whoever helps me and guides me to the solution.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4013,7 +5655,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَرِحْ قَلْبِي مِنَ التَّفْكِيرِ الَّذِي لَا يَنْتَهِي، وَاشْرَحْ صَدْرِي لِلْقَرَارِ الصَّحِيحِ.",
     "latin": "Allāhumma ariḥ qalbī minat-tafkīri alladhī lā yantahī, washraḥ ṣadrī lil-qarāriṣ-ṣaḥīḥ.",
     "explanationEs": "«¡Oh Dios! Alivia mi corazón del pensamiento que no termina y ábreme el pecho a la decisión correcta».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Soulage mon cœur de la pensée qui ne finit pas et ouvre ma poitrine à la décision juste. »",
+    "explanationEn": "“O Allah! Relieve my heart of the thought that does not end and open my chest to the right decision.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4022,7 +5668,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، فَوَّضْتُ أَمْرِي إِلَيْكَ، فَاقْضِ لِي بِمَا هُوَ خَيْرٌ وَارْضِنِي بِهِ.",
     "latin": "Yā rabb, fawwaḍtu amrī ilayk, faqḍi lī bimā huwa khayrun warḍinī bih.",
     "explanationEs": "«Señor mío, he confiado mi asunto a Ti; decreta para mí lo que sea mejor y hazme conformarme con ello».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, j’ai confié mon affaire à Toi ; décrète pour moi ce qui est le meilleur et fais que je m’en contente. »",
+    "explanationEn": "“My Lord, I have entrusted my affair to You; decree for me what is best and let me be content with it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4031,7 +5681,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تَجْعَلْ يَأْسِي أَكْبَرَ مِنْ رَجَائِكَ، وَلَا مُشْكِلَتِي أَعْظَمَ فِي قَلْبِي مِنْ قُدْرَتِكَ.",
     "latin": "Allāhumma lā tajʿal yaʾsī akbara min rajāʾik, walā mushkilatī aʿẓama fī qalbī min qudratik.",
     "explanationEs": "«¡Oh Dios! Que mi desesperanza no sea mayor que mi esperanza en Ti, ni mi problema más grande en mi corazón que Tu poder».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Que mon désespoir ne soit pas plus grand que mon espoir en Toi, ni mon problème plus grand dans mon cœur que Ta puissance. »",
+    "explanationEn": "“O Allah! Let my despair not be greater than my hope in You, nor my problem greater in my heart than Your power.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4040,9 +5694,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، إِنْ كَانَ هَذَا ابْتِلَاءً فَقَوِّنِي، وَإِنْ كَانَ ادِّخَارًا لِخَيْرٍ فَبَارِكْ لِي فِيهِ.",
     "latin": "Yā rabb, in kāna hādhabtilāʾan faqawwinī, wa-in kāna ddikhāran likhayrin fabārik lī fīh.",
     "explanationEs": "«Señor mío, si esto es una prueba, fortaléceme; y si es la reserva de un bien, bendícemelo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, si ceci est une épreuve, fortifie-moi ; et si c’est la réserve d’un bien, bénis-le pour moi. »",
+    "explanationEn": "“My Lord, if this is a trial, strengthen me; and if it is the store of a good, bless it for me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’ai un problème sans solution",
+  "titleEn": "I have a problem with no solution"
  },
  {
   "id": "ah_need_fulfilled",
@@ -4063,7 +5723,11 @@ const ahwalData = [
     "noteEs": "Corán 14:38",
     "noCounter": true,
     "explanationEn": "\"O our Lord! Certainly, You know what we conceal and what we reveal. Nothing on the earth or in the heaven is hidden from Allâh. (14:38) — Translation by Hilali-Khan",
-    "explanationFr": "Seigneur ! Tu connais aussi bien ce que nous gardons secret que ce que nous laissons paraître. Rien, sur terre ou dans le ciel, ne saurait être caché à Allah. (14:38) — Traduction de Rashid Maash"
+    "explanationFr": "Seigneur ! Tu connais aussi bien ce que nous gardons secret que ce que nous laissons paraître. Rien, sur terre ou dans le ciel, ne saurait être caché à Allah. (14:38) — Traduction de Rashid Maash",
+    "noteFr": "Coran 14:38",
+    "noteEn": "Quran 14:38",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4076,7 +5740,11 @@ const ahwalData = [
     "noteEs": "Corán 2:201",
     "noCounter": true,
     "explanationEn": "And of them there are some who say: \"Our Lord! Give us in this world that which is good and in the Hereafter that which is good, and save us from the torment of the Fire!\" (2:201) — Translation by Hilali-Khan",
-    "explanationFr": "Et il en est qui implorent :  Seigneur ! Accorde-nous bonheur ici-bas et félicité dans l’au-delà, et préserve-nous du châtiment de l’Enfer ! (2:201) — Traduction de Rashid Maash"
+    "explanationFr": "Et il en est qui implorent :  Seigneur ! Accorde-nous bonheur ici-bas et félicité dans l’au-delà, et préserve-nous du châtiment de l’Enfer ! (2:201) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:201",
+    "noteEn": "Quran 2:201",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -4087,7 +5755,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Te pido porque atestiguo que Tú eres Dios; no hay más dios que Tú, el Único, el Absoluto, que no engendró ni fue engendrado y a quien nadie es igual».",
     "note": "الترمذي ٣٤٧٥ · صحيح",
     "noteEs": "Tirmidhi 3475 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande car j’atteste que Tu es Allah ; il n’y a de dieu que Toi, l’Unique, l’Absolu, qui n’a pas engendré et n’a pas été engendré et à qui nul n’est égal. »",
+    "explanationEn": "“O Allah! I ask You because I bear witness that You are Allah; there is no god but You, the One, the Absolute, who did not beget and was not begotten and to whom none is equal.”",
+    "noteFr": "Tirmidhi 3475 · authentique",
+    "noteEn": "Tirmidhi 3475 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -4098,7 +5772,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Te pido por que Tuya es la alabanza; no hay más dios que Tú, el Muy Generoso, Creador de los cielos y la tierra, Señor de la Majestad y la Generosidad, ¡oh Viviente, oh Sustentador!».",
     "note": "أبو داود ١٤٩٥ · صحيح",
     "noteEs": "Abu Dawud 1495 · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te demande car à Toi est la louange ; il n’y a de dieu que Toi, le Très Généreux, Créateur des cieux et de la terre, Seigneur de la Majesté et de la Générosité, ô Vivant, ô Subsistant par Lui-même ! »",
+    "explanationEn": "“O Allah! I ask You because to You belongs the praise; there is no god but You, the Most Generous, Creator of the heavens and the earth, Lord of Majesty and Generosity, O Ever-Living, O Self-Sustaining!”",
+    "noteFr": "Abu Dawud 1495 · authentique",
+    "noteEn": "Abu Dawud 1495 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -4107,7 +5787,11 @@ const ahwalData = [
     "latin": "Allāhumma tatābaʿa birruk, wa ittaṣala khayruk, wa ʿaẓuma rifduk, wa tanāhā iḥsānuk, wa ṣadaqa waʿduk, wa barra qasamuk, wa ʿammat fawāḍiluk, wa tammat nawāfiluk, wa lam tusbaq ḥājatun illā qad qaḍaytahā wa takaffalta bi-qaḍāʾihā, fakhtim dhālika kullahu bir-riḍā wal-maghfirah, innaka ahlu dhālika wal-qādiru ʿalayh. Allāhumma laka al-ḥamdu ʿalā mā aʿṭayta qabla an nasʾal, wa ʿalā mā satarta qabla an naʿtadhir, wa ʿalā mā dafaʿta ʿannā qabla an naʿlam. Fa-kamā ibtadaʾtanā bin-niʿami min ghayri istiḥqāq, fa-atmimhā ʿalaynā bil-ʿāfiyati wal-hidāyah, wa lā taslubnā mā aʿṭaytanā bi-dhunūbinā, wa lā taḥrimnā khayra mā ʿindaka bi-sharri mā ʿindanā. Wajʿalnā li-niʿamika shākirīn, muthnīna bihā ʿalayk, qābilīhā, wa atimmahā ʿalaynā, yā Dhal-Jalāli wal-Ikrām.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Tes bontés se sont succédé, Ton bien a été continu, Ton aide s’est magnifiée, Ta bienfaisance a atteint la limite, Ta promesse s’est accomplie, Ton serment a été véridique, Tes faveurs se sont généralisées, Tes dons volontaires se sont complétés, et il n’y a eu aucun besoin préalable que Tu n’aies comblé et dont Tu n’aies assumé l’accomplissement. Couronne donc tout cela de Ton agrément et de Ton pardon ; en vérité Tu en es digne et capable de le réaliser. Ô Allah, à Toi la louange pour ce que Tu nous as donné avant que nous demandions, pour ce que Tu as couvert avant que nous nous excusions et pour ce que Tu as écarté de nous avant que nous le sachions. De même que Tu as commencé par nous accorder des faveurs sans que nous les méritions, complète-les par le bien-être et la guidance ; ne nous ôte pas ce que Tu nous as donné à cause de nos péchés, ni ne nous prive du bien qui est auprès de Toi à cause du mal qui est en nous. Rends-nous reconnaissants pour Tes faveurs, de ceux qui Te louent pour elles et les reçoivent bien, et complète-les sur nous, ô Détenteur de la Majesté et de la Générosité.",
+    "explanationEn": "O Allah! Your kindnesses have followed one another, Your good has been continuous, Your help has been magnified, Your beneficence has reached the limit, Your promise has been fulfilled, Your oath has been true, Your favors have become general, Your voluntary gifts have been completed, and there has been no prior need that You have not met and whose fulfilment You have not undertaken. So crown all this with Your pleasure and forgiveness; truly You are worthy of it and able to bring it about. O Allah, Yours is the praise for what You gave us before we asked, for what You covered before we made excuses and for what You removed from us before we knew it. Just as You began by granting us favors without our deserving them, complete them with well-being and guidance; do not take from us what You gave us because of our sins, nor deprive us of the good that is with You because of the evil that is in us. Make us grateful for Your favors, among those who praise You for them and receive them well, and complete them upon us, O Possessor of Majesty and Generosity.",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4116,7 +5800,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ حَاجَتِي بَيْنَ يَدَيْكَ، فَيَسِّرْ قَضَاءَهَا فِي أَحْسَنِ وَقْتٍ وَعَلَى أَحْسَنِ حَالٍ.",
     "latin": "Allāhumma inna ḥājatī bayna yadayk, fayassir qaḍāʾahā fī aḥsani waqtin waʿalā aḥsani ḥāl.",
     "explanationEs": "«¡Oh Dios! Mi necesidad está ante Ti; facilita que se cumpla en el mejor momento y de la mejor manera».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Mon besoin est devant Toi ; facilite son accomplissement au meilleur moment et de la meilleure manière. »",
+    "explanationEn": "“O Allah! My need is before You; make easy its fulfilment at the best time and in the best way.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4125,7 +5813,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَجْعَلْ حَاجَتِي إِلَى النَّاسِ، وَاقْضِهَا لِي بِفَضْلِكَ مِنْ غَيْرِ مِنَّةِ أَحَدٍ.",
     "latin": "Yā rabb, lā tajʿal ḥājatī ilan-nās, waqḍihā lī bifaḍlika min ghayri minnati aḥad.",
     "explanationEs": "«Señor mío, no hagas que mi necesidad dependa de la gente; cúmplemela con Tu favor, sin deberle nada a nadie».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, ne fais pas dépendre mon besoin des gens ; comble-le par Ta faveur, sans rien devoir à personne. »",
+    "explanationEn": "“My Lord, do not make my need depend on people; fulfil it by Your favor, without my owing anything to anyone.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4134,7 +5826,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنْ كَانَ غَيْرُ مَا أَطْلُبُ خَيْرًا لِي فَاصْرِفْنِي إِلَيْهِ وَارْضِنِي بِهِ.",
     "latin": "Allāhumma in kāna ghayru mā aṭlubu khayran lī faṣrifnī ilayhi warḍinī bih.",
     "explanationEs": "«¡Oh Dios! Si lo mejor para mí es otra cosa distinta de lo que pido, oriéntame hacia ella y hazme conformarme».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Si le meilleur pour moi est autre chose que ce que je demande, oriente-moi vers cela et fais que je m’en contente. »",
+    "explanationEn": "“O Allah! If what is best for me is something other than what I ask for, direct me toward it and let me be content.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4143,7 +5839,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ سَخِّرْ لِي أَسْبَابَ قَضَائِهَا، وَاجْعَلْهَا عَوْنًا لِي عَلَى طَاعَتِكَ.",
     "latin": "Allāhumma sakhkhir lī asbāba qaḍāʾihā, wajʿalhā ʿawnan lī ʿalā ṭāʿatik.",
     "explanationEs": "«¡Oh Dios! Pon a mi servicio los medios para cumplirla y haz que me ayude a obedecerte».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Mets à mon service les moyens de l’accomplir et fais qu’il m’aide à T’obéir. »",
+    "explanationEn": "“O Allah! Place at my service the means to fulfil it and make it help me to obey You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4152,9 +5852,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، بَارِكْ لِي فِيمَا تَقْضِيهِ، وَاجْعَلْ بَابَ الْفَرَجِ عَلَى يَدِ مَنْ تُحِبُّ.",
     "latin": "Yā rabb, bārik lī fīmā taqḍīh, wajʿal bābal-faraji ʿalā yadi man tuḥibb.",
     "explanationEs": "«Señor mío, bendice lo que decretes para mí y haz que la puerta del alivio se abra por medio de quien Tú quieras».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, bénis ce que Tu décrètes pour moi et fais que la porte du soulagement s’ouvre par le moyen de qui Tu veux. »",
+    "explanationEn": "“My Lord, bless what You decree for me and let the door of relief open through whomever You will.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux que mon besoin soit comblé",
+  "titleEn": "I want my need to be fulfilled"
  },
  {
   "id": "ah_awaiting_news",
@@ -4175,7 +5881,11 @@ const ahwalData = [
     "noteEs": "Corán 7:89",
     "noCounter": true,
     "explanationEn": "\"We should have invented a lie against Allâh if we returned to your religion, after Allâh has rescued us from it. And it is not for us to return to it unless Allâh, our Lord, should will. Our Lord comprehends all things in His Knowledge. In Allâh (Alone) we put our trust. Our Lord! Judge between us and our people in truth, for You are the Best of those who give judgment.\" (7:89) — Translation by Hilali-Khan",
-    "explanationFr": "Nous prononcerions un infâme mensonge sur Allah si nous revenions à ce culte dont Il nous a délivrés. Nous ne saurions d’ailleurs revenir à cette religion que si Allah, notre Seigneur dont la science embrasse toute chose, en décide ainsi. Nous nous en remettons entièrement à Allah. Veuille, Seigneur, Toi le plus équitable des juges, trancher en toute justice ce différend qui nous oppose à notre peuple. (7:89) — Traduction de Rashid Maash"
+    "explanationFr": "Nous prononcerions un infâme mensonge sur Allah si nous revenions à ce culte dont Il nous a délivrés. Nous ne saurions d’ailleurs revenir à cette religion que si Allah, notre Seigneur dont la science embrasse toute chose, en décide ainsi. Nous nous en remettons entièrement à Allah. Veuille, Seigneur, Toi le plus équitable des juges, trancher en toute justice ce différend qui nous oppose à notre peuple. (7:89) — Traduction de Rashid Maash",
+    "noteFr": "Coran 7:89",
+    "noteEn": "Quran 7:89",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4186,7 +5896,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري ومسلم",
     "noteEs": "Bujari y Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais-moi vivre tant que la vie est un bien pour moi, et fais-moi mourir quand la mort est un bien pour moi.",
+    "explanationEn": "O Allah! Keep me alive as long as life is good for me, and let me die when death is good for me.",
+    "noteFr": "Boukhari et Muslim",
+    "noteEn": "Bukhari and Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -4195,7 +5911,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنَّ قَلْبِي مُعَلَّقٌ بِهَذَا الْخَبَرِ، فَأَنْزِلْ عَلَيْهِ سَكِينَتَكَ حَتَّى يَأْتِيَ.",
     "latin": "Allāhumma inna qalbī muʿallaqun bihādhal-khabar, fa-anzil ʿalayhi sakīnataka ḥattā yaʾtiy.",
     "explanationEs": "«¡Oh Dios! Mi corazón está pendiente de esta noticia; haz descender sobre él Tu serenidad hasta que llegue».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Mon cœur est suspendu à cette nouvelle ; fais descendre sur lui Ta sérénité jusqu’à ce qu’elle arrive. »",
+    "explanationEn": "“O Allah! My heart is hanging on this news; send down upon it Your tranquility until it arrives.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -4204,7 +5924,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْهُ خَيْرًا لِي فِي دِينِي وَدُنْيَايَ وَعَاقِبَةِ أَمْرِي.",
     "latin": "Allāhummajʿalhu khayran lī fī dīnī wadunyāya waʿāqibati amrī.",
     "explanationEs": "«¡Oh Dios! Haz que sea un bien para mi religión, mi vida y el desenlace de mi asunto».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que ce soit un bien pour ma religion, ma vie et l’issue de mon affaire. »",
+    "explanationEn": "“O Allah! Make it a good for my religion, my life and the outcome of my affair.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4213,7 +5937,11 @@ const ahwalData = [
     "text": "وَإِنْ جَاءَ بِمَا أَكْرَهُ فَأَلْهِمْنِي الصَّبْرَ وَالرِّضَا، وَاجْعَلْ لِي فِيهِ خِيرَةً لَا أَعْلَمُهَا.",
     "latin": "Wa-in jāʾa bimā akrahu fa-alhimniṣ-ṣabra war-riḍā, wajʿal lī fīhi khīratan lā aʿlamuhā.",
     "explanationEs": "«Y si trae algo que me disgusta, inspírame paciencia y conformidad, y pon en ello un bien que yo no conozco».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Et si cela apporte quelque chose qui me déplaît, inspire-moi patience et satisfaction, et mets-y un bien que je ne connais pas. »",
+    "explanationEn": "“And if it brings something I dislike, inspire me with patience and contentment, and place in it a good that I do not know.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4222,7 +5950,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، اصْرِفْ عَنِّي وَسَاوِسَ الْخَوْفِ وَسُوءَ التَّوَقُّعِ، وَاجْعَلْ ظَنِّي بِكَ حَسَنًا.",
     "latin": "Yā rabb, iṣrif ʿannī wasāwisal-khawfi wasūʾat-tawaqquʿ, wajʿal ẓannī bika ḥasanā.",
     "explanationEs": "«Señor mío, aparta de mí los temores y las malas expectativas, y haz que mi opinión de Ti sea buena».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, éloigne de moi les craintes et les mauvaises attentes, et fais que mon opinion de Toi soit bonne. »",
+    "explanationEn": "“My Lord, keep fears and bad expectations away from me, and make my opinion of You good.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4231,7 +5963,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ هَوِّنْ عَلَيَّ لَحَظَاتِ الِانْتِظَارِ، وَاشْغَلْ وَقْتِي بِذِكْرِكَ وَطَاعَتِكَ.",
     "latin": "Allāhumma hawwin ʿalayya laḥaẓāti lintiẓār, washghal waqtī bidhikrika waṭāʿatik.",
     "explanationEs": "«¡Oh Dios! Haz llevaderos los momentos de espera y ocupa mi tiempo en Tu recuerdo y obediencia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Rends supportables les moments d’attente et occupe mon temps dans Ton rappel et Ton obéissance. »",
+    "explanationEn": "“O Allah! Make the moments of waiting bearable and occupy my time with Your remembrance and obedience.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4240,7 +5976,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ الْغَيْبُ عِنْدَكَ وَحْدَكَ، فَاخْتَرْ لِي مِنْهُ مَا يُصْلِحُنِي وَاصْرِفْ عَنِّي مَا يَضُرُّنِي.",
     "latin": "Allāhummal-ghaybu ʿindaka waḥdak, fakhtar lī minhu mā yuṣliḥunī waṣrif ʿannī mā yaḍurrunī.",
     "explanationEs": "«¡Oh Dios! Lo oculto está solo en Tus manos; elige para mí lo que me conviene y aparta de mí lo que me daña».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! L’invisible n’est que dans Tes mains ; choisis pour moi ce qui me convient et écarte de moi ce qui me nuit. »",
+    "explanationEn": "“O Allah! The unseen is only in Your hands; choose for me what suits me and keep away from me what harms me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4249,7 +5989,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، اجْعَلْ مَا يَصِلُنِي مِنْ نَبَأٍ سَبَبًا لِطُمَأْنِينَتِي وَشُكْرِكَ لَا لِحُزْنٍ وَلَا جَزَعٍ.",
     "latin": "Yā rabb, ijʿal mā yaṣilunī min nabaʾin sababan liṭumaʾnīnatī washukrika lā liḥuznin walā jazaʿ.",
     "explanationEs": "«Señor mío, haz que lo que me llegue sea causa de sosiego y gratitud, no de tristeza ni de impaciencia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, fais que ce qui m’arrive soit cause de sérénité et de gratitude, non de tristesse ni d’impatience. »",
+    "explanationEn": "“My Lord, let what comes to me be a cause of tranquility and gratitude, not of sadness or impatience.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4258,9 +6002,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَشِّرْنِي بِمَا يَسُرُّنِي، وَثَبِّتْ قَلْبِي إِنْ كَانَ غَيْرَ ذَلِكَ.",
     "latin": "Allāhumma bashshirnī bimā yasurrunī, wathabbit qalbī in kāna ghayra dhālik.",
     "explanationEs": "«¡Oh Dios! Dame una buena noticia que me alegre, y afirma mi corazón si fuera otra cosa».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Donne-moi une bonne nouvelle qui me réjouisse, et affermis mon cœur si c’est autre chose. »",
+    "explanationEn": "“O Allah! Give me good news that gladdens me, and make my heart firm if it is something else.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "J’attends une nouvelle importante",
+  "titleEn": "I am awaiting important news"
  },
  {
   "id": "ah_relief",
@@ -4281,7 +6031,11 @@ const ahwalData = [
     "noteEs": "Corán 26:118",
     "noCounter": true,
     "explanationEn": "Therefore judge You between me and them, and save me and those of the believers who are with me.\" (26:118) — Translation by Hilali-Khan",
-    "explanationFr": "Tranche donc notre différend de manière définitive. Sauve-moi, ainsi que les croyants qui me suivent. (26:118) — Traduction de Rashid Maash"
+    "explanationFr": "Tranche donc notre différend de manière définitive. Sauve-moi, ainsi que les croyants qui me suivent. (26:118) — Traduction de Rashid Maash",
+    "noteFr": "Coran 26:118",
+    "noteEn": "Quran 26:118",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4294,7 +6048,11 @@ const ahwalData = [
     "noteEs": "Corán 26:169",
     "noCounter": true,
     "explanationEn": "\"My Lord! Save me and my family from what they do.\" (26:169) — Translation by Hilali-Khan",
-    "explanationFr": "avant d’implorer :  Veuille, Seigneur, me préserver, ainsi que les miens, du châtiment qui les attend pour prix de leurs agissements ! (26:169) — Traduction de Rashid Maash"
+    "explanationFr": "avant d’implorer :  Veuille, Seigneur, me préserver, ainsi que les miens, du châtiment qui les attend pour prix de leurs agissements ! (26:169) — Traduction de Rashid Maash",
+    "noteFr": "Coran 26:169",
+    "noteEn": "Quran 26:169",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -4305,7 +6063,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "البخاري",
     "noteEs": "Bujari",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi contre le souci et la tristesse, l’incapacité et la paresse, la lâcheté et l’avarice, le poids des dettes et la domination des hommes sur moi.",
+    "explanationEn": "O Allah! I seek refuge in You from worry and sadness, incapacity and laziness, cowardice and miserliness, the burden of debts and being overpowered by men.",
+    "noteFr": "Boukhari",
+    "noteEn": "Bukhari",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -4316,7 +6080,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي · صحيح",
     "noteEs": "Tirmidhi · auténtico",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Il n’y a de divinité que Toi. Gloire à Toi ! J’ai vraiment été du nombre des injustes. (21:87)",
+    "explanationEn": "There is no god but You. Glory be to You! Truly I have been among the wrongdoers. (21:87)",
+    "noteFr": "Tirmidhi · authentique",
+    "noteEn": "Tirmidhi · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -4325,7 +6095,11 @@ const ahwalData = [
     "text": "يَا فَارِجَ الْهَمِّ وَكَاشِفَ الْغَمِّ، فَرِّجْ عَنِّي مَا أَنَا فِيهِ فَرَجًا قَرِيبًا عَاجِلًا.",
     "latin": "Yā fārijal-hammi wakāshifal-ghamm, farrij ʿannī mā anā fīhi farajan qarīban ʿājilā.",
     "explanationEs": "«¡Oh Quien disipa la preocupación y aparta la aflicción! Alivia lo que me aqueja con un alivio pronto y cercano».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Toi qui dissipes le souci et écartes l’affliction ! Soulage ce qui m’afflige par un soulagement prompt et proche. »",
+    "explanationEn": "“O You who dispel worry and remove affliction! Relieve what afflicts me with a prompt and near relief.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4334,7 +6108,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ لِي مِنْ كُلِّ ضِيقٍ مَخْرَجًا، وَمِنْ كُلِّ كَرْبٍ فَرَجًا.",
     "latin": "Allāhummajʿal lī min kulli ḍīqin makhrajā, wamin kulli karbin farajā.",
     "explanationEs": "«¡Oh Dios! Dame de toda estrechez una salida y de toda angustia un alivio».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Donne-moi de toute étroitesse une issue et de toute angoisse un soulagement. »",
+    "explanationEn": "“O Allah! Give me from every tightness a way out and from every anguish a relief.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4343,7 +6121,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، طَالَتِ الشِّدَّةُ وَكَادَ صَبْرِي يَنْفَدُ، وَلَا مَلْجَأَ لِي إِلَّا إِلَيْكَ.",
     "latin": "Yā rabb, ṭālatish-shiddatu wakāda ṣabrī yanfad, walā maljaʾa lī illā ilayk.",
     "explanationEs": "«Señor mío, la dificultad se ha alargado y mi paciencia casi se agota; no tengo más refugio que Tú».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, la difficulté s’est prolongée et ma patience est presque épuisée ; je n’ai d’autre refuge que Toi. »",
+    "explanationEn": "“My Lord, the hardship has dragged on and my patience is almost exhausted; I have no refuge but You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4352,7 +6134,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَرِنِي مِنْ لُطْفِكَ مَا يَشْرَحُ صَدْرِي، وَاجْعَلْ مَا بَعْدَ هَذَا الضِّيقِ أَوْسَعَ مِمَّا قَبْلَهُ.",
     "latin": "Allāhumma arinī min luṭfika mā yashraḥu ṣadrī, wajʿal mā baʿda hādhaḍ-ḍīqi awsaʿa mimmā qablah.",
     "explanationEs": "«¡Oh Dios! Muéstrame de Tu bondad lo que me abra el pecho y haz que lo que venga tras esta estrechez sea más amplio que lo anterior».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Montre-moi de Ta bonté ce qui m’ouvre la poitrine et fais que ce qui viendra après cette étroitesse soit plus vaste que ce qui précédait. »",
+    "explanationEn": "“O Allah! Show me of Your kindness what opens my chest and make what comes after this tightness wider than what came before.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4361,7 +6147,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، كَمَا فَرَّجْتَ عَنْ عِبَادِكَ الصَّالِحِينَ بَعْدَ طُولِ الْكَرْبِ، فَفَرِّجْ عَنِّي.",
     "latin": "Yā rabb, kamā farrajta ʿan ʿibādikaṣ-ṣāliḥīna baʿda ṭūlil-karb, fafarrij ʿannī.",
     "explanationEs": "«Señor mío, así como aliviaste a Tus siervos piadosos tras una larga angustia, alívianos a mí también».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, de même que Tu as soulagé Tes serviteurs pieux après une longue angoisse, soulage-moi aussi. »",
+    "explanationEn": "“My Lord, just as You relieved Your pious servants after long anguish, relieve me too.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4370,9 +6160,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تُشْمِتْ بِي عَدُوًّا، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.",
     "latin": "Allāhumma lā tushmit bī ʿaduwwā, walā takilnī ilā nafsī ṭarfata ʿayn.",
     "explanationEs": "«¡Oh Dios! No alegres conmigo a ningún enemigo y no me abandones a mí mismo ni un parpadeo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ne réjouis aucun ennemi à mon sujet et ne m’abandonne pas à moi-même, ne serait-ce que le temps d’un clin d’œil. »",
+    "explanationEn": "“O Allah! Do not gladden any enemy at my expense and do not leave me to myself even for the blink of an eye.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande du soulagement",
+  "titleEn": "I ask for relief"
  },
  {
   "id": "ah_protect_people",
@@ -4393,7 +6189,11 @@ const ahwalData = [
     "noteEs": "Corán 10:85-86",
     "noCounter": true,
     "explanationEn": "They said: \"In Allâh we put our trust. Our Lord! Make us not a trial for the folk who are Zâlimûn (polytheists and wrong-doers) (i.e. do not make them overpower us). \"And save us by Your Mercy from the disbelieving folk.\" (10:85-86) — Translation by Hilali-Khan",
-    "explanationFr": "Ils répondirent :  Nous nous en remettons entièrement à Allah. Ne nous place pas, Seigneur, sous le pouvoir des mécréants, car ils mettraient notre foi à l’épreuve ! Veuille, par un effet de Ta miséricorde, nous délivrer de ce peuple impie ! (10:85-86) — Traduction de Rashid Maash"
+    "explanationFr": "Ils répondirent :  Nous nous en remettons entièrement à Allah. Ne nous place pas, Seigneur, sous le pouvoir des mécréants, car ils mettraient notre foi à l’épreuve ! Veuille, par un effet de Ta miséricorde, nous délivrer de ce peuple impie ! (10:85-86) — Traduction de Rashid Maash",
+    "noteFr": "Coran 10:85-86",
+    "noteEn": "Quran 10:85-86",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4406,7 +6206,11 @@ const ahwalData = [
     "noteEs": "Corán 60:5",
     "noCounter": true,
     "explanationEn": "\"Our Lord! Make us not a trial for the disbelievers, and forgive us, Our Lord! Verily, You, only You, are the All-Mighty, the All-Wise.\" (60:5) — Translation by Hilali-Khan",
-    "explanationFr": "Ne nous place pas, Seigneur, sous le pouvoir des mécréants qui mettraient alors notre foi à l’épreuve et pardonne-nous, Seigneur, Toi le Tout-Puissant, l’infiniment Sage. (60:5) — Traduction de Rashid Maash"
+    "explanationFr": "Ne nous place pas, Seigneur, sous le pouvoir des mécréants qui mettraient alors notre foi à l’épreuve et pardonne-nous, Seigneur, Toi le Tout-Puissant, l’infiniment Sage. (60:5) — Traduction de Rashid Maash",
+    "noteFr": "Coran 60:5",
+    "noteEn": "Quran 60:5",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -4421,7 +6225,13 @@ const ahwalData = [
     "noteBeforeEs": "Cuando el Profeta ﷺ temía a un pueblo, decía:",
     "noCounter": true,
     "noteBeforeFr": "Lorsque le Prophète ﷺ craignait un peuple, il disait :",
-    "noteBeforeEn": "When the Prophet ﷺ feared a people, he would say:"
+    "noteBeforeEn": "When the Prophet ﷺ feared a people, he would say:",
+    "explanationFr": "« Ô Allah ! Nous Te plaçons face à leurs poitrines et nous nous réfugions auprès de Toi contre leurs maux. »",
+    "explanationEn": "“O Allah! We place You before their chests and we take refuge in You from their evils.”",
+    "noteFr": "Abu Dawud 1537 · authentique",
+    "noteEn": "Abu Dawud 1537 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -4432,7 +6242,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "أبو داود ١٥٣٦ · صحيح",
     "noteEs": "Abu Dawud",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je Te demande le pardon et la santé en cette vie et dans l’autre. Ô Allah ! Je Te demande le pardon et la santé dans ma religion, mes affaires d’ici-bas, ma famille et mes biens. Ô Allah ! Couvre mes fautes et apaise mes craintes. Ô Allah ! Protège-moi par devant, par derrière, à ma droite, à ma gauche et au-dessus de moi ; et je me réfugie dans Ta grandeur contre le fait d’être englouti par la terre.",
+    "explanationEn": "O Allah! I ask You for forgiveness and health in this life and the next. O Allah! I ask You for forgiveness and health in my religion, my worldly affairs, my family and my possessions. O Allah! Cover my faults and calm my fears. O Allah! Protect me from in front, from behind, from my right, from my left and from above me; and I seek refuge in Your greatness from being swallowed up by the earth.",
+    "noteFr": "Abu Dawud",
+    "noteEn": "Abu Dawud",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -4443,7 +6259,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي ٣٣٩٢ · صحيح",
     "noteEs": "Tirmidhi",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Connaisseur de l’invisible et du visible, Créateur des cieux et de la terre, Seigneur de toute chose et son Souverain. Je témoigne qu’il n’y a de divinité que Toi. Je me réfugie auprès de Toi contre le mal de mon âme, le mal de Shaytan et de son association, et contre le fait de commettre un mal envers moi-même ou de l’infliger à un musulman.",
+    "explanationEn": "O Allah! Knower of the unseen and the seen, Creator of the heavens and the earth, Lord of all things and their Sovereign. I testify that there is no god but You. I seek refuge in You from the evil of my soul, from the evil of Shaytan and his shirk, and from committing evil against myself or inflicting it on a Muslim.",
+    "noteFr": "Tirmidhi",
+    "noteEn": "Tirmidhi",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -4452,7 +6274,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اكْفِنِي شَرَّ النَّاسِ بِمَا شِئْتَ، وَاجْعَلْ بَيْنِي وَبَيْنَهُمْ حِجَابًا مِنْ حِفْظِكَ.",
     "latin": "Allāhummakfinī sharran-nāsi bimā shiʾt, wajʿal baynī wabaynahum ḥijāban min ḥifẓik.",
     "explanationEs": "«¡Oh Dios! Líbrame del mal de la gente como Tú quieras y pon entre ellos y yo un velo de Tu protección».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Délivre-moi du mal des gens comme Tu le veux et place entre eux et moi un voile de Ta protection. »",
+    "explanationEn": "“O Allah! Rid me of the evil of people as You will and place between them and me a veil of Your protection.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4461,7 +6287,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، اصْرِفْ عَنِّي كَيْدَ الْكَائِدِينَ وَحَسَدَ الْحَاسِدِينَ وَغَدْرَ الْغَادِرِينَ.",
     "latin": "Yā rabb, iṣrif ʿannī kaydal-kāʾidīna waḥasadal-ḥāsidīna waghadral-ghādirīn.",
     "explanationEs": "«Señor mío, aparta de mí la intriga de los intrigantes, la envidia de los envidiosos y la traición de los traidores».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, écarte de moi l’intrigue des intrigants, l’envie des envieux et la trahison des traîtres. »",
+    "explanationEn": "“My Lord, keep away from me the scheming of schemers, the envy of the envious and the treachery of traitors.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4470,7 +6300,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تُسَلِّطْ عَلَيَّ مَنْ لَا يَرْحَمُنِي، وَأَلِنْ لِي الْقُلُوبَ وَاكْفِنِي أَلْسِنَةَ السُّوءِ.",
     "latin": "Allāhumma lā tusalliṭ ʿalayya man lā yarḥamunī, wa-alin lil-qulūba wakfinī alsinatas-sūʾ.",
     "explanationEs": "«¡Oh Dios! No des poder sobre mí a quien no me tenga compasión, ablanda para mí los corazones y líbrame de las lenguas malignas».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ne donne pas de pouvoir sur moi à celui qui n’a pas de compassion pour moi, attendris pour moi les cœurs et délivre-moi des langues malveillantes. »",
+    "explanationEn": "“O Allah! Do not give power over me to one who has no compassion for me, soften hearts toward me and free me from malicious tongues.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4479,7 +6313,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَعِنِّي عَلَى الصَّبْرِ عَلَى أَذَى النَّاسِ، وَاحْفَظْ لِسَانِي أَنْ أَرُدَّ الْإِسَاءَةَ بِمِثْلِهَا.",
     "latin": "Allāhumma aʿinnī ʿalaṣ-ṣabri ʿalā adhan-nās, waḥfaẓ lisānī an aruddal-isāʾata bimithlihā.",
     "explanationEs": "«¡Oh Dios! Ayúdame a soportar las molestias de la gente y guarda mi lengua de responder al mal con el mal».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Aide-moi à supporter les désagréments des gens et garde ma langue de répondre au mal par le mal. »",
+    "explanationEn": "“O Allah! Help me bear people’s annoyances and guard my tongue from answering evil with evil.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4488,9 +6326,15 @@ const ahwalData = [
     "text": "يَا رَبِّ، احْفَظْ سُمْعَتِي وَعِرْضِي وَرِزْقِي مِنْ كُلِّ مَنْ يُرِيدُ بِي ضُرًّا.",
     "latin": "Yā rabb, iḥfaẓ sumʿatī waʿirḍī warizqī min kulli man yurīdu bī ḍurrā.",
     "explanationEs": "«Señor mío, protege mi reputación, mi honor y mi sustento de todo el que quiera dañarme».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, protège ma réputation, mon honneur et ma subsistance de quiconque veut me nuire. »",
+    "explanationEn": "“My Lord, protect my reputation, my honor and my provision from anyone who wishes to harm me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande protection contre le mal des gens",
+  "titleEn": "I ask for protection from the harm of people"
  },
  {
   "id": "ah_exam",
@@ -4511,7 +6355,11 @@ const ahwalData = [
     "noteEs": "Corán 2:286",
     "noCounter": true,
     "explanationEn": "Allâh burdens not a person beyond his scope. He gets reward for that (good) which he has earned, and he is punished for that (evil) which he has earned. \"Our Lord! Punish us not if we forget or fall into error, our Lord! Lay not on us a burden like that which You did lay on those before us (Jews and Christians); our Lord! Put not on us a burden greater than we have strength to bear. Pardon us and grant us Forgiveness. Have mercy on us. You are our Maulâ (Patron, Supporter and Protector, etc.) and give us victory over the disbelieving people.\" (2:286) — Translation by Hilali-Khan",
-    "explanationFr": "Allah n’impose à une âme que ce qu’elle peut supporter. Elle sera récompensée pour ses bonnes œuvres, châtiée pour ses péchés.  Seigneur ! Ne nous tiens pas rigueur de nos oublis ou de nos erreurs ! Ne nous accable pas, Seigneur, d’un fardeau semblable à celui imposé aux nations qui nous ont précédés. Ne nous impose pas, Seigneur, ce que nous ne pouvons supporter. Veuille effacer nos fautes, pardonner nos péchés et nous faire miséricorde. Tu es notre Maître et Protecteur, accorde-nous donc la victoire sur les mécréants. (2:286) — Traduction de Rashid Maash"
+    "explanationFr": "Allah n’impose à une âme que ce qu’elle peut supporter. Elle sera récompensée pour ses bonnes œuvres, châtiée pour ses péchés.  Seigneur ! Ne nous tiens pas rigueur de nos oublis ou de nos erreurs ! Ne nous accable pas, Seigneur, d’un fardeau semblable à celui imposé aux nations qui nous ont précédés. Ne nous impose pas, Seigneur, ce que nous ne pouvons supporter. Veuille effacer nos fautes, pardonner nos péchés et nous faire miséricorde. Tu es notre Maître et Protecteur, accorde-nous donc la victoire sur les mécréants. (2:286) — Traduction de Rashid Maash",
+    "noteFr": "Coran 2:286",
+    "noteEn": "Quran 2:286",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4522,7 +6370,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "مسلم",
     "noteEs": "Muslim",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Je me réfugie auprès de Toi contre l’incapacité et la paresse, la lâcheté et l’avarice, la décrépitude de la vieillesse et le châtiment de la tombe.\n\nÔ Allah ! Accorde à mon âme sa piété et purifie-la, car Tu es le Meilleur de ceux qui peuvent la purifier. Tu es son Protecteur et son Seigneur.\n\nÔ Allah ! Je me réfugie auprès de Toi contre une science qui ne profite pas, un cœur qui ne s’humilie pas devant Toi, une âme qui ne se rassasie jamais et une invocation qui n’est pas exaucée.",
+    "explanationEn": "O Allah! I seek refuge in You from incapacity and laziness, cowardice and miserliness, the decrepitude of old age and the punishment of the grave.\n\nO Allah! Grant my soul its piety and purify it, for You are the Best of those who can purify it. You are its Protector and its Lord.\n\nO Allah! I seek refuge in You from knowledge that does not benefit, a heart that does not feel humility before You, a soul that is never satisfied and a supplication that is not answered.",
+    "noteFr": "Muslim",
+    "noteEn": "Muslim",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -4531,7 +6385,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ثَبِّتْ مَا حَفِظْتُ فِي صَدْرِي، وَاحْفَظْنِي مِنَ النِّسْيَانِ وَقْتَ الِامْتِحَانِ.",
     "latin": "Allāhumma thabbit mā ḥafiẓtu fī ṣadrī, waḥfaẓnī minan-nisyāni waqta limtiḥān.",
     "explanationEs": "«¡Oh Dios! Afirma en mi pecho lo que he memorizado y presérvame del olvido a la hora del examen».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Affermis dans ma poitrine ce que j’ai mémorisé et préserve-moi de l’oubli à l’heure de l’examen. »",
+    "explanationEn": "“O Allah! Make firm in my chest what I have memorized and preserve me from forgetting at the hour of the exam.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -4540,7 +6398,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، يَسِّرْ لِي فَهْمَ كُلِّ سُؤَالٍ، وَأَلْهِمْنِي الْجَوَابَ الصَّحِيحَ.",
     "latin": "Yā rabb, yassir lī fahma kulli suʾāl, wa-alhimnil-jawābaṣ-ṣaḥīḥ.",
     "explanationEs": "«Señor mío, facilítame entender cada pregunta e inspírame la respuesta correcta».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, facilite-moi la compréhension de chaque question et inspire-moi la bonne réponse. »",
+    "explanationEn": "“My Lord, make it easy for me to understand every question and inspire me with the correct answer.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4549,7 +6411,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَنْزِلْ عَلَيَّ سَكِينَةً تُذْهِبُ الْخَوْفَ، وَارْزُقْنِي صَفَاءَ الذِّهْنِ وَهُدُوءَ الْقَلْبِ.",
     "latin": "Allāhumma anzil ʿalayya sakīnatan tudhhibul-khawf, warzuqnī ṣafāʾadh-dhihni wahudūʾal-qalb.",
     "explanationEs": "«¡Oh Dios! Haz descender sobre mí una serenidad que quite el miedo y concédeme claridad mental y calma en el corazón».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais descendre sur moi une sérénité qui ôte la peur et accorde-moi clarté d’esprit et calme du cœur. »",
+    "explanationEn": "“O Allah! Send down upon me a tranquility that removes fear and grant me clarity of mind and calm of heart.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4558,7 +6424,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَارِكْ لِي فِي الْوَقْتِ الْبَاقِي، وَأَعِنِّي عَلَى تَنْظِيمِهِ وَالِانْتِفَاعِ بِهِ.",
     "latin": "Allāhumma bārik lī fil-waqtil-bāqī, wa-aʿinnī ʿalā tanẓīmihi wālintifāʿi bih.",
     "explanationEs": "«¡Oh Dios! Bendice el tiempo que me queda y ayúdame a organizarlo y aprovecharlo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis le temps qui me reste et aide-moi à l’organiser et à en tirer profit. »",
+    "explanationEn": "“O Allah! Bless the time I have left and help me organize it and make use of it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4567,7 +6437,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اصْرِفْ عَنِّي الْغِشَّ وَالتَّسَرُّعَ وَالتَّرَدُّدَ، وَاجْعَلْ تَوَكُّلِي عَلَيْكَ أَكْبَرَ مِنْ قَلَقِي.",
     "latin": "Allāhummaṣrif ʿannil-ghishsha wat-tasarruʿa wat-taraddud, wajʿal tawakkulī ʿalayka akbara min qalaqī.",
     "explanationEs": "«¡Oh Dios! Aparta de mí el engaño, la precipitación y la duda, y haz que mi confianza en Ti sea mayor que mi ansiedad».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Éloigne de moi la tromperie, la précipitation et le doute, et fais que ma confiance en Toi soit plus grande que mon anxiété. »",
+    "explanationEn": "“O Allah! Keep deception, haste and doubt away from me, and make my trust in You greater than my anxiety.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4576,7 +6450,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَجْعَلْ هَمِّي الدَّرَجَةَ فَقَطْ، بَلِ الْعِلْمَ النَّافِعَ وَالْعَمَلَ بِهِ.",
     "latin": "Yā rabb, lā tajʿal hammid-darajata faqaṭ, balil-ʿilman-nāfiʿa wal-ʿamala bih.",
     "explanationEs": "«Señor mío, que mi preocupación no sea solo la nota, sino el conocimiento útil y obrar según él».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, que mon souci ne soit pas seulement la note, mais la science utile et le fait d’agir selon elle. »",
+    "explanationEn": "“My Lord, let my concern not be only the grade, but useful knowledge and acting upon it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4585,7 +6463,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنْ كَانَ فِي النَّجَاحِ خَيْرٌ لِي فَاكْتُبْهُ، وَإِنْ كَانَ غَيْرُهُ خَيْرًا فَأَرْضِنِي بِهِ.",
     "latin": "Allāhumma in kāna fin-najāḥi khayrun lī faktubh, wa-in kāna ghayruhu khayran fa-arḍinī bih.",
     "explanationEs": "«¡Oh Dios! Si en aprobar hay bien para mí, anótalo; y si lo mejor es otra cosa, hazme conformarme con ella».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! S’il y a un bien pour moi à réussir, inscris-le ; et si le meilleur est autre chose, fais que je m’en contente. »",
+    "explanationEn": "“O Allah! If there is good for me in passing, write it down; and if the best is something else, let me be content with it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4594,9 +6476,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ ذَكِّرْنِي مَا نَسِيتُ، وَبَصِّرْنِي بِمَا اشْتَبَهَ عَلَيَّ.",
     "latin": "Allāhumma dhakkirnī mā nasīt, wabaṣṣirnī bimashtabaha ʿalayy.",
     "explanationEs": "«¡Oh Dios! Recuérdame lo que olvidé y esclaréceme lo que se me confunde».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Rappelle-moi ce que j’ai oublié et éclaircis-moi ce qui se confond pour moi. »",
+    "explanationEn": "“O Allah! Remind me of what I forgot and clarify for me what is confused for me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je prépare un examen",
+  "titleEn": "I am preparing for an exam"
  },
  {
   "id": "ah_success",
@@ -4617,7 +6505,11 @@ const ahwalData = [
     "noteEs": "Corán 28:24",
     "noCounter": true,
     "explanationEn": "So he watered (their flocks) for them, then he turned back to shade, and said: \"My Lord! truly, I am in need of whatever good that You bestow on me!\" (28:24) — Translation by Hilali-Khan",
-    "explanationFr": "Moïse abreuva donc leurs bêtes, puis alla se mettre à l’ombre en implorant :  J’ai grand besoin, Seigneur, de tout bienfait que Tu voudras bien répandre sur moi. (28:24) — Traduction de Rashid Maash"
+    "explanationFr": "Moïse abreuva donc leurs bêtes, puis alla se mettre à l’ombre en implorant :  J’ai grand besoin, Seigneur, de tout bienfait que Tu voudras bien répandre sur moi. (28:24) — Traduction de Rashid Maash",
+    "noteFr": "Coran 28:24",
+    "noteEn": "Quran 28:24",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4628,7 +6520,13 @@ const ahwalData = [
     "subtitleEs": "De la Sunna del Profeta ﷺ",
     "note": "الترمذي وابن ماجه",
     "noteEs": "Tirmidhi e Ibn Mayah",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Allah ! Fais que je profite de ce que Tu m’as enseigné, enseigne-moi ce qui m’est bénéfique et accrois ma science.",
+    "explanationEn": "O Allah! Let me benefit from what You have taught me, teach me what benefits me and increase my knowledge.",
+    "noteFr": "Tirmidhi et Ibn Majah",
+    "noteEn": "Tirmidhi and Ibn Majah",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -4637,7 +6535,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ الْعِلْمِ وَالْفَهْمِ، وَيَسِّرْ لِي الْحِفْظَ وَسُرْعَةَ الِاسْتِيعَابِ.",
     "latin": "Allāhummaftaḥ lī abwābal-ʿilmi wal-fahm, wayassir lil-ḥifẓa wasurʿata listīʿāb.",
     "explanationEs": "«¡Oh Dios! Ábreme las puertas del conocimiento y la comprensión, y facilítame la memoria y la rapidez para asimilar».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ouvre-moi les portes de la science et de la compréhension, et facilite-moi la mémoire et la rapidité d’assimilation. »",
+    "explanationEn": "“O Allah! Open for me the doors of knowledge and understanding, and make easy for me memory and quickness of grasp.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -4646,7 +6548,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، اشْرَحْ لِي مَا غَمَضَ، وَقَرِّبْ لِي مَا بَعُدَ، وَوَفِّقْنِي لِأَفْضَلِ طَرِيقَةٍ لِلْمُذَاكَرَةِ.",
     "latin": "Yā rabb, ishraḥ lī mā ghamaḍ, waqarrib lī mā baʿud, wawaffiqnī li-afḍali ṭarīqatin lil-mudhākarat.",
     "explanationEs": "«Señor mío, aclárame lo oscuro, acércame lo lejano y oriéntame hacia el mejor método de estudio».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, éclaircis-moi ce qui est obscur, rapproche-moi ce qui est lointain et oriente-moi vers la meilleure méthode d’étude. »",
+    "explanationEn": "“My Lord, clarify for me what is obscure, bring near what is far and direct me to the best method of study.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4655,7 +6561,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ قَوِّ ذَاكِرَتِي وَثَبِّتْ حِفْظِي، وَاجْعَلْ مَا أَقْرَؤُهُ يَرْسَخُ فِي قَلْبِي.",
     "latin": "Allāhumma qawwi dhākiratī wathabbit ḥifẓī, wajʿal mā aqraʾuhu yarsakhu fī qalbī.",
     "explanationEs": "«¡Oh Dios! Fortalece mi memoria, afirma mi retentiva y haz que lo que leo se grabe en mi corazón».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fortifie ma mémoire, affermis ma rétention et fais que ce que je lis se grave dans mon cœur. »",
+    "explanationEn": "“O Allah! Strengthen my memory, make my retention firm and let what I read be engraved in my heart.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4664,7 +6574,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَصْلِحْ نِيَّتِي فِي طَلَبِ الْعِلْمِ، وَاجْعَلْهُ لِوَجْهِكَ وَلِنَفْعِ عِبَادِكَ.",
     "latin": "Allāhumma aṣliḥ niyyatī fī ṭalabil-ʿilm, wajʿalhu liwajhika walinafʿi ʿibādik.",
     "explanationEs": "«¡Oh Dios! Rectifica mi intención al buscar el conocimiento y que sea por Ti y para beneficio de Tus siervos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Redresse mon intention en cherchant la science, qu’elle soit pour Toi et pour le bénéfice de Tes serviteurs. »",
+    "explanationEn": "“O Allah! Set right my intention in seeking knowledge, that it be for You and for the benefit of Your servants.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4673,7 +6587,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ازْرَعْ فِي قَلْبِي حُبَّ الْعِلْمِ وَأَهْلِهِ، وَزِدْنِي تَوَاضُعًا كُلَّمَا ازْدَدْتُ عِلْمًا.",
     "latin": "Allāhummazraʿ fī qalbī ḥubbal-ʿilmi wa-ahlih, wazidnī tawāḍuʿan kullamazdadtu ʿilmā.",
     "explanationEs": "«¡Oh Dios! Siembra en mi corazón el amor al conocimiento y a su gente, y auméntame la humildad cuanto más sepa».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Sème dans mon cœur l’amour de la science et de ses gens, et accrois mon humilité à mesure que j’en sais davantage. »",
+    "explanationEn": "“O Allah! Plant in my heart love of knowledge and of its people, and increase my humility the more I know.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4682,7 +6600,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، ارْزُقْنِي الصَّبْرَ وَالْمُثَابَرَةَ، وَأَبْعِدْ عَنِّي الْكَسَلَ وَالْمُلْهِيَاتِ.",
     "latin": "Yā rabb, urzuqniṣ-ṣabra wal-muthābarat, wa-abʿid ʿannil-kasala wal-mulhiyāt.",
     "explanationEs": "«Señor mío, concédeme paciencia y constancia, y aleja de mí la pereza y las distracciones».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, accorde-moi patience et constance, et éloigne de moi la paresse et les distractions. »",
+    "explanationEn": "“My Lord, grant me patience and constancy, and keep laziness and distractions away from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4691,7 +6613,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي مُعَلِّمًا نَاصِحًا وَزَمِيلًا صَالِحًا يُعِينُنِي عَلَى الْخَيْرِ.",
     "latin": "Allāhummarzuqnī muʿalliman nāṣiḥan wazamīlan ṣāliḥan yuʿīnunī ʿalal-khayr.",
     "explanationEs": "«¡Oh Dios! Concédeme un maestro sincero y un compañero piadoso que me ayude en el bien».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi un maître sincère et un compagnon pieux qui m’aide dans le bien. »",
+    "explanationEn": "“O Allah! Grant me a sincere teacher and a pious companion who helps me in good.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4700,9 +6626,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَارِكْ لِي فِي أَوْقَاتِي وَجُهْدِي، وَاجْعَلْ نَجَاحِي بِدَايَةَ نَفْعٍ لِي وَلِلنَّاسِ.",
     "latin": "Allāhumma bārik lī fī awqātī wajuhdī, wajʿal najāḥī bidāyata nafʿin lī walilnās.",
     "explanationEs": "«¡Oh Dios! Bendice mi tiempo y mi esfuerzo y haz que mi éxito sea el comienzo de un beneficio para mí y para la gente».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis mon temps et mon effort et fais que ma réussite soit le commencement d’un bienfait pour moi et pour les gens. »",
+    "explanationEn": "“O Allah! Bless my time and my effort and let my success be the beginning of a benefit for me and for people.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande la réussite, la compréhension et la rapidité de mémorisation",
+  "titleEn": "I ask for success, understanding and quick memorization"
  },
  {
   "id": "ah_right_decision",
@@ -4723,7 +6655,11 @@ const ahwalData = [
     "noteEs": "Corán 28:22",
     "noCounter": true,
     "explanationEn": "And when he went towards (the land of) Madyan (Midian), he said: \"It may be that my Lord guides me to the Right Way.\" (28:22) — Translation by Hilali-Khan",
-    "explanationFr": "Se dirigeant vers Madian, il dit :  J’espère que mon Seigneur me mettra sur la bonne voie. (28:22) — Traduction de Rashid Maash"
+    "explanationFr": "Se dirigeant vers Madian, il dit :  J’espère que mon Seigneur me mettra sur la bonne voie. (28:22) — Traduction de Rashid Maash",
+    "noteFr": "Coran 28:22",
+    "noteEn": "Quran 28:22",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4738,7 +6674,13 @@ const ahwalData = [
     "noteBeforeEs": "Haz dos rak‘as voluntarias y luego di, nombrando tu asunto en lugar de «este asunto»:",
     "noCounter": true,
     "noteBeforeFr": "Fais deux rak‘at surérogatoires, puis dis, en nommant ton affaire à la place de « cette affaire » :",
-    "noteBeforeEn": "Pray two voluntary rak‘ahs, then say, naming your matter in place of “this matter”:"
+    "noteBeforeEn": "Pray two voluntary rak‘ahs, then say, naming your matter in place of “this matter”:",
+    "explanationFr": "« Ô Allah ! Je Te demande de choisir pour moi par Ta science et de me faciliter par Ta puissance, et je Te demande de Ta grande faveur, car Tu peux et je ne peux pas, Tu sais et je ne sais pas, et Tu es le Connaisseur de l’invisible. Ô Allah ! Si Tu sais que cette affaire est un bien pour ma religion, ma subsistance et l’issue de mes affaires, destine-la-moi, facilite-la-moi et bénis-la-moi ; et si Tu sais que cette affaire est un mal pour ma religion, ma subsistance et l’issue de mes affaires, écarte-la de moi et écarte-moi d’elle, destine-moi le bien où qu’il soit et fais que je m’en contente. »",
+    "explanationEn": "“O Allah! I ask You to choose for me by Your knowledge and to make things easy for me by Your power, and I ask You of Your great favor, for You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah! If You know that this matter is good for my religion, my livelihood and the outcome of my affairs, ordain it for me, make it easy for me and bless it for me; and if You know that this matter is bad for my religion, my livelihood and the outcome of my affairs, turn it away from me and turn me away from it, ordain for me the good wherever it may be and make me content with it.”",
+    "noteFr": "Boukhari 1166",
+    "noteEn": "Bukhari 1166",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -4747,7 +6689,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَلْهِمْنِي رُشْدِي، وَاعْصِمْنِي مِنَ التَّسَرُّعِ وَمِنَ اتِّبَاعِ الْهَوَى.",
     "latin": "Allāhumma alhimnī rushdī, waʿṣimnī minat-tasarruʿi wamina ttibāʿil-hawā.",
     "explanationEs": "«¡Oh Dios! Inspírame mi rectitud y presérvame de la precipitación y de seguir el capricho».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Inspire-moi ma droiture et préserve-moi de la précipitation et de suivre le caprice. »",
+    "explanationEn": "“O Allah! Inspire me with my rectitude and preserve me from haste and from following whim.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -4756,7 +6702,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، أَرِنِي الْحَقَّ حَقًّا وَارْزُقْنِي اتِّبَاعَهُ، وَأَرِنِي الْبَاطِلَ بَاطِلًا وَارْزُقْنِي اجْتِنَابَهُ.",
     "latin": "Yā rabb, arinil-ḥaqqa ḥaqqan warzuqnī ttibāʿah, wa-arinil-bāṭila bāṭilan warzuqnijtinābah.",
     "explanationEs": "«Señor mío, muéstrame la verdad como verdad y concédeme seguirla; muéstrame el error como error y concédeme evitarlo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, montre-moi la vérité comme vérité et accorde-moi de la suivre ; montre-moi l’erreur comme erreur et accorde-moi de l’éviter. »",
+    "explanationEn": "“My Lord, show me the truth as truth and grant me to follow it; show me falsehood as falsehood and grant me to avoid it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4765,7 +6715,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تَكِلْنِي إِلَى حَوْلِي وَقُوَّتِي، وَيَسِّرْ لِي الْخَيْرَ حَيْثُ كَانَ.",
     "latin": "Allāhumma lā takilnī ilā ḥawlī waquwwatī, wayassir lil-khayra ḥaythu kān.",
     "explanationEs": "«¡Oh Dios! No me abandones a mi fuerza y poder, y facilítame el bien donde esté».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ne m’abandonne pas à ma force et à ma puissance, et facilite-moi le bien où qu’il soit. »",
+    "explanationEn": "“O Allah! Do not abandon me to my strength and power, and make good easy for me wherever it is.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4774,7 +6728,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اشْرَحْ صَدْرِي لِمَا فِيهِ خَيْرٌ لِي، وَاصْرِفْ قَلْبِي عَمَّا فِيهِ شَرٌّ.",
     "latin": "Allāhummashraḥ ṣadrī limā fīhi khayrun lī, waṣrif qalbī ʿammā fīhi sharr.",
     "explanationEs": "«¡Oh Dios! Abre mi pecho a lo que me conviene y aparta mi corazón de lo que me perjudica».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ouvre ma poitrine à ce qui me convient et détourne mon cœur de ce qui me nuit. »",
+    "explanationEn": "“O Allah! Open my chest to what suits me and turn my heart away from what harms me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4783,7 +6741,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ هَبْ لِي بَصِيرَةً أَزِنُ بِهَا الْأُمُورَ، وَسَدِّدْنِي فِي الرَّأْيِ وَالْعَمَلِ.",
     "latin": "Allāhumma hab lī baṣīratan azinu bihal-umūr, wasaddidnī fir-raʾyi wal-ʿamal.",
     "explanationEs": "«¡Oh Dios! Concédeme lucidez para sopesar los asuntos y guíame acertadamente en la opinión y en la acción».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi la lucidité pour peser les affaires et guide-moi avec justesse dans l’opinion et dans l’action. »",
+    "explanationEn": "“O Allah! Grant me lucidity to weigh matters and guide me rightly in opinion and in action.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4792,7 +6754,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، يَسِّرْ لِي مَنْ يَنْصَحُنِي بِصِدْقٍ، وَاشْرَحْ صَدْرِي لِقَبُولِ النُّصْحِ.",
     "latin": "Yā rabb, yassir lī man yanṣaḥunī biṣidq, washraḥ ṣadrī liqabūlin-nuṣḥ.",
     "explanationEs": "«Señor mío, facilítame quien me aconseje con sinceridad y abre mi pecho para aceptar el consejo».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, facilite-moi quelqu’un qui me conseille avec sincérité et ouvre ma poitrine pour accepter le conseil. »",
+    "explanationEn": "“My Lord, make easy for me someone who advises me sincerely and open my chest to accept advice.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4801,7 +6767,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ مَا قَضَيْتَ لِي فَبَارِكْ لِي فِيهِ، وَارْزُقْنِي الرِّضَا بِمَا اخْتَرْتَهُ لِي.",
     "latin": "Allāhumma mā qaḍayta lī fabārik lī fīh, warzuqnir-riḍā bimakhtartahu lī.",
     "explanationEs": "«¡Oh Dios! Bendice lo que decretes para mí y concédeme conformidad con lo que elijas para mí».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis ce que Tu décrètes pour moi et accorde-moi le contentement de ce que Tu choisis pour moi. »",
+    "explanationEn": "“O Allah! Bless what You decree for me and grant me contentment with what You choose for me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4810,9 +6780,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي حَائِرٌ فَاهْدِنِي، وَضَعِيفُ الرَّأْيِ فَقَوِّنِي، وَجَاهِلٌ فَعَلِّمْنِي.",
     "latin": "Allāhumma innī ḥāʾirun fahdinī, waḍaʿīfur-raʾyi faqawwinī, wajāhilun faʿallimnī.",
     "explanationEs": "«¡Oh Dios! Estoy perplejo: guíame; débil de criterio: fortaléceme; ignorante: enséñame».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je suis perplexe : guide-moi ; faible de jugement : fortifie-moi ; ignorant : enseigne-moi. »",
+    "explanationEn": "“O Allah! I am perplexed: guide me; weak in judgment: strengthen me; ignorant: teach me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux prendre une décision juste",
+  "titleEn": "I want to make the right decision"
  },
  {
   "id": "ah_project",
@@ -4833,7 +6809,11 @@ const ahwalData = [
     "noteEs": "Corán 18:10",
     "noCounter": true,
     "explanationEn": "(Remember) when the young men fled for refuge (from their disbelieving folk) to the Cave. They said: \"Our Lord! Bestow on us mercy from Yourself, and facilitate for us our affair in the right way!\" (18:10) — Translation by Hilali-Khan",
-    "explanationFr": "Lorsque, s’étant réfugiés dans une caverne, ces jeunes gens implorèrent :  Veuille, Seigneur, par un effet de Ta miséricorde, nous assister dans notre entreprise et nous ménager une issue favorable. (18:10) — Traduction de Rashid Maash"
+    "explanationFr": "Lorsque, s’étant réfugiés dans une caverne, ces jeunes gens implorèrent :  Veuille, Seigneur, par un effet de Ta miséricorde, nous assister dans notre entreprise et nous ménager une issue favorable. (18:10) — Traduction de Rashid Maash",
+    "noteFr": "Coran 18:10",
+    "noteEn": "Quran 18:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4842,7 +6822,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَارِكْ لِي فِي هَذَا الْمَشْرُوعِ، وَاجْعَلْهُ خَيْرًا لِي وَلِمَنْ يَنْتَفِعُ بِهِ.",
     "latin": "Allāhumma bārik lī fī hādhal-mashrūʿ, wajʿalhu khayran lī waliman yantafiʿu bih.",
     "explanationEs": "«¡Oh Dios! Bendice este proyecto y haz que sea un bien para mí y para quien se beneficie de él».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis ce projet et fais qu’il soit un bien pour moi et pour quiconque en profite. »",
+    "explanationEn": "“O Allah! Bless this project and let it be a good for me and for whoever benefits from it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 3,
@@ -4851,7 +6835,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تَجْعَلْهُ شُغْلًا عَنْ دِينِي وَصَلَاتِي وَأَهْلِي، وَاجْعَلْهُ عَوْنًا عَلَى طَاعَتِكَ.",
     "latin": "Allāhumma lā tajʿalhu shughlan ʿan dīnī waṣalātī wa-ahlī, wajʿalhu ʿawnan ʿalā ṭāʿatik.",
     "explanationEs": "«¡Oh Dios! Que no me distraiga de mi religión, mi oración y mi familia, y que me ayude a obedecerte».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Qu’il ne me distraie pas de ma religion, de ma prière et de ma famille, et qu’il m’aide à T’obéir. »",
+    "explanationEn": "“O Allah! Let it not distract me from my religion, my prayer and my family, and let it help me to obey You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -4860,7 +6848,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، ارْزُقْنِي فِيهِ الصِّدْقَ وَالْأَمَانَةَ، وَجَنِّبْنِي الْغِشَّ وَالْمَطْلَ وَالظُّلْمَ.",
     "latin": "Yā rabb, urzuqnī fīhiṣ-ṣidqa wal-amānat, wajannibnil-ghishsha wal-maṭla waẓ-ẓulm.",
     "explanationEs": "«Señor mío, concédeme en él sinceridad y honradez, y evita que haya engaño, demora o injusticia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, accorde-m’y sincérité et honnêteté, et évite qu’il y ait tromperie, retard ou injustice. »",
+    "explanationEn": "“My Lord, grant me in it sincerity and honesty, and prevent any deceit, delay or injustice.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4869,7 +6861,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي فِيهِ رِجَالًا صَالِحِينَ أُمَنَاءَ يُعِينُونَنِي وَلَا يَخُونُونَنِي.",
     "latin": "Allāhummarzuqnī fīhi rijālan ṣāliḥīna umanāʾa yuʿīnūnanī walā yakhūnūnanī.",
     "explanationEs": "«¡Oh Dios! Concédeme en él colaboradores piadosos y honrados que me ayuden y no me traicionen».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi pour cela des collaborateurs pieux et honnêtes qui m’aident et ne me trahissent pas. »",
+    "explanationEn": "“O Allah! Grant me in it pious and honest collaborators who help me and do not betray me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4878,7 +6874,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ سَدِّدْ خُطَايَ فِيهِ، وَقِنِي الْخَسَارَةَ وَالتَّعَثُّرَ، وَيَسِّرْ لِي أَسْبَابَ نَجَاحِهِ.",
     "latin": "Allāhumma saddid khuṭāya fīh, waqinil-khasārata wat-taʿaththur, wayassir lī asbāba najāḥih.",
     "explanationEs": "«¡Oh Dios! Guía mis pasos en él, presérvame de la pérdida y el tropiezo y facilítame las causas de su éxito».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Guide mes pas dans cette affaire, préserve-moi de la perte et du faux pas et facilite-moi les causes de son succès. »",
+    "explanationEn": "“O Allah! Guide my steps in it, preserve me from loss and stumbling and make easy for me the causes of its success.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -4887,7 +6887,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَجْعَلْ نَجَاحَهُ فِتْنَةً لِي، وَلَا تَجْعَلْ تَعَثُّرَهُ سَبَبًا لِيَأْسِي.",
     "latin": "Yā rabb, lā tajʿal najāḥahu fitnatan lī, walā tajʿal taʿaththurahu sababan liyaʾsī.",
     "explanationEs": "«Señor mío, que su éxito no sea una prueba para mí ni su tropiezo motivo de desesperación».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, que son succès ne soit pas une épreuve pour moi ni son échec un motif de désespoir. »",
+    "explanationEn": "“My Lord, let its success not be a trial for me nor its failure a cause of despair.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -4896,7 +6900,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي الصَّبْرَ وَالْمُثَابَرَةَ، وَبَارِكْ لِي فِي وَقْتِي وَجُهْدِي وَمَالِي.",
     "latin": "Allāhummarzuqniṣ-ṣabra wal-muthābarat, wabārik lī fī waqtī wajuhdī wamālī.",
     "explanationEs": "«¡Oh Dios! Concédeme paciencia y constancia y bendice mi tiempo, mi esfuerzo y mi dinero».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi patience et constance et bénis mon temps, mon effort et mon argent. »",
+    "explanationEn": "“O Allah! Grant me patience and constancy and bless my time, my effort and my money.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -4905,7 +6913,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ رِبْحَهُ حَلَالًا طَيِّبًا، وَاجْعَلْنِي مِمَّنْ يُؤَدِّي حَقَّ اللَّهِ فِيهِ.",
     "latin": "Allāhummajʿal ribḥahu ḥalālan ṭayyibā, wajʿalnī mimman yuʾaddī ḥaqqal-lāhi fīh.",
     "explanationEs": "«¡Oh Dios! Haz que su ganancia sea lícita y buena, y hazme de quienes cumplen en él con el derecho de Dios».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que son gain soit licite et bon, et fais de moi l’un de ceux qui y accomplissent le droit d’Allah. »",
+    "explanationEn": "“O Allah! Make its profit lawful and good, and make me among those who fulfil in it the right of Allah.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -4914,9 +6926,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنْ كَانَ فِيهِ خَيْرٌ فَيَسِّرْهُ لِي، وَإِنْ كَانَ شَرًّا فَاصْرِفْهُ عَنِّي.",
     "latin": "Allāhumma in kāna fīhi khayrun fayassirhu lī, wa-in kāna sharran faṣrifhu ʿannī.",
     "explanationEs": "«¡Oh Dios! Si hay bien en él, facilítamelo; y si hay mal, apártalo de mí».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! S’il y a du bien en cela, facilite-le-moi ; et s’il y a du mal, écarte-le de moi. »",
+    "explanationEn": "“O Allah! If there is good in it, make it easy for me; and if there is evil, keep it away from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je demande la réussite d’un projet ou d’une nouvelle opportunité",
+  "titleEn": "I ask for success in a project or a new opportunity"
  },
  {
   "id": "ah_travel",
@@ -4937,7 +6955,11 @@ const ahwalData = [
     "noteEs": "Corán 43:13-14",
     "noCounter": true,
     "explanationEn": "In order that you may mount on their backs, and then may remember the Favour of your Lord when you mount thereon, and say: \"Glory to Him Who has subjected this to us, and we could never have it (by our efforts). And verily, to Our Lord we indeed are to return!\" (43:13-14) — Translation by Hilali-Khan",
-    "explanationFr": "afin que, une fois installés sur eux, vous vous souveniez des faveurs de votre Seigneur et disiez :  Gloire à Celui qui nous a soumis ceci, ce dont nous étions nous-mêmes incapables. C’est en vérité à notre Seigneur que nous ferons tous retour. (43:13-14) — Traduction de Rashid Maash"
+    "explanationFr": "afin que, une fois installés sur eux, vous vous souveniez des faveurs de votre Seigneur et disiez :  Gloire à Celui qui nous a soumis ceci, ce dont nous étions nous-mêmes incapables. C’est en vérité à notre Seigneur que nous ferons tous retour. (43:13-14) — Traduction de Rashid Maash",
+    "noteFr": "Coran 43:13-14",
+    "noteEn": "Quran 43:13-14",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -4950,7 +6972,11 @@ const ahwalData = [
     "noteEs": "Corán 11:41",
     "noCounter": true,
     "explanationEn": "And he [Nûh (Noah) عليه السلام] said: \"Embark therein: in the Name of Allâh will be its (moving) course and its (resting) anchorage. Surely, my Lord is Oft-Forgiving, Most Merciful.\" (Tafsir At-Tabarî) (11:41) — Translation by Hilali-Khan",
-    "explanationFr": "Noé dit :  Montez à bord. Qu’au nom d’Allah, l’Arche fende les flots et arrive à bon port. Mon Seigneur, en vérité, est Très Clément et Très Miséricordieux. (11:41) — Traduction de Rashid Maash"
+    "explanationFr": "Noé dit :  Montez à bord. Qu’au nom d’Allah, l’Arche fende les flots et arrive à bon port. Mon Seigneur, en vérité, est Très Clément et Très Miséricordieux. (11:41) — Traduction de Rashid Maash",
+    "noteFr": "Coran 11:41",
+    "noteEn": "Quran 11:41",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -4965,7 +6991,13 @@ const ahwalData = [
     "noteBeforeEs": "El Profeta ﷺ se lo recomendó a un hombre que iba a viajar:",
     "noCounter": true,
     "noteBeforeFr": "Le Prophète ﷺ le recommanda à un homme qui s’apprêtait à voyager :",
-    "noteBeforeEn": "The Prophet ﷺ recommended it to a man who was about to travel:"
+    "noteBeforeEn": "The Prophet ﷺ recommended it to a man who was about to travel:",
+    "explanationFr": "« Je te recommande de craindre Allah et de dire “Allah est le plus grand” à chaque élévation. Ô Allah ! Raccourcis-lui la terre et facilite-lui le voyage. »",
+    "explanationEn": "“I advise you to fear Allah and to say ‘Allah is the Greatest’ at every elevation. O Allah! Shorten the earth for him and make his journey easy.”",
+    "noteFr": "Tirmidhi 3445 · hasan",
+    "noteEn": "Tirmidhi 3445 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -4974,7 +7006,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اصْحَبْنَا فِي سَفَرِنَا بِحِفْظِكَ، وَاخْلُفْنَا فِي أَهْلِنَا بِخَيْرٍ.",
     "latin": "Allāhummaṣḥabnā fī safarinā biḥifẓik, wakhlufnā fī ahlinā bikhayr.",
     "explanationEs": "«¡Oh Dios! Acompáñanos en el viaje con Tu protección y cuida de nuestra familia en nuestra ausencia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accompagne-nous dans le voyage par Ta protection et prends soin de notre famille en notre absence. »",
+    "explanationEn": "“O Allah! Accompany us on the journey with Your protection and take care of our family in our absence.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -4983,7 +7019,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَسِّرْ لَنَا طَرِيقَنَا، وَاطْوِ لَنَا بُعْدَهُ، وَاجْعَلْهُ سَفَرًا آمِنًا مُبَارَكًا.",
     "latin": "Allāhumma yassir lanā ṭarīqanā, waṭwi lanā buʿdah, wajʿalhu safaran āminan mubārakā.",
     "explanationEs": "«¡Oh Dios! Facilítanos el camino, acorta su distancia y haz que sea un viaje seguro y bendecido».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Facilite-nous le chemin, raccourcis sa distance et fais que ce soit un voyage sûr et béni. »",
+    "explanationEn": "“O Allah! Make the road easy for us, shorten its distance and make it a safe and blessed journey.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -4992,7 +7032,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ احْفَظْنِي مِنَ الْحَوَادِثِ وَالتَّعَبِ وَكُلِّ مَا يَضُرُّ فِي الطَّرِيقِ.",
     "latin": "Allāhummaḥfaẓnī minal-ḥawādithi wat-taʿabi wakulli mā yaḍurru fiṭ-ṭarīq.",
     "explanationEs": "«¡Oh Dios! Presérvame de los accidentes, el cansancio y todo lo que dañe en el camino».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Préserve-moi des accidents, de la fatigue et de tout ce qui nuit sur la route. »",
+    "explanationEn": "“O Allah! Preserve me from accidents, tiredness and everything that harms on the road.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -5001,7 +7045,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي فِي سَفَرِي رُفْقَةً صَالِحَةً وَسَكَنًا آمِنًا وَرِزْقًا طَيِّبًا.",
     "latin": "Allāhummarzuqnī fī safarī rufqatan ṣāliḥatan wasakanan āminan warizqan ṭayyibā.",
     "explanationEs": "«¡Oh Dios! Concédeme en mi viaje buena compañía, alojamiento seguro y buen sustento».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi dans mon voyage une bonne compagnie, un logement sûr et une bonne subsistance. »",
+    "explanationEn": "“O Allah! Grant me in my journey good company, safe lodging and good provision.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -5010,7 +7058,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَا تَشْغَلْنِي سَفَرِي عَنْ فَرَائِضِي، وَأَعِنِّي عَلَى أَدَائِهَا فِي وَقْتِهَا.",
     "latin": "Allāhumma lā tashghalnī safarī ʿan farāʾiḍī, wa-aʿinnī ʿalā adāʾihā fī waqtihā.",
     "explanationEs": "«¡Oh Dios! Que mi viaje no me distraiga de mis obligaciones y ayúdame a cumplirlas a su hora».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Que mon voyage ne me distraie pas de mes obligations et aide-moi à les accomplir à leur heure. »",
+    "explanationEn": "“O Allah! Let my journey not distract me from my obligations and help me fulfil them at their time.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -5019,7 +7071,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَلِّغْنِي مَقْصِدِي سَالِمًا، وَاقْضِ حَاجَتِي فِيهِ، وَرُدَّنِي إِلَى أَهْلِي مُعَافًى.",
     "latin": "Allāhumma ballighnī maqṣidī sālimā, waqḍi ḥājatī fīh, waruddanī ilā ahlī muʿāfā.",
     "explanationEs": "«¡Oh Dios! Hazme llegar sano a mi destino, cumple mi necesidad en él y devuélveme a mi familia en buena salud».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais-moi arriver sain à ma destination, accomplis mon besoin là-bas et ramène-moi auprès de ma famille en bonne santé. »",
+    "explanationEn": "“O Allah! Bring me safely to my destination, fulfil my need there and return me to my family in good health.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -5028,9 +7084,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ إِنِّي أَسْتَوْدِعُكَ أَهْلِي وَمَالِي وَدِينِي، فَاحْفَظْهُمْ بِحِفْظِكَ.",
     "latin": "Allāhumma innī astawdiʿuka ahlī wamālī wadīnī, faḥfaẓhum biḥifẓik.",
     "explanationEs": "«¡Oh Dios! Te encomiendo mi familia, mis bienes y mi religión; protégelos con Tu protección».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Je Te confie ma famille, mes biens et ma religion ; protège-les de Ta protection. »",
+    "explanationEn": "“O Allah! I entrust to You my family, my possessions and my religion; protect them with Your protection.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je vais voyager",
+  "titleEn": "I am going to travel"
  },
  {
   "id": "ah_ease_affairs",
@@ -5051,7 +7113,11 @@ const ahwalData = [
     "noteEs": "Corán 20:25-28",
     "noCounter": true,
     "explanationEn": "[Mûsâ (Moses)] said: \"O my Lord! Open for me my chest (grant me self-confidence, contentment, and boldness). \"And ease my task for me; \"And loose the knot (the defect) from my tongue, (i.e. remove the incorrectness from my speech) [That occurred as a result of a brand of fire which Mûsâ (Moses) put in his mouth when he was an infant]. (Tafsir At-Tabarî). \"That they understand my speech. (20:25-28) — Translation by Hilali-Khan",
-    "explanationFr": "Moïse dit :  Veuille, Seigneur, dissiper l’angoisse qui m’oppresse, me faciliter l’accomplissement de ma mission, et me débarrasser de mes difficultés d’élocution, afin qu’ils saisissent parfaitement mes paroles. (20:25-28) — Traduction de Rashid Maash"
+    "explanationFr": "Moïse dit :  Veuille, Seigneur, dissiper l’angoisse qui m’oppresse, me faciliter l’accomplissement de ma mission, et me débarrasser de mes difficultés d’élocution, afin qu’ils saisissent parfaitement mes paroles. (20:25-28) — Traduction de Rashid Maash",
+    "noteFr": "Coran 20:25-28",
+    "noteEn": "Quran 20:25-28",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -5060,7 +7126,11 @@ const ahwalData = [
     "latin": "Yā Rabbi, yā ʿAlīmu yā Ḥakīm, iftaḥ lahum abwābal-ʿilmin-nāfiʿi wal-ʿamaliṣ-ṣāliḥ, warzuqhum fahman sadīdan wa dhākiratan ḥāfiẓatan wa himmatan ʿāliyah, wa aʿidhhum min ʿilmin lā yanfaʿu wa min qalbin lā yakhshaʿ. Wamnaḥhumul-ḥikmata fī ikhtiyārātihim, wa idhā istakhārūka fakhtar lahum mā fīhil-khayru wa raḍḍihim bih. Wa hab lahumul-quwwata amāmal-fitan, waṣ-ṣabra amāmaṣ-ṣuʿūbāt, wat-tawāḍuʿa ʿindan-najāḥ, wash-shukra ʿindan-niʿmah, war-riḍā ʿindal-manʿ. Wajʿalhum yasmaʿūnan-naṣīḥata wa yaqbalūnahā, wa lā yastakbirūna ʿanil-ḥaqqi idhā ẓahara lahum. Wa idhā akhṭaʾū farzuqhumur-rujūʿa ilayka wat-tawbataṣ-ṣādiqata wan-nadama ʿalādh-dhanb, wa lā tajʿal khaṭaʾahum sababan li-yaʾsihim min raḥmatik, wastur-hum bi-sitrikal-jamīl. Allāhumma bārik lahum fī awqātihim wa aʿmārihim, wajʿal aḥsana aʿmālihim khawātīmahā, wajʿal lahum min kulli mā yataʿallamūna nūran fī qulūbihim wa ḥujjatan lahum lā ʿalayhim. Wajʿalhum mimman yanfaʿu bi-ʿilmihi wa lā yatakabbaru bih, wa yaʿmalu bimā ʿalim, wa yataʿallamu mā yajhal, wa yaqūl: Rabbi zidnī ʿilmā.",
     "subtitleAr": "دُعَاءٌ عَامٌّ",
     "subtitleEs": "Súplica general",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "Ô Seigneur, ô Connaisseur, ô Sage ! Ouvre-leur les portes de la science utile et des œuvres pieuses, accorde-leur une compréhension juste, une mémoire ferme et une aspiration élevée, et préserve-les d’une science qui ne profite pas et d’un cœur qui ne s’humilie pas. Accorde-leur la sagesse dans leurs choix, et quand ils Te demandent de choisir pour eux, choisis ce qui contient le bien et fais qu’ils s’en contentent. Donne-leur de la force face aux tentations, de la patience face aux difficultés, de l’humilité dans le succès, de la gratitude devant le bienfait et du contentement devant la privation. Fais qu’ils écoutent le conseil et l’acceptent, et qu’ils ne s’enorgueillissent pas face à la vérité lorsqu’elle leur est manifestée. Et s’ils se trompent, accorde-leur de revenir à Toi, un repentir sincère et le regret du péché ; que leur erreur ne soit pas cause de désespérer de Ta miséricorde, et couvre-les de Ton beau voile. Ô Allah ! Bénis leur temps et leur vie, fais que le meilleur de leurs œuvres soit leur fin, et que tout ce qu’ils apprennent devienne une lumière dans leurs cœurs et un argument en leur faveur et non contre eux. Fais d’eux de ceux qui profitent par leur science sans s’en enorgueillir, agissent selon ce qu’ils savent, apprennent ce qu’ils ignorent et disent : « Mon Seigneur, accrois ma science. »",
+    "explanationEn": "O Lord, O Knower, O Wise! Open for them the doors of useful knowledge and pious deeds, grant them accurate understanding, firm memory and lofty aspiration, and preserve them from knowledge that does not benefit and a heart that is not humbled. Grant them wisdom in their choices, and when they ask You to choose for them, choose what contains good and make them content with it. Give them strength before temptations, patience before difficulties, humility in success, gratitude before blessing and contentment before deprivation. Let them listen to advice and accept it, and not be proud before the truth when it is shown to them. And if they err, grant them to return to You, a sincere repentance and regret for sin; let their error not be a cause for despairing of Your mercy, and cover them with Your beautiful veil. O Allah! Bless their time and their life, make the best of their deeds their end, and let everything they learn become a light in their hearts and an argument in their favor and not against them. Make them among those who benefit through their knowledge without becoming vain over it, act on what they know, learn what they do not know and say: “My Lord, increase me in knowledge.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 3,
@@ -5069,7 +7139,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَسِّرْ لِي أُمُورِي كُلَّهَا، وَاكْفِنِي مَا أَهَمَّنِي مِنْهَا.",
     "latin": "Allāhumma yassir lī umūrī kullahā, wakfinī mā ahammanī minhā.",
     "explanationEs": "«¡Oh Dios! Facilítame todos mis asuntos y líbrame de lo que me preocupa de ellos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Facilite-moi toutes mes affaires et délivre-moi de ce qui me préoccupe en elles. »",
+    "explanationEn": "“O Allah! Make all my affairs easy for me and free me from what concerns me in them.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -5078,7 +7152,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، مَا تَعَسَّرَ عَلَيَّ فَيَسِّرْهُ، وَمَا تَعَقَّدَ فَسَهِّلْهُ، وَمَا بَعُدَ فَقَرِّبْهُ.",
     "latin": "Yā rabb, mā taʿassara ʿalayya fayassirh, wamā taʿaqqada fasahhilh, wamā baʿuda faqarribh.",
     "explanationEs": "«Señor mío, facilita lo que se me hizo difícil, allana lo que se complicó y acerca lo que se alejó».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, facilite ce qui m’est devenu difficile, aplanis ce qui s’est compliqué et rapproche ce qui s’est éloigné. »",
+    "explanationEn": "“My Lord, ease what has become hard for me, smooth what has become complicated and bring near what has grown distant.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -5087,7 +7165,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ابْعَثْ لِي مَنْ يُعِينُنِي عَلَى قَضَاءِ حَوَائِجِي، وَاشْرَحْ لَهُ صَدْرَهُ.",
     "latin": "Allāhummabʿath lī man yuʿīnunī ʿalā qaḍāʾi ḥawāʾijī, washraḥ lahu ṣadrah.",
     "explanationEs": "«¡Oh Dios! Envíame quien me ayude a resolver mis necesidades y ábrele el pecho para ello».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Envoie-moi quelqu’un qui m’aide à résoudre mes besoins et ouvre-lui la poitrine pour cela. »",
+    "explanationEn": "“O Allah! Send me someone who helps me resolve my needs and open his chest for it.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -5096,7 +7178,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَارِكْ لِي فِي وَقْتِي، وَارْزُقْنِي حُسْنَ التَّرْتِيبِ وَالتَّدْبِيرِ.",
     "latin": "Allāhumma bārik lī fī waqtī, warzuqnī ḥusnat-tartībi wat-tadbīr.",
     "explanationEs": "«¡Oh Dios! Bendice mi tiempo y concédeme buena organización y gestión».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis mon temps et accorde-moi une bonne organisation et gestion. »",
+    "explanationEn": "“O Allah! Bless my time and grant me good organization and management.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -5105,7 +7191,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اصْرِفْ عَنِّي الْعَوَائِقَ وَالْعَقَبَاتِ، وَافْتَحْ لِي مِنْ رَحْمَتِكَ مَا لَا أَحْتَسِبُ.",
     "latin": "Allāhummaṣrif ʿannil-ʿawāʾiqa wal-ʿaqabāt, waftaḥ lī min raḥmatika mā lā aḥtasib.",
     "explanationEs": "«¡Oh Dios! Aparta de mí los obstáculos y las trabas y ábreme de Tu misericordia lo que no espero».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Écarte de moi les obstacles et les entraves et ouvre-moi de Ta miséricorde ce que je n’espère pas. »",
+    "explanationEn": "“O Allah! Remove from me obstacles and hindrances and open for me of Your mercy what I do not expect.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -5114,7 +7204,11 @@ const ahwalData = [
     "text": "يَا رَبِّ، لَا تَجْعَلْ ضِيقَ الْأُمُورِ سَبَبًا لِضِيقِ صَدْرِي أَوْ سُوءِ ظَنِّي بِكَ.",
     "latin": "Yā rabb, lā tajʿal ḍīqal-umūri sababan liḍīqi ṣadrī aw sūʾi ẓannī bik.",
     "explanationEs": "«Señor mío, que la dificultad de los asuntos no me estreche el pecho ni me lleve a pensar mal de Ti».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Mon Seigneur, que la difficulté des affaires ne me serre pas la poitrine ni ne me mène à penser du mal de Toi. »",
+    "explanationEn": "“My Lord, let the difficulty of affairs not tighten my chest nor lead me to think ill of You.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -5123,7 +7217,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ سَهِّلْ لِي طَرِيقَ كُلِّ خَيْرٍ، وَاجْعَلْ عَاقِبَةَ أَمْرِي إِلَى يُسْرٍ.",
     "latin": "Allāhumma sahhil lī ṭarīqa kulli khayr, wajʿal ʿāqibata amrī ilā yusr.",
     "explanationEs": "«¡Oh Dios! Allana para mí el camino de todo bien y haz que el final de mi asunto sea facilidad».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Aplanis pour moi le chemin de tout bien et fais que la fin de mon affaire soit facilité. »",
+    "explanationEn": "“O Allah! Smooth for me the path of every good and make the end of my affair ease.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -5132,9 +7230,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ رُدَّ عَنِّي كُلَّ هَمٍّ يُعَطِّلُنِي، وَأَعِنِّي عَلَى إِنْجَازِ مَا بَدَأْتُ.",
     "latin": "Allāhumma rudda ʿannī kulla hammin yuʿaṭṭilunī, wa-aʿinnī ʿalā injāzi mā badaʾt.",
     "explanationEs": "«¡Oh Dios! Aparta de mí toda preocupación que me paralice y ayúdame a terminar lo que empecé».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Écarte de moi tout souci qui me paralyse et aide-moi à terminer ce que j’ai commencé. »",
+    "explanationEn": "“O Allah! Remove from me every worry that paralyzes me and help me finish what I started.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux que mes affaires soient facilitées",
+  "titleEn": "I want my affairs to be made easy"
  },
  {
   "id": "ah_marry",
@@ -5157,7 +7261,13 @@ const ahwalData = [
     "noteBefore": "دَعَا زَكَرِيَّا عَلَيْهِ السَّلَامُ رَبَّهُ:",
     "noteBeforeEs": "El Profeta Zacarías invocó a su Señor:",
     "noteBeforeFr": "Le prophète Zacharie (Zakariyya) invoqua son Seigneur :",
-    "noteBeforeEn": "The Prophet Zechariah (Zakariyya) called upon his Lord:"
+    "noteBeforeEn": "The Prophet Zechariah (Zakariyya) called upon his Lord:",
+    "explanationFr": "« Mon Seigneur ! Ne me laisse pas seul [sans enfants]. Tu es le plus noble à veiller sur ce que je laisse derrière moi. » (21:89)",
+    "explanationEn": "“My Lord! Do not leave me alone [childless]. You are the most noble in caring for what I leave behind.” (21:89)",
+    "noteFr": "Coran 21:89",
+    "noteEn": "Quran 21:89",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -5172,7 +7282,13 @@ const ahwalData = [
     "noteBeforeEs": "Al casarse, lo dice el hombre y, de manera análoga, la mujer respecto a su marido:",
     "noCounter": true,
     "noteBeforeFr": "Lors du mariage, l’homme le dit et, de manière analogue, la femme à propos de son mari :",
-    "noteBeforeEn": "On marrying, the man says it and, likewise, the woman says it concerning her husband:"
+    "noteBeforeEn": "On marrying, the man says it and, likewise, the woman says it concerning her husband:",
+    "explanationFr": "« Ô Allah ! Je Te demande son bien et le bien de la nature avec laquelle Tu l’as créée, et je me réfugie auprès de Toi contre son mal et le mal de la nature avec laquelle Tu l’as créée. »",
+    "explanationEn": "“O Allah! I ask You for her good and the good of the nature with which You created her, and I seek refuge in You from her evil and the evil of the nature with which You created her.”",
+    "noteFr": "Abu Dawud 2160 · hasan",
+    "noteEn": "Abu Dawud 2160 · hasan",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 3,
@@ -5181,7 +7297,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْزُقْنِي زَوْجًا صَالِحًا تَقِيًّا يُعِينُنِي عَلَى دِينِي وَدُنْيَايَ.",
     "latin": "Allāhummarzuqnī zawjan ṣāliḥan taqiyyan yuʿīnunī ʿalā dīnī wadunyāy.",
     "explanationEs": "«¡Oh Dios! Concédeme un cónyuge piadoso y temeroso que me ayude en mi religión y en mi vida».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Accorde-moi un conjoint pieux et craignant qui m’aide dans ma religion et dans ma vie. »",
+    "explanationEn": "“O Allah! Grant me a pious, God-fearing spouse who helps me in my religion and in my life.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 4,
@@ -5190,7 +7310,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ يَسِّرْ لِي الزَّوَاجَ وَأَسْبَابَهُ، وَاصْرِفْ عَنِّي عَوَائِقَهُ.",
     "latin": "Allāhumma yassir liz-zawāja wa-asbābah, waṣrif ʿannī ʿawāʾiqah.",
     "explanationEs": "«¡Oh Dios! Facilítame el matrimonio y sus medios, y aparta de mí sus obstáculos».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Facilite-moi le mariage et ses moyens, et écarte de moi ses obstacles. »",
+    "explanationEn": "“O Allah! Make marriage and its means easy for me, and remove its obstacles from me.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 5,
@@ -5199,7 +7323,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْمَعْ بَيْنِي وَبَيْنَ مَنْ هُوَ خَيْرٌ لِي فِي دِينِي وَدُنْيَايَ وَعَاقِبَةِ أَمْرِي.",
     "latin": "Allāhummajmaʿ baynī wabayna man huwa khayrun lī fī dīnī wadunyāya waʿāqibati amrī.",
     "explanationEs": "«¡Oh Dios! Júntame con quien sea mejor para mi religión, mi vida y el desenlace de mi asunto».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Unis-moi à celui ou celle qui est meilleur pour ma religion, ma vie et l’issue de mon affaire. »",
+    "explanationEn": "“O Allah! Join me with whoever is best for my religion, my life and the outcome of my affair.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 6,
@@ -5208,7 +7336,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اشْرَحْ صَدْرِي لِلْخَيْرِ فِي أَمْرِ الزَّوَاجِ، وَاصْرِفْ قَلْبِي عَمَّا لَا خَيْرَ فِيهِ.",
     "latin": "Allāhummashraḥ ṣadrī lil-khayri fī amriz-zawāj, waṣrif qalbī ʿammā lā khayra fīh.",
     "explanationEs": "«¡Oh Dios! Abre mi pecho al bien en el asunto del matrimonio y aparta mi corazón de lo que no es bueno».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Ouvre ma poitrine au bien dans l’affaire du mariage et détourne mon cœur de ce qui n’est pas bon. »",
+    "explanationEn": "“O Allah! Open my chest to good in the matter of marriage and turn my heart away from what is not good.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -5217,7 +7349,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَغْنِنِي بِحَلَالِكَ، وَارْزُقْنِي مَا أَقُومُ بِهِ عَلَى بَيْتٍ كَرِيمٍ.",
     "latin": "Allāhumma aghninī biḥalālik, warzuqnī mā aqūmu bihi ʿalā baytin karīm.",
     "explanationEs": "«¡Oh Dios! Enriquéceme con lo lícito y concédeme medios para sostener un hogar digno».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Enrichis-moi par le licite et accorde-moi les moyens de subvenir à un foyer digne. »",
+    "explanationEn": "“O Allah! Enrich me with the lawful and grant me the means to support a dignified household.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -5226,7 +7362,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ احْفَظْ عَفَافِي حَتَّى يَأْتِيَ الْحَلَالُ، وَاصْرِفْ عَنِّي الْفِتَنَ الظَّاهِرَةَ وَالْخَفِيَّةَ.",
     "latin": "Allāhummaḥfaẓ ʿafāfī ḥattā yaʾtiyal-ḥalāl, waṣrif ʿannil-fitanaẓ-ẓāhirata wal-khafiyyat.",
     "explanationEs": "«¡Oh Dios! Guarda mi castidad hasta que llegue lo lícito y aparta de mí las tentaciones, visibles y ocultas».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Garde ma chasteté jusqu’à ce que vienne le licite et écarte de moi les tentations, visibles et cachées. »",
+    "explanationEn": "“O Allah! Guard my chastity until the lawful comes and keep temptations away from me, visible and hidden.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -5235,7 +7375,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ أَصْلِحْ لِي مَنْ أَتَزَوَّجُهُ، وَأَلِّفْ بَيْنَنَا بِالْمَوَدَّةِ وَالرَّحْمَةِ وَالسَّتْرِ.",
     "latin": "Allāhumma aṣliḥ lī man atazawwajuh, wa-allif baynanā bil-mawaddati war-raḥmati was-satr.",
     "explanationEs": "«¡Oh Dios! Mejora a quien me case y une nuestros corazones con afecto, misericordia y recato».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Améliore celui ou celle que j’épouserai et unis nos cœurs par l’affection, la miséricorde et la pudeur. »",
+    "explanationEn": "“O Allah! Improve the one I marry and unite our hearts with affection, mercy and modesty.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -5244,9 +7388,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ بَارِكْ لِي فِي هَذَا الْأَمْرِ، وَاجْعَلْ بَيْتِي بَيْتَ سَكِينَةٍ وَذِكْرٍ وَطَاعَةٍ.",
     "latin": "Allāhumma bārik lī fī hādhal-amr, wajʿal baytī bayta sakīnatin wadhikrin waṭāʿat.",
     "explanationEs": "«¡Oh Dios! Bendice este asunto y haz de mi casa un hogar de serenidad, recuerdo de Dios y obediencia».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Bénis cette affaire et fais de ma maison un foyer de sérénité, de rappel d’Allah et d’obéissance. »",
+    "explanationEn": "“O Allah! Bless this matter and make my house a home of serenity, remembrance of Allah and obedience.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Je veux me marier et je cherche un conjoint pieux",
+  "titleEn": "I want to marry and I am looking for a pious spouse"
  },
  {
   "id": "ah_miss_deceased",
@@ -5269,7 +7419,13 @@ const ahwalData = [
     "noteBefore": "يَقُولُ الَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ:",
     "noteBeforeEs": "Quienes vienen después de ellos imploran:",
     "noteBeforeFr": "Ceux qui viennent après eux implorent :",
-    "noteBeforeEn": "Those who come after them plead:"
+    "noteBeforeEn": "Those who come after them plead:",
+    "explanationFr": "« Ô notre Seigneur ! Pardonne-nous, à nous et à nos frères qui nous ont précédés dans la foi. Ne mets dans nos cœurs aucune rancœur envers les croyants. Notre Seigneur ! Tu es Compatissant, Miséricordieux. » (59:10)",
+    "explanationEn": "“Our Lord! Forgive us and our brothers who preceded us in faith. Place in our hearts no rancor toward the believers. Our Lord! You are Compassionate, Merciful.” (59:10)",
+    "noteFr": "Coran 59:10",
+    "noteEn": "Quran 59:10",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 2,
@@ -5282,7 +7438,11 @@ const ahwalData = [
     "noteEs": "Corán 14:41",
     "noCounter": true,
     "explanationEn": "\"Our Lord! Forgive me and my parents, and (all) the believers on the Day when the reckoning will be established.\" (14:41) — Translation by Hilali-Khan",
-    "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. (14:41) — Traduction de Rashid Maash"
+    "explanationFr": "Veuille, Seigneur, me pardonner, ainsi qu’à mes père et mère et aux croyants, le Jour du jugement dernier. (14:41) — Traduction de Rashid Maash",
+    "noteFr": "Coran 14:41",
+    "noteEn": "Quran 14:41",
+    "subtitleFr": "Du Coran",
+    "subtitleEn": "From the Quran"
    },
    {
     "itemNumber": 3,
@@ -5297,7 +7457,13 @@ const ahwalData = [
     "noteBeforeEs": "Lo dijo el Profeta ﷺ ante la muerte de Abu Salama; se dice por quien amamos, nombrándolo:",
     "noCounter": true,
     "noteBeforeFr": "Le Prophète ﷺ l’a dit à la mort d’Abou Salama ; on le dit pour celui que l’on aime, en le nommant :",
-    "noteBeforeEn": "The Prophet ﷺ said this at the death of Abu Salama; it is said for a loved one, mentioning their name:"
+    "noteBeforeEn": "The Prophet ﷺ said this at the death of Abu Salama; it is said for a loved one, mentioning their name:",
+    "explanationFr": "« Ô Allah ! Pardonne à Abu Salama, élève son rang parmi les bien guidés, sois le successeur de sa descendance parmi ceux qui restent, pardonne-nous à nous et à lui, ô Seigneur des mondes, élargis-lui sa tombe et éclaire-la-lui. »",
+    "explanationEn": "“O Allah! Forgive Abu Salama, raise his rank among the guided, be the successor of his offspring among those who remain, forgive us and him, O Lord of the worlds, widen his grave for him and illuminate it for him.”",
+    "noteFr": "Muslim 920 · Abu Dawud 3118",
+    "noteEn": "Muslim 920 · Abu Dawud 3118",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 4,
@@ -5308,7 +7474,13 @@ const ahwalData = [
     "explanationEs": "«¡Oh Dios! Perdónalo y ten misericordia de él, dale bienestar y discúlpalo, honra su alojamiento y ensancha su entrada».",
     "note": "مسلم ٩٦٣ · النسائي ١٩٨٣",
     "noteEs": "Muslim 963 · Nasai 1983",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Pardonne-lui et fais-lui miséricorde, accorde-lui le bien-être et excuse-le, honore son logement et élargis son entrée. »",
+    "explanationEn": "“O Allah! Forgive him and have mercy on him, grant him well-being and pardon him, honor his lodging and widen his entrance.”",
+    "noteFr": "Muslim 963 · Nasai 1983",
+    "noteEn": "Muslim 963 · Nasai 1983",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 5,
@@ -5323,7 +7495,13 @@ const ahwalData = [
     "noteBeforeEs": "De la súplica de la oración fúnebre:",
     "noCounter": true,
     "noteBeforeFr": "Tiré de l’invocation de la prière funéraire :",
-    "noteBeforeEn": "From the supplication of the funeral prayer:"
+    "noteBeforeEn": "From the supplication of the funeral prayer:",
+    "explanationFr": "« Ô Allah ! Pardonne à nos vivants et à nos défunts, à ceux qui sont présents et à ceux qui sont absents, à nos petits et à nos grands, à nos hommes et à nos femmes. »",
+    "explanationEn": "“O Allah! Forgive our living and our dead, those present and those absent, our young and our old, our men and our women.”",
+    "noteFr": "Abu Dawud 3201 · authentique",
+    "noteEn": "Abu Dawud 3201 · authentic",
+    "subtitleFr": "De la Sunna du Prophète ﷺ",
+    "subtitleEn": "From the Sunnah of the Prophet ﷺ"
    },
    {
     "itemNumber": 6,
@@ -5332,7 +7510,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ ارْحَمْ فَقِيدِي رَحْمَةً وَاسِعَةً، وَاجْعَلْ قَبْرَهُ رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ.",
     "latin": "Allāhummarḥam faqīdī raḥmatan wāsiʿatā, wajʿal qabrahu rawḍatan min riyāḍil-jannat.",
     "explanationEs": "«¡Oh Dios! Ten una amplia misericordia de mi ser querido fallecido y haz de su tumba un jardín del Paraíso».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais une ample miséricorde à mon être cher défunt et fais de sa tombe un jardin du Paradis. »",
+    "explanationEn": "“O Allah! Have wide mercy on my deceased loved one and make his grave a garden of Paradise.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 7,
@@ -5341,7 +7523,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ لَقِّنْهُ حُجَّتَهُ، وَثَبِّتْهُ عِنْدَ السُّؤَالِ، وَآنِسْ وَحْشَتَهُ.",
     "latin": "Allāhumma laqqinhu ḥujjatah, wathabbithu ʿindas-suʾāl, wānis waḥshatah.",
     "explanationEs": "«¡Oh Dios! Inspírale su respuesta, afírmalo en el interrogatorio y consuela su soledad».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Inspire-lui sa réponse, affermis-le lors de l’interrogatoire et console sa solitude. »",
+    "explanationEn": "“O Allah! Inspire him with his answer, make him firm at the questioning and comfort his loneliness.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 8,
@@ -5350,7 +7536,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْمَعْنِي بِهِ فِي جَنَّتِكَ فِي مَقْعَدِ صِدْقٍ، وَاجْعَلْ فِرَاقَنَا مُؤَقَّتًا.",
     "latin": "Allāhummajmaʿnī bihi fī jannatika fī maqʿadi ṣidq, wajʿal firāqanā muʾaqqatā.",
     "explanationEs": "«¡Oh Dios! Reúneme con él en Tu Paraíso en un lugar de honor y haz que nuestra separación sea temporal».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Réunis-moi avec lui dans Ton Paradis en un lieu d’honneur et fais que notre séparation soit temporaire. »",
+    "explanationEn": "“O Allah! Reunite me with him in Your Paradise in a place of honor and make our separation temporary.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 9,
@@ -5359,7 +7549,11 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ لِي فِي صَبْرِي عَلَى فَقْدِهِ أَجْرًا، وَارْزُقْنِي سَكِينَةً تُهَدِّئُ قَلْبِي.",
     "latin": "Allāhummajʿal lī fī ṣabrī ʿalā faqdihi ajrā, warzuqnī sakīnatan tuhaddiʾu qalbī.",
     "explanationEs": "«¡Oh Dios! Dame recompensa por mi paciencia ante su pérdida y concédeme una serenidad que calme mi corazón».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Donne-moi une récompense pour ma patience face à sa perte et accorde-moi une sérénité qui apaise mon cœur. »",
+    "explanationEn": "“O Allah! Give me a reward for my patience at his loss and grant me a serenity that calms my heart.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    },
    {
     "itemNumber": 10,
@@ -5368,9 +7562,15 @@ const ahwalData = [
     "text": "اللَّهُمَّ اجْعَلْ مَا أَعْمَلُهُ مِنْ صَدَقَةٍ وَدُعَاءٍ وَذِكْرٍ نُورًا فِي قَبْرِهِ وَرِفْعَةً لَهُ.",
     "latin": "Allāhummajʿal mā aʿmaluhu min ṣadaqatin waduʿāʾin wadhikrin nūran fī qabrihi warifʿatan lah.",
     "explanationEs": "«¡Oh Dios! Haz que mis limosnas, súplicas y recuerdos de Ti sean luz en su tumba y elevación para él».",
-    "noCounter": true
+    "noCounter": true,
+    "explanationFr": "« Ô Allah ! Fais que mes aumônes, invocations et rappels de Toi soient lumière dans sa tombe et élévation pour lui. »",
+    "explanationEn": "“O Allah! Let my charities, supplications and remembrances of You be light in his grave and a raising for him.”",
+    "subtitleFr": "Invocation générale",
+    "subtitleEn": "General supplication"
    }
-  ]
+  ],
+  "titleFr": "Un défunt me manque",
+  "titleEn": "I miss someone who has passed away"
  }
 ];
 
@@ -5378,8 +7578,8 @@ const ahwalData = [
   const groups = ahwalData;
   const sectionModule = {
     id: 'ahwal',
-    subtitles: {"ah_sick": ["شفاء وعافية ورقية", "Curación, ruqya y alivio"], "ah_insomnia": ["أذكار النوم وطمأنينة", "Adhkar del sueño y calma"], "ah_waswas": ["استعاذة من الشيطان", "Refugio contra Shaitán"], "ah_fear_illness": ["عافية وحفظ وتوكل", "Salud, protección y confianza"], "ah_evil_eye": ["رقية وحصن وحماية", "Ruqya, escudo y protección"], "ah_sad": ["سلوان وزوال الحزن", "Consuelo y fin de la tristeza"], "ah_worried": ["شرح الصدر وكشف الهم", "Pecho ensanchado, fin del agobio"], "ah_anxious_afraid": ["أمان وسكينة وتوكل", "Seguridad, sosiego, confianza"], "ah_lonely": ["أنس بالله ومعيته", "Compañía de Allah"], "ah_frustrated": ["رجاء وعدم اليأس", "Esperanza, sin desesperar"], "ah_patience": ["صبر وثبات", "Paciencia y firmeza"], "ah_seek_rizq": ["رزق حلال وغنى", "Sustento lícito y suficiencia"], "ah_job": ["توفيق وفتح الأبواب", "Éxito y puertas abiertas"], "ah_lose_job": ["توكل وحفظ الرزق", "Confianza y sustento seguro"], "ah_business": ["بركة وتيسير وحلال", "Bendición y negocio lícito"], "ah_barakah_money": ["بركة وكفاية", "Bendición y suficiencia"], "ah_debt": ["قضاء الدَّين وسداده", "Saldar la deuda"], "ah_house": ["سكن واسع وجار صالح", "Casa amplia, buen vecindario"], "ah_new_country": ["توفيق وخير وأمان", "Éxito, bien y seguridad"], "ah_blessed_home": ["بركة وحفظ وسكينة", "Bendición, protección, paz"], "ah_righteous_offspring": ["ذرية طيبة قرة عين", "Hijos piadosos, alegría"], "ah_guide_children": ["هداية وصلاح وحفظ", "Guía, rectitud, protección"], "ah_marriage": ["مودة ورحمة وإصلاح", "Cariño, compasión, reconciliar"], "ah_family_problems": ["جمع القلوب وإصلاح", "Unir corazones y arreglar"], "ah_tawba": ["استغفار ومغفرة", "Perdón y arrepentimiento"], "ah_prayer_steadfast": ["خشوع وحضور القلب", "Recogimiento y presencia"], "ah_guidance": ["صراط مستقيم وثبات", "Camino recto y firmeza"], "ah_strong_iman": ["يقين وحسن ظن", "Certeza y buena opinión"], "ah_good_ending": ["خاتمة حسنة ونجاة القبر", "Buen final y salvación de la tumba"], "ah_memorize_quran": ["حفظ وفهم وتثبيت", "Memoria, comprensión, retención"], "ah_gratitude": ["شكر وحمد ونعمة", "Gratitud y alabanza"], "ah_oppressed": ["نصرة وكفاية الظالم", "Auxilio y defensa del opresor"], "ah_hard_trial": ["صبر وفرج وثبات", "Paciencia, alivio, firmeza"], "ah_no_solution": ["مخرج وتفويض", "Salida y encomienda"], "ah_need_fulfilled": ["قضاء وتيسير", "Cumplir y facilitar"], "ah_awaiting_news": ["سكينة وخير الخبر", "Calma y buena noticia"], "ah_relief": ["فرج وتنفيس كرب", "Alivio y fin del apuro"], "ah_protect_people": ["حفظ من الكيد والشر", "Protección de intrigas y mal"], "ah_exam": ["تثبيت وتيسير وفهم", "Retención y facilidad"], "ah_success": ["توفيق وفهم وحفظ", "Éxito, comprensión, memoria"], "ah_right_decision": ["استخارة وهداية", "Istijara y guía"], "ah_project": ["توفيق وبركة وفتح", "Éxito, bendición, apertura"], "ah_travel": ["أدعية السفر والحفظ", "Súplicas de viaje y protección"], "ah_ease_affairs": ["تيسير وتذليل الصعاب", "Facilidad y obstáculos allanados"], "ah_marry": ["زوج صالح وعفة", "Pareja piadosa y castidad"], "ah_miss_deceased": ["رحمة ومغفرة وصبر", "Misericordia, perdón, paciencia"]},
-    folders: [{"id": "ahcat_health", "titleAr": "الصحة والشفاء", "titleEs": "Salud", "children": ["ah_sick", "ah_insomnia", "ah_waswas", "ah_fear_illness", "ah_evil_eye"], "subtitleAr": "المرض · الأرق · الوسواس · العين", "subtitleEs": "Enfermedad, insomnio, mal de ojo"}, {"id": "ahcat_emotional", "titleAr": "الحالة النفسية", "titleEs": "Estado emocional", "children": ["ah_sad", "ah_worried", "ah_anxious_afraid", "ah_lonely", "ah_frustrated", "ah_patience"], "subtitleAr": "الحزن · الهم · القلق · الوحدة", "subtitleEs": "Tristeza, ansiedad, soledad"}, {"id": "ahcat_rizq", "titleAr": "الرزق والمال والعمل", "titleEs": "Sustento y trabajo", "children": ["ah_seek_rizq", "ah_job", "ah_lose_job", "ah_business", "ah_barakah_money", "ah_debt"], "subtitleAr": "الدَّين · التجارة · البركة", "subtitleEs": "Deudas, negocio, bendición"}, {"id": "ahcat_home", "titleAr": "السكن والاستقرار", "titleEs": "Vivienda y estabilidad", "children": ["ah_house", "ah_new_country", "ah_blessed_home"], "subtitleAr": "الغربة · بركة البيت", "subtitleEs": "País nuevo y hogar bendecido"}, {"id": "ahcat_family", "titleAr": "الأسرة والأبناء", "titleEs": "Familia", "children": ["ah_righteous_offspring", "ah_guide_children", "ah_marriage", "ah_family_problems"], "subtitleAr": "الذرية · الأبناء · الزوج", "subtitleEs": "Hijos, pareja, familia"}, {"id": "ahcat_faith", "titleAr": "الدين والإيمان", "titleEs": "Fe y espiritualidad", "children": ["ah_tawba", "ah_prayer_steadfast", "ah_guidance", "ah_strong_iman", "ah_good_ending", "ah_memorize_quran", "ah_gratitude"], "subtitleAr": "التوبة · الصلاة · الهداية · الخاتمة", "subtitleEs": "Arrepentimiento, oración, guía"}, {"id": "ahcat_trials", "titleAr": "المشاكل والابتلاءات", "titleEs": "Problemas y dificultades", "children": ["ah_oppressed", "ah_hard_trial", "ah_no_solution", "ah_need_fulfilled", "ah_awaiting_news", "ah_relief", "ah_protect_people"], "subtitleAr": "الظلم · الكرب · الفرج · الحماية", "subtitleEs": "Injusticia, prueba, alivio"}, {"id": "ahcat_study", "titleAr": "الدراسة والمستقبل", "titleEs": "Estudios y futuro", "children": ["ah_exam", "ah_success", "ah_right_decision", "ah_project", "ah_travel", "ah_ease_affairs"], "subtitleAr": "الامتحان · النجاح · القرار · السفر", "subtitleEs": "Examen, éxito, decisiones, viaje"}, {"id": "ahcat_other", "titleAr": "الزواج وحالات أخرى", "titleEs": "Matrimonio y otras situaciones", "children": ["ah_marry", "ah_miss_deceased"], "subtitleAr": "الزواج · فقد الأحبة", "subtitleEs": "Boda y duelo"}],
+    subtitles: {"ah_sick": ["شفاء وعافية ورقية", "Curación, ruqya y alivio", "Guérison, ruqya et soulagement", "Healing, ruqya and relief"], "ah_insomnia": ["أذكار النوم وطمأنينة", "Adhkar del sueño y calma", "Adhkar du sommeil et apaisement", "Adhkar of sleep and calm"], "ah_waswas": ["استعاذة من الشيطان", "Refugio contra Shaitán", "Refuge contre Shaytan", "Refuge from Shaytan"], "ah_fear_illness": ["عافية وحفظ وتوكل", "Salud, protección y confianza", "Santé, protection et confiance", "Health, protection and trust"], "ah_evil_eye": ["رقية وحصن وحماية", "Ruqya, escudo y protección", "Ruqya, rempart et protection", "Ruqya, fortress and protection"], "ah_sad": ["سلوان وزوال الحزن", "Consuelo y fin de la tristeza", "Consolation et fin de la tristesse", "Consolation and an end to sadness"], "ah_worried": ["شرح الصدر وكشف الهم", "Pecho ensanchado, fin del agobio", "Poitrine apaisée, fin du tourment", "An opened chest, an end to distress"], "ah_anxious_afraid": ["أمان وسكينة وتوكل", "Seguridad, sosiego, confianza", "Sécurité, sérénité, confiance", "Security, tranquility, trust"], "ah_lonely": ["أنس بالله ومعيته", "Compañía de Allah", "La compagnie d’Allah", "Allah’s company"], "ah_frustrated": ["رجاء وعدم اليأس", "Esperanza, sin desesperar", "Espoir, sans désespérer", "Hope, without despair"], "ah_patience": ["صبر وثبات", "Paciencia y firmeza", "Patience et fermeté", "Patience and steadfastness"], "ah_seek_rizq": ["رزق حلال وغنى", "Sustento lícito y suficiencia", "Subsistance licite et suffisance", "Lawful provision and sufficiency"], "ah_job": ["توفيق وفتح الأبواب", "Éxito y puertas abiertas", "Réussite et portes ouvertes", "Success and open doors"], "ah_lose_job": ["توكل وحفظ الرزق", "Confianza y sustento seguro", "Confiance et subsistance assurée", "Trust and secure provision"], "ah_business": ["بركة وتيسير وحلال", "Bendición y negocio lícito", "Bénédiction et commerce licite", "Blessing and lawful business"], "ah_barakah_money": ["بركة وكفاية", "Bendición y suficiencia", "Bénédiction et suffisance", "Blessing and sufficiency"], "ah_debt": ["قضاء الدَّين وسداده", "Saldar la deuda", "Rembourser la dette", "Paying off the debt"], "ah_house": ["سكن واسع وجار صالح", "Casa amplia, buen vecindario", "Maison spacieuse, bon voisinage", "A spacious house, good neighbors"], "ah_new_country": ["توفيق وخير وأمان", "Éxito, bien y seguridad", "Réussite, bien et sécurité", "Success, good and safety"], "ah_blessed_home": ["بركة وحفظ وسكينة", "Bendición, protección, paz", "Bénédiction, protection, paix", "Blessing, protection, peace"], "ah_righteous_offspring": ["ذرية طيبة قرة عين", "Hijos piadosos, alegría", "Enfants pieux, joie des yeux", "Righteous children, comfort of the eyes"], "ah_guide_children": ["هداية وصلاح وحفظ", "Guía, rectitud, protección", "Guidance, droiture, protection", "Guidance, righteousness, protection"], "ah_marriage": ["مودة ورحمة وإصلاح", "Cariño, compasión, reconciliar", "Affection, compassion, réconciliation", "Affection, compassion, reconciliation"], "ah_family_problems": ["جمع القلوب وإصلاح", "Unir corazones y arreglar", "Unir les cœurs et réparer", "Uniting hearts and mending"], "ah_tawba": ["استغفار ومغفرة", "Perdón y arrepentimiento", "Pardon et repentir", "Forgiveness and repentance"], "ah_prayer_steadfast": ["خشوع وحضور القلب", "Recogimiento y presencia", "Recueillement et présence du cœur", "Humility and presence of heart"], "ah_guidance": ["صراط مستقيم وثبات", "Camino recto y firmeza", "Chemin droit et fermeté", "The straight path and steadfastness"], "ah_strong_iman": ["يقين وحسن ظن", "Certeza y buena opinión", "Certitude et bonne opinion", "Certainty and good opinion"], "ah_good_ending": ["خاتمة حسنة ونجاة القبر", "Buen final y salvación de la tumba", "Bonne fin et salut de la tombe", "A good ending and salvation from the grave"], "ah_memorize_quran": ["حفظ وفهم وتثبيت", "Memoria, comprensión, retención", "Mémoire, compréhension, rétention", "Memory, understanding, retention"], "ah_gratitude": ["شكر وحمد ونعمة", "Gratitud y alabanza", "Gratitude et louange", "Gratitude and praise"], "ah_oppressed": ["نصرة وكفاية الظالم", "Auxilio y defensa del opresor", "Secours et défense contre l’oppresseur", "Help and defense against the oppressor"], "ah_hard_trial": ["صبر وفرج وثبات", "Paciencia, alivio, firmeza", "Patience, soulagement, fermeté", "Patience, relief, steadfastness"], "ah_no_solution": ["مخرج وتفويض", "Salida y encomienda", "Issue et remise de l’affaire à Allah", "A way out and entrusting the matter"], "ah_need_fulfilled": ["قضاء وتيسير", "Cumplir y facilitar", "Accomplir et faciliter", "Fulfilling and making easy"], "ah_awaiting_news": ["سكينة وخير الخبر", "Calma y buena noticia", "Calme et bonne nouvelle", "Calm and good news"], "ah_relief": ["فرج وتنفيس كرب", "Alivio y fin del apuro", "Soulagement et fin de la détresse", "Relief and an end to distress"], "ah_protect_people": ["حفظ من الكيد والشر", "Protección de intrigas y mal", "Protection contre les complots et le mal", "Protection from plots and harm"], "ah_exam": ["تثبيت وتيسير وفهم", "Retención y facilidad", "Rétention et facilité", "Retention and ease"], "ah_success": ["توفيق وفهم وحفظ", "Éxito, comprensión, memoria", "Réussite, compréhension, mémoire", "Success, understanding, memory"], "ah_right_decision": ["استخارة وهداية", "Istijara y guía", "Istikhara et guidance", "Istikhara and guidance"], "ah_project": ["توفيق وبركة وفتح", "Éxito, bendición, apertura", "Réussite, bénédiction, ouverture", "Success, blessing, opening"], "ah_travel": ["أدعية السفر والحفظ", "Súplicas de viaje y protección", "Invocations de voyage et protection", "Travel supplications and protection"], "ah_ease_affairs": ["تيسير وتذليل الصعاب", "Facilidad y obstáculos allanados", "Facilité et obstacles aplanis", "Ease and obstacles removed"], "ah_marry": ["زوج صالح وعفة", "Pareja piadosa y castidad", "Conjoint pieux et chasteté", "A pious spouse and chastity"], "ah_miss_deceased": ["رحمة ومغفرة وصبر", "Misericordia, perdón, paciencia", "Miséricorde, pardon, patience", "Mercy, forgiveness, patience"]},
+    folders: [{"id": "ahcat_health", "titleAr": "الصحة والشفاء", "titleEs": "Salud", "children": ["ah_sick", "ah_insomnia", "ah_waswas", "ah_fear_illness", "ah_evil_eye"], "subtitleAr": "المرض · الأرق · الوسواس · العين", "subtitleEs": "Enfermedad, insomnio, mal de ojo", "titleFr": "Santé", "titleEn": "Health", "subtitleFr": "Maladie, insomnie, mauvais œil", "subtitleEn": "Illness, insomnia, the evil eye"}, {"id": "ahcat_emotional", "titleAr": "الحالة النفسية", "titleEs": "Estado emocional", "children": ["ah_sad", "ah_worried", "ah_anxious_afraid", "ah_lonely", "ah_frustrated", "ah_patience"], "subtitleAr": "الحزن · الهم · القلق · الوحدة", "subtitleEs": "Tristeza, ansiedad, soledad", "titleFr": "État émotionnel", "titleEn": "Emotional state", "subtitleFr": "Tristesse, anxiété, solitude", "subtitleEn": "Sadness, anxiety, loneliness"}, {"id": "ahcat_rizq", "titleAr": "الرزق والمال والعمل", "titleEs": "Sustento y trabajo", "children": ["ah_seek_rizq", "ah_job", "ah_lose_job", "ah_business", "ah_barakah_money", "ah_debt"], "subtitleAr": "الدَّين · التجارة · البركة", "subtitleEs": "Deudas, negocio, bendición", "titleFr": "Subsistance et travail", "titleEn": "Provision and work", "subtitleFr": "Dettes, commerce, bénédiction", "subtitleEn": "Debts, business, blessing"}, {"id": "ahcat_home", "titleAr": "السكن والاستقرار", "titleEs": "Vivienda y estabilidad", "children": ["ah_house", "ah_new_country", "ah_blessed_home"], "subtitleAr": "الغربة · بركة البيت", "subtitleEs": "País nuevo y hogar bendecido", "titleFr": "Logement et stabilité", "titleEn": "Home and stability", "subtitleFr": "Nouveau pays et foyer béni", "subtitleEn": "A new country and a blessed home"}, {"id": "ahcat_family", "titleAr": "الأسرة والأبناء", "titleEs": "Familia", "children": ["ah_righteous_offspring", "ah_guide_children", "ah_marriage", "ah_family_problems"], "subtitleAr": "الذرية · الأبناء · الزوج", "subtitleEs": "Hijos, pareja, familia", "titleFr": "Famille", "titleEn": "Family", "subtitleFr": "Enfants, conjoint, famille", "subtitleEn": "Children, spouse, family"}, {"id": "ahcat_faith", "titleAr": "الدين والإيمان", "titleEs": "Fe y espiritualidad", "children": ["ah_tawba", "ah_prayer_steadfast", "ah_guidance", "ah_strong_iman", "ah_good_ending", "ah_memorize_quran", "ah_gratitude"], "subtitleAr": "التوبة · الصلاة · الهداية · الخاتمة", "subtitleEs": "Arrepentimiento, oración, guía", "titleFr": "Foi et spiritualité", "titleEn": "Faith and spirituality", "subtitleFr": "Repentir, prière, guidance", "subtitleEn": "Repentance, prayer, guidance"}, {"id": "ahcat_trials", "titleAr": "المشاكل والابتلاءات", "titleEs": "Problemas y dificultades", "children": ["ah_oppressed", "ah_hard_trial", "ah_no_solution", "ah_need_fulfilled", "ah_awaiting_news", "ah_relief", "ah_protect_people"], "subtitleAr": "الظلم · الكرب · الفرج · الحماية", "subtitleEs": "Injusticia, prueba, alivio", "titleFr": "Problèmes et épreuves", "titleEn": "Problems and hardships", "subtitleFr": "Injustice, épreuve, soulagement", "subtitleEn": "Injustice, trial, relief"}, {"id": "ahcat_study", "titleAr": "الدراسة والمستقبل", "titleEs": "Estudios y futuro", "children": ["ah_exam", "ah_success", "ah_right_decision", "ah_project", "ah_travel", "ah_ease_affairs"], "subtitleAr": "الامتحان · النجاح · القرار · السفر", "subtitleEs": "Examen, éxito, decisiones, viaje", "titleFr": "Études et avenir", "titleEn": "Studies and future", "subtitleFr": "Examen, réussite, décisions, voyage", "subtitleEn": "Exams, success, decisions, travel"}, {"id": "ahcat_other", "titleAr": "الزواج وحالات أخرى", "titleEs": "Matrimonio y otras situaciones", "children": ["ah_marry", "ah_miss_deceased"], "subtitleAr": "الزواج · فقد الأحبة", "subtitleEs": "Boda y duelo", "titleFr": "Mariage et autres situations", "titleEn": "Marriage and other situations", "subtitleFr": "Mariage et deuil", "subtitleEn": "A wedding and grief"}],
     getGroups: function () { return groups; },
     findGroup: function (groupId) { return groups.find(function (g) { return g.id === groupId; }) || null; },
     getTitle: function () { return (typeof currentLang !== 'undefined' && currentLang === 'es') ? 'Súplicas según mi situación' : 'أَدْعِيَةٌ حَسَبَ حَالَتِي'; },
